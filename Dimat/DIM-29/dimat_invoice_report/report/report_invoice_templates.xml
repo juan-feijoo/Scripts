@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Encabezado personalizado ARCA para Droguería Dimat -->
+    <template id="invoice_custom_header">
+        <style>
+            html, body, .container, .header, .o_boxed_header {
+                margin: 0 !important;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+                border: none !important;
+                border-bottom: none !important;
+                max-width: none !important;
+                width: 100% !important;
+            }
+            .o_boxed_header table, .o_boxed_header tr, .o_boxed_header td, .o_boxed_header th,
+            .header table, .header tr, .header td, .header th {
+                border: none !important;
+            }
+        </style>
+        <t t-set="dm" t-value="(dimat_moves_data.get(o.id) if dimat_moves_data else False) or o.env['report.account.report_invoice']._prepare_dimat_move_data(o)"/>
+        <t t-set="em" t-value="dm['emitter']"/>
+        <t t-set="inv_num_display" t-value="report_number or (o.name if (o.name and o.name != '/') else 'BORRADOR')"/>
+
+        <div class="dimat-inv-hdr">
+            <table class="dimat-hdr-tbl">
+                <tr>
+                    <!-- Columna Izquierda: Logo, Dirección Comercial y Condición IVA -->
+                    <td style="width: 43%; padding-right: 6px;">
+                        <t t-if="not pre_printed_report">
+                            <div class="dimat-logo-wrap">
+                                <img t-if="o.company_id.logo"
+                                     t-att-src="image_data_uri(o.company_id.logo)"
+                                     class="dimat-logo-img"
+                                     alt="Logo"/>
+                            </div>
+                            <div class="dimat-emitter-addr">
+                                <div t-if="em['street_line'] or em['zip_code'] or em['city']">
+                                    <span t-out="em['street_line']"/>
+                                    <t t-if="em['zip_code']"> (<span t-out="em['zip_code']"/>)</t>
+                                    <t t-if="em['city']"> <span t-out="em['city']"/></t>
+                                </div>
+                                <div t-if="em['state_line']" t-out="em['state_line']"/>
+                                <div t-if="em['phone']">Tel.: <span t-out="em['phone']"/></div>
+                                <div t-if="em['email']">Email: <span t-out="em['email']"/></div>
+                            </div>
+                            <div class="dimat-emitter-iva" t-if="em['afip_resp']">
+                                <span t-out="em['afip_resp']"/>
+                            </div>
+                        </t>
+                    </td>
+
+                    <!-- Columna Central: Letra + Subrayado + Código ARCA -->
+                    <td style="width: 13%; text-align: center;">
+                        <div class="dimat-letter-box" t-if="not pre_printed_report">
+                            <div class="dimat-letter-char" t-out="document_letter or em['doc_letter'] or ' '"/>
+                            <div class="dimat-letter-bar"/>
+                            <div class="dimat-letter-code" t-out="em['doc_code_str']"/>
+                        </div>
+                    </td>
+
+                    <!-- Columna Derecha: Tipo Documento, Número, Copia, Fechas y Datos Fiscales -->
+                    <td style="width: 44%; padding-left: 12px;">
+                        <t t-if="not pre_printed_report">
+                            <div t-attf-class="dimat-doc-title {{ 'dimat-doc-title-long' if em['doc_title_long'] else '' }}"
+                                 t-out="em['doc_title']"/>
+
+                            <table class="dimat-hdr-meta-tbl" style="font-size: 11.5px;">
+                                <tr>
+                                    <td style="width: 66%;">
+                                        <strong>N°</strong>&#160;&#160;<span class="dimat-mono" style="font-weight: bold;" t-out="inv_num_display"/>
+                                    </td>
+                                    <td style="width: 34%; text-align: right;">
+                                        <span class="dimat-mono" style="font-weight: bold; text-transform: uppercase;" t-out="copy_type or 'ORIGINAL'"/>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <table class="dimat-hdr-meta-tbl" style="font-size: 10.5px;">
+                                <tr>
+                                    <td style="width: 56%;">
+                                        <strong>Fecha:</strong>&#160;<span t-if="report_date" class="dimat-mono" style="font-weight: bold;" t-out="report_date" t-options="{'widget': 'date', 'format': 'dd/MM/yyyy'}"/>
+                                    </td>
+                                    <td style="width: 44%;">
+                                        <strong>Vto.:</strong>&#160;<span t-if="o.invoice_date_due" class="dimat-mono" style="font-weight: bold;" t-field="o.invoice_date_due" t-options="{'widget': 'date', 'format': 'dd/MM/yyyy'}"/>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div class="dimat-fiscal-box">
+                                <div>CUIT: <span t-out="em['cuit']"/></div>
+                                <div>Ing. Brutos C.M.: <span t-out="em['iibb']"/></div>
+                                <div>Inicio de actividades: <span t-out="em['start_date_str']"/></div>
+                            </div>
+                        </t>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </template>
+
+    <!-- Herencia del documento de factura ARCA (l10n_ar.report_invoice_document) -->
+    <template id="report_invoice_document_dimat"
+              inherit_id="l10n_ar.report_invoice_document"
+              priority="25">
+        <xpath expr="//t[@t-set='custom_header']" position="replace">
+            <t t-set="custom_header" t-value="'dimat_invoice_report.invoice_custom_header'"/>
+        </xpath>
+
+        <xpath expr="//t[@t-set='custom_footer']" position="replace">
+            <t t-set="custom_footer">
+                <style>
+                    html, body, .container, .footer, .o_boxed_footer,
+                    .o_footer_content, .o_footer_content.border-top {
+                        margin: 0 !important;
+                        padding: 0 !important;
+                        border: none !important;
+                        border-top: none !important;
+                        max-width: none !important;
+                        width: 100% !important;
+                    }
+                </style>
+                <div class="dimat-inv-ftr" t-if="report_type == 'pdf'">
+                    Página <span class="page"/> / <span class="topage"/>
+                </div>
+            </t>
+        </xpath>
+
+        <xpath expr="//div[hasclass('page')]" position="replace">
+            <div class="page dimat-inv-page">
+                <style>
+                    html, body, .container, .article,
+                    .o_report_layout_boxed, .o_report_layout_standard,
+                    .o_report_layout_bold, .o_report_layout_striped {
+                        margin: 0 !important;
+                        padding-left: 0 !important;
+                        padding-right: 0 !important;
+                        border: none !important;
+                        max-width: none !important;
+                        width: 100% !important;
+                    }
+                    .dimat-inv-page table, .dimat-inv-page thead, .dimat-inv-page tbody,
+                    .dimat-inv-page tfoot, .dimat-inv-page tr, .dimat-inv-page td {
+                        border: none !important;
+                    }
+                </style>
+
+                <t t-set="dm" t-value="(dimat_moves_data.get(o.id) if dimat_moves_data else False) or o.env['report.account.report_invoice']._prepare_dimat_move_data(o)"/>
+                <t t-set="cli" t-value="dm['client']"/>
+                <t t-set="has_narration" t-value="not is_html_empty(o.narration)"/>
+                <t t-set="related_doc" t-value="o.reversed_entry_id or o.debit_origin_id"/>
+
+                <!-- Bloque Gris: Datos del Cliente y Entrega (sin bordes internos) -->
+                <div class="dimat-client-wrap">
+                    <table class="dimat-client-tbl">
+                        <tr>
+                            <td class="dimat-c-lbl" style="width: 13%;">Cod. Cliente:</td>
+                            <td class="dimat-c-val" style="width: 43%;"><span t-out="cli['client_code']"/></td>
+                            <td class="dimat-c-lbl" style="width: 14%;">Remitos:</td>
+                            <td class="dimat-c-val" style="width: 30%;"><span t-out="cli['remitos']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Señor/es:</td>
+                            <td class="dimat-c-val" colspan="3"><span t-out="cli['client_name']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Domicilio:</td>
+                            <td class="dimat-c-val"><span t-out="cli['billing_street']"/></td>
+                            <td colspan="2"/>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Cod. Postal:</td>
+                            <td class="dimat-c-val"><span t-out="cli['zip_city']"/></td>
+                            <td class="dimat-c-lbl">Cuit:</td>
+                            <td class="dimat-c-val"><span t-out="cli['cuit']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Provincia:</td>
+                            <td class="dimat-c-val"><span t-out="cli['billing_state']"/></td>
+                            <td class="dimat-c-lbl">Direc. entrega:</td>
+                            <td class="dimat-c-val"><span t-out="cli['ship_street']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Cond. Iva:</td>
+                            <td class="dimat-c-val"><span t-out="cli['afip_resp']"/></td>
+                            <td class="dimat-c-lbl">Loc. entrega:</td>
+                            <td class="dimat-c-val"><span t-out="cli['ship_city']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Condiciones:</td>
+                            <td class="dimat-c-val"><span t-out="cli['payment_term']"/></td>
+                            <td class="dimat-c-lbl">Prov. entrega:</td>
+                            <td class="dimat-c-val"><span t-out="cli['ship_state']"/></td>
+                        </tr>
+                        <tr>
+                            <td class="dimat-c-lbl">Observaciones:</td>
+                            <td class="dimat-c-val" colspan="3">
+                                <div t-if="cli['oc_str']" t-out="cli['oc_str']"/>
+                                <div t-if="cli['entregar_en']" t-out="cli['entregar_en']"/>
+                                <div t-if="related_doc">COMP. ASOC.: <span t-out="related_doc.display_name"/></div>
+                                <div t-if="has_narration" t-field="o.narration"/>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- Zona de Productos con altura mínima para anclar el pie y centrar la marca de agua -->
+                <t t-set="lines" t-value="o.invoice_line_ids.sorted(key=lambda l: (-l.sequence, l.date, l.move_name, -l.id), reverse=True)"/>
+
+                <div class="dimat-items-zone">
+                    <div class="dimat-watermark" t-if="o.company_id.logo">
+                        <img t-att-src="image_data_uri(o.company_id.logo)"
+                             style="width: 100%; height: auto;"
+                             alt="Watermark"/>
+                    </div>
+
+                    <table class="dimat-lines-table" name="invoice_line_table">
+                        <thead>
+                            <tr>
+                                <th class="dimat-th dimat-th-first" style="width: 15%; text-align: center;">CODIGO</th>
+                                <th class="dimat-th" style="width: 47%; text-align: center;">DESCRIPCIÓN</th>
+                                <th class="dimat-th" style="width: 11%; text-align: center;">CANTIDAD</th>
+                                <th class="dimat-th" style="width: 14%; text-align: center;">PRECIO UNITARIO</th>
+                                <th class="dimat-th dimat-th-last" style="width: 13%; text-align: center;">TOTAL</th>
+                            </tr>
+                        </thead>
+                        <tbody class="invoice_tbody">
+                            <t t-set="item_num" t-value="0"/>
+                            <t t-set="current_section" t-value="False"/>
+                            <t t-set="current_subtotal" t-value="0"/>
+                            <t t-foreach="lines" t-as="line">
+                                <tr name="dimat_invoice_line_row" class="dimat-item-tr">
+                                    <t name="dimat_line_product" t-if="line.display_type == 'product'">
+                                        <t t-set="item_num" t-value="item_num + 1"/>
+                                        <t t-set="ld" t-value="dm['lines_by_id'].get(line.id) or o.env['report.account.report_invoice']._prepare_dimat_line_data(line, o.move_type in ('out_refund', 'in_invoice'), [])"/>
+
+                                        <td style="text-align: left; padding-left: 8px;">
+                                            <span t-out="ld['code']"/>
+                                        </td>
+                                        <td>
+                                            <table class="dimat-desc-subtbl">
+                                                <tr>
+                                                    <td style="width: 76%; padding-right: 4px !important;">
+                                                        <span t-out="item_num"/>- <span t-out="ld['description']"/>
+                                                    </td>
+                                                    <td style="width: 24%; text-align: left;">
+                                                        <span t-out="ld['brand']"/>
+                                                    </td>
+                                                </tr>
+                                                <tr t-foreach="ld['lot_rows']" t-as="lr">
+                                                    <td colspan="2">
+                                                        <table class="dimat-lot-subtbl">
+                                                            <tr>
+                                                                <td style="width: 37%;">L:<span t-out="lr['lot_name']"/></td>
+                                                                <td style="width: 27%;">V.<span t-out="lr['exp_str']"/></td>
+                                                                <td style="width: 36%;">
+                                                                    <t t-if="lr['qty_formatted']">
+                                                                        <span t-out="lr['qty_formatted']"/>
+                                                                    </t>
+                                                                    <t t-else="">
+                                                                        <span t-out="lr['qty']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                                                    </t>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td style="text-align: right;">
+                                            <span t-out="ld['quantity']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                        </td>
+                                        <td style="text-align: right;">
+                                            <span t-out="ld['price_unit']" t-options="{'widget': 'float', 'precision': 4}"/>
+                                        </td>
+                                        <td style="text-align: right; padding-right: 8px;">
+                                            <span t-out="ld['price_subtotal']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                        </td>
+                                    </t>
+
+                                    <t name="dimat_line_section" t-elif="line.display_type == 'line_section'">
+                                        <td colspan="5" class="dimat-td-section">
+                                            <span t-field="line.name" t-options="{'widget': 'text'}"/>
+                                        </td>
+                                        <t t-set="current_section" t-value="line"/>
+                                        <t t-set="current_subtotal" t-value="0"/>
+                                    </t>
+
+                                    <t name="dimat_line_note" t-elif="line.display_type == 'line_note'">
+                                        <td colspan="5" class="dimat-td-note">
+                                            <span t-field="line.name" t-options="{'widget': 'text'}"/>
+                                        </td>
+                                    </t>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Leyendas Legales Condicionales ARCA (Servicios, Moneda Extranjera, FCE MiPyME, Monotributo, Bonos) -->
+                <div class="dimat-legal-notes"
+                     t-if="o.l10n_ar_afip_concept in ['2', '3', '4'] or o.currency_id != o.company_id.currency_id or (o.l10n_latam_document_type_id.code in ['201', '206', '211', '202', '207', '212'] and o.partner_bank_id) or (o.partner_id.l10n_ar_afip_responsibility_type_id.code in ['6', '13'] and o.l10n_latam_document_type_id.l10n_ar_letter == 'A') or o.journal_id.l10n_ar_afip_ws == 'wsbfe'">
+                    <div t-if="o.l10n_ar_afip_concept in ['2', '3', '4'] and o.l10n_ar_afip_service_start and o.l10n_ar_afip_service_end">
+                        <strong>Período facturado:</strong>
+                        <span t-field="o.l10n_ar_afip_service_start" t-options="{'widget': 'date', 'format': 'dd/MM/yyyy'}"/>
+                        al
+                        <span t-field="o.l10n_ar_afip_service_end" t-options="{'widget': 'date', 'format': 'dd/MM/yyyy'}"/>
+                    </div>
+                    <div t-if="o.currency_id != o.company_id.currency_id">
+                        <strong>Moneda:</strong>
+                        <span t-out="'%s - %s' % (o.currency_id.name, o.currency_id.currency_unit_label)"/> |
+                        1 <span t-out="o.currency_id.name"/> =
+                        <span t-out="(1.0 / o.invoice_currency_rate) if o.invoice_currency_rate else 0.0" t-options="{'widget': 'float', 'precision': 2}"/>
+                        <span t-out="o.company_currency_id.name"/>
+                        <t t-if="o.company_id.l10n_ar_invoice_report_ars_amount">
+                            — El total de este comprobante expresado en moneda de curso legal - Pesos Argentinos - asciende a
+                            <span t-out="abs(o.amount_total_signed)" t-options="{'widget': 'monetary', 'display_currency': o.company_id.currency_id}"/>
+                        </t>
+                    </div>
+                    <div t-if="o.l10n_latam_document_type_id.code in ['201', '206', '211', '202', '207', '212'] and o.partner_bank_id">
+                        <strong>CBU para el pago:</strong> <span t-out="o.partner_bank_id.acc_number or ''"/>
+                    </div>
+                    <div t-if="o.partner_id.l10n_ar_afip_responsibility_type_id.code in ['6', '13'] and o.l10n_latam_document_type_id.l10n_ar_letter == 'A'">
+                        El crédito fiscal discriminado en el presente comprobante, sólo podrá ser computado a efectos del Régimen de Sostenimiento e Inclusión Fiscal para Pequeños Contribuyentes de la Ley N° 27.618.
+                    </div>
+                    <div t-if="o.journal_id.l10n_ar_afip_ws == 'wsbfe'">
+                        EL ADQUIRENTE ASUME EL COMPROMISO DE NO EXPORTAR EL BIEN DURANTE EL TÉRMINO DE TRES (3) AÑOS A PARTIR DE LA ADQUISICIÓN.
+                    </div>
+                </div>
+
+                <!-- Bloque Inferior: QR ARCA + CAE/VTO (Izquierda) | SON Pesos + Ley 27.743 + Totales (Derecha) -->
+                <t t-set="tot" t-value="dm['totals']"/>
+
+                <table class="dimat-bottom-wrap">
+                    <tr>
+                        <!-- Columna Izquierda: QR ARCA + CAE + VTO alineados abajo -->
+                        <td style="width: 45%; vertical-align: bottom; padding-right: 8px;">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <tr>
+                                    <td style="width: 96px; vertical-align: bottom;">
+                                        <img t-if="o.l10n_ar_afip_qr_code"
+                                             t-att-src="'/report/barcode/?barcode_type=QR&amp;value=%s&amp;width=400&amp;height=400' % o.l10n_ar_afip_qr_code"
+                                             alt="QR ARCA"
+                                             style="width: 90px; height: 90px; display: block;"/>
+                                    </td>
+                                    <td style="vertical-align: bottom; padding-left: 6px; padding-bottom: 4px; font-size: 10px;">
+                                        <t t-if="o.journal_id.l10n_ar_afip_pos_system and o.journal_id.l10n_ar_afip_pos_system != 'II_IM'">
+                                            <div style="margin-bottom: 3px;">
+                                                <strong>CAE:</strong>&#160;<span class="dimat-mono" style="font-weight: bold;" t-field="o.l10n_ar_afip_auth_code"/>
+                                            </div>
+                                            <div>
+                                                <strong>VTO:</strong>&#160;<span class="dimat-mono" style="font-weight: bold;" t-field="o.l10n_ar_afip_auth_code_due" t-options="{'widget': 'date', 'format': 'dd/MM/yyyy'}"/>
+                                            </div>
+                                        </t>
+                                    </td>
+                                </tr>
+                            </table>
+                            <div t-if="o.company_id.country_id.code == 'AR' and o.journal_id.qr_code and o.payment_state != 'paid'"
+                                 style="margin-top: 4px; text-align: left;">
+                                <div style="font-size: 8px; font-weight: bold;" t-field="o.journal_id.qr_code_label"/>
+                                <img t-att-src="'/report/barcode/?barcode_type=QR&amp;value=%s&amp;width=128&amp;height=128' % o.journal_id.qr_code"
+                                     style="height: 64px;"/>
+                            </div>
+                        </td>
+
+                        <!-- Columna Derecha: Monto en Letras + Ley 27.743 + Subtotales + Píldora TOTAL -->
+                        <td style="width: 55%; vertical-align: bottom;">
+                            <div class="dimat-words-hdr">
+                                SON <span t-out="tot['currency_plural']"/>
+                            </div>
+                            <div class="dimat-words-val">
+                                <span t-out="tot['amount_words']"/>
+                            </div>
+                            <div class="dimat-ley-27743" t-if="tot['show_transparency_legend']">
+                                Régimen de transparencia fiscal ley 27743
+                            </div>
+
+                            <table class="dimat-subtotals-tbl">
+                                <tr>
+                                    <td style="width: 41%; padding-left: 10px;">SUBTOTAL</td>
+                                    <td style="width: 5%;"/>
+                                    <td style="width: 10%; text-align: center;"><span t-out="o.currency_id.symbol"/></td>
+                                    <td style="width: 44%; text-align: right; padding-right: 8px;">
+                                        <span t-out="tot['sum_gross']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-left: 10px;">DESCUENTO</td>
+                                    <td/>
+                                    <td style="text-align: center;"><span t-out="o.currency_id.symbol"/></td>
+                                    <td style="text-align: right; padding-right: 8px;">
+                                        <span t-if="tot['sum_discount'] &gt; 0"
+                                              t-out="tot['sum_discount']"
+                                              t-options="{'widget': 'float', 'precision': 2}"/>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-left: 10px;">SUBTOTAL</td>
+                                    <td/>
+                                    <td style="text-align: center;"><span t-out="o.currency_id.symbol"/></td>
+                                    <td style="text-align: right; padding-right: 8px;">
+                                        <span t-out="tot['sum_net']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                    </td>
+                                </tr>
+
+                                <tr t-foreach="tot['tax_rows']" t-as="trow">
+                                    <td style="padding-left: 10px;" t-out="trow['label']"/>
+                                    <td/>
+                                    <td style="text-align: center;"><span t-out="o.currency_id.symbol"/></td>
+                                    <td style="text-align: right; padding-right: 8px;">
+                                        <t t-if="trow['formatted']">
+                                            <span t-out="trow['formatted']"/>
+                                        </t>
+                                        <t t-else="">
+                                            <span t-out="trow['amount']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                        </t>
+                                    </td>
+                                </tr>
+
+                                <tr t-if="tot['empty_rows_count'] &gt; 0">
+                                    <td/>
+                                    <td/>
+                                    <td style="text-align: center;"><span t-out="o.currency_id.symbol"/></td>
+                                    <td/>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="4" style="height: 5px; padding: 0;"/>
+                                </tr>
+
+                                <!-- Barra Final TOTAL: Píldora negra redondeada a la izquierda + Caja gris alineada con columna $ -->
+                                <tr>
+                                    <td style="padding: 0;">
+                                        <div class="dimat-total-pill">TOTAL</div>
+                                    </td>
+                                    <td style="padding: 0;"/>
+                                    <td colspan="2" style="padding: 0;">
+                                        <div class="dimat-total-val-box">
+                                            <table class="dimat-total-val-inner">
+                                                <tr>
+                                                    <td style="width: 18.52%; text-align: center;">
+                                                        <span t-out="o.currency_id.symbol"/>
+                                                    </td>
+                                                    <td style="width: 81.48%; text-align: right; padding-right: 8px;">
+                                                        <span t-out="tot['amount_total']" t-options="{'widget': 'float', 'precision': 2}"/>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </xpath>
+    </template>
+</odoo>
