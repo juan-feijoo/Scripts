@@ -1,0 +1,65 @@
+2026-12-01 14:12:32,450 726 WARNING outsource-argentina-beton-staging-43004732 odoo.modules.module_graph: module beton_planilla_facturacion: not installable, skipped 
+2026-12-01 14:12:34,591 726 ERROR outsource-argentina-beton-staging-43004732 odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['beton_planilla_facturacion'] 
+
+====================================================================================================
+01 - RELEVAMIENTO DE ADDONS-PATH Y ÁRBOL DE DEPENDENCIAS (SOLO LECTURA)
+====================================================================================================
+Versión Odoo server_version_info : (19, 0, 0, 'final', 0, 'e')
+Base de datos actual             : outsource-argentina-beton-staging-43004732
+Módulos objetivo (TARGET_MODULES): ['stock_voucher']
+
+--- 1. Paths configurados en odoo.addons.__path__ -------------------------------------------------
+  - /home/odoo/src/odoo/odoo/addons (existe=True)
+  - /home/odoo/src/odoo/odoo/addons (existe=True)
+  - /home/odoo/data/addons/19.0 (existe=True)
+  - /home/odoo/src/odoo/addons (existe=True)
+  - /home/odoo/src/enterprise (existe=True)
+  - /home/odoo/src/themes (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/account-financial-tools-19 (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/account-invoicing (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/account-payment-19 (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/odoo-argentina-19 (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19 (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/odoo-mod-fleet-maintenance-custom (existe=True)
+  - /home/odoo/src/user/Outsource-Argentina/odoo-mod-l10n-latam-checkbook (existe=True)
+  - /home/odoo/src/user/ingadhoc/stock (existe=True)
+
+--- 2. Contenido de ~/src/user (repositorios / submódulos clonados) -------------------------------
+  .git                                     dir=False mod=False git=False sub_addons=-
+  .gitmodules                              dir=False mod=False git=False sub_addons=-
+  Outsource-Argentina                      dir=True  mod=False git=False sub_addons=-
+  README.md                                dir=False mod=False git=False sub_addons=-
+  ingadhoc                                 dir=True  mod=False git=False sub_addons=-
+
+--- 3. Módulos ADHOC / OCA / Stock detectados en disco (addons-path activo) -----------------------
+  [EN DISCO] l10n_ar                        v=3.7            installable=True  path=/home/odoo/src/odoo/addons/l10n_ar
+             depends=['l10n_latam_invoice_document', 'l10n_latam_base', 'account']
+  [EN DISCO] l10n_ar_edi                    v=1.1            installable=True  path=/home/odoo/src/enterprise/l10n_ar_edi
+             depends=['l10n_ar', 'certificate']
+             external_dependencies={'python': ['zeep'], 'apt': {'zeep': 'python3-zeep'}}
+  [EN DISCO] l10n_ar_stock                  v=1.0            installable=True  path=/home/odoo/src/odoo/addons/l10n_ar_stock
+             depends=['l10n_ar', 'stock_account']
+  [NO ESTÁ ] l10n_ar_stock_ux               (no visible en odoo.addons.__path__)
+  [NO ESTÁ ] stock_voucher                  (no visible en odoo.addons.__path__)
+  [EN DISCO] stock_ux                       v=19.0.1.26.0    installable=True  path=/home/odoo/src/user/ingadhoc/stock/stock_ux
+             depends=['mail', 'sale_stock']
+  [EN DISCO] stock_declared_value           v=19.0.1.2.0     installable=True  path=/home/odoo/src/user/ingadhoc/stock/stock_declared_value
+             depends=['sale_stock', 'stock_ux']
+  [EN DISCO] stock_batch_picking_ux         v=19.0.1.6.0     installable=True  path=/home/odoo/src/user/ingadhoc/stock/stock_batch_picking_ux
+             depends=['stock_ux', 'stock_picking_batch']
+  [NO ESTÁ ] purchase_stock_ux              (no visible en odoo.addons.__path__)
+  [NO ESTÁ ] purchase_ux                    (no visible en odoo.addons.__path__)
+  [NO ESTÁ ] web_ir_actions_act_multi       (no visible en odoo.addons.__path__)
+  [NO ESTÁ ] report_aeroo                   (no visible en odoo.addons.__path__)
+
+--- 4. Resolución recursiva de dependencias para TARGET_MODULES = ['stock_voucher'] ---------------
+  Simulación update_list() en memoria (se hará rollback): [226, 0]
+
+  [OK - YA INSTALADOS] (0):
+
+  [LISTOS PARA INSTALAR EN DISCO] (0):
+
+  [FALTANTES O CON PROBLEMA] (1):
+    !! stock_voucher                  -> NO ENCONTRADO EN DISCO | requerido por=[] | sugerencia: https://github.com/ingadhoc/stock.git
+
+[ROLLBACK OK] Relevamiento finalizado sin escribir en la base de datos.

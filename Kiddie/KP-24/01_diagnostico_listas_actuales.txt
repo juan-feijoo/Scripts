@@ -1,0 +1,89 @@
+
+====================================================================================================
+01 - DIAGNÓSTICO DE LISTAS DE PRECIOS, DESGLOSE Y PUNTO DE VENTA (KP-24)
+====================================================================================================
+
+--- 1. Información del Entorno --------------------------------------------------------------------
+  Base de datos : outsource-argentina-kiddie-staging-43157147
+  Compañía      : Kiddie Distribuciones (ID: 1, Moneda: ARS)
+  Idiomas act.  : ['en_US', 'es_AR']
+
+--- 2. Relevamiento de Listas de Precios (product.pricelist) --------------------------------------
+  ID   | Nombre (es_AR / actual)                | Moneda | Activa   | Sec.     | Reglas    
+  ----------------------------------------------------------------------------------------
+  1    | Público (ARS)                          | ARS    | SÍ       | 10       | 6935      
+  4    | Lista de Precios en Dólares (USD)      | USD    | NO       | 16       | 973       
+  25   | Mayorista (ARS)                        | ARS    | SÍ       | 16       | 6935      
+  26   | 30 Días (ARS)                          | ARS    | SÍ       | 16       | 6935      
+  27   | Licitación (ARS)                       | ARS    | SÍ       | 16       | 6935      
+  28   | Lista 5 (ARS)                          | ARS    | SÍ       | 16       | 6935      
+  29   | Lista 6 (ARS)                          | ARS    | SÍ       | 16       | 69        
+  30   | Desglose - Venta por Unidad (ARS)      | ARS    | SÍ       | 16       | 969       
+  31   | Lista en Dólares (USD)                 | USD    | NO       | 16       | 973       
+
+  Clasificación detectada para KP-24:
+    - publico_old     : [ID 1] Público (ARS) (active=True)
+    - mayorista_old   : [ID 25] Mayorista (ARS) (active=True)
+    - desglose        : [ID 30] Desglose - Venta por Unidad (ARS) (active=True)
+    - por_unidad      : <No existe aún>
+    - por_bulto       : <No existe aún>
+    - por_volumen     : <No existe aún>
+    - 30_dias         : [ID 26] 30 Días (ARS) (active=True)
+    - licitacion      : [ID 27] Licitación (ARS) (active=True)
+    - lista_5         : [ID 28] Lista 5 (ARS) (active=True)
+    - lista_6         : [ID 29] Lista 6 (ARS) (active=True)
+    - dolares         : [ID 4] Lista de Precios en Dólares (USD) (active=False)
+Traceback (most recent call last):
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 148, in shell
+    self.console(local_vars)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 82, in console
+    exec(sys.stdin.read(), local_vars)
+  File "<string>", line 1, in <module>
+  File "<string>", line 55, in <module>
+  File "/home/odoo/src/odoo/odoo/orm/models.py", line 1391, in search
+    return self.search_fetch(domain, [], offset=offset, limit=limit, order=order)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/models.py", line 1421, in search_fetch
+    query = self._search(domain, offset=offset, limit=limit, order=order or self._order)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/models.py", line 5390, in _search
+    query.add_where(domain._to_sql(self, self._table, query))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/domains.py", line 672, in _to_sql
+    return SQL("(%s)", self.OPERATOR_SQL.join(
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/tools/sql.py", line 184, in join
+    args = list(args)
+           ^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/domains.py", line 673, in <genexpr>
+    c._to_sql(model, alias, query)
+  File "/home/odoo/src/odoo/odoo/orm/domains.py", line 1116, in _to_sql
+    return field.condition_to_sql(field_expr, operator, value, model, alias, query)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/fields_relational.py", line 483, in condition_to_sql
+    return super().condition_to_sql(field_expr, operator, value, model, alias, query)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/fields.py", line 1257, in condition_to_sql
+    sql_expr = self._condition_to_sql(field_expr, operator, value, model, alias, query)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/fields.py", line 1263, in _condition_to_sql
+    sql_field = model._field_to_sql(alias, field_expr, query)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/addons/base/models/properties_base_definition_mixin.py", line 56, in _field_to_sql
+    return super()._field_to_sql(alias, fname, query)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/models.py", line 2936, in _field_to_sql
+    sql = field.to_sql(self, alias)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/fields_relational.py", line 467, in to_sql
+    sql_field = super().to_sql(model, alias)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/odoo/src/odoo/odoo/orm/fields.py", line 1216, in to_sql
+    raise ValueError(f"Cannot convert {self} to SQL because it is not stored")
+ValueError: Cannot convert res.partner.property_product_pricelist to SQL because it is not stored

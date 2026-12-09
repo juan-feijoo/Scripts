@@ -1,0 +1,58 @@
+Fecha: Tue Dec  1 02:12:30 PM UTC 2026
+Host: ampp332
+DB: outsource-argentina-beton-staging-43004732
+DRY_RUN: 1 (default solo lectura)
+
+### odoo-bin --version
+Odoo Server 19.0
+
+### git submodules / carpetas en src/user
+total 16
+drwxr-xr-x 1 odoo odoo    6 Dec  1 13:55 .
+drwxr-xr-x 6 odoo odoo   62 Dec  1 13:55 ..
+-rw-r--r-- 1 odoo odoo  134 Dec  1 13:55 .git
+-rw-r--r-- 1 odoo odoo 1505 Dec  1 13:54 .gitmodules
+drwxr-xr-x 3 odoo odoo   19 Dec  1 13:54 ingadhoc
+drwxr-xr-x 9 odoo odoo 4096 Dec  1 13:54 Outsource-Argentina
+-rw-r--r-- 1 odoo odoo    7 Dec  1 13:54 README.md
+
+### .gitmodules en src/user
+[submodule "Outsource-Argentina/odoo-argentina-ee-19"]
+	path = Outsource-Argentina/odoo-argentina-ee-19
+	url = git@github.com:Outsource-Argentina/odoo-argentina-ee-19.git
+	branch = 19-Beton
+
+[submodule "Outsource-Argentina/odoo-argentina-19"]
+	path = Outsource-Argentina/odoo-argentina-19
+	url = git@github.com:Outsource-Argentina/odoo-argentina-19.git
+	branch = 19-Beton
+
+[submodule "Outsource-Argentina/account-financial-tools-19"]
+	path = Outsource-Argentina/account-financial-tools-19
+	url = git@github.com:Outsource-Argentina/account-financial-tools-19.git
+	branch = 19-Beton
+
+[submodule "Outsource-Argentina/account-payment-19"]
+	path = Outsource-Argentina/account-payment-19
+	url = git@github.com:Outsource-Argentina/account-payment-19.git
+	branch = 19-Beton
+
+[submodule "Outsource-Argentina/account-invoicing"]
+	path = Outsource-Argentina/account-invoicing
+	url = git@github.com:Outsource-Argentina/account-invoicing.git
+	branch = 19-Beton
+
+[submodule "Outsource-Argentina/odoo-mod-l10n-latam-checkbook"]
+	path = Outsource-Argentina/odoo-mod-l10n-latam-checkbook
+	url = git@github.com:Outsource-Argentina/odoo-mod-l10n-latam-checkbook.git
+	branch = 19-BETON
+
+[submodule "Outsource-Argentina/odoo-mod-fleet-maintenance-custom"]
+	path = Outsource-Argentina/odoo-mod-fleet-maintenance-custom
+	url = git@github.com:Outsource-Argentina/odoo-mod-fleet-maintenance-custom.git
+	branch = 19-Beton
+
+[submodule "ingadhoc/stock"]
+	path = ingadhoc/stock
+	url = git@github.com:ingadhoc/stock.git
+	branch = 19.0

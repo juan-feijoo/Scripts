@@ -1,0 +1,33 @@
+2026-12-01 14:12:46,251 744 WARNING outsource-argentina-beton-staging-43004732 odoo.modules.module_graph: module beton_planilla_facturacion: not installable, skipped 
+2026-12-01 14:12:47,512 744 ERROR outsource-argentina-beton-staging-43004732 odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['beton_planilla_facturacion'] 
+
+====================================================================================================
+04 - CONFIGURACIÓN DE REMITO DE PROVEEDOR EN RECEPCIONES (BETON SRL) [DRY-RUN]
+====================================================================================================
+DRY_RUN                        : True
+Compañía                       : BETON SRL (id=1)
+VOUCHER_REQUIRED en incoming   : True
+HIDE_NATIVE_GUIDE_NON_OUTGOING : True
+Estado de stock_voucher en BD  : no registrado aún
+
+--- 1. Tipos de Operación de Recepción (incoming) encontrados: 6 ----------------------------------
+  - [id=1] BETON: Receipts (warehouse=BETON)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+  - [id=49] PAÑOL CENTRAL: Recepciones (warehouse=PAÑOL CENTRAL)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+  - [id=57] OBRA ALBERDI: Recepciones (warehouse=OBRA ALBERDI)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+  - [id=65] OBRA EX COMBATIENTES: Recepciones (warehouse=OBRA EX COMBATIENTES)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+  - [id=73] OBRA PEREYRA ROZAS: Recepciones (warehouse=OBRA PEREYRA ROZAS)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+  - [id=81] OBRA SOFIA: Recepciones (warehouse=OBRA SOFIA)
+    -> (Pendiente instalar stock_voucher para habilitar campo voucher_required)
+
+--- 2. Verificación de protección en campo nativo l10n_ar_delivery_guide_number -------------------
+  ir.model.fields readonly actual = True
+
+--- 3. Vista para ocultar campo nativo en Recepciones ---------------------------------------------
+  (Se creará recién cuando stock_voucher esté instalado, para no ocultar el campo antes de tiempo)
+
+[ROLLBACK OK] DRY_RUN=True: Simulación terminada sin guardar cambios.

@@ -1,0 +1,56 @@
+
+====================================================================================================
+04 - SIMULACIÓN DE VENTAS Y VERIFICACIÓN INTEGRAL KP-24
+====================================================================================================
+
+--- 1. Estado Detectado: SIMULACIÓN EN MEMORIA PRE-COMMIT (Con rollback final) --------------------
+
+--- 2. Validación Matemática en Motor de Listas de Odoo -------------------------------------------
+
+  [2675] CARTULINA CHAMBRIL 74 X 110 - 150 GR- -125 HJ. (CON DESGLOSE)
+    Costo unitario base: $ 286.1100
+    - Por Unidad  (+ 90.00% | Units       ): Odoo=$     543.61 vs Esperado=$     543.61 -> [OK]
+    - Por Bulto   (+ 40.00% | Bulto x 125 ): Odoo=$     400.55 vs Esperado=$   50069.25 -> [DIFF]
+    - Por Volumen (+ 35.00% | Bulto x 125 ): Odoo=$     386.25 vs Esperado=$   48281.06 -> [DIFF]
+
+  [37324] GOMA LAPIZ RAL40 - EZCO (CON DESGLOSE)
+    Costo unitario base: $ 110.9400
+    - Por Unidad  (+100.00% | Units       ): Odoo=$     221.88 vs Esperado=$     221.88 -> [OK]
+    - Por Bulto   (+ 85.00% | Bulto x 40  ): Odoo=$     205.24 vs Esperado=$    8209.56 -> [DIFF]
+    - Por Volumen (+ 30.00% | Bulto x 40  ): Odoo=$     144.22 vs Esperado=$    5768.88 -> [DIFF]
+
+  [710] AUTOAD. OBRA(VELLUM) C/C - 50 X 65 - 200 HJ - FASS (CON DESGLOSE)
+    Costo unitario base: $ 353.1800
+    - Por Unidad  (+ 50.00% | Units       ): Odoo=$     529.77 vs Esperado=$     529.77 -> [OK]
+    - Por Bulto   (+ 40.00% | Bulto x 200 ): Odoo=$     494.45 vs Esperado=$   98890.40 -> [DIFF]
+    - Por Volumen (+ 35.00% | Bulto x 200 ): Odoo=$     476.79 vs Esperado=$   95358.60 -> [DIFF]
+
+  [32482] (BLISTER X 3) BOLIGRAFO BIC OPACO 1 MM. V/COLORES (SIN DESGLOSE)
+    Costo unitario base: $ 14.9100
+    - Por Unidad  (+ 60.00% | Units       ): Odoo=$      23.86 vs Esperado=$      23.86 -> [OK]
+    - Por Bulto   (+ 50.00% | Units       ): Odoo=$      22.37 vs Esperado=$      22.37 -> [OK]
+    - Por Volumen (+ 50.00% | Units       ): Odoo=$      22.37 vs Esperado=$      22.37 -> [OK]
+
+  [1051] BLOCKL PEG ANOTADOR ÉXITO 48H RY 48U (SIN DESGLOSE)
+    Costo unitario base: $ 1300.0000
+    - Por Unidad  (+ 35.00% | Units       ): Odoo=$    1755.00 vs Esperado=$    1755.00 -> [OK]
+    - Por Bulto   (+ 30.00% | Units       ): Odoo=$    1690.00 vs Esperado=$    1690.00 -> [OK]
+    - Por Volumen (+ 30.00% | Units       ): Odoo=$    1690.00 vs Esperado=$    1690.00 -> [OK]
+
+  [38552] MARCADOR 250 PARA PIZARRA P/REDONDA AZUL -EZCO (SIN DESGLOSE)
+    Costo unitario base: $ 481.3600
+    - Por Unidad  (+ 75.00% | Units       ): Odoo=$     842.38 vs Esperado=$     842.38 -> [OK]
+    - Por Bulto   (+ 30.00% | Units       ): Odoo=$     625.77 vs Esperado=$     625.77 -> [OK]
+    - Por Volumen (+ 30.00% | Units       ): Odoo=$     625.77 vs Esperado=$     625.77 -> [OK]
+
+--- 3. Tabla Resumen de Verificación --------------------------------------------------------------
+  Código   | Tipo       | Por Unidad (1 u.)    | Por Bulto              | Por Volumen            | Estado  
+  ------------------------------------------------------------------------------------------------------
+  2675     | DESGLOSE   | +90.0% ($543.61)     | +40.0% ($400.55)       | +35.0% ($386.25)       | [REVISAR]
+  37324    | DESGLOSE   | +100.0% ($221.88)    | +85.0% ($205.24)       | +30.0% ($144.22)       | [REVISAR]
+  710      | DESGLOSE   | +50.0% ($529.77)     | +40.0% ($494.45)       | +35.0% ($476.79)       | [REVISAR]
+  32482    | ESTÁNDAR   | +60.0% ($23.86)      | +50.0% ($22.37)        | +50.0% ($22.37)        | [OK]    
+  1051     | ESTÁNDAR   | +35.0% ($1755.00)    | +30.0% ($1690.00)      | +30.0% ($1690.00)      | [OK]    
+  38552    | ESTÁNDAR   | +75.0% ($842.38)     | +30.0% ($625.77)       | +30.0% ($625.77)       | [OK]    
+
+[VERIFICACIÓN COMPLETADA] Rollback de seguridad ejecutado | Discrepancias: 3

@@ -1,0 +1,17 @@
+2026-12-01 14:12:40,795 738 WARNING outsource-argentina-beton-staging-43004732 odoo.modules.module_graph: module beton_planilla_facturacion: not installable, skipped 
+2026-12-01 14:12:42,023 738 ERROR outsource-argentina-beton-staging-43004732 odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['beton_planilla_facturacion'] 
+
+====================================================================================================
+03 - INSTALACIÓN CONTROLADA DE MÓDULOS (DRY-RUN / SIMULACIÓN)
+====================================================================================================
+DRY_RUN        : True
+TARGET_MODULES : ['stock_voucher']
+DB             : outsource-argentina-beton-staging-43004732
+
+--- 1. Actualizando catálogo de módulos (update_list) ---------------------------------------------
+  Resultado update_list() (updated, added): [226, 0]
+
+--- !! ABORTADO: FALTAN DEPENDENCIAS EN DISCO (ADDONS-PATH) ---------------------------------------
+  - Falta módulo stock_voucher                (requerido por TARGET_MODULES) -> Repo sugerido: https://github.com/ingadhoc/stock.git
+
+[ROLLBACK] No se realizó ningún cambio. Agregá el submódulo faltante en Odoo.sh y volvé a correr.

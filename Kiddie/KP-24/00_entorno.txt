@@ -1,0 +1,16 @@
+Fecha: Wed Dec  2 02:01:08 PM UTC 2026
+Host: ampp204
+DB: outsource-argentina-kiddie-staging-43157147
+DRY_RUN: 1
+
+### odoo-bin --version
+Odoo Server 19.0
+
+### src/user
+total 16
+drwxr-xr-x  1 odoo odoo    6 Oct 20 15:24 .
+drwxr-xr-x  6 odoo odoo   82 Oct 20 15:24 ..
+-rw-r--r--  1 odoo odoo  136 Dec  2 13:55 .git
+-rw-r--r--  1 odoo odoo 2925 Dec  2 13:54 .gitmodules
+drwxr-xr-x 16 odoo odoo 4096 Dec  2 13:54 Outsource-Argentina
+-rw-r--r--  1 odoo odoo    8 Dec  2 13:54 README.md

@@ -1,0 +1,40 @@
+
+====================================================================================================
+02 - REESTRUCTURACIÓN DE LISTAS: POR UNIDAD, POR BULTO Y POR VOLUMEN (KP-24)
+====================================================================================================
+
+--- Modo de Ejecución: DRY-RUN (Simulación / Rollback) --------------------------------------------
+
+--- 1. Detección de Estado Actual e Idempotencia --------------------------------------------------
+
+--- 2. Captura de Snapshot Original (Público, Mayorista y Desglose) -------------------------------
+  Reglas leídas de Público   (ID 1): 6935 (6935 por producto)
+  Reglas leídas de Mayorista (ID 25): 6935 (6935 por producto)
+  Reglas leídas de Desglose  (ID 30): 969 por producto
+
+--- 3. Configuración de "Por Volumen (ARS)" (Base ex Mayorista) -----------------------------------
+  [+] Lista creada: [ID 32] Por Volumen (ARS)
+  -> Insertando 6935 reglas en "Por Volumen (ARS)" en bloques de 500...
+  [OK] "Por Volumen (ARS)" cargada con 6935 reglas (0 desde fallback KP-13).
+
+--- 4. Configuración de "Por Unidad (ARS)" (Renombrando ID 1 + 969 márgenes Desglose) -------------
+  [OK] "Por Unidad (ARS)" (ID 1): 962 reglas actualizadas, 0 creadas, 7 sin cambios.
+       Origen márgenes desglose: 969 desde lista Desglose Odoo | 0 desde fallback KP-13.
+
+--- 5. Configuración de "Por Bulto (ARS)" (Renombrando ID 25 + 969 márgenes ex Público) -----------
+  [OK] "Por Bulto (ARS)" (ID 25): 888 reglas actualizadas, 0 creadas, 81 sin cambios.
+       Origen márgenes bulto (969 desg.): 969 desde Público Odoo | 0 desde fallback KP-13.
+
+--- 6. Normalización de Orden (sequence) de Listas Activas ----------------------------------------
+  Seq  1 -> [ID 1  ] Por Unidad (ARS) (6935 reglas)
+  Seq  2 -> [ID 25 ] Por Bulto (ARS) (6935 reglas)
+  Seq  3 -> [ID 32 ] Por Volumen (ARS) (6935 reglas)
+  Seq  4 -> [ID 26 ] 30 Días (ARS) (6935 reglas)
+  Seq  5 -> [ID 27 ] Licitación (ARS) (6935 reglas)
+  Seq  6 -> [ID 28 ] Lista 5 (ARS) (6935 reglas)
+  Seq  7 -> [ID 29 ] Lista 6 (ARS) (69 reglas)
+  Seq 10 -> [ID 4  ] Lista de Precios en Dólares (USD) (973 reglas)
+
+--- 7. Control Transaccional ----------------------------------------------------------------------
+[SIMULACIÓN COMPLETADA] Rollback ejecutado. Ningún dato fue modificado en la base.
+Para aplicar definitivamente, ejecutar con DRY_RUN=0.

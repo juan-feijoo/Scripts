@@ -1,0 +1,1188 @@
+2026-12-01 14:31:57,803 1259 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:57,803 1259 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:57,803 1259 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:57,803 1259 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:57,803 1259 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+02 - AUDITORÍA DE TIPOS DE OPERACIÓN Y VISTAS DE REMITO (BETON SRL)
+====================================================================================================
+
+--- 1. Compañías en la base -----------------------------------------------------------------------
+  country_code                                  AR
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  l10n_ar_afip_start_date                       False
+  l10n_ar_afip_verification_type                not_available
+  l10n_ar_afip_ws_crt_id                        False
+  l10n_ar_afip_ws_environment                   testing
+  l10n_ar_afip_ws_key_id                        False
+  l10n_ar_arca_activity_id                      False
+  l10n_ar_company_requires_vat                  True
+  l10n_ar_computable_tax_credit                 wo_prorate
+  l10n_ar_connection_ids                        []
+  l10n_ar_fce_transmission_type                 False
+  l10n_ar_gross_income_number                   30644116863
+  l10n_ar_gross_income_type                     multilateral
+  l10n_ar_invoice_pdf_legend_ux                 False
+  l10n_ar_invoice_report_ars_amount             False
+  l10n_ar_payment_foreign_currency              No
+  l10n_ar_report_signature                      <binario vacío>
+  l10n_ar_report_signed_by                      False
+  l10n_ar_show_withholding_legend               False
+  l10n_ar_tax_base_account_id                   6.0.0.00.020 Tax Base Account (id=905)
+  name                                          BETON SRL
+  vat                                           30644116863
+
+--- 2. Tipos de Operación de Inventario (stock.picking.type) de BETON SRL -------------------------
+
+--- Picking Type: BETON: Receipts (id=1, code=incoming, active=True) ------------------------------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Receipts
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Quality Control (id=5, code=internal, active=False) ----------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Quality Control
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Storage (id=6, code=internal, active=False) ------------------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Storage
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Internal Transfers (id=7, code=internal, active=True) --------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Internal Transfers
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Pick (id=3, code=internal, active=False) ---------------------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Pack (id=4, code=internal, active=False) ---------------------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pack
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Delivery Orders (id=2, code=outgoing, active=True) -----------------------
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Delivery Orders
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Cross Dock (id=8, code=internal, active=False) ---------------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              False
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  0
+  l10n_ar_sequence_id                           False
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Cross Dock
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: PAÑOL CENTRAL: Recepciones (id=49, code=incoming, active=True) ------------------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Recepciones de BETON SRL (id=158)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recepciones
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Control de calidad (id=53, code=internal, active=False) ----------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Control de calidad de BETON SRL (id=166)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Control de calidad
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Almacenamiento (id=54, code=internal, active=False) --------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Almacenamiento de BETON SRL (id=168)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Almacenamiento
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Traslados internos (id=55, code=internal, active=True) -----------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Traslados internos de BETON SRL (id=170)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Traslados internos
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Recolectar (id=51, code=internal, active=False) ------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Recolectar de BETON SRL (id=162)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recolectar
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Empaquetar (id=52, code=internal, active=False) ------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Empaquetar de BETON SRL (id=164)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Empaquetar
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Órdenes de entrega (id=50, code=outgoing, active=True) -----------
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Órdenes de entrega de BETON SRL (id=160)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Órdenes de entrega
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Sin almacenaje intermedio (cross dock) (id=56, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia PAÑOL CENTRAL: Sin almacenaje intermedio (cross dock) de BETON SRL (id=172)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Sin almacenaje intermedio (cross dock)
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: OBRA ALBERDI: Recepciones (id=57, code=incoming, active=True) -------------------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Recepciones de BETON SRL (id=174)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recepciones
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Control de calidad (id=61, code=internal, active=False) -----------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Control de calidad de BETON SRL (id=182)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Control de calidad
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Almacenamiento (id=62, code=internal, active=False) ---------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Almacenamiento de BETON SRL (id=184)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Almacenamiento
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Traslados internos (id=63, code=internal, active=True) ------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Traslados internos de BETON SRL (id=186)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Traslados internos
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Recolectar (id=59, code=internal, active=False) -------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Recolectar de BETON SRL (id=178)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recolectar
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Empaquetar (id=60, code=internal, active=False) -------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Empaquetar de BETON SRL (id=180)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Empaquetar
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Órdenes de entrega (id=58, code=outgoing, active=True) ------------
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Órdenes de entrega de BETON SRL (id=176)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Órdenes de entrega
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Sin almacenaje intermedio (cross dock) (id=64, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA ALBERDI: Sin almacenaje intermedio (cross dock) de BETON SRL (id=188)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Sin almacenaje intermedio (cross dock)
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA EX COMBATIENTES: Recepciones (id=65, code=incoming, active=True) -----------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Recepciones de BETON SRL (id=190)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recepciones
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Control de calidad (id=69, code=internal, active=False) ---
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Control de calidad de BETON SRL (id=198)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Control de calidad
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Almacenamiento (id=70, code=internal, active=False) -------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Almacenamiento de BETON SRL (id=200)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Almacenamiento
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Traslados internos (id=71, code=internal, active=True) ----
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Traslados internos de BETON SRL (id=202)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Traslados internos
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Recolectar (id=67, code=internal, active=False) -----------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Recolectar de BETON SRL (id=194)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recolectar
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Empaquetar (id=68, code=internal, active=False) -----------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Empaquetar de BETON SRL (id=196)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Empaquetar
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Órdenes de entrega (id=66, code=outgoing, active=True) ----
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Órdenes de entrega de BETON SRL (id=192)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Órdenes de entrega
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Sin almacenaje intermedio (cross dock) (id=72, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA EX COMBATIENTES: Sin almacenaje intermedio (cross dock) de BETON SRL (id=204)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Sin almacenaje intermedio (cross dock)
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Recepciones (id=73, code=incoming, active=True) -------------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Recepciones de BETON SRL (id=206)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recepciones
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Control de calidad (id=77, code=internal, active=False) -----
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Control de calidad de BETON SRL (id=214)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Control de calidad
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Almacenamiento (id=78, code=internal, active=False) ---------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Almacenamiento de BETON SRL (id=216)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Almacenamiento
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Traslados internos (id=79, code=internal, active=True) ------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Traslados internos de BETON SRL (id=218)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Traslados internos
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Recolectar (id=75, code=internal, active=False) -------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Recolectar de BETON SRL (id=210)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recolectar
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Empaquetar (id=76, code=internal, active=False) -------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Empaquetar de BETON SRL (id=212)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Empaquetar
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Órdenes de entrega (id=74, code=outgoing, active=True) ------
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Órdenes de entrega de BETON SRL (id=208)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Órdenes de entrega
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Sin almacenaje intermedio (cross dock) (id=80, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA PEREYRA ROZAS: Sin almacenaje intermedio (cross dock) de BETON SRL (id=220)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Sin almacenaje intermedio (cross dock)
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA SOFIA: Recepciones (id=81, code=incoming, active=True) ---------------------
+  code                                          incoming
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Recepciones de BETON SRL (id=222)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recepciones
+  sequence_code                                 IN
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Control de calidad (id=85, code=internal, active=False) -------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Control de calidad de BETON SRL (id=230)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Control de calidad
+  sequence_code                                 QC
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Almacenamiento (id=86, code=internal, active=False) -----------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Almacenamiento de BETON SRL (id=232)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Almacenamiento
+  sequence_code                                 STOR
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Traslados internos (id=87, code=internal, active=True) --------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Traslados internos de BETON SRL (id=234)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Traslados internos
+  sequence_code                                 INT
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Recolectar (id=83, code=internal, active=False) ---------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Recolectar de BETON SRL (id=226)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Recolectar
+  sequence_code                                 PICK
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Empaquetar (id=84, code=internal, active=False) ---------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Empaquetar de BETON SRL (id=228)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Empaquetar
+  sequence_code                                 PACK
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Órdenes de entrega (id=82, code=outgoing, active=True) --------------
+  code                                          outgoing
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Órdenes de entrega de BETON SRL (id=224)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Órdenes de entrega
+  sequence_code                                 OUT
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Sin almacenaje intermedio (cross dock) (id=88, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           Secuencia OBRA SOFIA: Sin almacenaje intermedio (cross dock) de BETON SRL (id=236)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Sin almacenaje intermedio (cross dock)
+  sequence_code                                 XD
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: BETON: Pick Components (id=89, code=internal, active=False) ---------------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence BETON: Pick Components (id=239)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Manufacturing (id=91, code=mrp_operation, active=True) -------------------
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence BETON: Manufacturing (id=243)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: BETON: Store Finished Product (id=90, code=internal, active=False) --------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence BETON: Store Finished Product (id=241)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  BETON (id=1)
+
+--- Picking Type: PAÑOL CENTRAL: Pick Components (id=92, code=internal, active=False) -------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence PAÑOL CENTRAL: Pick Components (id=245)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Manufacturing (id=94, code=mrp_operation, active=True) -----------
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence PAÑOL CENTRAL: Manufacturing (id=249)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: PAÑOL CENTRAL: Store Finished Product (id=93, code=internal, active=False) ------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence PAÑOL CENTRAL: Store Finished Product (id=247)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  PAÑOL CENTRAL (id=7)
+
+--- Picking Type: OBRA ALBERDI: Pick Components (id=95, code=internal, active=False) --------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA ALBERDI: Pick Components (id=251)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Manufacturing (id=97, code=mrp_operation, active=True) ------------
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA ALBERDI: Manufacturing (id=255)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA ALBERDI: Store Finished Product (id=96, code=internal, active=False) -------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA ALBERDI: Store Finished Product (id=253)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  OBRA ALBERDI (id=8)
+
+--- Picking Type: OBRA EX COMBATIENTES: Pick Components (id=98, code=internal, active=False) ------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA EX COMBATIENTES: Pick Components (id=257)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Manufacturing (id=100, code=mrp_operation, active=True) ---
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA EX COMBATIENTES: Manufacturing (id=261)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA EX COMBATIENTES: Store Finished Product (id=99, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA EX COMBATIENTES: Store Finished Product (id=259)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  OBRA EX COMBATIENTES (id=9)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Pick Components (id=101, code=internal, active=False) -------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA PEREYRA ROZAS: Pick Components (id=263)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Manufacturing (id=103, code=mrp_operation, active=True) -----
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA PEREYRA ROZAS: Manufacturing (id=267)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA PEREYRA ROZAS: Store Finished Product (id=102, code=internal, active=False) 
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA PEREYRA ROZAS: Store Finished Product (id=265)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  OBRA PEREYRA ROZAS (id=10)
+
+--- Picking Type: OBRA SOFIA: Pick Components (id=104, code=internal, active=False) ---------------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA SOFIA: Pick Components (id=269)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Pick Components
+  sequence_code                                 PC
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Manufacturing (id=106, code=mrp_operation, active=True) -------------
+  code                                          mrp_operation
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA SOFIA: Manufacturing (id=273)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Manufacturing
+  sequence_code                                 MO
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- Picking Type: OBRA SOFIA: Store Finished Product (id=105, code=internal, active=False) --------
+  code                                          internal
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_cai_authorization_code                False
+  l10n_ar_cai_expiration_date                   False
+  l10n_ar_delivery_sequence_prefix              00001
+  l10n_ar_document_type_id                      False
+  l10n_ar_next_delivery_number                  1
+  l10n_ar_sequence_id                           BETON SRL Sequence OBRA SOFIA: Store Finished Product (id=271)
+  l10n_ar_sequence_number_end                   False
+  l10n_ar_sequence_number_start                 False
+  name                                          Store Finished Product
+  sequence_code                                 SFP
+  show_operations                               False
+  warehouse_id                                  OBRA SOFIA (id=11)
+
+--- 3. Definición en BD (ir.model.fields) de campos de remito en stock.picking --------------------
+  Campo l10n_ar_allow_generate_delivery_guide  ttype=boolean    state=base     readonly=True  store=False write_uid=False (False)
+  Campo l10n_ar_allow_send_delivery_guide      ttype=boolean    state=base     readonly=True  store=False write_uid=False (False)
+  Campo l10n_ar_delivery_guide_number          ttype=char       state=base     readonly=True  store=True  write_uid=False (False)
+  Campo name_nro_remito                        ttype=char       state=base     readonly=True  store=False write_uid=False (False)
+  Campo nro_remito                             ttype=char       state=base     readonly=True  store=True  write_uid=False (False)
+  Campo remito_concrete_additive               ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_cement                 ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_gravel                 ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_pump                   ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_sand                   ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_slump                  ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_type                   ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_concrete_volume                 ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_customer_phone                  ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_delivery_address                ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_driver                          ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_driver_vat                      ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_has_freight                     ttype=boolean    state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_has_pump_setup                  ttype=boolean    state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_has_pumping                     ttype=boolean    state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_observations                    ttype=text       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_other_additives                 ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_print_mode                      ttype=selection  state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_pumped_volume                   ttype=float      state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_time_discharge_end              ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_time_discharge_start            ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_time_plant_exit                 ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_time_plant_return               ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_time_site_arrival               ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_transport                       ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_transport_vat                   ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_truck_number                    ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_type                            ttype=selection  state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_vehicle                         ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo remito_water_added                     ttype=char       state=base     readonly=False store=True  write_uid=False (False)
+  Campo use_preprinted_remito                  ttype=boolean    state=base     readonly=False store=True  write_uid=False (False)
+
+--- 4. Vistas de stock.picking y stock.picking.type que tocan remitos o Studio --------------------
+
+--- [Vista id=1660] model=stock.picking active=True priority=16 name=stock.picking.form.inherit.l10n_ar_stock xml_id=l10n_ar_stock.stock_picking_form_inherit_l10n_ar_stock 
+  inherit_id: stock.picking.form (id=1311)
+  write_uid : OdooBot (2026-10-01 20:30:47.135421)
+<data><field name="origin" position="after">
+                    <field name="l10n_ar_delivery_guide_number" string="Delivery Guide Number" invisible="country_code != 'AR'"/>
+                </field>
+                <xpath expr="//header//button[@name='action_cancel']" position="after">
+                    <button name="l10n_ar_action_create_delivery_guide" type="object" string="Generate Delivery Guide" invisible="country_code != 'AR' or not l10n_ar_allow_generate_delivery_guide"/>
+                    <button name="l10n_ar_action_send_delivery_guide" type="object" class="btn-primary" string="Send Delivery Guide" invisible="country_code != 'AR' or not l10n_ar_allow_send_delivery_guide"/>
+                </xpath>
+            </data>
+
+--- [Vista id=2851] model=stock.picking active=True priority=160 name=Odoo Studio: stock.picking.form customization xml_id=studio_customization.odoo_studio_stock_pi_185b8017-ada3-49bd-ab20-a0638aa72051 
+  inherit_id: stock.picking.form (id=1311)
+  write_uid : Administrator (2026-11-27 18:46:11.152183)
+<data>
+  <xpath expr="/form//field[@name='origin']" position="after">
+    <field name="x_studio_vehiculo_id" invisible="picking_type_code != &quot;outgoing&quot;" force_save="1" readonly="state in [&quot;done&quot;, &quot;cancel&quot;]" options="{&quot;no_create&quot;:true}"/>
+    <field name="x_studio_chofer_id" invisible="picking_type_code != &quot;outgoing&quot;" force_save="1" readonly="state in [&quot;done&quot;, &quot;cancel&quot;]" options="{&quot;no_create&quot;:true}"/>
+  </xpath>
+</data>
+
+--- 5. Últimas 5 recepciones (incoming) para ver datos actuales -----------------------------------
+
+--- Picking BT/IN/00002 (id=4, state=draft) -------------------------------------------------------
+  date_done                                     False
+  l10n_ar_allow_generate_delivery_guide         False
+  l10n_ar_allow_send_delivery_guide             False
+  l10n_ar_cai_data                              False
+  l10n_ar_delivery_guide_number                 False
+  name                                          BT/IN/00002
+  origin                                        False
+  partner_id                                    False
+  picking_type_id                               BETON: Receipts (id=1)
+  scheduled_date                                2026-11-30 20:52:46
+  state                                         draft
+  x_studio_chofer_id                            False
+  x_studio_vehiculo_id                          False
+
+--- Picking BT/IN/00001 (id=3, state=draft) -------------------------------------------------------
+  date_done                                     False
+  l10n_ar_allow_generate_delivery_guide         False
+  l10n_ar_allow_send_delivery_guide             False
+  l10n_ar_cai_data                              False
+  l10n_ar_delivery_guide_number                 False
+  name                                          BT/IN/00001
+  origin                                        False
+  partner_id                                    False
+  picking_type_id                               BETON: Receipts (id=1)
+  scheduled_date                                2026-11-30 20:52:38
+  state                                         draft
+  x_studio_chofer_id                            False
+  x_studio_vehiculo_id                          False
+
+[ROLLBACK OK] Auditoría finalizada sin cambios.

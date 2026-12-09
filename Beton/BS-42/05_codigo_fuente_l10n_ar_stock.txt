@@ -1,0 +1,947 @@
+2026-12-01 14:31:51,206 1254 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:51,206 1254 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:51,206 1254 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:51,206 1254 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-01 14:31:51,206 1254 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+05 - CÓDIGO FUENTE Y CIRCUITO INTERNO DE l10n_ar_stock (SOLO LECTURA)
+====================================================================================================
+
+--- 1. Ubicación de l10n_ar_stock en disco --------------------------------------------------------
+  Path    : /home/odoo/src/odoo/addons/l10n_ar_stock
+  Version : 1.0
+  Depends : ['l10n_ar', 'stock_account']
+
+--- 2. Todos los archivos .py y .xml de l10n_ar_stock (código completo) ---------------------------
+
+--- ARCHIVO: l10n_ar_stock/__init__.py ------------------------------------------------------------
+from . import models
+
+
+--- ARCHIVO: l10n_ar_stock/__manifest__.py --------------------------------------------------------
+{
+    'name': 'Argentinean - Stock',
+    'version': '1.0',
+    'description': """Argentinean - Stock""",
+    'category': 'Accounting/Localizations',
+    'depends': ['l10n_ar', 'stock_account'],
+    'data': [
+        # data
+        'data/mail_template_data.xml',
+        # Views
+        'views/stock_picking_type_views.xml',
+        'views/stock_picking_views.xml',
+        # Reports
+        'views/report_delivery_guide.xml',
+    ],
+    'installable': True,
+    'auto_install': True,
+    'author': 'Odoo S.A.',
+    'license': 'LGPL-3',
+}
+
+
+--- ARCHIVO: l10n_ar_stock/data/mail_template_data.xml --------------------------------------------
+<?xml version="1.0" ?>
+<odoo>
+
+    <data noupdate="1">
+        <record id="email_template_ar_remitos_delivery_guide" model="mail.template">
+            <field name="name">Delivery guide: Send by email</field>
+            <field name="model_id" ref="stock.model_stock_picking"/>
+            <field name="email_from">{{ user.email_formatted or object.company_id.email_formatted }}</field>
+            <field name="partner_to">{{ object.partner_id.id }}</field>
+            <field name="subject">{{ object.company_id.name }} Document (Ref {{ object.l10n_ar_delivery_guide_number }})</field>
+            <field name="body_html" type="html">
+<div style="margin: 0px; padding: 0px;">
+    <p style="margin: 0px; padding: 0px; font-size: 13px;">
+        Dear
+        <t t-if="object.partner_id.parent_id">
+            <t t-out="object.partner_id.name or ''">Brandon Freeman</t> (<t t-out="object.partner_id.parent_id.name or ''">Azure Interior</t>),
+        </t>
+        <t t-else="">
+            <t t-out="object.partner_id.name or ''">Brandon Freeman</t>,
+        </t>
+        <br /><br />
+        Here is your
+        <t t-if="object.l10n_ar_delivery_guide_number">
+            document <strong t-out="object.l10n_ar_delivery_guide_number or ''">00001-00000001</strong>
+        </t>
+        <t t-else="">
+            document
+        </t>
+        <t t-if="object.origin">
+            (with reference: <t t-out="object.origin or ''">SUB003</t>)
+        </t>
+        from <t t-out="object.company_id.name or ''">YourCompany</t>.
+        <br /><br />
+        Do not hesitate to contact us if you have any questions.
+    </p>
+</div>
+            </field>
+            <field name="lang">{{ object.partner_id.lang }}</field>
+            <field name="auto_delete" eval="True"/>
+        </record>
+    </data>
+</odoo>
+
+
+--- ARCHIVO: l10n_ar_stock/models/__init__.py -----------------------------------------------------
+from . import stock_picking_type
+from . import stock_picking
+
+
+--- ARCHIVO: l10n_ar_stock/models/stock_picking.py ------------------------------------------------
+from base64 import b64encode
+
+from odoo import _, api, fields, models
+from odoo.exceptions import UserError
+
+
+class StockPicking(models.Model):
+    _inherit = 'stock.picking'
+
+    l10n_ar_delivery_guide_number = fields.Char(
+        string="Delivery Guide No.",
+        copy=False,
+        readonly=True,
+    )
+    l10n_ar_cai_data = fields.Json(string="CAI Data", copy=False)
+    l10n_ar_allow_generate_delivery_guide = fields.Boolean(
+        compute="_compute_l10n_ar_delivery_guide_flags",
+    )
+    l10n_ar_allow_send_delivery_guide = fields.Boolean(
+        compute="_compute_l10n_ar_delivery_guide_flags",
+    )
+
+    # === COMPUTE METHODS === #
+
+    @api.depends('state', 'l10n_ar_delivery_guide_number', 'picking_type_id.l10n_ar_document_type_id')
+    def _compute_l10n_ar_delivery_guide_flags(self):
+        """
+        Compute flags for allowing delivery guide generation and sending.
+        - Generation allowed if: state is 'done', document type exists, and no guide number.
+        - Send allowed if: guide number exists.
+        """
+        for picking in self:
+            has_doc_type = bool(picking.picking_type_id.l10n_ar_document_type_id)
+            picking.l10n_ar_allow_generate_delivery_guide = (
+                picking.state == 'done' and has_doc_type and not picking.l10n_ar_delivery_guide_number
+            )
+            picking.l10n_ar_allow_send_delivery_guide = bool(picking.l10n_ar_delivery_guide_number)
+
+    # === BUSINESS METHODS === #
+
+    def l10n_ar_action_create_delivery_guide(self):
+        """
+        Create the delivery guide number and store CAI data for the stock picking.
+        """
+        self.ensure_one()
+
+        if not self.l10n_ar_delivery_guide_number:
+            picking_type = self.picking_type_id
+            sequence_start = picking_type.l10n_ar_sequence_number_start
+            sequence_end = picking_type.l10n_ar_sequence_number_end
+            new_sequence_number = picking_type.l10n_ar_next_delivery_number
+            delivery_guide_number = picking_type.l10n_ar_sequence_id.next_by_id()
+            if (
+                sequence_start
+                and sequence_end
+                and picking_type.l10n_ar_cai_authorization_code
+                and not (int(sequence_start) <= new_sequence_number <= int(sequence_end))
+            ):
+                raise UserError(_("The delivery guide number %s exceeds the range specified in the CAI. Please update the range or use a different CAI with a different range.", delivery_guide_number))
+            self.l10n_ar_delivery_guide_number = delivery_guide_number
+            self.l10n_ar_cai_data = {
+                'document_type_id': picking_type.l10n_ar_document_type_id.id,
+                'cai_authorization_code': picking_type.l10n_ar_cai_authorization_code,
+                'cai_expiration_date': picking_type.l10n_ar_cai_expiration_date and picking_type.l10n_ar_cai_expiration_date.strftime('%Y-%m-%d'),
+                'sequence_number_start': sequence_start,
+                'sequence_number_end': sequence_end,
+            }
+
+    def l10n_ar_action_send_delivery_guide(self):
+        """
+        Send the delivery guide to the partner.
+        """
+        self.ensure_one()
+        if not self.partner_id.email:
+            raise UserError(_("The partner does not have an email address."))
+        template = self.env.ref('l10n_ar_stock.email_template_ar_remitos_delivery_guide')
+        pdf_action = self.env.ref('l10n_ar_stock.action_delivery_guide_report_pdf')
+        pdf_content, __ = self.env['ir.actions.report'].sudo()._render_qweb_pdf(pdf_action, self.id)
+        pdf_attachment = self.env['ir.attachment'].create({
+            'name': f'Remito - {self.l10n_ar_delivery_guide_number}.pdf',
+            'type': 'binary',
+            'datas': b64encode(pdf_content),
+            'res_model': self._name,
+            'res_id': self.id,
+            'mimetype': 'application/pdf',
+        })
+        composer = self.env['mail.compose.message'].with_context(
+            default_model='stock.picking',
+            active_model='stock.picking',
+            active_id=self.id,
+            default_res_ids=self.ids,
+            default_use_template=True,
+            default_template_id=template.id,
+            default_composition_mode='comment',
+            default_email_layout_xmlid='mail.mail_notification_layout_with_responsible_signature',
+            force_email=True,
+        ).create({
+            'attachment_ids': pdf_attachment.ids,
+        })
+        composer._action_send_mail()
+
+
+--- ARCHIVO: l10n_ar_stock/models/stock_picking_type.py -------------------------------------------
+import re
+
+from odoo import models, fields, api, _
+from odoo.exceptions import ValidationError
+
+
+class StockPickingType(models.Model):
+    _inherit = 'stock.picking.type'
+
+    l10n_ar_document_type_id = fields.Many2one(
+        comodel_name='l10n_latam.document.type',
+        string="Document Type",
+        domain=lambda self: [('id', 'in', self._get_allowed_document_type_ids())],
+        help="Argentina: Select the document type to be assigned on the Remito"
+    )
+    l10n_ar_cai_authorization_code = fields.Char(
+        string="CAI",
+        copy=False,
+        help="Argentina: Add the CAI number for Remitos given by ARCA",
+    )
+    l10n_ar_cai_expiration_date = fields.Date(
+        string="CAI Expiration Date",
+        copy=False,
+        help="Argentina: Add the CAI expiration date given by ARCA for the sequence configured here",
+    )
+    l10n_ar_sequence_number_start = fields.Char(
+        string="Sequence From",
+        copy=False,
+        help="Argentina: Add the first sequence number given by ARCA for this CAI",
+    )
+    l10n_ar_sequence_number_end = fields.Char(
+        string="Sequence To",
+        copy=False,
+        help="Argentina: Add the last sequence number given by ARCA for this CAI",
+    )
+    l10n_ar_delivery_sequence_prefix = fields.Char(
+        string="Delivery Guide Prefix",
+        default='00001',
+        compute='_compute_l10n_ar_stock_sequence_fields',
+        inverse='_set_l10n_ar_stock_delivery_sequence_prefix',
+        help="Argentina: Prefix for the delivery guide sequence number. It is used to generate the delivery guide number.",
+    )
+    l10n_ar_next_delivery_number = fields.Integer(
+        string="Next Delivery Guide Number",
+        compute='_compute_l10n_ar_stock_sequence_fields',
+        inverse='_set_l10n_ar_stock_next_delivery_number',
+        help="Argentina: Hold the next sequence to use as delivery guide number.",
+    )
+    l10n_ar_sequence_id = fields.Many2one(
+        comodel_name='ir.sequence',
+        copy=False,
+        string="Delivery Guide Number Sequence",
+        help="Argentina: Hold the sequence to generate a delivery guide number.",
+    )
+
+    # === BUSINESS METHODS === #
+
+    def _get_allowed_document_type_ids(self):
+        """Limit document types to only those used for Remitos in Argentina"""
+        return [
+            self.env.ref('l10n_ar.dc_r_r').id,
+            self.env.ref('l10n_ar.dc_remito_x').id
+        ]
+
+    # === CONSTRAINT METHODS === #
+
+    @api.constrains('l10n_ar_sequence_number_start', 'l10n_ar_sequence_number_end')
+    def _constrains_l10n_ar_sequence_number(self):
+        regex = re.compile(r"[0-9]{8}")
+        for picking_type in self:
+            for number in (picking_type.l10n_ar_sequence_number_start, picking_type.l10n_ar_sequence_number_end):
+                if number and not regex.fullmatch(number):
+                    raise ValidationError(_("%(sequence_number)s is not a valid sequence number. Sequence numbers should contain exactly 8 digits (e.g. 00012345).", sequence_number=number))
+
+    # === COMPUTE METHODS === #
+
+    @api.depends('l10n_ar_sequence_id')
+    def _compute_l10n_ar_stock_sequence_fields(self):
+        for picking_type in self:
+            if sequence := picking_type.l10n_ar_sequence_id:
+                picking_type.l10n_ar_delivery_sequence_prefix = (sequence.prefix or '').rstrip('-')
+                picking_type.l10n_ar_next_delivery_number = sequence.number_next
+            else:
+                picking_type.l10n_ar_delivery_sequence_prefix = False
+                picking_type.l10n_ar_next_delivery_number = False
+
+    # === INVERSE METHODS === #
+
+    def _ensure_l10n_ar_stock_sequence(self):
+        for picking_type in self:
+            if not picking_type.l10n_ar_sequence_id:
+
+                picking_type.l10n_ar_sequence_id = self.env['ir.sequence'].sudo().create({
+                    'name': _('%(company)s Sequence %(name)s', company=picking_type.company_id.name, name=picking_type.display_name),
+                    'company_id': picking_type.company_id.id,
+                    'padding': 8,
+                    'implementation': 'no_gap',
+                })
+
+    def _set_l10n_ar_stock_delivery_sequence_prefix(self):
+        for picking_type in self:
+            if prefix := picking_type.l10n_ar_delivery_sequence_prefix:
+                picking_type._ensure_l10n_ar_stock_sequence()
+                picking_type.l10n_ar_sequence_id.prefix = f'{prefix}-'
+
+    def _set_l10n_ar_stock_next_delivery_number(self):
+        for picking_type in self:
+            if number := picking_type.l10n_ar_next_delivery_number:
+                picking_type._ensure_l10n_ar_stock_sequence()
+                picking_type.l10n_ar_sequence_id.number_next = number
+
+
+--- ARCHIVO: l10n_ar_stock/tests/__init__.py ------------------------------------------------------
+from . import test_l10n_ar_delivery_guide
+
+
+--- ARCHIVO: l10n_ar_stock/tests/test_l10n_ar_delivery_guide.py -----------------------------------
+from odoo import Command
+from odoo.exceptions import UserError
+from odoo.tests import tagged
+
+from odoo.addons.l10n_ar.tests.common import TestArCommon
+from odoo.addons.mail.tests.common import MailCommon
+
+
+@tagged('post_install_l10n', 'post_install', '-at_install')
+class TestArDeliveryGuide(TestArCommon, MailCommon):
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+
+        cls.wh = cls.env['stock.warehouse'].search([('company_id', '=', cls.company_data['company'].id)])
+        cls.stock_location = cls.env['stock.location'].search([
+            ('company_id', '=', cls.company_data['company'].id),
+            ('usage', '=', 'internal')
+        ], limit=1)
+        cls.customer_location = cls.env.ref('stock.stock_location_customers')
+
+        cls.product_pc = cls.env['product.product'].create({
+            'name': 'Test Product',
+            'list_price': 100.0
+        })
+        cls.picking_type = cls.env['stock.picking.type'].create({
+            'name': 'Remito Outgoing',
+            'code': 'outgoing',
+            'company_id': cls.company.id,
+            'sequence_code': 'OUT',
+            'l10n_ar_document_type_id': cls.env.ref('l10n_ar.dc_r_r').id,
+            'l10n_ar_cai_authorization_code': '1234567890',
+            'l10n_ar_cai_expiration_date': '2025-12-31',
+            'l10n_ar_sequence_number_start': '00000001',
+            'l10n_ar_sequence_number_end': '00000999',
+        })
+
+    def _get_stock_picking_move_line_vals(self):
+        """Default values for creating stock picking move lines."""
+        return [Command.create({
+            'product_id': self.product_pc.id,
+            'product_uom_qty': 1.0,
+            'location_id': self.stock_location.id,
+            'location_dest_id': self.customer_location.id
+        })]
+
+    def _get_stock_picking_vals(self, move_lines_args=None):
+        """Default values for creating a stock picking."""
+        return {
+            'location_id': self.wh.lot_stock_id.id,
+            'location_dest_id': self.customer_location.id,
+            'picking_type_id': self.picking_type.id,
+            'partner_id': self.partner_ri.id,
+            'move_ids': move_lines_args or self._get_stock_picking_move_line_vals(),
+        }
+
+    def get_stock_picking(self, stock_picking_args=None, move_lines_args=None):
+        """Create and validate a stock picking."""
+        stock_picking_vals = self._get_stock_picking_vals(move_lines_args)
+        if stock_picking_args:
+            stock_picking_vals.update(stock_picking_args)
+        stock_picking = self.env['stock.picking'].create(stock_picking_vals)
+        stock_picking.action_confirm()
+        stock_picking.button_validate()
+        return stock_picking
+
+    def test_delivery_guide_creation_and_mail(self):
+        """Test the creation of a delivery guide number and sending it via email."""
+        stock_picking = self.get_stock_picking()
+
+        # Delivery Guide number creation and storing CAI data
+        stock_picking.l10n_ar_action_create_delivery_guide()
+
+        self.assertTrue(stock_picking.l10n_ar_delivery_guide_number, "Delivery guide number should be set.")
+        self.assertIn(
+            self.picking_type.l10n_ar_delivery_sequence_prefix or '',
+            stock_picking.l10n_ar_delivery_guide_number,
+            "Delivery guide number should include the configured prefix."
+        )
+
+        with self.mock_mail_gateway():
+            stock_picking.l10n_ar_action_send_delivery_guide()
+
+        self.assertEqual(len(self._new_mails), 1)
+        self.assertEqual(
+            self._new_mails.subject,
+            f"{stock_picking.company_id.name} Document (Ref {stock_picking.l10n_ar_delivery_guide_number})"
+        )
+        self.assertEqual(
+            f'Remito - {stock_picking.l10n_ar_delivery_guide_number}.pdf',
+            self._new_mails.attachment_ids.name,
+            "Email should contain the delivery guide PDF attachment."
+        )
+
+    def test_delivery_guide_creation_sequence_validation(self):
+        """Test Sequence numbers are only validated if CAI
+        authorization code, start and end sequences are provided """
+        self.picking_type.l10n_ar_sequence_number_end = '00000002'
+        with self.assertRaises(UserError):
+            for sequence in range(int(self.picking_type.l10n_ar_sequence_number_end) + 1):
+                self.picking_type.invalidate_recordset(['l10n_ar_next_delivery_number'])
+                self.get_stock_picking().l10n_ar_action_create_delivery_guide()
+        # Without authorization code we will allow creation of delivery guide.
+        self.picking_type.l10n_ar_cai_authorization_code = False
+        for sequence in range(int(self.picking_type.l10n_ar_sequence_number_end) + 1):
+            self.picking_type.invalidate_recordset(['l10n_ar_next_delivery_number'])
+            self.get_stock_picking().l10n_ar_action_create_delivery_guide()
+
+
+--- ARCHIVO: l10n_ar_stock/views/report_delivery_guide.xml ----------------------------------------
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+
+        <template id="custom_header" inherit_id="l10n_ar.custom_header" primary="True">
+            <xpath expr="//div[@id='l10n_ar_header_right']//span" position="replace">
+                <span t-att-style="'color: %s;' % o.company_id.secondary_color"><strong>DOCUMENT NOT VALID AS AN INVOICE</strong></span>
+                <br/>
+                <span t-att-style="'color: %s;' % o.company_id.secondary_color">Delivery Guide No: </span>
+                <span t-out="o.l10n_ar_delivery_guide_number"/>
+            </xpath>
+        </template>
+
+        <template id="report_delivery_document" inherit_id="stock.report_delivery_document" primary="True">
+            <xpath expr="//t[@t-set='address']" position="after">
+                <t t-set="pre_printed_report" t-value="False"/>
+                <t t-set="header_address" t-value="o.company_id"/>
+                <t t-set="report_date" t-value="o.scheduled_date"/>
+                <t t-if="o.l10n_ar_cai_data">
+                    <t t-set="stock_doc_type" t-value="o.env['l10n_latam.document.type'].browse(o.l10n_ar_cai_data['document_type_id'])"/>
+                    <t t-set="document_letter" t-value="stock_doc_type.l10n_ar_letter"/>
+                    <t t-set="document_legend" t-value="stock_doc_type.code and 'Cod. %02d' % int(stock_doc_type.code) or ''"/>
+                    <t t-set="report_name" t-value="stock_doc_type.report_name"/>
+                </t>
+                <t t-set="custom_header" t-value="'l10n_ar_stock.custom_header'"/>
+                <div id="informations">
+                    <t><strong>Customer: </strong></t>
+                    <span t-field="o.partner_id.commercial_partner_id.name"/>
+                    <br/>
+                    <span t-field="o.partner_id"
+                          t-options="{'widget': 'contact', 'fields': ['address'], 'no_marker': true, 'no_tag_br': True}"/>
+                    <strong>VAT Cond: </strong>
+                    <span t-field="o.partner_id.l10n_ar_afip_responsibility_type_id"/>
+                    <t t-if="o.partner_id.vat and
+                             o.partner_id.l10n_latam_identification_type_id and
+                             o.partner_id.l10n_latam_identification_type_id.l10n_ar_afip_code != '99'">
+                        <br/>
+                        <strong>
+                            <t t-out="o.partner_id.l10n_latam_identification_type_id.name or
+                                      o.company_id.account_fiscal_country_id.vat_label"
+                               id="inv_tax_id_label"/>:
+                        </strong>
+                        <span t-if="o.partner_id.l10n_ar_vat" t-out="o.partner_id.l10n_ar_formatted_vat"/>
+                        <span t-else="" t-out="o.partner_id.vat"/>
+                    </t>
+                </div>
+                <t t-set="custom_footer">
+                    <div class="row">
+                        <div name="footer_left_column" class="col-6 text-start">
+                            <div name="pager" t-if="report_type == 'pdf'">
+                                Page: <span class="page"/> / <span class="topage"/>
+                            </div>
+                            <div name="sequence_range" t-if="o.l10n_ar_cai_data">
+                                <div t-if="o.l10n_ar_cai_data['sequence_number_start']">Sequence from: <t t-out="o.l10n_ar_cai_data['sequence_number_start']"/></div>
+                                <div t-if="o.l10n_ar_cai_data['sequence_number_end']">Sequence to: <t t-out="o.l10n_ar_cai_data['sequence_number_end']"/></div>
+                            </div>
+                        </div>
+                        <div name="footer_right_column" class="col-6 text-end" t-if="o.l10n_ar_cai_data">
+                            <div name="cai_number" t-if="o.l10n_ar_cai_data['cai_authorization_code']">
+                                CAI: <t t-out="o.l10n_ar_cai_data['cai_authorization_code']"/>
+                            </div>
+                            <div name="cai_expiration_date" t-if="o.l10n_ar_cai_data['cai_expiration_date']">
+                                CAI Expiration Date: <t t-out="o.l10n_ar_cai_data['cai_expiration_date']" t-options='{"widget": "date"}'/>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </xpath>
+            <xpath expr="//t[@t-set='address']" position="replace"/>
+            <xpath expr="//t[@t-set='information_block']" position="replace"/>
+            <xpath expr="//h2/span[@t-field='o.name']/.." position="replace">
+                <br/>
+            </xpath>
+        </template>
+
+        <template id="report_delivery_guide">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="lang" t-value="o.company_id.partner_id.lang or o.env.lang"/>
+                <t t-call="l10n_ar_stock.report_delivery_document" t-lang="lang"/>
+            </t>
+        </template>
+
+        <record id="action_delivery_guide_report_pdf" model="ir.actions.report">
+            <field name="name">Delivery Guide (AR)</field>
+            <field name="model">stock.picking</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">l10n_ar_stock.report_delivery_guide</field>
+            <field name="report_file">l10n_ar_stock.report_delivery_guide</field>
+            <field name="print_report_name">'Remito - %s' % (object.l10n_ar_delivery_guide_number or 's/n')</field>
+            <field name="binding_model_id" ref="model_stock_picking"/>
+            <field name="binding_type">report</field>
+            <field name="attachment">'Remito - %s.pdf' % (object.l10n_ar_delivery_guide_number or 's/n')</field>
+        </record>
+
+    </data>
+</odoo>
+
+
+--- ARCHIVO: l10n_ar_stock/views/stock_picking_type_views.xml -------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_picking_type_form_inherit_l10n_ar_stock" model="ir.ui.view">
+        <field name="name">stock.picking.type.inherit.l10n_ar_stock</field>
+        <field name="model">stock.picking.type</field>
+        <field name="inherit_id" ref="stock.view_picking_type_form"/>
+        <field name="arch" type="xml">
+            <field name="sequence_code" position="after">
+                <field name="l10n_ar_document_type_id"
+                       invisible="country_code != 'AR' or code != 'outgoing'"/>
+                <field name="l10n_ar_cai_authorization_code"
+                       invisible="not l10n_ar_document_type_id"/>
+                <field name="l10n_ar_cai_expiration_date"
+                       invisible="not l10n_ar_document_type_id"/>
+                <field name="l10n_ar_delivery_sequence_prefix"
+                       invisible="not l10n_ar_document_type_id"/>
+                <field name="l10n_ar_next_delivery_number"
+                       invisible="not l10n_ar_document_type_id"/>
+                <field name="l10n_ar_sequence_number_start"
+                       placeholder="00000001"
+                       invisible="not l10n_ar_document_type_id"/>
+                <field name="l10n_ar_sequence_number_end"
+                       placeholder="00000999"
+                       invisible="not l10n_ar_document_type_id"/>
+            </field>
+        </field>
+    </record>
+</odoo>
+
+
+--- ARCHIVO: l10n_ar_stock/views/stock_picking_views.xml ------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="stock_picking_form_inherit_l10n_ar_stock" model="ir.ui.view">
+            <field name="name">stock.picking.form.inherit.l10n_ar_stock</field>
+            <field name="model">stock.picking</field>
+            <field name="inherit_id" ref="stock.view_picking_form"/>
+            <field name="arch" type="xml">
+                <field name="origin" position="after">
+                    <field name="l10n_ar_delivery_guide_number"
+                           string="Delivery Guide Number"
+                           invisible="country_code != 'AR'"/>
+                </field>
+                <xpath expr="//header//button[@name='action_cancel']" position="after">
+                    <button name="l10n_ar_action_create_delivery_guide"
+                            type="object"
+                            string="Generate Delivery Guide"
+                            invisible="country_code != 'AR' or not l10n_ar_allow_generate_delivery_guide"/>
+                    <button name="l10n_ar_action_send_delivery_guide"
+                            type="object"
+                            class="btn-primary"
+                            string="Send Delivery Guide"
+                            invisible="country_code != 'AR' or not l10n_ar_allow_send_delivery_guide"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>
+
+
+--- 3. Búsqueda de overrides sobre l10n_ar_delivery_guide en enterprise y src/user ----------------
+
+--- OVERRIDE / REFERENCIA en /home/odoo/src/user/ingadhoc/stock/stock_batch_picking_ux/reports/picking_templates.xml (matches=['l10n_ar_delivery_guide']) 
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+        <template id="stock_batch_picking_ux.custom_label_transfer_template_view_zpl">
+            <t t-foreach="docs" t-as="batch">
+                <t t-set="numero" t-value="0"/>
+                <t t-set="qty" t-value="batch.number_of_packages"/>
+                <t t-if="qty == 0">
+                    <t t-set="qty" t-value="1"/>
+                </t>
+                <t t-foreach="range(qty)" t-as="item">
+                    <t t-set="numero" t-value="numero + 1"/>
+                    <t t-translation="off">
+^XA
+<!-- Inicio encabezado -->
+<t t-set="report_partner" t-value="batch.picking_ids[:1].picking_type_id.report_partner_id"/>
+<t t-if="report_partner">
+^CF0,60^CI28^FO50,50^FD
+<t t-esc="report_partner.name"/>
+^FS ^CF0,30 ^FO50,115^FD
+<t t-esc="report_partner.street"/>
+^FS ^FO50,155^FD
+(<t t-esc="batch.company_id.zip"/>
+)<t t-esc="report_partner.city"/>
+^FS ^FO50,195^FD
+<t class="oe_inline" t-esc="report_partner.state_id.name"/>
+,
+<t class="oe_inline" t-esc="report_partner.country_id.name"/>
+^FS ^FO50,250^GB700,3,3^FS
+</t>
+<t t-else="">
+^CF0,60 ^FO50,50^FD
+<t t-esc="batch.company_id.name"/>
+^FS ^CF0,30 ^CI28 ^FO50,115^FD
+<t t-esc="batch.company_id.street"/>
+^FS ^FO50,155^FD
+(<t t-esc="batch.company_id.zip"/>
+)<t t-esc="batch.company_id.city"/>
+^FS ^FO50,195^FD
+<t class="oe_inline" t-esc="batch.company_id.state_id.name"/>
+,
+<t class="oe_inline" t-esc="batch.company_id.country_id.name"/>
+
+^FS ^FO50,250^GB700,3,3^FS
+<!-- Fin encabezado -->
+</t>
+<!-- Inicio destino -->
+<t t-if="batch.partner_id.parent_id">
+^FX Second section with recipient address and permit information. ^CFJ,23 ^FO50,280^FDDestinatario^FS ^CF0,45 ^TBN,700,100
+^FO50,310^FD
+<t t-esc="batch.partner_id.parent_id.name"/>
+^FS
+</t>
+<t t-else="">
+^FX Second section with recipient address and permit information. ^CFJ,23 ^FO50,280^FDDestinatario^FS ^CF0,45 ^TBN,700,100
+^FO50,310^FD
+<t t-esc="batch.partner_id.name"/>
+^FS
+</t>
+^CF0,30 ^FO50,425^FD
+<t t-esc="batch.partner_id.street"/>
+^FS ^FO50,465^FD
+<t class="oe_inline" t-esc="batch.partner_id.zip"/>
+,
+<t class="oe_inline" t-esc="batch.partner_id.city"/>
+^FS ^FO50,505^FD
+<t class="oe_inline" t-esc="batch.partner_id.state_id.name"/>
+,
+<t class="oe_inline" t-esc="batch.partner_id.country_id.name"/>
+^FS ^FO50,545^FDTel: ^FS
+<t t-if="batch.partner_id and batch.partner_id.phone">
+^FO100,545^FD
+<t t-esc="batch.partner_id.phone"/>
+^FS
+</t>
+<t t-elif="batch.partner_id.parent_id and batch.partner_id.parent_id.phone">
+^FO100,545^FD
+<t t-esc="batch.partner_id.parent_id.phone"/>
+^FS
+</t>
+<t t-else="">
+^FS
+</t>
+^FS^FS ^FO50,655^GB700,3,3^FS
+^FX Referencias Odoo ^CFJ,25 ^FO50,680^FDOrden:^FS ^FO50,720^FDRemito:^FS ^CF0,28 ^FO160,680^FD
+<t t-esc="', '.join([o for o in batch.picking_ids.mapped('origin') if o])" styles="font-size:7px"/>
+^FS ^FO160,720^FD
+<t t-set="voucher_names" t-value="batch._fields.get('l10n_ar_delivery_guide_number') and batch.l10n_ar_delivery_guide_number or ''"/>
+<t t-esc="voucher_names"/>
+^FS ^BY3,2,160 ^FO100,765^BC^FD
+<t t-esc="batch.name"/>
+^FS ^FX Fecha y nro de bultos ^FO50,980^GB700,170,3^FS ^FO400,980^GB3,170,3^FS ^CFJ,30 ^FO180,1020^FDBultos^FS
+^CF0,50 ^FO160,1070^FD<t t-esc="numero"/>
+ de <t t-if="batch.number_of_packages == 0">1</t>
+<t t-else="">
+<t t-esc="batch.number_of_packages"/>
+</t>^FS ^CFJ,30 ^FO520,1020^FD
+Fecha
+^FS ^CF0,50 ^FO460,1070^FD
+<t t-esc="batch.picking_ids[:1].date_done" t-options="{'widget': 'date'}"/>
+^FS ^XZ
+                </t>
+            </t>
+        </t>
+    </template>
+
+    <template id="stock_batch_picking_ux.custom_label_transfer_template_view_pdf">
+        <t t-call="web.basic_layout">
+            <t t-foreach="docs" t-as="batch">
+                <t t-set="numero" t-value="0"/>
+                <t t-set="qty" t-value="batch.number_of_packages"/>
+                <t t-if="qty == 0">
+                    <t t-set="qty" t-value="1"/>
+                </t>
+                <t t-foreach="range(qty)" t-as="item">
+                    <t t-set="numero" t-value="numero + 1"/>
+                    <t t-translation="off">
+                        <!--inicio encabezado-->
+                        <div class="container" style="page-break-before: always;">
+                            <div name="section0" class="row">
+                                <div class="col-12" style="page-break-before: always;">
+                                    <t t-set="report_partner" t-value="batch.picking_ids[:1].picking_type_id.report_partner_id"/>
+                                    <t t-if="report_partner">
+                                        <h4>
+                                            <span t-esc="report_partner.name"/>
+                                        </h4>
+                                        <br/>
+                                        <span t-esc="report_partner.street"/>
+                                        <br/>
+
+(                                        <span t-esc="batch.company_id.zip"/>
+)                                        <span t-esc="report_partner.city"/>
+                                        <br/>
+                                        <span class="oe_inline" t-esc="report_partner.state_id.name"/>
+,
+                                        <span class="oe_inline" t-esc="report_partner.country_id.name"/>
+
+                                    </t>
+                                    <t t-else="">
+                                        <h4>
+                                            <span t-field="batch.company_id.name"/>
+                                        </h4>
+                                        <br/>
+                                        <span t-field="batch.company_id.street"/>
+                                        <br/>
+(                                        <span t-field="batch.company_id.zip"/>
+)                                        <span t-field="batch.company_id.city"/>
+                                        <br/>
+                                        <span class="oe_inline" t-field="batch.company_id.state_id.name"/>
+,
+                                        <span class="oe_inline" t-field="batch.company_id.country_id.name"/>
+                                    </t>
+
+                                </div>
+                            </div>
+
+                            <!--Fin encabezado-->
+                            <hr style="border-top: 1px solid black"/>
+                            <!-- Inicio destino -->
+                            <div style="font-weight: normal;">Destinatario:</div>
+                            <h4 style="font-weight: normal;">
+                                <t t-if="batch.partner_id.parent_id">
+                                    <t t-esc="batch.partner_id.parent_id.name"/>
+                                </t>
+                                <t t-else="">
+                                    <t t-esc="batch.partner_id.name"/>
+                                </t>
+                            </h4>
+
+                            <t t-esc="batch.partner_id.street"/>
+                            <br/>
+                    [                            <t class="oe_inline" t-esc="batch.partner_id.zip"/>
+]
+                            <t class="oe_inline" t-esc="batch.partner_id.city"/>
+                    ,
+                            <t class="oe_inline" t-esc="batch.partner_id.state_id.name"/>
+,
+                            <t class="oe_inline" t-esc="batch.partner_id.country_id.name"/>
+                            <div style="font-weight: normal;">Tel:
+                                <t t-if="batch.partner_id and batch.partner_id.phone">
+                                    <t t-esc="batch.partner_id.phone"/>
+                                </t>
+                                <t t-elif="batch.partner_id.parent_id and batch.partner_id.parent_id.phone">
+                                    <t t-esc="batch.partner_id.parent_id.phone"/>
+                                </t>
+                                <t t-else="">
+                                </t>
+                            </div>
+                            <!-- Fin destino -->
+                            <hr style="border-top: 1px solid black"/>
+                            <!--Inicio pie-->
+
+                            <t t-if="batch._fields.get('carrier_id') and batch.carrier_id">
+Transportista:
+                                <t t-esc="batch.carrier_id.name"/>
+                            </t>
+                            <t t-else="">
+                            </t>
+                            <div style="font-weight: normal;">ordenes:
+                                <t t-esc="', '.join([o for o in batch.picking_ids.mapped('origin') if o])"/>
+                            </div>
+                            <div style="font-weight: normal;">Remito/s:
+                                <t t-set="voucher_names" t-value="batch._fields.get('l10n_ar_delivery_guide_number') and batch.l10n_ar_delivery_guide_number or ''"/>
+                                <t t-esc="voucher_names"/>
+                            </div>
+                            <br/>
+                            <div name="footer_left_column" position="inside">
+                                <img t-if="batch.name" t-att-src="'/report/barcode/?barcode_type=%s&amp;value=%s&amp;width=%s&amp;height=%s' % ('Code128', batch.name, 400, 40)" alt="barcode" style="height:40"/>
+                            </div>
+
+                            <div style="text-align: center;">
+                                <t t-esc="batch.name"/>
+                            </div>
+
+                            <br/>
+
+                            <table class="table table-bordered" style="width:100%; border: 1px solid black;">
+                                <thead>
+                                    <tr>
+                                        <th style="width:50%">Número</th>
+                                        <th style="width:50%">Fecha</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td style="text-align:center;">
+                                            <t t-esc="numero"/>
+ de <t t-if="batch.number_of_packages == 0">1</t>
+                                            <t t-else="">
+                                                <t t-esc="batch.number_of_packages"/>
+                                            </t>
+                                        </td>
+                                        <td style="text-align:center;">
+                                            <t t-esc="batch.picking_ids[:1].date_done" t-options="{'widget': 'date'}"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!--Fin pie-->
+
+
+                    </t>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>
+
+
+--- 4. Metadatos ORM en memoria de los campos l10n_ar_* en stock.picking --------------------------
+  - l10n_ar_allow_generate_delivery_guide      type=boolean    readonly=True  store=False compute=_compute_l10n_ar_delivery_guide_flags         depends=None
+  - l10n_ar_allow_send_delivery_guide          type=boolean    readonly=True  store=False compute=_compute_l10n_ar_delivery_guide_flags         depends=None
+  - l10n_ar_cai_data                           type=json       readonly=False store=True  compute=None                                          depends=None
+  - l10n_ar_delivery_guide_number              type=char       readonly=True  store=True  compute=None                                          depends=None
+
+--- 5. MRO y código en memoria de métodos de remito en stock.picking ------------------------------
+
+--- stock.picking._compute_l10n_ar_delivery_guide_flags -------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (/home/odoo/src/odoo/addons/l10n_ar_stock/models/stock_picking.py)
+        @api.depends('state', 'l10n_ar_delivery_guide_number', 'picking_type_id.l10n_ar_document_type_id')
+        def _compute_l10n_ar_delivery_guide_flags(self):
+            """
+            Compute flags for allowing delivery guide generation and sending.
+            - Generation allowed if: state is 'done', document type exists, and no guide number.
+            - Send allowed if: guide number exists.
+            """
+            for picking in self:
+                has_doc_type = bool(picking.picking_type_id.l10n_ar_document_type_id)
+                picking.l10n_ar_allow_generate_delivery_guide = (
+                    picking.state == 'done' and has_doc_type and not picking.l10n_ar_delivery_guide_number
+                )
+                picking.l10n_ar_allow_send_delivery_guide = bool(picking.l10n_ar_delivery_guide_number)
+    
+
+--- stock.picking.l10n_ar_action_create_delivery_guide --------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (/home/odoo/src/odoo/addons/l10n_ar_stock/models/stock_picking.py)
+        def l10n_ar_action_create_delivery_guide(self):
+            """
+            Create the delivery guide number and store CAI data for the stock picking.
+            """
+            self.ensure_one()
+    
+            if not self.l10n_ar_delivery_guide_number:
+                picking_type = self.picking_type_id
+                sequence_start = picking_type.l10n_ar_sequence_number_start
+                sequence_end = picking_type.l10n_ar_sequence_number_end
+                new_sequence_number = picking_type.l10n_ar_next_delivery_number
+                delivery_guide_number = picking_type.l10n_ar_sequence_id.next_by_id()
+                if (
+                    sequence_start
+                    and sequence_end
+                    and picking_type.l10n_ar_cai_authorization_code
+                    and not (int(sequence_start) <= new_sequence_number <= int(sequence_end))
+                ):
+                    raise UserError(_("The delivery guide number %s exceeds the range specified in the CAI. Please update the range or use a different CAI with a different range.", delivery_guide_number))
+                self.l10n_ar_delivery_guide_number = delivery_guide_number
+                self.l10n_ar_cai_data = {
+                    'document_type_id': picking_type.l10n_ar_document_type_id.id,
+                    'cai_authorization_code': picking_type.l10n_ar_cai_authorization_code,
+                    'cai_expiration_date': picking_type.l10n_ar_cai_expiration_date and picking_type.l10n_ar_cai_expiration_date.strftime('%Y-%m-%d'),
+                    'sequence_number_start': sequence_start,
+                    'sequence_number_end': sequence_end,
+                }
+    
+
+--- stock.picking.l10n_ar_action_send_delivery_guide ----------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (/home/odoo/src/odoo/addons/l10n_ar_stock/models/stock_picking.py)
+        def l10n_ar_action_send_delivery_guide(self):
+            """
+            Send the delivery guide to the partner.
+            """
+            self.ensure_one()
+            if not self.partner_id.email:
+                raise UserError(_("The partner does not have an email address."))
+            template = self.env.ref('l10n_ar_stock.email_template_ar_remitos_delivery_guide')
+            pdf_action = self.env.ref('l10n_ar_stock.action_delivery_guide_report_pdf')
+            pdf_content, __ = self.env['ir.actions.report'].sudo()._render_qweb_pdf(pdf_action, self.id)
+            pdf_attachment = self.env['ir.attachment'].create({
+                'name': f'Remito - {self.l10n_ar_delivery_guide_number}.pdf',
+                'type': 'binary',
+                'datas': b64encode(pdf_content),
+                'res_model': self._name,
+                'res_id': self.id,
+                'mimetype': 'application/pdf',
+            })
+            composer = self.env['mail.compose.message'].with_context(
+                default_model='stock.picking',
+                active_model='stock.picking',
+                active_id=self.id,
+                default_res_ids=self.ids,
+                default_use_template=True,
+                default_template_id=template.id,
+                default_composition_mode='comment',
+                default_email_layout_xmlid='mail.mail_notification_layout_with_responsible_signature',
+                force_email=True,
+            ).create({
+                'attachment_ids': pdf_attachment.ids,
+            })
+            composer._action_send_mail()
+    
+
+--- stock.picking.l10n_ar_allow_generate_delivery_guide -------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (?)
+    <sin fuente: module, class, method, function, traceback, frame, or code object was expected, got Boolean>
+
+--- stock.picking.l10n_ar_allow_send_delivery_guide -----------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (?)
+    <sin fuente: module, class, method, function, traceback, frame, or code object was expected, got Boolean>
+
+--- stock.picking.l10n_ar_cai_data ----------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (?)
+    <sin fuente: module, class, method, function, traceback, frame, or code object was expected, got Json>
+
+--- stock.picking.l10n_ar_delivery_guide_number ---------------------------------------------------
+  definido en: odoo.addons.l10n_ar_stock.models.stock_picking  (?)
+    <sin fuente: module, class, method, function, traceback, frame, or code object was expected, got Char>
+
+[ROLLBACK OK] Inspección de código finalizada sin tocar la base de datos.
