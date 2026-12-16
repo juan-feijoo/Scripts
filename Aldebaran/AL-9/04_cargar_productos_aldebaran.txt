@@ -1,0 +1,247 @@
+
+====================================================================================================
+04 - CARGA DE PRODUCTOS ALDEBARAN ARGENTINA S.A. [MODO=DRY-RUN (ROLLBACK)]
+====================================================================================================
+Compania objetivo: ALDEBARAN ARGENTINA S.A. (id=1, vat=30708947276)
+Modo ejecucion   : DRY_RUN=1 (sin commit)
+Cuentas indexadas en ALDEBARAN ARGENTINA S.A.: 233
+
+--- 1. Categorias de producto (product.category) --------------------------------------------------
+  [EXISTE] FF                           -> id=21
+  [EXISTE] BANCO                        -> id=22
+  [EXISTE] ANTICIPOS                    -> id=23
+  [EXISTE] CAMPAMENTO                   -> id=24
+  [EXISTE] BIENES DE USO                -> id=25
+  [EXISTE] TARJETAS                     -> id=26
+  [EXISTE] ALQUILERES                   -> id=27
+  [EXISTE] BANCARIOS Y FINANCIEROS      -> id=28
+  [EXISTE] GASTOS DE OFICINA            -> id=29
+  [EXISTE] HONORARIOS                   -> id=30
+  [EXISTE] IMPUESTOS Y CONTRIBUCIONES   -> id=31
+  [EXISTE] INSTITUCIONALES              -> id=32
+  [CREADA] MANTENIMIENTO                -> id=40
+  [EXISTE] MOVILIDAD Y VIAJES           -> id=34
+  [EXISTE] PERSONAL                     -> id=35
+  [EXISTE] SEGUROS                      -> id=36
+  [EXISTE] SERVICIOS                    -> id=37
+
+Productos previos de ALDEBARAN ARGENTINA S.A.: 0
+
+--- 2. Procesamiento de las 107 filas del Excel ---------------------------------------------------
+  [CREADO ] Fila 2   | id=425  | cat=FF                       | cta=1.1.1.01.004 JAVIER ROBETO             | FF Javier Robeto
+  [CREADO ] Fila 3   | id=426  | cat=FF                       | cta=1.1.1.01.005 FRANCISCO POODTS          | FF Francisco Poodts
+  [CREADO ] Fila 4   | id=427  | cat=FF                       | cta=1.1.1.01.006 MARIANO POODTS            | FF Mariano Poodts
+  [CREADO ] Fila 5   | id=428  | cat=FF                       | cta=1.1.1.01.007 RAMON MOLINA              | FF Ramon Molina
+  [CREADO ] Fila 6   | id=429  | cat=FF                       | cta=1.1.1.01.008 GUSTAVO AVILA             | FF Gustavo Avila
+  [CREADO ] Fila 7   | id=430  | cat=FF                       | cta=1.1.1.01.009 MOIRA ROTHIS              | FF Moira Rothis
+  [CREADO ] Fila 8   | id=431  | cat=FF                       | cta=1.1.1.01.010 MARCELA DAN               | FF Marcela Dan
+  [CREADO ] Fila 9   | id=432  | cat=FF                       | cta=1.1.1.01.011 NELSON CARAM              | FF Nelson Caram
+  [CREADO ] Fila 10  | id=433  | cat=BANCO                    | cta=1.1.1.02.003 Banco Macro Cte. Cte.     | Banco Macro ALDE CC $ 312709425429177
+  [CREADO*] Fila 11  | id=434  | cat=BANCO                    | cta=<DEFAULT CATEGORIA: 5.1.1.01.030>      | Banco Macro ALDE U$S 212709612623267
+  [CREADO ] Fila 12  | id=435  | cat=BANCO                    | cta=1.1.1.02.001 ICBC Banco ALDE CC 0830/0 | ICBC Banco ALDE CC 0830/02103254/07
+  [CREADO ] Fila 13  | id=436  | cat=BANCO                    | cta=1.1.1.02.002 ICBC Banco ALDE U$S 0830/ | ICBC Banco ALDE U$S 0830/11107300/98
+  [CREADO ] Fila 14  | id=437  | cat=ANTICIPOS                | cta=1.1.4.01.007 InterCompany Accounts     | InterCompany Accounts
+  [CREADO ] Fila 15  | id=438  | cat=ANTICIPOS                | cta=1.1.4.01.008 Anticipos de Sueldos      | Anticipos de Sueldos
+  [CREADO ] Fila 16  | id=439  | cat=ANTICIPOS                | cta=1.1.4.01.014 AnticiposÊaÊProveedores   | Anticipos a Proveedores
+  [CREADO ] Fila 17  | id=440  | cat=CAMPAMENTO               | cta=1.2.1.01.001 Viajes Capitalizados      | Pasajes avion
+  [CREADO ] Fila 18  | id=441  | cat=CAMPAMENTO               | cta=1.2.1.01.002 Insumos de Campo Capitali | Insumos campamento
+  [CREADO ] Fila 19  | id=442  | cat=CAMPAMENTO               | cta=1.2.1.01.003 Apoyo Log’stico Capitaliz | Fletes
+  [CREADO ] Fila 20  | id=443  | cat=CAMPAMENTO               | cta=1.2.1.01.004 Servicio de Computaci—n C | Servicios IT
+  [CREADO ] Fila 21  | id=444  | cat=CAMPAMENTO               | cta=1.2.1.01.005 Personal de Contrato Capi | Contratos temporales capitalizados
+  [CREADO ] Fila 22  | id=445  | cat=CAMPAMENTO               | cta=1.2.1.01.008 Honorarios Consultores Ca | Honorarios profesionales capitalizados
+  [CREADO ] Fila 23  | id=446  | cat=CAMPAMENTO               | cta=1.2.1.01.009 Comunicaciones Capitaliza | Telefono Campamento
+  [CREADO ] Fila 24  | id=447  | cat=CAMPAMENTO               | cta=1.2.1.01.009 Comunicaciones Capitaliza | Internet Campamento
+  [CREADO ] Fila 25  | id=448  | cat=CAMPAMENTO               | cta=1.2.1.01.010 Alquiler y Reparaci—n Equ | Alquiler vehiculos campamento
+  [CREADO ] Fila 26  | id=449  | cat=CAMPAMENTO               | cta=1.2.1.01.010 Alquiler y Reparaci—n Equ | Alquiler equipos campamento
+  [CREADO ] Fila 27  | id=450  | cat=CAMPAMENTO               | cta=1.2.1.01.011 Reparaci—n de Veh’culos C | Servicio vehiculos
+  [CREADO ] Fila 28  | id=451  | cat=CAMPAMENTO               | cta=1.2.1.01.011 Reparaci—n de Veh’culos C | Servicio equipos
+  [CREADO ] Fila 29  | id=452  | cat=CAMPAMENTO               | cta=1.2.1.01.012 Licencias y Cateos Capita | Canon
+  [CREADO ] Fila 30  | id=453  | cat=CAMPAMENTO               | cta=1.2.1.01.012 Licencias y Cateos Capita | Licencias
+  [CREADO ] Fila 31  | id=454  | cat=CAMPAMENTO               | cta=1.2.1.01.012 Licencias y Cateos Capita | Permisos (Licencias y Cateos)
+  [CREADO ] Fila 32  | id=455  | cat=CAMPAMENTO               | cta=1.2.1.01.013 Perforaciones Capitalizad | Perforación
+  [CREADO ] Fila 33  | id=456  | cat=CAMPAMENTO               | cta=1.2.1.01.013 Perforaciones Capitalizad | Insumos perforación
+  [CREADO ] Fila 34  | id=457  | cat=CAMPAMENTO               | cta=1.2.1.01.013 Perforaciones Capitalizad | Permisos perforación
+  [CREADO ] Fila 35  | id=458  | cat=CAMPAMENTO               | cta=1.2.1.01.013 Perforaciones Capitalizad | Perforación pozos de agua
+  [CREADO ] Fila 36  | id=459  | cat=CAMPAMENTO               | cta=1.2.1.01.013 Perforaciones Capitalizad | Servicio geofisica
+  [CREADO ] Fila 37  | id=460  | cat=CAMPAMENTO               | cta=1.2.1.01.014 Combustibles Capitalizado | Combustible ciudad
+  [CREADO ] Fila 38  | id=461  | cat=CAMPAMENTO               | cta=1.2.1.01.014 Combustibles Capitalizado | Combustible vehiculos campamento
+  [CREADO ] Fila 39  | id=462  | cat=CAMPAMENTO               | cta=1.2.1.01.014 Combustibles Capitalizado | GOM
+  [CREADO ] Fila 40  | id=463  | cat=CAMPAMENTO               | cta=1.2.1.01.015 Comidas y V’veres Capital | Catering campamento
+  [CREADO ] Fila 41  | id=464  | cat=CAMPAMENTO               | cta=1.2.1.01.015 Comidas y V’veres Capital | Comedor San Antonio
+  [CREADO ] Fila 42  | id=465  | cat=CAMPAMENTO               | cta=1.2.1.01.015 Comidas y V’veres Capital | Viandas para viaje
+  [CREADO ] Fila 43  | id=466  | cat=CAMPAMENTO               | cta=1.2.1.01.016 Infraestructura de Campam | Infraestructura insumos
+  [CREADO ] Fila 44  | id=467  | cat=CAMPAMENTO               | cta=1.2.1.01.016 Infraestructura de Campam | Infraestructura servicios
+  [CREADO ] Fila 45  | id=468  | cat=CAMPAMENTO               | cta=1.2.1.01.017 Accesorios de Seguridad C | EPP
+  [CREADO ] Fila 46  | id=469  | cat=CAMPAMENTO               | cta=1.2.1.01.017 Accesorios de Seguridad C | Ropa de trabajo
+  [CREADO ] Fila 47  | id=470  | cat=CAMPAMENTO               | cta=1.2.1.01.017 Accesorios de Seguridad C | Servicio higiene y seguridad
+  [CREADO ] Fila 48  | id=471  | cat=CAMPAMENTO               | cta=1.2.1.01.020 Alquiler de Inmueble Capi | Alquiler deposito capitalizado
+  [CREADO ] Fila 49  | id=472  | cat=CAMPAMENTO               | cta=1.2.1.01.021 Impacto Ambiental Capital | Medioambiente IIA
+  [CREADO ] Fila 50  | id=473  | cat=CAMPAMENTO               | cta=1.2.1.01.021 Impacto Ambiental Capital | Honorarios
+  [CREADO ] Fila 51  | id=474  | cat=CAMPAMENTO               | cta=1.2.1.01.021 Impacto Ambiental Capital | Permisos (Impacto Ambiental)
+  [CREADO ] Fila 52  | id=475  | cat=CAMPAMENTO               | cta=1.2.1.01.024 Sueldos Capitalizados     | Sueldos capitalizados
+  [CREADO ] Fila 53  | id=476  | cat=BIENES DE USO            | cta=1.2.3.02.001 ValorÊdeÊOrigenÊRodados   | B. Uso Rodados
+  [CREADO ] Fila 54  | id=477  | cat=BIENES DE USO            | cta=1.2.3.03.001 ValorÊdeÊOrigenÊMaquinari | B. Uso Maquinas
+  [CREADO ] Fila 55  | id=478  | cat=BIENES DE USO            | cta=1.2.3.05.001 ValorÊdeÊOrigenÊMuebles y | B. Uso Muebles
+  [CREADO ] Fila 56  | id=479  | cat=BIENES DE USO            | cta=1.2.3.06.001 ValorÊdeÊOrigenÊEquipos d | B. Uso Telefono
+  [CREADO ] Fila 57  | id=480  | cat=BIENES DE USO            | cta=1.2.3.06.001 ValorÊdeÊOrigenÊEquipos d | B. Uso Notebook
+  [CREADO ] Fila 58  | id=481  | cat=BIENES DE USO            | cta=1.2.3.06.001 ValorÊdeÊOrigenÊEquipos d | B. Uso Tablet
+  [CREADO ] Fila 59  | id=482  | cat=BIENES DE USO            | cta=1.2.3.06.001 ValorÊdeÊOrigenÊEquipos d | B. Uso Impresora
+  [CREADO ] Fila 60  | id=483  | cat=BIENES DE USO            | cta=1.2.3.06.001 ValorÊdeÊOrigenÊEquipos d | B. Uso Monitor
+  [CREADO ] Fila 61  | id=484  | cat=TARJETAS                 | cta=2.1.2.01.004 TC ICBC                   | TC ICBC a pagar
+  [CREADO ] Fila 62  | id=485  | cat=TARJETAS                 | cta=2.1.2.01.005 TC MACRO                  | TC MACRO a pagar
+  [CREADO ] Fila 63  | id=486  | cat=ALQUILERES               | cta=5.1.1.01.001 Alquiler de oficina       | Alquiler Oficina
+  [CREADO ] Fila 64  | id=487  | cat=ALQUILERES               | cta=5.1.1.01.002 Alquiler - Varios         | Alquiler Otros
+  [CREADO ] Fila 65  | id=488  | cat=ALQUILERES               | cta=5.1.1.01.003 Alquiler de Rodados       | Alquiler Vehiculo
+  [CREADO ] Fila 66  | id=489  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.1.01.001 GastosÊBancarios          | Gastos Bancarios
+  [CREADO ] Fila 67  | id=490  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.1.01.002 InteresesÊBancarios       | Intereses Bancarios
+  [CREADO ] Fila 68  | id=491  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.1.01.003 Comisiones Tarjetas de Cr | Comisiones Tarjetas de Crédito
+  [CREADO ] Fila 69  | id=492  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.1.01.004 Comisiones Bancarios      | Comisiones Bancarios
+  [CREADO ] Fila 70  | id=493  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.1.01.005 Servicios Interbancarios  | Servicios Interbancarios
+  [CREADO ] Fila 71  | id=494  | cat=BANCARIOS Y FINANCIEROS  | cta=5.3.2.01.001 InteresesÊProveedores     | Intereses Proveedores
+  [CREADO ] Fila 72  | id=495  | cat=GASTOS DE OFICINA        | cta=5.1.3.01.006 Art’culos de Limpieza     | Articulos de Limpieza
+  [CREADO ] Fila 73  | id=496  | cat=GASTOS DE OFICINA        | cta=5.5.3.01.007 Almuerzos vs del personal | Viveres Oficina
+  [CREADO ] Fila 74  | id=497  | cat=GASTOS DE OFICINA        | cta=5.5.3.01.007 Almuerzos vs del personal | Comidas Oficina
+  [CREADO ] Fila 75  | id=498  | cat=GASTOS DE OFICINA        | cta=5.5.3.01.011 DeudoresÊIncobrables      | Varios Oficina
+  [CREADO ] Fila 76  | id=499  | cat=HONORARIOS               | cta=5.2.2.01.001 Honorarios de Contabilida | Honorarios Contables
+  [CREADO ] Fila 77  | id=500  | cat=HONORARIOS               | cta=5.2.2.01.002 Honorarios Legales        | Honorarios Legales
+  [CREADO ] Fila 78  | id=501  | cat=HONORARIOS               | cta=5.2.2.01.003 Escriban’a                | Honorarios Escribano
+  [CREADO ] Fila 79  | id=502  | cat=HONORARIOS               | cta=5.2.2.01.004 Honorarios de Director    | Honorarios Director
+  [CREADO ] Fila 80  | id=503  | cat=HONORARIOS               | cta=5.2.2.01.006 Honorarios de Consultor’a | Honorarios Consultor
+  [CREADO ] Fila 81  | id=504  | cat=IMPUESTOS Y CONTRIBUCIONES | cta=5.3.2.01.002 MultasÊeÊInteresesÊImposi | Multas e Intereses Impositivos
+  [CREADO ] Fila 82  | id=505  | cat=IMPUESTOS Y CONTRIBUCIONES | cta=5.5.3.01.008 Aut—nomos del personal    | Autonomos
+  [CREADO ] Fila 83  | id=506  | cat=INSTITUCIONALES          | cta=5.4.1.01.001 Publicidad y Propaganda   | Publicidad y Propaganda
+  [CREADO ] Fila 84  | id=507  | cat=INSTITUCIONALES          | cta=5.5.3.01.006 Otros gastos de RR.HH.    | Regalos Corporativos
+  [CREADO ] Fila 85  | id=508  | cat=INSTITUCIONALES          | cta=5.5.3.01.014 Donaciones                | Donaciones
+  [CREADO ] Fila 86  | id=509  | cat=INSTITUCIONALES          | cta=5.5.3.01.015 Memberships/Prof. Dues    | Cuotas por Membresías
+  [CREADO ] Fila 87  | id=510  | cat=INSTITUCIONALES          | cta=5.5.3.01.015 Memberships/Prof. Dues    | Otros gastos Membresías
+  [CREADO ] Fila 88  | id=511  | cat=MANTENIMIENTO            | cta=5.1.2.01.003 Servicios de Seguridad    | Alarma Mantenimiento
+  [CREADO ] Fila 89  | id=512  | cat=MANTENIMIENTO            | cta=5.1.3.01.001 Reparaci—nÊdeÊMaquinarias | Reparacion de Maquinaria
+  [CREADO ] Fila 90  | id=513  | cat=MANTENIMIENTO            | cta=5.1.3.01.002 Reparaci—n y mantenimient | Reparacion y mantenimiento de oficina
+  [CREADO ] Fila 91  | id=514  | cat=MANTENIMIENTO            | cta=5.1.3.01.003 Repuestos                 | Repuestos
+  [CREADO ] Fila 92  | id=515  | cat=MANTENIMIENTO            | cta=5.1.3.01.004 Reparaci—n Equipos de Com | Reparación Equipos de Computación
+  [CREADO ] Fila 93  | id=516  | cat=MANTENIMIENTO            | cta=5.1.3.01.005 Insumos para Mantenimient | Insumos para Mantenimiento
+  [CREADO ] Fila 94  | id=517  | cat=MOVILIDAD Y VIAJES       | cta=5.1.4.01.001 Fletes                    | Fletes oficina
+  [CREADO ] Fila 95  | id=518  | cat=MOVILIDAD Y VIAJES       | cta=5.1.4.01.002 Alojamiento               | Alojamientos oficina
+  [CREADO ] Fila 96  | id=519  | cat=MOVILIDAD Y VIAJES       | cta=5.5.3.01.003 Gastos de Traslado        | Remis Taxi
+  [CREADO ] Fila 97  | id=520  | cat=MOVILIDAD Y VIAJES       | cta=5.5.3.01.013 Combustibles              | Combustible Oficina
+  [CREADO ] Fila 98  | id=521  | cat=PERSONAL                 | cta=5.2.1.01.001 Sueldos                   | Sueldos
+  [CREADO ] Fila 99  | id=522  | cat=PERSONAL                 | cta=5.5.3.01.001 Capacitaci—n              | Capacitacion
+  [CREADO ] Fila 100 | id=523  | cat=PERSONAL                 | cta=5.5.3.01.002 GastosÊMŽdicos            | Preocupacionales
+  [CREADO ] Fila 101 | id=524  | cat=PERSONAL                 | cta=5.5.3.01.005 Ropa de trabajo           | Ropa de Trabajo Oficina
+  [CREADO ] Fila 102 | id=525  | cat=SEGUROS                  | cta=5.2.3.01.005 SeguroÊdeÊAccidenteÊdeÊTr | Seguros Accidentes de Trabajo
+  [CREADO ] Fila 103 | id=526  | cat=SEGUROS                  | cta=5.2.3.01.006 Otros Seguros             | Otros Seguros
+  [CREADO ] Fila 104 | id=527  | cat=SERVICIOS                | cta=5.1.2.01.001 Electricidad              | Luz
+  [CREADO ] Fila 105 | id=528  | cat=SERVICIOS                | cta=5.1.2.01.003 Servicios de Seguridad    | Alarma Servicio
+  [CREADO ] Fila 106 | id=529  | cat=SERVICIOS                | cta=5.1.2.01.004 Agua                      | Agua
+  [CREADO ] Fila 107 | id=530  | cat=SERVICIOS                | cta=5.1.2.01.005 Internet                  | Internet Oficina
+  [CREADO ] Fila 108 | id=531  | cat=SERVICIOS                | cta=5.1.2.01.006 Telefon’a                 | Telefono Oficina
+
+--- 3. Marcados para seguimiento funcional / contable ---------------------------------------------
+
+[A] Creado con cuenta contable por defecto (sin cuenta en Excel): 1
+  - Fila 11  | cat=BANCO                | Banco Macro ALDE U$S 212709612623267
+
+[B] Renombrados por duplicado en Excel: 6
+  - Fila 23  | 'Telefono' -> 'Telefono Campamento' | cat=CAMPAMENTO | cta=1.2.1.01.009
+  - Fila 24  | 'Internet' -> 'Internet Campamento' | cat=CAMPAMENTO | cta=1.2.1.01.009
+  - Fila 31  | 'Permisos' -> 'Permisos (Licencias y Cateos)' | cat=CAMPAMENTO | cta=1.2.1.01.012
+  - Fila 51  | 'Permisos' -> 'Permisos (Impacto Ambiental)' | cat=CAMPAMENTO | cta=1.2.1.01.021
+  - Fila 107 | 'Internet' -> 'Internet Oficina' | cat=SERVICIOS | cta=5.1.2.01.005
+  - Fila 108 | 'Telefono' -> 'Telefono Oficina' | cat=SERVICIOS | cta=5.1.2.01.006
+
+[C] Cargados como Servicio pero candidatos a Bienes (consu) si llevan recepcion/stock: 23
+  - Fila 18  | cat=CAMPAMENTO           | cta=1.2.1.01.002   | Insumos campamento
+  - Fila 33  | cat=CAMPAMENTO           | cta=1.2.1.01.013   | Insumos perforación
+  - Fila 37  | cat=CAMPAMENTO           | cta=1.2.1.01.014   | Combustible ciudad
+  - Fila 38  | cat=CAMPAMENTO           | cta=1.2.1.01.014   | Combustible vehiculos campamento
+  - Fila 39  | cat=CAMPAMENTO           | cta=1.2.1.01.014   | GOM
+  - Fila 43  | cat=CAMPAMENTO           | cta=1.2.1.01.016   | Infraestructura insumos
+  - Fila 45  | cat=CAMPAMENTO           | cta=1.2.1.01.017   | EPP
+  - Fila 46  | cat=CAMPAMENTO           | cta=1.2.1.01.017   | Ropa de trabajo
+  - Fila 53  | cat=BIENES DE USO        | cta=1.2.3.02.001   | B. Uso Rodados
+  - Fila 54  | cat=BIENES DE USO        | cta=1.2.3.03.001   | B. Uso Maquinas
+  - Fila 55  | cat=BIENES DE USO        | cta=1.2.3.05.001   | B. Uso Muebles
+  - Fila 56  | cat=BIENES DE USO        | cta=1.2.3.06.001   | B. Uso Telefono
+  - Fila 57  | cat=BIENES DE USO        | cta=1.2.3.06.001   | B. Uso Notebook
+  - Fila 58  | cat=BIENES DE USO        | cta=1.2.3.06.001   | B. Uso Tablet
+  - Fila 59  | cat=BIENES DE USO        | cta=1.2.3.06.001   | B. Uso Impresora
+  - Fila 60  | cat=BIENES DE USO        | cta=1.2.3.06.001   | B. Uso Monitor
+  - Fila 72  | cat=GASTOS DE OFICINA    | cta=5.1.3.01.006   | Articulos de Limpieza
+  - Fila 73  | cat=GASTOS DE OFICINA    | cta=5.5.3.01.007   | Viveres Oficina
+  - Fila 74  | cat=GASTOS DE OFICINA    | cta=5.5.3.01.007   | Comidas Oficina
+  - Fila 91  | cat=MANTENIMIENTO        | cta=5.1.3.01.003   | Repuestos
+  - Fila 93  | cat=MANTENIMIENTO        | cta=5.1.3.01.005   | Insumos para Mantenimiento
+  - Fila 97  | cat=MOVILIDAD Y VIAJES   | cta=5.5.3.01.013   | Combustible Oficina
+  - Fila 101 | cat=PERSONAL             | cta=5.5.3.01.005   | Ropa de Trabajo Oficina
+
+[D] Productos cuya cuenta asignada NO es de tipo expense (control contable / account_asset): 60
+  - Fila 2   | type=asset_cash         | cta=1.1.1.01.004   (JAVIER ROBETO) | FF Javier Robeto
+  - Fila 3   | type=asset_cash         | cta=1.1.1.01.005   (FRANCISCO POODTS) | FF Francisco Poodts
+  - Fila 4   | type=asset_cash         | cta=1.1.1.01.006   (MARIANO POODTS) | FF Mariano Poodts
+  - Fila 5   | type=asset_cash         | cta=1.1.1.01.007   (RAMON MOLINA) | FF Ramon Molina
+  - Fila 6   | type=asset_cash         | cta=1.1.1.01.008   (GUSTAVO AVILA) | FF Gustavo Avila
+  - Fila 7   | type=asset_cash         | cta=1.1.1.01.009   (MOIRA ROTHIS) | FF Moira Rothis
+  - Fila 8   | type=asset_cash         | cta=1.1.1.01.010   (MARCELA DAN) | FF Marcela Dan
+  - Fila 9   | type=asset_cash         | cta=1.1.1.01.011   (NELSON CARAM) | FF Nelson Caram
+  - Fila 10  | type=asset_cash         | cta=1.1.1.02.003   (Banco Macro Cte. Cte.) | Banco Macro ALDE CC $ 312709425429177
+  - Fila 12  | type=asset_cash         | cta=1.1.1.02.001   (ICBC Banco ALDE CC 0830/021032) | ICBC Banco ALDE CC 0830/02103254/07
+  - Fila 13  | type=asset_cash         | cta=1.1.1.02.002   (ICBC Banco ALDE U$S 0830/11107) | ICBC Banco ALDE U$S 0830/11107300/98
+  - Fila 14  | type=asset_current      | cta=1.1.4.01.007   (InterCompany Accounts) | InterCompany Accounts
+  - Fila 15  | type=asset_current      | cta=1.1.4.01.008   (Anticipos de Sueldos) | Anticipos de Sueldos
+  - Fila 16  | type=asset_current      | cta=1.1.4.01.014   (AnticiposÊaÊProveedores) | Anticipos a Proveedores
+  - Fila 17  | type=asset_non_current  | cta=1.2.1.01.001   (Viajes Capitalizados) | Pasajes avion
+  - Fila 18  | type=asset_non_current  | cta=1.2.1.01.002   (Insumos de Campo Capitalizados) | Insumos campamento
+  - Fila 19  | type=asset_non_current  | cta=1.2.1.01.003   (Apoyo Log’stico Capitalizado) | Fletes
+  - Fila 20  | type=asset_non_current  | cta=1.2.1.01.004   (Servicio de Computaci—n Capita) | Servicios IT
+  - Fila 21  | type=asset_non_current  | cta=1.2.1.01.005   (Personal de Contrato Capitaliz) | Contratos temporales capitalizados
+  - Fila 22  | type=asset_non_current  | cta=1.2.1.01.008   (Honorarios Consultores Capital) | Honorarios profesionales capitalizados
+  - Fila 23  | type=asset_non_current  | cta=1.2.1.01.009   (Comunicaciones Capitalizado) | Telefono Campamento
+  - Fila 24  | type=asset_non_current  | cta=1.2.1.01.009   (Comunicaciones Capitalizado) | Internet Campamento
+  - Fila 25  | type=asset_non_current  | cta=1.2.1.01.010   (Alquiler y Reparaci—n Equipos ) | Alquiler vehiculos campamento
+  - Fila 26  | type=asset_non_current  | cta=1.2.1.01.010   (Alquiler y Reparaci—n Equipos ) | Alquiler equipos campamento
+  - Fila 27  | type=asset_non_current  | cta=1.2.1.01.011   (Reparaci—n de Veh’culos Capita) | Servicio vehiculos
+  - Fila 28  | type=asset_non_current  | cta=1.2.1.01.011   (Reparaci—n de Veh’culos Capita) | Servicio equipos
+  - Fila 29  | type=asset_non_current  | cta=1.2.1.01.012   (Licencias y Cateos Capitalizad) | Canon
+  - Fila 30  | type=asset_non_current  | cta=1.2.1.01.012   (Licencias y Cateos Capitalizad) | Licencias
+  - Fila 31  | type=asset_non_current  | cta=1.2.1.01.012   (Licencias y Cateos Capitalizad) | Permisos (Licencias y Cateos)
+  - Fila 32  | type=asset_non_current  | cta=1.2.1.01.013   (Perforaciones Capitalizado) | Perforación
+  - Fila 33  | type=asset_non_current  | cta=1.2.1.01.013   (Perforaciones Capitalizado) | Insumos perforación
+  - Fila 34  | type=asset_non_current  | cta=1.2.1.01.013   (Perforaciones Capitalizado) | Permisos perforación
+  - Fila 35  | type=asset_non_current  | cta=1.2.1.01.013   (Perforaciones Capitalizado) | Perforación pozos de agua
+  - Fila 36  | type=asset_non_current  | cta=1.2.1.01.013   (Perforaciones Capitalizado) | Servicio geofisica
+  - Fila 37  | type=asset_non_current  | cta=1.2.1.01.014   (Combustibles Capitalizado) | Combustible ciudad
+  - Fila 38  | type=asset_non_current  | cta=1.2.1.01.014   (Combustibles Capitalizado) | Combustible vehiculos campamento
+  - Fila 39  | type=asset_non_current  | cta=1.2.1.01.014   (Combustibles Capitalizado) | GOM
+  - Fila 40  | type=asset_non_current  | cta=1.2.1.01.015   (Comidas y V’veres Capitalizado) | Catering campamento
+  - Fila 41  | type=asset_non_current  | cta=1.2.1.01.015   (Comidas y V’veres Capitalizado) | Comedor San Antonio
+  - Fila 42  | type=asset_non_current  | cta=1.2.1.01.015   (Comidas y V’veres Capitalizado) | Viandas para viaje
+  - Fila 43  | type=asset_non_current  | cta=1.2.1.01.016   (Infraestructura de Campamentos) | Infraestructura insumos
+  - Fila 44  | type=asset_non_current  | cta=1.2.1.01.016   (Infraestructura de Campamentos) | Infraestructura servicios
+  - Fila 45  | type=asset_non_current  | cta=1.2.1.01.017   (Accesorios de Seguridad Capita) | EPP
+  - Fila 46  | type=asset_non_current  | cta=1.2.1.01.017   (Accesorios de Seguridad Capita) | Ropa de trabajo
+  - Fila 47  | type=asset_non_current  | cta=1.2.1.01.017   (Accesorios de Seguridad Capita) | Servicio higiene y seguridad
+  - Fila 48  | type=asset_non_current  | cta=1.2.1.01.020   (Alquiler de Inmueble Capitaliz) | Alquiler deposito capitalizado
+  - Fila 49  | type=asset_non_current  | cta=1.2.1.01.021   (Impacto Ambiental Capitalizado) | Medioambiente IIA
+  - Fila 50  | type=asset_non_current  | cta=1.2.1.01.021   (Impacto Ambiental Capitalizado) | Honorarios
+  - Fila 51  | type=asset_non_current  | cta=1.2.1.01.021   (Impacto Ambiental Capitalizado) | Permisos (Impacto Ambiental)
+  - Fila 52  | type=asset_non_current  | cta=1.2.1.01.024   (Sueldos Capitalizados) | Sueldos capitalizados
+  - Fila 53  | type=asset_fixed        | cta=1.2.3.02.001   (ValorÊdeÊOrigenÊRodados) | B. Uso Rodados
+  - Fila 54  | type=asset_fixed        | cta=1.2.3.03.001   (ValorÊdeÊOrigenÊMaquinarias y ) | B. Uso Maquinas
+  - Fila 55  | type=asset_fixed        | cta=1.2.3.05.001   (ValorÊdeÊOrigenÊMuebles y òtil) | B. Uso Muebles
+  - Fila 56  | type=asset_fixed        | cta=1.2.3.06.001   (ValorÊdeÊOrigenÊEquipos de Com) | B. Uso Telefono
+  - Fila 57  | type=asset_fixed        | cta=1.2.3.06.001   (ValorÊdeÊOrigenÊEquipos de Com) | B. Uso Notebook
+  - Fila 58  | type=asset_fixed        | cta=1.2.3.06.001   (ValorÊdeÊOrigenÊEquipos de Com) | B. Uso Tablet
+  - Fila 59  | type=asset_fixed        | cta=1.2.3.06.001   (ValorÊdeÊOrigenÊEquipos de Com) | B. Uso Impresora
+  - Fila 60  | type=asset_fixed        | cta=1.2.3.06.001   (ValorÊdeÊOrigenÊEquipos de Com) | B. Uso Monitor
+  - Fila 61  | type=liability_payable  | cta=2.1.2.01.004   (TC ICBC) | TC ICBC a pagar
+  - Fila 62  | type=liability_payable  | cta=2.1.2.01.005   (TC MACRO) | TC MACRO a pagar
+
+--- 4. Resumen y verificacion ---------------------------------------------------------------------
+Categorias creadas : 1
+Productos creados  : 107
+Productos ya exist.: 0
+Errores            : 0
+Total productos en ALDEBARAN ARGENTINA S.A. (en esta transaccion): 107
+
+>> DRY-RUN COMPLETADO: env.cr.rollback() ejecutado. 0 cambios guardados en BD.
+>> Para aplicar realmente, correr con DRY_RUN=0

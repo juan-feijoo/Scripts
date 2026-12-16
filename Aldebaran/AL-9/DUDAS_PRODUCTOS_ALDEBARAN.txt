@@ -1,0 +1,147 @@
+================================================================================
+ALDEBARAN ARGENTINA S.A. (AL-9) - DUDAS Y VALIDACIONES DE PRODUCTOS Y CUENTAS
+Fecha: 10/12/2026
+Fuente revisada:
+  - Excel: ALDE - Productos Aldebaran.xlsx (hojas "Productos por Cuenta" y "Subrubros")
+  - Base Odoo 19 Staging: outsource-argentina-aldebaran-staging-42828904
+================================================================================
+
+CONTEXTO CONFIRMADO EN ODOO
+--------------------------------------------------------------------------------
+1. En Odoo existen 3 companias activas:
+   - id=1: ALDEBARAN ARGENTINA S.A. (CUIT 30708947276) -> tiene las 106 cuentas con
+           codigo del Excel "Productos por Cuenta" cargadas en su plan de cuentas.
+   - id=2: MINERA PEREGRINE ARGENTINA S.A.U. (CUIT 30709335363)
+   - id=5: MINERA EL TORO S.A. (CUIT 30709707147)
+
+2. Los 109 productos existentes hoy en Odoo (id=110 al id=218) tienen asignada
+   la compania MINERA EL TORO S.A. (id=5). Por lo tanto, para ALDEBARAN
+   ARGENTINA S.A. (id=1) corresponde crear su propio catalogo de productos con
+   company_id = ALDEBARAN ARGENTINA S.A., reutilizando las categorias
+   (product.category, que son compartidas entre companias).
+
+================================================================================
+PARTE 1: DEFINICIONES DE IMPLEMENTACION (PARA CONFIRMAR CON JEFE / EQUIPO)
+================================================================================
+
+[D1] TIPO DE PRODUCTO EN ODOO 19 (Servicio vs Bienes / Consumible)
+  Situacion:
+  - En Minera El Toro S.A., los 109 productos se cargaron todos como "Servicio"
+    (type='service').
+  - En el Excel de Aldebaran hay bienes fisicos o insumos (Insumos campamento,
+    EPP, Ropa de trabajo, Repuestos, Articulos de Limpieza, Combustibles,
+    Bienes de Uso).
+  Pregunta:
+  - Para Aldebaran se mantienen TODOS como "Servicio" (recomendado si NO se va a
+    gestionar recepcion fisica de almacen ni stock valorizado, evitando generar
+    remitos en cada compra), o alguna categoria debe ir como "Bienes" (consu)?
+
+[D2] CUENTAS CONTABLES NO DE GASTO EN PRODUCTOS (Bancos, FF, Tarjetas, Bienes de Uso)
+  Situacion:
+  - Varios productos apuntan a cuentas de Activo Corriente / Caja y Bancos
+    (FF -> 1.1.1.01.xxx, BANCO -> 1.1.1.02.xxx, ANTICIPOS -> 1.1.4.01.xxx),
+    Activo No Corriente (CAMPAMENTO -> 1.2.1.01.xxx), Bienes de Uso
+    (1.2.3.xx.001, tipo asset_fixed) y Pasivo por Pagar (TARJETAS -> 2.1.2.01.004
+    TC ICBC y 2.1.2.01.005 TC MACRO, tipo liability_payable).
+  Pregunta:
+  - Confirmar si en Odoo 19 los productos de TARJETAS (liability_payable) y
+    BANCO/FF (asset_cash) se van a usar en facturas de proveedor / gastos,
+    ya que las cuentas tipo "Por pagar" (payable) o "Efectivo" (asset_cash)
+    tienen validaciones especiales en lineas de factura.
+  - Para BIENES DE USO (1.2.3.xx.001): esta instalado el modulo account_asset.
+    Las compras de esos productos deben disparar automaticamente la creacion
+    de Activos Fijos (configurando Automatizar Activo en esas cuentas)?
+
+[D3] CONFIGURACION COMERCIAL, IMPUESTOS Y CATEGORIA MANTENIMIENTO
+  Situacion:
+  - En Minera El Toro todos los productos estan con Puede Venderse = No
+    (sale_ok=False), Puede Comprarse = Si (purchase_ok=True), y sin impuestos
+    por defecto.
+  - Las categorias (product.category) son compartidas entre companias. En Odoo
+    ya existen 16 de las 17 del Excel; la unica diferencia es que en Odoo existe
+    "MANTENIMIENTO OFICINA" (id=33, usada por Minera El Toro) mientras que el
+    Excel de Aldebaran dice "MANTENIMIENTO" (filas 88-93).
+  Preguntas:
+  - Confirmar si todos los productos de Aldebaran van solo para compra
+    (sale_ok=False, purchase_ok=True), solo con Cuenta de Gastos asignada y
+    sin impuesto por defecto.
+  - Para las filas 88-93 de Aldebaran: usamos la categoria existente
+    "MANTENIMIENTO OFICINA" (id=33) o creamos una categoria nueva "MANTENIMIENTO"?
+
+================================================================================
+PARTE 2: DUDAS PUNTUALES DEL EXCEL (PARA CONSULTAR A LA EMPRESA / ALDEBARAN)
+================================================================================
+
+[E1] PRODUCTO SIN CUENTA CONTABLE EN EL EXCEL
+  - Fila 11 | Categoria: BANCO | Producto: Banco Macro ALDE U$S 212709612623267
+    -> Las columnas "Cuenta Contable" y "Descripcion de la cuenta" estan VACIAS.
+    -> Ademas, en el plan de cuentas actual de ALDEBARAN en Odoo no existe una
+       cuenta contable para Banco Macro U$S (solo figuran 1.1.1.02.001 ICBC CC,
+       1.1.1.02.002 ICBC U$S y 1.1.1.02.003 Banco Macro Cte. Cte.).
+    Pregunta: Que codigo de cuenta contable corresponde a este producto, o se
+    omite su creacion?
+
+[E2] PRODUCTOS REPETIDOS EN EL EXCEL CON DISTINTA CUENTA CONTABLE
+  Hay 3 nombres de producto repetidos exactamente igual pero con distinta cuenta:
+
+  1) "Telefono" (2 veces):
+     - Fila 23 | CAMPAMENTO | 1.2.1.01.009 (Comunicaciones Capitalizado)
+     - Fila 108| SERVICIOS  | 5.1.2.01.006 (Telefonia)
+
+  2) "Internet" (2 veces):
+     - Fila 24 | CAMPAMENTO | 1.2.1.01.009 (Comunicaciones Capitalizado)
+     - Fila 107| SERVICIOS  | 5.1.2.01.005 (Internet)
+
+  3) "Permisos" (2 veces dentro de la misma categoria CAMPAMENTO):
+     - Fila 31 | CAMPAMENTO | 1.2.1.01.012 (Licencias y Cateos Capitalizado)
+     - Fila 51 | CAMPAMENTO | 1.2.1.01.021 (Impacto Ambiental Capitalizado)
+
+  Pregunta / Propuesta:
+  En Odoo no conviene tener dos productos con el mismo nombre exacto en la misma
+  compania porque el usuario no puede distinguir cual elegir al cargar una
+  factura. Podemos renombrarlos para diferenciarlos? Por ejemplo:
+     - "Telefono Campamento" / "Telefono Oficina" (o "Telefono Servicios")
+     - "Internet Campamento" / "Internet Oficina" (o "Internet Servicios")
+     - "Permisos (Licencias y Cateos)" / "Permisos (Impacto Ambiental)"
+
+[E3] ASIGNACIONES DE CUENTA QUE PARECEN ERRONEAS O INCONSISTENTES EN EL EXCEL
+  1) Fila 75 | Categoria: GASTOS DE OFICINA | Producto: "Varios Oficina"
+     -> En el Excel apunta a la cuenta 5.5.3.01.011 ("Deudores Incobrables").
+     -> Confirmar si realmente "Varios Oficina" debe imputar a "Deudores
+        Incobrables" o corresponde otra cuenta de gastos de oficina/varios.
+
+  2) Fila 73 | Categoria: GASTOS DE OFICINA | Producto: "Viveres Oficina"
+     -> En la hoja "Productos por Cuenta" apunta a 5.5.3.01.007 ("Almuerzos vs
+        del personal"), mientras que en la hoja "Subrubros" (fila 321) estaba
+        asociado a 5.5.03.01.06 ("Refrigerios").
+     -> Confirmar cual de las dos cuentas corresponde en el plan vigente.
+
+  3) Fila 84 | Categoria: INSTITUCIONALES | Producto: "Regalos Corporativos"
+     -> Apunta a 5.5.3.01.006 ("Otros gastos de RR.HH."). Confirmar si es ok.
+
+[E4] PRODUCTOS QUE SI TIENE MINERA EL TORO Y NO ESTAN EN EL EXCEL DE ALDEBARAN
+  Comparando contra el catalogo ya cargado de Minera El Toro S.A., estos
+  productos generales no figuran en el Excel de Aldebaran (se consulta solo por
+  si se omitieron por error):
+  - Alojamientos Campamento (CAMPAMENTO)
+  - Laboratorio (CAMPAMENTO)
+  - Sellados (CAMPAMENTO)
+  - Honorarios otros (CAMPAMENTO) -> en Aldebaran fila 50 dice solo "Honorarios"
+    (1.2.1.01.021 Impacto Ambiental Capitalizado); sugerimos llamarlo
+    "Honorarios Impacto Ambiental" si corresponde.
+  - Libreria (GASTOS DE OFICINA)
+  -> Confirmar si efectivamente Aldebaran no los necesita o si falta agregarlos.
+
+================================================================================
+CHECKLIST RAPIDO DE RESPUESTA
+================================================================================
+[ ] D1: Todos tipo Servicio vs alguno Bienes/Consumible
+[ ] D2: Confirmar uso de cuentas Bancos/FF/Tarjetas en productos y Activos Fijos
+[ ] D3: Confirmar solo compra sin impuesto por defecto y categoria MANTENIMIENTO
+        (reusar MANTENIMIENTO OFICINA vs crear MANTENIMIENTO)
+[ ] E1: Cuenta contable para "Banco Macro ALDE U$S 212709612623267" (o omitir)
+[ ] E2: Nombres propuestos para duplicados (Telefono, Internet, Permisos x2)
+[ ] E3: Confirmar cuentas de Varios Oficina, Viveres Oficina y Regalos Corp.
+[ ] E4: Confirmar "Honorarios" (fila 50) y si falta alguno de los productos
+        generales (Libreria, Laboratorio, Sellados, Alojamientos Campamento)
+================================================================================

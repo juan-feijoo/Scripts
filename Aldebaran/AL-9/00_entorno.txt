@@ -1,0 +1,15 @@
+Fecha: Thu Dec 10 03:10:53 PM UTC 2026
+Host: capp11
+DB: outsource-argentina-aldebaran-staging-42828904
+
+### odoo-bin --version
+Odoo Server 19.0
+
+### src/user
+total 12
+drwxr-xr-x 1 odoo odoo   6 Nov 18 16:34 .
+drwxr-xr-x 6 odoo odoo  62 Nov 18 16:34 ..
+-rw-r--r-- 1 odoo odoo 139 Nov 27 12:52 .git
+-rw-r--r-- 1 odoo odoo 968 Nov 26 20:52 .gitmodules
+drwxr-xr-x 7 odoo odoo 144 Nov 26 20:52 Outsource-Argentina
+-rw-r--r-- 1 odoo odoo  11 Nov 26 20:52 README.md

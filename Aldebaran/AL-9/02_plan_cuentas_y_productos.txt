@@ -1,0 +1,1057 @@
+
+====================================================================================================
+02 - PLAN DE CUENTAS, CATEGORIAS Y PRODUCTOS EXISTENTES
+====================================================================================================
+
+--- Plan de cuentas - Compania: ALDEBARAN ARGENTINA S.A. (id=1) -----------------------------------
+  Total cuentas: 233
+  id=355   code=1.1.1.01.001     type=asset_cash               dep=False name=CajaÊMonedaÊNacional
+  id=356   code=1.1.1.01.002     type=asset_cash               dep=False name=CajaÊMonedaÊExtranjera
+  id=3554  code=1.1.1.01.003     type=asset_cash               dep=False name=Fondos Fijos
+  id=3555  code=1.1.1.01.004     type=asset_cash               dep=False name=JAVIER ROBETO
+  id=3556  code=1.1.1.01.005     type=asset_cash               dep=False name=FRANCISCO POODTS
+  id=3557  code=1.1.1.01.006     type=asset_cash               dep=False name=MARIANO POODTS
+  id=3558  code=1.1.1.01.007     type=asset_cash               dep=False name=RAMON MOLINA
+  id=3559  code=1.1.1.01.008     type=asset_cash               dep=False name=GUSTAVO AVILA
+  id=3560  code=1.1.1.01.009     type=asset_cash               dep=False name=MOIRA ROTHIS
+  id=3561  code=1.1.1.01.010     type=asset_cash               dep=False name=MARCELA DAN
+  id=3562  code=1.1.1.01.011     type=asset_cash               dep=False name=NELSON CARAM
+  id=354   code=1.1.1.02.001     type=asset_cash               dep=False name=ICBC Banco ALDE CC 0830/02103254/07
+  id=358   code=1.1.1.02.002     type=asset_cash               dep=False name=ICBC Banco ALDE U$S 0830/11107300/98
+  id=351   code=1.1.1.02.003     type=asset_cash               dep=False name=Banco Macro Cte. Cte.
+  id=3563  code=1.1.2.01.001     type=asset_cash               dep=False name=Inversi—n en Minera El Toro
+  id=55    code=1.1.2.01.002     type=asset_cash               dep=False name=Plazo Fijo
+  id=3564  code=1.1.2.01.003     type=asset_cash               dep=False name=Accionistas
+  id=3565  code=1.1.3.01.001     type=asset_receivable         dep=False name=DeudoresÊporÊVentas
+  id=3566  code=1.1.3.01.002     type=asset_current            dep=False name=Previsi—nÊDeudoresÊIncobrables
+  id=3567  code=1.1.3.01.003     type=asset_current            dep=False name=DeudoresÊporÊChequesÊRechazados
+  id=3568  code=1.1.3.01.004     type=asset_current            dep=False name=ValoresÊaÊDepositar
+  id=3569  code=1.1.3.01.005     type=asset_current            dep=False name=ValoresÊRechazados
+  id=3570  code=1.1.3.01.006     type=asset_current            dep=False name=DocumentosÊaÊcobrar
+  id=3571  code=1.1.4.01.001     type=asset_current            dep=False name=AdelantosÊaÊRendir
+  id=3572  code=1.1.4.01.002     type=asset_current            dep=False name=AnticiposÊaÊDirectores
+  id=3573  code=1.1.4.01.003     type=asset_current            dep=False name=Provisi—nÊHonorariosÊaÊDirectores
+  id=3574  code=1.1.4.01.004     type=asset_current            dep=False name=Rent Advance Deposit
+  id=3575  code=1.1.4.01.005     type=asset_current            dep=False name=OtrosÊCrŽditos
+  id=3576  code=1.1.4.01.006     type=asset_current            dep=False name=ImportesÊaÊRecuperar
+  id=3577  code=1.1.4.01.007     type=asset_current            dep=False name=InterCompany Accounts
+  id=3578  code=1.1.4.01.008     type=asset_current            dep=False name=Anticipos de Sueldos
+  id=3579  code=1.1.4.01.009     type=asset_current            dep=False name=CrŽdito Fiscal por Quebrantos
+  id=58    code=1.1.4.01.010     type=asset_current            dep=False name=Activo por Imp. Diferido
+  id=3580  code=1.1.4.01.011     type=asset_current            dep=False name=Aportes Irrevocables a cobrar
+  id=3581  code=1.1.4.01.012     type=asset_current            dep=False name=Anticipo de Alquiler
+  id=3582  code=1.1.4.01.013     type=asset_current            dep=False name=SegurosÊPagadosÊporÊAdelantado
+  id=3583  code=1.1.4.01.014     type=asset_current            dep=False name=AnticiposÊaÊProveedores
+  id=3584  code=1.1.4.01.015     type=asset_current            dep=False name=GastosÊPagadosÊporÊAdelantado
+  id=343   code=1.1.5.01.001     type=asset_current            dep=False name=IVA CrŽdito Fiscal
+  id=3585  code=1.1.5.01.002     type=asset_current            dep=False name=Percepci—nÊIVA
+  id=3586  code=1.1.5.01.003     type=asset_current            dep=False name=Retenci—nÊIVA
+  id=3587  code=1.1.5.01.004     type=asset_current            dep=False name=IVAÊSaldo TŽcnicoÊaÊFavorÊDDJJ
+  id=3588  code=1.1.5.01.005     type=asset_current            dep=False name=IVA Saldo de Libre Disponibilidad
+  id=3589  code=1.1.5.01.006     type=asset_current            dep=False name=IVA on Deferred Exploration
+  id=3590  code=1.1.5.01.007     type=asset_current            dep=False name=AnticiposÊImpuestoÊaÊlasÊGanancias
+  id=3591  code=1.1.5.01.008     type=asset_current            dep=False name=Percepci—n de Ganancias
+  id=3592  code=1.1.5.01.009     type=asset_current            dep=False name=Retenci—n de Ganancias
+  id=136   code=1.1.5.01.010     type=asset_current            dep=False name=SaldoÊa favor DDJJÊGanancias
+  id=3593  code=1.1.5.01.011     type=asset_current            dep=False name=Retenci—nÊdeÊIngresosÊBrutos
+  id=3594  code=1.1.5.01.012     type=asset_current            dep=False name=Percepci—nÊdeÊIngresosÊBrutos
+  id=3595  code=1.1.5.01.013     type=asset_current            dep=False name=Ingresos BrutosÊSaldoÊaÊFavorÊDDJJ
+  id=3596  code=1.1.5.01.014     type=asset_current            dep=False name=TISSH - Percepci—n
+  id=3597  code=1.1.5.01.015     type=asset_current            dep=False name=Impuesto dŽb. y crŽd. bcarios.
+  id=3598  code=1.1.5.01.016     type=asset_current            dep=False name=Bs.Ps. Acc. y Particip. a Cobr
+  id=241   code=1.1.5.01.017     type=asset_current            dep=False name=ImpuestosÊInternos
+  id=3599  code=1.1.5.01.018     type=asset_current            dep=False name=Retenci—nÊSUSS
+  id=3600  code=1.1.5.01.019     type=asset_current            dep=False name=OtrasÊretenciones
+  id=139   code=1.1.6.01.001     type=asset_current            dep=False name=ProductosÊTerminados
+  id=138   code=1.1.6.01.002     type=asset_current            dep=False name=ProductosÊenÊProceso
+  id=3601  code=1.1.6.01.003     type=asset_current            dep=False name=MateriasÊPrimas
+  id=3602  code=1.2.1.01.001     type=asset_non_current        dep=False name=Viajes Capitalizados
+  id=3603  code=1.2.1.01.002     type=asset_non_current        dep=False name=Insumos de Campo Capitalizados
+  id=3604  code=1.2.1.01.003     type=asset_non_current        dep=False name=Apoyo Log’stico Capitalizado
+  id=3605  code=1.2.1.01.004     type=asset_non_current        dep=False name=Servicio de Computaci—n Capitalizado
+  id=3606  code=1.2.1.01.005     type=asset_non_current        dep=False name=Personal de Contrato Capitalizado
+  id=3607  code=1.2.1.01.006     type=asset_non_current        dep=False name=Asesor’as Capitalizado
+  id=3608  code=1.2.1.01.007     type=asset_non_current        dep=False name=Gastos Generales Capitalizado
+  id=3609  code=1.2.1.01.008     type=asset_non_current        dep=False name=Honorarios Consultores Capitalizado
+  id=3610  code=1.2.1.01.009     type=asset_non_current        dep=False name=Comunicaciones Capitalizado
+  id=143   code=1.2.1.01.010     type=asset_non_current        dep=False name=Alquiler y Reparaci—n Equipos Pesados Capitalizado
+  id=3611  code=1.2.1.01.011     type=asset_non_current        dep=False name=Reparaci—n de Veh’culos Capitalizado
+  id=3612  code=1.2.1.01.012     type=asset_non_current        dep=False name=Licencias y Cateos Capitalizado
+  id=3613  code=1.2.1.01.013     type=asset_non_current        dep=False name=Perforaciones Capitalizado
+  id=3614  code=1.2.1.01.014     type=asset_non_current        dep=False name=Combustibles Capitalizado
+  id=3615  code=1.2.1.01.015     type=asset_non_current        dep=False name=Comidas y V’veres Capitalizado
+  id=3616  code=1.2.1.01.016     type=asset_non_current        dep=False name=Infraestructura de Campamentos Capitalizado
+  id=3617  code=1.2.1.01.017     type=asset_non_current        dep=False name=Accesorios de Seguridad Capitalizado
+  id=3618  code=1.2.1.01.018     type=asset_non_current        dep=False name=Seguros de Veh’culos Capitalizado
+  id=3619  code=1.2.1.01.019     type=asset_non_current        dep=False name=Proyectos Dados de Baja Capitalizado
+  id=144   code=1.2.1.01.020     type=asset_non_current        dep=False name=Alquiler de Inmueble Capitalizado
+  id=3620  code=1.2.1.01.021     type=asset_non_current        dep=False name=Impacto Ambiental Capitalizado
+  id=3621  code=1.2.1.01.022     type=asset_non_current        dep=False name=Joint Venture El Toro - Antares. Partic.El Toro Capitalizado
+  id=3622  code=1.2.1.01.023     type=asset_non_current        dep=False name=Proyecto Rio Grande AxI
+  id=3623  code=1.2.1.01.024     type=asset_non_current        dep=False name=Sueldos Capitalizados
+  id=3624  code=1.2.1.01.025     type=asset_non_current        dep=False name=Retenci—n Tolar Grande Capitalizado
+  id=3625  code=1.2.2.01.001     type=asset_non_current        dep=False name=OTROSÊCREDITOS NO CORRIENTES
+  id=3626  code=1.2.3.01.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊTerreno
+  id=3627  code=1.2.3.01.002     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊEdificio
+  id=3628  code=1.2.3.01.003     type=asset_fixed              dep=False name=AmortizÊAcumÊEdificio
+  id=3629  code=1.2.3.02.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊRodados
+  id=3630  code=1.2.3.02.002     type=asset_fixed              dep=False name=AmortizÊAcumÊRodados
+  id=3631  code=1.2.3.03.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊMaquinarias y Equipos
+  id=3632  code=1.2.3.03.002     type=asset_fixed              dep=False name=AmortizÊAcumÊMaquinarias y Equipos
+  id=3633  code=1.2.3.04.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊHerramientas
+  id=3634  code=1.2.3.04.002     type=asset_fixed              dep=False name=AmortizÊAcumÊHerramientas
+  id=3635  code=1.2.3.05.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊMuebles y òtiles
+  id=3636  code=1.2.3.05.002     type=asset_fixed              dep=False name=AmortizÊAcumÊMuebles y òtiles
+  id=3637  code=1.2.3.06.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊEquipos de Computaci—n
+  id=3638  code=1.2.3.06.002     type=asset_fixed              dep=False name=AmortizÊAcumÊEquipos de Computaci—n
+  id=3639  code=1.2.3.07.001     type=asset_fixed              dep=False name=ValorÊdeÊOrigenÊInstalaciones
+  id=3640  code=1.2.3.07.002     type=asset_fixed              dep=False name=AmortizÊAcumÊInstalaciones
+  id=153   code=2.1.1.01.001     type=liability_payable        dep=False name=Proveedores
+  id=3641  code=2.1.1.01.002     type=liability_current        dep=False name=Cheques Diferidos
+  id=3642  code=2.1.2.01.001     type=liability_current        dep=False name=ObligacionesÊaÊPagarÊBancarias
+  id=3643  code=2.1.2.01.002     type=liability_current        dep=False name=PrestamosÊdeÊAccionistas
+  id=3644  code=2.1.2.01.003     type=liability_current        dep=False name=InteresesÊaÊPagarÊPrestamos
+  id=3645  code=2.1.2.01.004     type=liability_payable        dep=False name=TC ICBC
+  id=3646  code=2.1.2.01.005     type=liability_payable        dep=False name=TC MACRO
+  id=3647  code=2.1.3.01.001     type=liability_payable        dep=False name=SueldosÊaÊPagar
+  id=3648  code=2.1.3.01.002     type=liability_payable        dep=False name=Contribuci—n Obra Social a pagar
+  id=3649  code=2.1.3.01.003     type=liability_payable        dep=False name=Aporte Obra Social a pagar
+  id=3650  code=2.1.3.01.004     type=liability_payable        dep=False name=Contribuci—n Seguridad Social a pagar
+  id=3651  code=2.1.3.01.005     type=liability_payable        dep=False name=Aporte Seguridad Social a pagar
+  id=169   code=2.1.3.01.006     type=liability_payable        dep=False name=SeguroÊdeÊVida a pagar
+  id=170   code=2.1.3.01.007     type=liability_payable        dep=False name=ART a pagar
+  id=3652  code=2.1.3.01.008     type=liability_payable        dep=False name=Sindicatos a pagar
+  id=3653  code=2.1.3.01.009     type=liability_payable        dep=False name=EmbargosÊJudicialesÊaÊDepositar
+  id=163   code=2.1.3.01.010     type=liability_payable        dep=False name=Retenci—n de Ganancias sobre Sueldos (787)
+  id=3654  code=2.1.3.01.011     type=liability_payable        dep=False name=Otros Ajustes de Sueldo Negativos
+  id=3655  code=2.1.3.01.012     type=liability_payable        dep=False name=Seguridad social a pagar
+  id=3656  code=2.1.3.01.013     type=liability_payable        dep=False name=Obra social a pagar
+  id=3657  code=2.1.4.01.001     type=liability_payable        dep=False name=IVA a pagar
+  id=3658  code=2.1.4.01.002     type=liability_current        dep=False name=IVA Debito Fiscal
+  id=3659  code=2.1.4.01.003     type=liability_current        dep=False name=IVA Percepciones realizadas
+  id=3660  code=2.1.4.01.004     type=liability_current        dep=False name=IVA Retenciones realizadas (767)
+  id=336   code=2.1.4.01.005     type=liability_payable        dep=False name=Impuesto a las Ganancias a Pagar
+  id=3661  code=2.1.4.01.006     type=liability_current        dep=False name=RetencionesÊdeÊGanancias (217)
+  id=3662  code=2.1.4.01.007     type=liability_payable        dep=False name=Bienes Personales Acc. y Part. a pagar
+  id=3663  code=2.1.4.01.008     type=liability_payable        dep=False name=InteresesÊyÊmultasÊaÊpagar
+  id=3664  code=2.1.4.01.009     type=liability_payable        dep=False name=IngresosÊBrutosÊaÊPagar
+  id=167   code=2.1.4.01.010     type=liability_payable        dep=False name=SICORE a pagar
+  id=3665  code=2.1.4.01.011     type=liability_current        dep=False name=Percepci—nÊIngresosÊBrutos
+  id=3666  code=2.1.4.01.012     type=liability_current        dep=False name=Retenci—nÊdeÊIngresosÊBrutos
+  id=3667  code=2.1.4.01.013     type=liability_current        dep=False name=Retenci—n - Impuestos Mayor Ingresos
+  id=3668  code=2.1.4.01.014     type=liability_payable        dep=False name=Retenc. SUSS a pagar
+  id=3669  code=2.1.4.01.015     type=liability_current        dep=False name=Retenci—n Munic. Tolar Grande
+  id=3670  code=2.1.4.01.016     type=liability_payable        dep=False name=DGR Agente de Retenci—n a Pagar
+  id=3671  code=2.1.4.01.017     type=liability_current        dep=False name=Pasivo Imp. Diferido
+  id=3672  code=2.1.5.01.001     type=liability_current        dep=False name=AnticipoÊdeÊClientes
+  id=3673  code=2.2.1.01.001     type=liability_non_current    dep=False name=ProveedoresÊnoÊcorriente
+  id=3674  code=3.1.1.01.001     type=equity                   dep=False name=CapitalÊSocial
+  id=178   code=3.1.1.01.002     type=equity                   dep=False name=CapitalÊSuscripto
+  id=3675  code=3.1.1.01.003     type=equity                   dep=False name=AjusteÊdeÊCapital
+  id=3676  code=3.1.1.01.004     type=equity                   dep=False name=Aportes Irrevocables
+  id=3677  code=3.1.1.01.005     type=equity                   dep=False name=Capital Social No Integrado
+  id=181   code=3.2.1.01.001     type=equity                   dep=False name=ReservaÊLegal
+  id=3678  code=3.3.1.01.001     type=equity                   dep=False name=ResultadosÊnoÊAsignados
+  id=3679  code=3.3.1.01.002     type=equity                   dep=False name=ResultadosÊdelÊEjercicio
+  id=3680  code=4.1.1.01.001     type=income                   dep=False name=VENTAS
+  id=3681  code=4.2.1.01.001     type=income_other             dep=False name=Descuentos Recibidos
+  id=190   code=4.2.1.01.002     type=income_other             dep=False name=InteresesÊGanados
+  id=3682  code=4.2.1.01.003     type=income_other             dep=False name=DiferenciaÊdeÊCambio
+  id=3683  code=4.3.1.01.001     type=income_other             dep=False name=Resultado Venta Bs.Uso
+  id=3684  code=4.3.1.01.002     type=income_other             dep=False name=OTROSÊINGRESOS
+  id=3685  code=5.1.1.01.001     type=expense                  dep=False name=Alquiler de oficina
+  id=3686  code=5.1.1.01.002     type=expense                  dep=False name=Alquiler - Varios
+  id=3687  code=5.1.1.01.003     type=expense                  dep=False name=Alquiler de Rodados
+  id=3688  code=5.1.2.01.001     type=expense                  dep=False name=Electricidad
+  id=3689  code=5.1.2.01.002     type=expense                  dep=False name=Gas
+  id=3690  code=5.1.2.01.003     type=expense                  dep=False name=Servicios de Seguridad
+  id=3691  code=5.1.2.01.004     type=expense                  dep=False name=Agua
+  id=3692  code=5.1.2.01.005     type=expense                  dep=False name=Internet
+  id=3693  code=5.1.2.01.006     type=expense                  dep=False name=Telefon’a
+  id=3694  code=5.1.2.01.007     type=expense                  dep=False name=Televisi—n
+  id=3695  code=5.1.3.01.001     type=expense                  dep=False name=Reparaci—nÊdeÊMaquinarias
+  id=3696  code=5.1.3.01.002     type=expense                  dep=False name=Reparaci—n y mantenimiento de oficina
+  id=3697  code=5.1.3.01.003     type=expense                  dep=False name=Repuestos
+  id=3698  code=5.1.3.01.004     type=expense                  dep=False name=Reparaci—n Equipos de Computaci—n
+  id=3699  code=5.1.3.01.005     type=expense                  dep=False name=Insumos para Mantenimiento
+  id=3700  code=5.1.3.01.006     type=expense                  dep=False name=Art’culos de Limpieza
+  id=3701  code=5.1.4.01.001     type=expense                  dep=False name=Fletes
+  id=3702  code=5.1.4.01.002     type=expense                  dep=False name=Alojamiento
+  id=3703  code=5.2.1.01.001     type=expense                  dep=False name=Sueldos
+  id=3704  code=5.2.1.01.002     type=expense                  dep=False name=Contribuci—n a la Seguridad Social
+  id=3705  code=5.2.1.01.003     type=expense                  dep=False name=Contribuciones Obra Social
+  id=3706  code=5.2.1.01.004     type=expense                  dep=False name=ART L. 24557
+  id=3707  code=5.2.1.01.005     type=expense                  dep=False name=Seguro de Vida Colectivo
+  id=3708  code=5.2.1.01.006     type=expense                  dep=False name=Otros Ajustes Sueldos Positivos
+  id=3709  code=5.2.1.01.007     type=expense                  dep=False name=Indemnizaciones
+  id=3710  code=5.2.1.01.008     type=expense                  dep=False name=Gastos de Juicios por Empleados
+  id=3711  code=5.2.1.01.009     type=expense                  dep=False name=SAC
+  id=3712  code=5.2.2.01.001     type=expense                  dep=False name=Honorarios de Contabilidad
+  id=3713  code=5.2.2.01.002     type=expense                  dep=False name=Honorarios Legales
+  id=3714  code=5.2.2.01.003     type=expense                  dep=False name=Escriban’a
+  id=3715  code=5.2.2.01.004     type=expense                  dep=False name=Honorarios de Director
+  id=3716  code=5.2.2.01.005     type=expense                  dep=False name=Servicios por Sellados, ped.cateo,prop.
+  id=3717  code=5.2.2.01.006     type=expense                  dep=False name=Honorarios de Consultor’a
+  id=3718  code=5.2.2.01.007     type=expense                  dep=False name=Honorarios de Auditoria
+  id=3719  code=5.2.3.01.001     type=expense                  dep=False name=SeguroÊdeÊincendio
+  id=3720  code=5.2.3.01.002     type=expense                  dep=False name=SeguroÊdeÊrodados
+  id=3721  code=5.2.3.01.003     type=expense                  dep=False name=SeguroÊdeÊrobo
+  id=3722  code=5.2.3.01.004     type=expense                  dep=False name=SeguroÊtŽcnico
+  id=3723  code=5.2.3.01.005     type=expense                  dep=False name=SeguroÊdeÊAccidenteÊdeÊTrabajo
+  id=3724  code=5.2.3.01.006     type=expense                  dep=False name=Otros Seguros
+  id=271   code=5.3.1.01.001     type=expense                  dep=False name=GastosÊBancarios
+  id=3725  code=5.3.1.01.002     type=expense                  dep=False name=InteresesÊBancarios
+  id=3726  code=5.3.1.01.003     type=expense                  dep=False name=Comisiones Tarjetas de CrŽdito
+  id=3727  code=5.3.1.01.004     type=expense                  dep=False name=Comisiones Bancarios
+  id=3728  code=5.3.1.01.005     type=expense                  dep=False name=Servicios Interbancarios
+  id=3729  code=5.3.2.01.001     type=expense                  dep=False name=InteresesÊProveedores
+  id=3730  code=5.3.2.01.002     type=expense                  dep=False name=MultasÊeÊInteresesÊImpositivos
+  id=3731  code=5.4.1.01.001     type=expense                  dep=False name=Publicidad y Propaganda
+  id=3732  code=5.5.1.01.001     type=expense_depreciation     dep=False name=Amortizaci—nÊInmuebles
+  id=276   code=5.5.1.01.002     type=expense_depreciation     dep=False name=Amortizaci—nÊRodados
+  id=274   code=5.5.1.01.003     type=expense_depreciation     dep=False name=Amortizaci—nÊMaquinarias y Equipos
+  id=3733  code=5.5.1.01.004     type=expense_depreciation     dep=False name=Amortizaci—nÊHerramientas
+  id=275   code=5.5.1.01.005     type=expense_depreciation     dep=False name=Amortizaci—nÊMueblesÊyÊòtiles
+  id=3734  code=5.5.1.01.006     type=expense_depreciation     dep=False name=Amortizaci—nÊEquiposÊdeÊComputaci—n
+  id=273   code=5.5.1.01.007     type=expense_depreciation     dep=False name=Amortizaci—nÊInstalaciones
+  id=3735  code=5.5.2.01.001     type=expense                  dep=False name=ImpuestoÊaÊlasÊGanancias
+  id=3736  code=5.5.2.01.002     type=expense                  dep=False name=Ingresos Brutos
+  id=3737  code=5.5.2.01.003     type=expense                  dep=False name=Impuesto Inmobiliario
+  id=3738  code=5.5.2.01.004     type=expense                  dep=False name=Regal’as
+  id=3739  code=5.5.2.01.005     type=expense                  dep=False name=Impuesto a los DŽbitos Bancarios
+  id=3740  code=5.5.2.01.006     type=expense                  dep=False name=Impuesto a los CrŽditos Bancarios
+  id=3741  code=5.5.2.01.007     type=expense                  dep=False name=Otros Impuestos
+  id=3742  code=5.5.2.01.008     type=expense                  dep=False name=Impuesto a los sellos
+  id=3743  code=5.5.3.01.001     type=expense                  dep=False name=Capacitaci—n
+  id=3744  code=5.5.3.01.002     type=expense                  dep=False name=GastosÊMŽdicos
+  id=3745  code=5.5.3.01.003     type=expense                  dep=False name=Gastos de Traslado
+  id=3746  code=5.5.3.01.004     type=expense                  dep=False name=Gastos de Automotor del Personal
+  id=3747  code=5.5.3.01.005     type=expense                  dep=False name=Ropa de trabajo
+  id=3748  code=5.5.3.01.006     type=expense                  dep=False name=Otros gastos de RR.HH.
+  id=3749  code=5.5.3.01.007     type=expense                  dep=False name=Almuerzos vs del personal
+  id=3750  code=5.5.3.01.008     type=expense                  dep=False name=Aut—nomos del personal
+  id=3751  code=5.5.3.01.009     type=expense                  dep=False name=Resultado por Exposici—n a la Inflaci—n
+  id=3752  code=5.5.3.01.010     type=expense                  dep=False name=GastosÊVarios
+  id=3753  code=5.5.3.01.011     type=expense                  dep=False name=DeudoresÊIncobrables
+  id=3754  code=5.5.3.01.012     type=expense                  dep=False name=OtrosÊJuicios
+  id=3755  code=5.5.3.01.013     type=expense                  dep=False name=Combustibles
+  id=3756  code=5.5.3.01.014     type=expense                  dep=False name=Donaciones
+  id=3757  code=5.5.3.01.015     type=expense                  dep=False name=Memberships/Prof. Dues
+  id=3758  code=5.5.3.01.016     type=expense                  dep=False name=Subscriptions
+
+--- Categorias de producto (product.category) - Compania: ALDEBARAN ARGENTINA S.A. ----------------
+  Total categorias: 20
+  id=27   prods=3    val=periodic     cost=standard   name=ALQUILERES                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=23   prods=3    val=periodic     cost=standard   name=ANTICIPOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=28   prods=6    val=periodic     cost=standard   name=BANCARIOS Y FINANCIEROS             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=22   prods=4    val=periodic     cost=standard   name=BANCO                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=25   prods=8    val=periodic     cost=standard   name=BIENES DE USO                       | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=24   prods=38   val=periodic     cost=standard   name=CAMPAMENTO                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=2    prods=0    val=periodic     cost=standard   name=Expenses                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=21   prods=10   val=periodic     cost=standard   name=FF                                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=29   prods=5    val=periodic     cost=standard   name=GASTOS DE OFICINA                   | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=1    prods=0    val=periodic     cost=standard   name=Goods                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=30   prods=4    val=periodic     cost=standard   name=HONORARIOS                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=31   prods=2    val=periodic     cost=standard   name=IMPUESTOS Y CONTRIBUCIONES          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=32   prods=5    val=periodic     cost=standard   name=INSTITUCIONALES                     | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=33   prods=6    val=periodic     cost=standard   name=MANTENIMIENTO OFICINA               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=34   prods=4    val=periodic     cost=standard   name=MOVILIDAD Y VIAJES                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=35   prods=4    val=periodic     cost=standard   name=PERSONAL                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=36   prods=2    val=periodic     cost=standard   name=SEGUROS                             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=37   prods=3    val=periodic     cost=standard   name=SERVICIOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=3    prods=0    val=periodic     cost=standard   name=Services                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=26   prods=2    val=periodic     cost=standard   name=TARJETAS                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+
+--- Plan de cuentas - Compania: MINERA PEREGRINE ARGENTINA S.A.U. (id=2) --------------------------
+  Total cuentas: 315
+  id=1925  code=1.1.1.01.001     type=asset_cash               dep=False name=Third Party Checks
+  id=1926  code=1.1.1.01.002     type=asset_cash               dep=False name=Rejected Third Party Checks
+  id=1924  code=1.1.1.02.001     type=asset_cash               dep=False name=Banco Galicia MPA CC $ 0021457-1 081-6
+  id=1928  code=1.1.1.02.002     type=asset_current            dep=False name=Bank Suspense Account
+  id=1921  code=1.1.1.02.003     type=asset_current            dep=False name=Outstanding Receipts
+  id=1922  code=1.1.1.02.004     type=asset_current            dep=False name=Outstanding Payments
+  id=1934  code=1.1.1.02.005     type=asset_current            dep=False name=Outstanding Receipts
+  id=1935  code=1.1.1.02.006     type=asset_current            dep=False name=Outstanding Payments
+  id=3335  code=1.1.1.02.007     type=asset_cash               dep=False name=Banco San Juan MPA CC $ 500-9996429
+  id=1622  code=1.1.1.02.010     type=asset_cash               dep=False name=Third Party Checks
+  id=1623  code=1.1.1.02.020     type=asset_current            dep=False name=Rejected Third Party Checks
+  id=1624  code=1.1.2.01.010     type=asset_current            dep=False name=Mutual fund
+  id=1625  code=1.1.2.01.020     type=asset_current            dep=False name=Fixed term
+  id=1626  code=1.1.3.01.010     type=asset_receivable         dep=False name=Sales receivables
+  id=1627  code=1.1.3.01.020     type=asset_receivable         dep=False name=Sales receivables (PoS)
+  id=1628  code=1.1.4.01.010     type=asset_current            dep=False name=Ret/Perception Municipal Tax
+  id=1629  code=1.1.4.01.020     type=asset_current            dep=False name=Balance in favor Municipal Tax
+  id=1630  code=1.1.4.02.010     type=asset_current            dep=False name=Balance in favor IIBB CABA
+  id=1631  code=1.1.4.02.020     type=asset_current            dep=False name=IIBB CABA withholding incurred
+  id=1632  code=1.1.4.02.030     type=asset_current            dep=False name=Perception of IIBB CABA incurred
+  id=1633  code=1.1.4.02.040     type=asset_current            dep=False name=Balance in favor IIBB Buenos Aires
+  id=1634  code=1.1.4.02.050     type=asset_current            dep=False name=IIBB Buenos Aires withholding tax incurred
+  id=1635  code=1.1.4.02.060     type=asset_current            dep=False name=Perception IIBB Buenos Aires incurred
+  id=1636  code=1.1.4.02.070     type=asset_current            dep=False name=Balance in favor IIBB Catamarca
+  id=1637  code=1.1.4.02.080     type=asset_current            dep=False name=IIBB withholding Catamarca incurred
+  id=1638  code=1.1.4.02.090     type=asset_current            dep=False name=Perception IIBB Catamarca incurred
+  id=1639  code=1.1.4.02.100     type=asset_current            dep=False name=Balance in favor IIBB Córdoba
+  id=1640  code=1.1.4.02.110     type=asset_current            dep=False name=IIBB Córdoba withholding tax incurred
+  id=1641  code=1.1.4.02.120     type=asset_current            dep=False name=Perception IIBB Córdoba incurred
+  id=1642  code=1.1.4.02.130     type=asset_current            dep=False name=Balance in favor IIBB Corrientes
+  id=1643  code=1.1.4.02.140     type=asset_current            dep=False name=IIBB Corrientes withholding incurred
+  id=1644  code=1.1.4.02.150     type=asset_current            dep=False name=Perception IIBB Corrientes incurred
+  id=1645  code=1.1.4.02.160     type=asset_current            dep=False name=Balance in favor IIBB Entre Ríos
+  id=1646  code=1.1.4.02.170     type=asset_current            dep=False name=IIBB withholding Entre Ríos incurred
+  id=1647  code=1.1.4.02.180     type=asset_current            dep=False name=Perception IIBB Entre Ríos incurred
+  id=1648  code=1.1.4.02.190     type=asset_current            dep=False name=Balance in favor IIBB Jujuy
+  id=1649  code=1.1.4.02.200     type=asset_current            dep=False name=IIBB Jujuy withholding incurred
+  id=1650  code=1.1.4.02.210     type=asset_current            dep=False name=Perception IIBB Jujuy incurred
+  id=1651  code=1.1.4.02.220     type=asset_current            dep=False name=Balance in favor IIBB Mendoza
+  id=1652  code=1.1.4.02.230     type=asset_current            dep=False name=IIBB Mendoza withholding incurred
+  id=1653  code=1.1.4.02.240     type=asset_current            dep=False name=Perception IIBB Mendoza incurred
+  id=1654  code=1.1.4.02.250     type=asset_current            dep=False name=Balance in favor IIBB La Rioja
+  id=1655  code=1.1.4.02.260     type=asset_current            dep=False name=IIBB withholding La Rioja incurred
+  id=1656  code=1.1.4.02.270     type=asset_current            dep=False name=Perception IIBB La Rioja incurred
+  id=1657  code=1.1.4.02.280     type=asset_current            dep=False name=Balance in favor IIBB Salta
+  id=1658  code=1.1.4.02.290     type=asset_current            dep=False name=IIBB withholding IIBB Salta incurred
+  id=1659  code=1.1.4.02.300     type=asset_current            dep=False name=Perception IIBB Salta incurred
+  id=1660  code=1.1.4.02.310     type=asset_current            dep=False name=Balance in favor IIBB San Juan
+  id=1661  code=1.1.4.02.320     type=asset_current            dep=False name=IIBB withholding San Juan incurred
+  id=1662  code=1.1.4.02.330     type=asset_current            dep=False name=Perception IIBB San Juan incurred
+  id=1663  code=1.1.4.02.340     type=asset_current            dep=False name=Balance in favor IIBB San Luis
+  id=1664  code=1.1.4.02.350     type=asset_current            dep=False name=IIBB withholding San Luis incurred
+  id=1665  code=1.1.4.02.360     type=asset_current            dep=False name=Perception IIBB San Luis incurred
+  id=1666  code=1.1.4.02.370     type=asset_current            dep=False name=Balance in favor IIBB Santa Fe
+  id=1667  code=1.1.4.02.380     type=asset_current            dep=False name=Withholding IIBB Santa Fe incurred
+  id=1668  code=1.1.4.02.390     type=asset_current            dep=False name=Perception IIBB Santa Fe incurred
+  id=1669  code=1.1.4.02.400     type=asset_current            dep=False name=Balance in favor IIBB Santiago del Estero
+  id=1670  code=1.1.4.02.410     type=asset_current            dep=False name=IIBB Santiago del Estero withholding incurred
+  id=1671  code=1.1.4.02.420     type=asset_current            dep=False name=Perception IIBB Santiago del Estero incurred
+  id=1672  code=1.1.4.02.430     type=asset_current            dep=False name=Balance in favor IIBB Tucumán
+  id=1673  code=1.1.4.02.440     type=asset_current            dep=False name=IIBB withholding Tucumán incurred
+  id=1674  code=1.1.4.02.450     type=asset_current            dep=False name=Perception IIBB Tucumán incurred
+  id=1675  code=1.1.4.02.460     type=asset_current            dep=False name=Balance in favor IIBB Chaco
+  id=1676  code=1.1.4.02.470     type=asset_current            dep=False name=IIBB Chaco withholding incurred
+  id=1677  code=1.1.4.02.480     type=asset_current            dep=False name=Perception IIBB Chaco incurred
+  id=1678  code=1.1.4.02.490     type=asset_current            dep=False name=Balance in favor IIBB Chubut
+  id=1679  code=1.1.4.02.500     type=asset_current            dep=False name=IIBB Chubut withholding incurred
+  id=1680  code=1.1.4.02.510     type=asset_current            dep=False name=Perception IIBB Chubut incurred
+  id=1681  code=1.1.4.02.520     type=asset_current            dep=False name=Balance in favor IIBB Formosa
+  id=1682  code=1.1.4.02.530     type=asset_current            dep=False name=IIBB Formosa withholding incurred
+  id=1683  code=1.1.4.02.540     type=asset_current            dep=False name=Perception IIBB Formosa incurred
+  id=1684  code=1.1.4.02.550     type=asset_current            dep=False name=Balance in favor IIBB Misiones
+  id=1685  code=1.1.4.02.560     type=asset_current            dep=False name=IIBB Misiones withholding incurred
+  id=1686  code=1.1.4.02.570     type=asset_current            dep=False name=Perception of IIBB Misiones incurred
+  id=1687  code=1.1.4.02.580     type=asset_current            dep=False name=Balance in favor IIBB Neuquén
+  id=1688  code=1.1.4.02.590     type=asset_current            dep=False name=IIBB withholding Neuquén incurred
+  id=1689  code=1.1.4.02.600     type=asset_current            dep=False name=Perception IIBB Neuquén incurred
+  id=1690  code=1.1.4.02.610     type=asset_current            dep=False name=Balance in favor IIBB La Pampa
+  id=1691  code=1.1.4.02.620     type=asset_current            dep=False name=IIBB withholding La Pampa incurred
+  id=1692  code=1.1.4.02.630     type=asset_current            dep=False name=Perception of IIBB La Pampa incurred
+  id=1693  code=1.1.4.02.640     type=asset_current            dep=False name=Balance in favor IIBB Río Negro
+  id=1694  code=1.1.4.02.650     type=asset_current            dep=False name=IIBB withholding Rio Negro incurred
+  id=1695  code=1.1.4.02.660     type=asset_current            dep=False name=Perception of IIBB Río Negro incurred
+  id=1696  code=1.1.4.02.670     type=asset_current            dep=False name=Balance in favor IIBB Santa Cruz
+  id=1697  code=1.1.4.02.680     type=asset_current            dep=False name=IIBB withholding Santa Cruz incurred
+  id=1698  code=1.1.4.02.690     type=asset_current            dep=False name=Perception IIBB Santa Cruz incurred
+  id=1699  code=1.1.4.02.700     type=asset_current            dep=False name=Balance in favor IIBB Tierra del Fuego
+  id=1700  code=1.1.4.02.710     type=asset_current            dep=False name=IIBB withholding Tierra del Fuego incurred
+  id=1701  code=1.1.4.02.720     type=asset_current            dep=False name=Perception IIBB Tierra del Fuego incurred
+  id=1702  code=1.1.4.02.730     type=asset_current            dep=False name=SIRCREB
+  id=1703  code=1.1.4.03.010     type=asset_current            dep=False name=Balance in favor SUSS
+  id=1704  code=1.1.4.03.020     type=asset_current            dep=False name=SUSS Withholding incurred
+  id=1913  code=1.1.4.04.010     type=asset_current            dep=False name=VAT tax credit
+  id=1914  code=1.1.4.04.020     type=asset_current            dep=False name=Perception VAT incurred
+  id=1915  code=1.1.4.04.030     type=asset_current            dep=False name=VAT withholding incurred
+  id=1916  code=1.1.4.04.040     type=asset_receivable         dep=False name=VAT Technical balance
+  id=1917  code=1.1.4.04.050     type=asset_current            dep=False name=VAT Unrestricted balance
+  id=1850  code=1.1.4.05.010     type=asset_current            dep=False name=Earnings advance
+  id=1851  code=1.1.4.05.020     type=asset_current            dep=False name=Perceptions of Earnings incurred
+  id=1852  code=1.1.4.05.030     type=asset_current            dep=False name=Withholdings of Profits incurred
+  id=1853  code=1.1.4.05.040     type=asset_current            dep=False name=Profit balance
+  id=1705  code=1.1.4.05.050     type=asset_current            dep=False name=Tax on Computable Debits
+  id=1706  code=1.1.5.01.010     type=asset_receivable         dep=False name=Sundry Accounts Receivable
+  id=1707  code=1.1.6.01.010     type=asset_current            dep=False name=Raw Materials
+  id=1708  code=1.1.6.01.020     type=asset_current            dep=False name=Products in process
+  id=1709  code=1.1.6.01.030     type=asset_current            dep=False name=Finished products
+  id=1710  code=1.1.6.01.040     type=asset_current            dep=False name=Resale merchandise
+  id=1711  code=1.1.6.01.041     type=expense                  dep=False name=Resale merchandise variation
+  id=1712  code=1.1.6.01.050     type=asset_current            dep=False name=Advances to Suppliers
+  id=1713  code=1.2.1.01.010     type=asset_fixed              dep=False name=Facilities
+  id=1714  code=1.2.1.01.020     type=asset_fixed              dep=False name=Accumulated depreciation of facilities
+  id=1715  code=1.2.1.02.010     type=asset_fixed              dep=False name=Machinery and equipment
+  id=1716  code=1.2.1.02.020     type=asset_fixed              dep=False name=Accumulated depreciation of machinery and equipment
+  id=1717  code=1.2.1.03.010     type=asset_fixed              dep=False name=Furniture and fixtures
+  id=1718  code=1.2.1.03.020     type=asset_fixed              dep=False name=Accumulated depreciation furniture and fixtures
+  id=1719  code=1.2.1.04.010     type=asset_fixed              dep=False name=Vehicules
+  id=1720  code=1.2.1.04.020     type=asset_fixed              dep=False name=Accumulated depreciation on wheeled vehicles
+  id=1721  code=1.2.2.01.010     type=asset_fixed              dep=False name=Trademark rights
+  id=1722  code=1.2.2.01.020     type=asset_fixed              dep=False name=Accumulated amortization Trademark rights
+  id=1723  code=2.1.1.01.010     type=liability_payable        dep=False name=Suppliers
+  id=1724  code=2.1.1.01.020     type=liability_current        dep=False name=Deferred checks payable
+  id=1725  code=2.1.1.01.030     type=liability_current        dep=False name=Rejected Checks
+  id=1726  code=2.1.1.01.040     type=liability_current        dep=False name=Customer advances
+  id=1727  code=2.1.1.01.050     type=liability_payable        dep=False name=Rent to be paid
+  id=1728  code=2.1.2.01.010     type=liability_current        dep=False name=Interest payable
+  id=1729  code=2.1.2.01.020     type=liability_current        dep=False name=Overdraft Bank xxxxx
+  id=1730  code=2.1.2.01.030     type=liability_current        dep=False name=Other documented debts
+  id=1731  code=2.1.2.01.040     type=liability_non_current    dep=False name=Loan Bank xxxxx
+  id=1732  code=2.1.2.01.050     type=liability_payable        dep=False name=Other accounts payable
+  id=1733  code=2.1.3.01.010     type=liability_payable        dep=False name=Municipal tax payable
+  id=1734  code=2.1.3.01.020     type=liability_payable        dep=False name=Plan Municipal Tax to be paid
+  id=1735  code=2.1.3.02.010     type=liability_payable        dep=False name=IIBB a pagar
+  id=1854  code=2.1.3.02.020     type=liability_payable        dep=False name=SICORE to be paid
+  id=1855  code=2.1.3.02.030     type=liability_current        dep=False name=IIBB CABA withholding applied
+  id=1856  code=2.1.3.02.040     type=liability_current        dep=False name=Perception of IIBB CABA applied
+  id=1857  code=2.1.3.02.050     type=liability_current        dep=False name=IIBB P. Buenos Aires withholding applied
+  id=1858  code=2.1.3.02.060     type=liability_current        dep=False name=Perception IIBB P. Buenos Aires applied
+  id=1859  code=2.1.3.02.070     type=liability_current        dep=False name=IIBB withholding Catamarca applied
+  id=1860  code=2.1.3.02.080     type=liability_current        dep=False name=Perception IIBB Catamarca applied
+  id=1861  code=2.1.3.02.090     type=liability_current        dep=False name=IIBB Córdoba withholding applied
+  id=1862  code=2.1.3.02.100     type=liability_current        dep=False name=Perception IIBB Córdoba applied
+  id=1863  code=2.1.3.02.110     type=liability_current        dep=False name=IIBB Corrientes withholding applied
+  id=1864  code=2.1.3.02.120     type=liability_current        dep=False name=Perception of IIBB Corrientes applied
+  id=1865  code=2.1.3.02.130     type=liability_current        dep=False name=IIBB withholding Entre Río applied
+  id=1866  code=2.1.3.02.140     type=liability_current        dep=False name=Perception of IIBB Entre Río applied
+  id=1867  code=2.1.3.02.150     type=liability_current        dep=False name=IIBB Jujuy withholding applied
+  id=1868  code=2.1.3.02.160     type=liability_current        dep=False name=Perception IIBB Jujuy applied
+  id=1869  code=2.1.3.02.170     type=liability_current        dep=False name=IIBB Mendoza withholding applied
+  id=1870  code=2.1.3.02.180     type=liability_current        dep=False name=Perception IIBB Mendoza applied
+  id=1871  code=2.1.3.02.190     type=liability_current        dep=False name=IIBB withholding La Rioja applied
+  id=1872  code=2.1.3.02.200     type=liability_current        dep=False name=Perception IIBB La Rioja applied
+  id=1873  code=2.1.3.02.210     type=liability_current        dep=False name=IIBB withholding IIBB Salta applied
+  id=1874  code=2.1.3.02.220     type=liability_current        dep=False name=Perception IIBB Salta applied
+  id=1875  code=2.1.3.02.230     type=liability_current        dep=False name=IIBB withholding San Juan applied
+  id=1876  code=2.1.3.02.240     type=liability_current        dep=False name=Perception IIBB San Juan applied
+  id=1877  code=2.1.3.02.250     type=liability_current        dep=False name=IIBB withholding San Luis applied
+  id=1878  code=2.1.3.02.260     type=liability_current        dep=False name=Perception IIBB San Luis applied
+  id=1879  code=2.1.3.02.270     type=liability_current        dep=False name=Withholding IIBB Santa Fe applied
+  id=1880  code=2.1.3.02.280     type=liability_current        dep=False name=Perception IIBB Santa Fe applied
+  id=1881  code=2.1.3.02.290     type=liability_current        dep=False name=IIBB Santiago del Estero withholding applied
+  id=1882  code=2.1.3.02.300     type=liability_current        dep=False name=Perception IIBB Santiago del Estero applied
+  id=1883  code=2.1.3.02.310     type=liability_current        dep=False name=IIBB withholding Tucumán applied
+  id=1884  code=2.1.3.02.320     type=liability_current        dep=False name=Perception IIBB Tucumán applied
+  id=1885  code=2.1.3.02.330     type=liability_current        dep=False name=IIBB Chaco withholding applied
+  id=1886  code=2.1.3.02.340     type=liability_current        dep=False name=Perception IIBB Chaco applied
+  id=1887  code=2.1.3.02.350     type=liability_current        dep=False name=IIBB Chubut withholding applied
+  id=1888  code=2.1.3.02.360     type=liability_current        dep=False name=Perception IIBB Chubut applied
+  id=1889  code=2.1.3.02.370     type=liability_current        dep=False name=IIBB Formosa withholding applied
+  id=1890  code=2.1.3.02.380     type=liability_current        dep=False name=Perception IIBB Formosa applied
+  id=1891  code=2.1.3.02.390     type=liability_current        dep=False name=IIBB Misiones withholding applied
+  id=1892  code=2.1.3.02.400     type=liability_current        dep=False name=Perception IIBB Misiones applied
+  id=1893  code=2.1.3.02.410     type=liability_current        dep=False name=IIBB withholding Neuquén applied
+  id=1894  code=2.1.3.02.420     type=liability_current        dep=False name=Perception IIBB Neuquén applied
+  id=1895  code=2.1.3.02.430     type=liability_current        dep=False name=IIBB withholding La Pampa applied
+  id=1896  code=2.1.3.02.440     type=liability_current        dep=False name=Perception of IIBB La Pampa applied
+  id=1897  code=2.1.3.02.450     type=liability_current        dep=False name=IIBB withholding Rio Negro applied
+  id=1898  code=2.1.3.02.460     type=liability_current        dep=False name=Perception IIBB Río Negro applied
+  id=1899  code=2.1.3.02.470     type=liability_current        dep=False name=IIBB withholding Santa Cruz applied
+  id=1900  code=2.1.3.02.480     type=liability_current        dep=False name=Perception IIBB Santa Cruz applied
+  id=1901  code=2.1.3.02.490     type=liability_current        dep=False name=IIBB withholding Tierra del Fuego applied
+  id=1902  code=2.1.3.02.500     type=liability_current        dep=False name=Perception IIBB Tierra del Fuego applied
+  id=1903  code=2.1.3.02.510     type=liability_payable        dep=False name=Withholding/Perception IIBB to be paid
+  id=1736  code=2.1.3.02.520     type=liability_payable        dep=False name=IIBB plan to be paid
+  id=1918  code=2.1.3.03.010     type=liability_current        dep=False name=VAT tax debit
+  id=1919  code=2.1.3.03.020     type=liability_payable        dep=False name=VAT balance payable
+  id=1904  code=2.1.3.03.030     type=liability_current        dep=False name=VAT withholding applied
+  id=1905  code=2.1.3.03.040     type=liability_current        dep=False name=Perception VAT applied
+  id=1920  code=2.1.3.03.050     type=liability_current        dep=False name=VAT plan to be paid
+  id=1906  code=2.1.3.04.010     type=liability_payable        dep=False name=Income tax payable
+  id=1907  code=2.1.3.04.020     type=liability_current        dep=False name=Withholding applied to earnings
+  id=1908  code=2.1.3.04.030     type=liability_current        dep=False name=Perception applied earnings
+  id=1909  code=2.1.3.04.040     type=liability_current        dep=False name=Provision for income tax
+  id=1910  code=2.1.3.04.050     type=liability_current        dep=False name=Income Tax Advances Payable
+  id=1911  code=2.1.3.04.060     type=liability_non_current    dep=False name=Plan Earnings to be paid
+  id=1737  code=2.1.4.01.010     type=liability_payable        dep=False name=Salaries to be paid
+  id=1738  code=2.1.4.01.020     type=liability_payable        dep=False name=Social Laws to be paid
+  id=1739  code=2.1.4.01.030     type=liability_payable        dep=False name=Life Insurance to be Paid
+  id=1740  code=2.1.4.01.040     type=liability_payable        dep=False name=ART to be Paid
+  id=1741  code=2.1.4.01.050     type=liability_payable        dep=False name=Union to be paid
+  id=1742  code=2.1.4.01.060     type=liability_payable        dep=False name=Liens to be deposited
+  id=1743  code=2.1.5.01.010     type=liability_non_current    dep=False name=Private account partner x
+  id=1766  code=5.1.1.01.010     type=expense                  dep=False name=Cost of Goods Sold
+  id=1767  code=5.1.1.01.020     type=expense                  dep=False name=Discounts Obtained
+  id=1768  code=5.1.1.01.030     type=expense                  dep=False name=Purchase of merchandise
+  id=1769  code=5.1.2.01.010     type=expense                  dep=False name=Salaries and SAC Production
+  id=1770  code=5.1.2.01.020     type=expense                  dep=False name=Social Charges Production
+  id=1771  code=5.1.2.01.030     type=expense                  dep=False name=Miscellaneous Production
+  id=1772  code=5.1.2.01.040     type=expense                  dep=False name=Rentals Production
+  id=1773  code=5.1.2.01.050     type=expense                  dep=False name=Electrical Service Production
+  id=1774  code=5.1.2.01.060     type=expense                  dep=False name=Water Service Production
+  id=1775  code=5.1.2.01.070     type=expense                  dep=False name=Gas Service Production
+  id=1776  code=5.1.2.01.080     type=expense                  dep=False name=Real Estate Tax Production
+  id=1777  code=5.1.2.01.090     type=expense                  dep=False name=Maintenance and Repairs Production
+  id=1778  code=5.1.2.01.100     type=expense                  dep=False name=Hygiene and Safety
+  id=1779  code=5.1.2.01.110     type=expense                  dep=False name=Production Fees
+  id=1780  code=5.1.2.01.120     type=expense                  dep=False name=Maintenance and cleaning
+  id=1781  code=5.1.2.01.130     type=expense                  dep=False name=Insurance Production
+  id=1782  code=5.2.1.01.010     type=expense                  dep=False name=Salaries and SAC Commercial
+  id=1783  code=5.2.1.01.020     type=expense                  dep=False name=Commercial Social Charges
+  id=1784  code=5.2.1.01.030     type=expense                  dep=False name=Miscellaneous Commercial
+  id=1785  code=5.2.1.01.040     type=expense                  dep=False name=Commercial Rentals
+  id=1786  code=5.2.1.01.050     type=expense                  dep=False name=Mobility and per diems
+  id=1787  code=5.2.1.01.060     type=expense                  dep=False name=Advertising
+  id=1788  code=5.2.1.01.070     type=expense                  dep=False name=Commissions Paid
+  id=1789  code=5.2.1.01.080     type=expense                  dep=False name=Commercial Electric Service
+  id=1790  code=5.2.1.01.090     type=expense                  dep=False name=Commercial Water Service
+  id=1791  code=5.2.1.01.100     type=expense                  dep=False name=Commercial Gas Service
+  id=1792  code=5.2.1.01.110     type=expense                  dep=False name=Commercial Fees
+  id=1793  code=5.2.1.01.120     type=expense                  dep=False name=Patents Commercial
+  id=1794  code=5.2.1.01.130     type=expense                  dep=False name=Commercial Insurance
+  id=1795  code=5.3.1.01.010     type=expense                  dep=False name=Administrative Salaries and SAC
+  id=1796  code=5.3.1.01.020     type=expense                  dep=False name=Administrative Social Charges
+  id=1797  code=5.3.1.01.030     type=expense                  dep=False name=Miscellaneous Administrative Expenses
+  id=1798  code=5.3.1.01.040     type=expense                  dep=False name=Administrative Rents
+  id=1799  code=5.3.1.01.050     type=expense                  dep=False name=Electrical Service Administrative
+  id=1800  code=5.3.1.01.060     type=expense                  dep=False name=Water Service Administrative
+  id=1801  code=5.3.1.01.070     type=expense                  dep=False name=Administrative Gas Service
+  id=1802  code=5.3.1.01.080     type=expense                  dep=False name=Internet Service
+  id=1803  code=5.3.1.01.090     type=expense                  dep=False name=System and Software
+  id=1804  code=5.3.1.01.100     type=expense                  dep=False name=Cadastre and postage
+  id=1805  code=5.3.1.01.110     type=expense                  dep=False name=Administration Fees
+  id=1806  code=5.3.1.01.120     type=expense                  dep=False name=Bookstore items
+  id=1807  code=5.3.1.01.130     type=expense                  dep=False name=Insurance Administration
+  id=1808  code=5.3.1.01.140     type=expense                  dep=False name=Seals and Certifications
+  id=1809  code=5.4.1.01.010     type=expense                  dep=False name=Municipal Tax
+  id=1810  code=5.4.1.01.020     type=expense                  dep=False name=Other taxes
+  id=1811  code=5.4.1.01.030     type=expense                  dep=False name=Internal taxes
+  id=1812  code=5.4.2.01.010     type=expense                  dep=False name=IIBB CABA
+  id=1813  code=5.4.2.01.020     type=expense                  dep=False name=IIBB P. Buenos Aires
+  id=1814  code=5.4.2.01.030     type=expense                  dep=False name=IIBB Catamarca
+  id=1815  code=5.4.2.01.040     type=expense                  dep=False name=IIBB Córdoba
+  id=1816  code=5.4.2.01.050     type=expense                  dep=False name=IIBB Corrientes
+  id=1817  code=5.4.2.01.060     type=expense                  dep=False name=IIBB Entre Ríos
+  id=1818  code=5.4.2.01.070     type=expense                  dep=False name=IIBB Jujuy
+  id=1819  code=5.4.2.01.080     type=expense                  dep=False name=IIBB Mendoza
+  id=1820  code=5.4.2.01.090     type=expense                  dep=False name=IIBB La Rioja
+  id=1821  code=5.4.2.01.100     type=expense                  dep=False name=IIBB Salta
+  id=1822  code=5.4.2.01.110     type=expense                  dep=False name=IIBB San Juan
+  id=1823  code=5.4.2.01.120     type=expense                  dep=False name=IIBB San Luis
+  id=1824  code=5.4.2.01.130     type=expense                  dep=False name=IIBB Santa Fe
+  id=1825  code=5.4.2.01.140     type=expense                  dep=False name=IIBB Santiago del Estero
+  id=1826  code=5.4.2.01.150     type=expense                  dep=False name=IIBB Tucumán
+  id=1827  code=5.4.2.01.160     type=expense                  dep=False name=IIBB Chaco
+  id=1828  code=5.4.2.01.170     type=expense                  dep=False name=IIBB Chubut
+  id=1829  code=5.4.2.01.180     type=expense                  dep=False name=IIBB Formosa
+  id=1830  code=5.4.2.01.190     type=expense                  dep=False name=IIBB Misiones
+  id=1831  code=5.4.2.01.200     type=expense                  dep=False name=IIBB Neuquén
+  id=1832  code=5.4.2.01.210     type=expense                  dep=False name=IIBB La Pampa
+  id=1833  code=5.4.2.01.220     type=expense                  dep=False name=IIBB Río Negro
+  id=1834  code=5.4.2.01.230     type=expense                  dep=False name=IIBB Santa Cruz
+  id=1835  code=5.4.2.01.240     type=expense                  dep=False name=IIBB Tierra del Fuego
+  id=1836  code=5.4.3.01.010     type=expense                  dep=False name=Taxes on bank debits and credits
+  id=1912  code=5.5.1.01.010     type=expense                  dep=False name=Income Taxes
+  id=1837  code=5.6.1.01.020     type=expense                  dep=False name=Interest on loans
+  id=1838  code=5.6.1.01.030     type=expense                  dep=False name=Overdraft interest
+  id=1839  code=5.6.1.01.040     type=expense                  dep=False name=Interest on sale of securities
+  id=1840  code=5.6.1.01.050     type=expense                  dep=False name=Tax interest
+  id=1841  code=5.6.1.01.060     type=expense                  dep=False name=Bank charges
+  id=1842  code=5.6.1.01.070     type=expense                  dep=False name=R.E.C.P.A.M.
+  id=1843  code=5.7.1.01.010     type=expense_depreciation     dep=False name=Amortization of facilities
+  id=1844  code=5.7.1.01.020     type=expense_depreciation     dep=False name=Depreciation of machinery and equipment
+  id=1845  code=5.7.1.01.030     type=expense_depreciation     dep=False name=Depreciation of furniture and fixtures
+  id=1846  code=5.7.1.01.040     type=expense_depreciation     dep=False name=Amortization of rolling stock
+  id=1847  code=5.7.1.01.050     type=expense_depreciation     dep=False name=Amortization of trademark rights
+
+--- Categorias de producto (product.category) - Compania: MINERA PEREGRINE ARGENTINA S.A.U. -------
+  Total categorias: 20
+  id=27   prods=3    val=periodic     cost=standard   name=ALQUILERES                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=23   prods=3    val=periodic     cost=standard   name=ANTICIPOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=28   prods=6    val=periodic     cost=standard   name=BANCARIOS Y FINANCIEROS             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=22   prods=4    val=periodic     cost=standard   name=BANCO                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=25   prods=8    val=periodic     cost=standard   name=BIENES DE USO                       | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=24   prods=38   val=periodic     cost=standard   name=CAMPAMENTO                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=2    prods=0    val=periodic     cost=standard   name=Expenses                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=21   prods=10   val=periodic     cost=standard   name=FF                                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=29   prods=5    val=periodic     cost=standard   name=GASTOS DE OFICINA                   | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=1    prods=0    val=periodic     cost=standard   name=Goods                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=30   prods=4    val=periodic     cost=standard   name=HONORARIOS                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=31   prods=2    val=periodic     cost=standard   name=IMPUESTOS Y CONTRIBUCIONES          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=32   prods=5    val=periodic     cost=standard   name=INSTITUCIONALES                     | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=33   prods=6    val=periodic     cost=standard   name=MANTENIMIENTO OFICINA               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=34   prods=4    val=periodic     cost=standard   name=MOVILIDAD Y VIAJES                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=35   prods=4    val=periodic     cost=standard   name=PERSONAL                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=36   prods=2    val=periodic     cost=standard   name=SEGUROS                             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=37   prods=3    val=periodic     cost=standard   name=SERVICIOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=3    prods=0    val=periodic     cost=standard   name=Services                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=26   prods=2    val=periodic     cost=standard   name=TARJETAS                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+
+--- Plan de cuentas - Compania: MINERA EL TORO S.A. (id=5) ----------------------------------------
+  Total cuentas: 370
+  id=2239  code=1.1.1.01.001     type=asset_cash               dep=False name=Caja Moneda Nacional
+  id=2240  code=1.1.1.01.002     type=asset_cash               dep=False name=Caja Moneda Extranjera
+  id=3119  code=1.1.1.01.003     type=asset_cash               dep=False name=Fondos Fijos
+  id=3120  code=1.1.1.01.004     type=asset_cash               dep=False name=JAVIER ROBETO
+  id=3121  code=1.1.1.01.005     type=asset_cash               dep=False name=FRANCISCO POODTS
+  id=3122  code=1.1.1.01.006     type=asset_cash               dep=False name=MARIANO POODTS
+  id=3123  code=1.1.1.01.007     type=asset_cash               dep=False name=RAMON MOLINA
+  id=3124  code=1.1.1.01.008     type=asset_cash               dep=False name=GUSTAVO AVILA
+  id=3125  code=1.1.1.01.009     type=asset_cash               dep=False name=MOIRA ROTHIS
+  id=3126  code=1.1.1.01.010     type=asset_cash               dep=False name=MARCELA DAN
+  id=3127  code=1.1.1.01.011     type=asset_cash               dep=False name=NELSON CARAM
+  id=3128  code=1.1.1.01.012     type=asset_cash               dep=False name=IGNACIO BUTLER
+  id=3129  code=1.1.1.01.013     type=asset_cash               dep=False name=DARIO GONZALEZ
+  id=2238  code=1.1.1.02.001     type=asset_cash               dep=False name=ICBC Banco MET CC $ 0830/02101882/37
+  id=3116  code=1.1.1.02.002     type=asset_cash               dep=False name=ICBC Banco MET U$S 0830/11111553/36
+  id=3117  code=1.1.1.02.003     type=asset_cash               dep=False name=Banco Macro CC 312709425429513
+  id=3118  code=1.1.1.02.004     type=asset_cash               dep=False name=Banco Macro U$S 212709612623863
+  id=2248  code=1.1.1.02.005     type=asset_current            dep=False name=Outstanding Receipts
+  id=1937  code=1.1.1.02.020     type=asset_current            dep=False name=Rejected Third Party Checks
+  id=2242  code=1.1.1.03.001     type=asset_current            dep=False name=Bank Suspense Account
+  id=2235  code=1.1.1.03.002     type=asset_current            dep=False name=Outstanding Receipts
+  id=2236  code=1.1.1.03.003     type=asset_current            dep=False name=Outstanding Payments
+  id=1939  code=1.1.2.01.001     type=asset_cash               dep=False name=Plazo Fijo
+  id=3130  code=1.1.2.01.002     type=asset_cash               dep=False name=Accionistas
+  id=3131  code=1.1.3.01.001     type=asset_receivable         dep=False name=Deudores por Ventas
+  id=3132  code=1.1.3.01.002     type=asset_current            dep=False name=Previsión Deudores Incobrables
+  id=3133  code=1.1.3.01.003     type=asset_current            dep=False name=Deudores por Cheques Rechazados
+  id=3134  code=1.1.3.01.004     type=asset_current            dep=False name=Valores a Depositar
+  id=3135  code=1.1.3.01.005     type=asset_current            dep=False name=Valores Rechazados
+  id=3136  code=1.1.3.01.006     type=asset_current            dep=False name=Documentos a cobrar
+  id=1940  code=1.1.3.01.010     type=asset_receivable         dep=False name=Sales receivables
+  id=1941  code=1.1.3.01.020     type=asset_receivable         dep=False name=Sales receivables (PoS)
+  id=3137  code=1.1.4.01.001     type=asset_current            dep=False name=Adelantos a Rendir
+  id=3138  code=1.1.4.01.002     type=asset_current            dep=False name=Anticipos a Directores
+  id=3139  code=1.1.4.01.003     type=asset_current            dep=False name=Provisión Honorarios a Directores
+  id=3140  code=1.1.4.01.004     type=asset_current            dep=False name=Rent Advance Deposit
+  id=3141  code=1.1.4.01.005     type=asset_current            dep=False name=Otros Creditos
+  id=3142  code=1.1.4.01.006     type=asset_current            dep=False name=Importes a Recuperar
+  id=3143  code=1.1.4.01.007     type=asset_current            dep=False name=InterCompany Accounts
+  id=3144  code=1.1.4.01.008     type=asset_current            dep=False name=Anticipos de Sueldos
+  id=3145  code=1.1.4.01.009     type=asset_current            dep=False name=Credito Fiscal por Quebrantos
+  id=1942  code=1.1.4.01.010     type=asset_current            dep=False name=Activo por Imp. Diferido
+  id=3146  code=1.1.4.01.011     type=asset_current            dep=False name=Aportes Irrevocables a cobrar
+  id=3147  code=1.1.4.01.012     type=asset_current            dep=False name=Anticipo de Alquiler
+  id=3148  code=1.1.4.01.013     type=asset_current            dep=False name=Seguros Pagados por Adelantado
+  id=3149  code=1.1.4.01.014     type=asset_current            dep=False name=Anticipos a Proveedores
+  id=3150  code=1.1.4.01.015     type=asset_current            dep=False name=Gastos Pagados por Adelantado
+  id=1945  code=1.1.4.02.020     type=asset_current            dep=False name=IIBB CABA withholding incurred
+  id=1946  code=1.1.4.02.030     type=asset_current            dep=False name=Perception of IIBB CABA incurred
+  id=1948  code=1.1.4.02.050     type=asset_current            dep=False name=IIBB Buenos Aires withholding tax incurred
+  id=1949  code=1.1.4.02.060     type=asset_current            dep=False name=Perception IIBB Buenos Aires incurred
+  id=1951  code=1.1.4.02.080     type=asset_current            dep=False name=IIBB withholding Catamarca incurred
+  id=1952  code=1.1.4.02.090     type=asset_current            dep=False name=Perception IIBB Catamarca incurred
+  id=1954  code=1.1.4.02.110     type=asset_current            dep=False name=IIBB Córdoba withholding tax incurred
+  id=1955  code=1.1.4.02.120     type=asset_current            dep=False name=Perception IIBB Córdoba incurred
+  id=1957  code=1.1.4.02.140     type=asset_current            dep=False name=IIBB Corrientes withholding incurred
+  id=1958  code=1.1.4.02.150     type=asset_current            dep=False name=Perception IIBB Corrientes incurred
+  id=1960  code=1.1.4.02.170     type=asset_current            dep=False name=IIBB withholding Entre Ríos incurred
+  id=1961  code=1.1.4.02.180     type=asset_current            dep=False name=Perception IIBB Entre Ríos incurred
+  id=1963  code=1.1.4.02.200     type=asset_current            dep=False name=IIBB Jujuy withholding incurred
+  id=1964  code=1.1.4.02.210     type=asset_current            dep=False name=Perception IIBB Jujuy incurred
+  id=1966  code=1.1.4.02.230     type=asset_current            dep=False name=IIBB Mendoza withholding incurred
+  id=1967  code=1.1.4.02.240     type=asset_current            dep=False name=Perception IIBB Mendoza incurred
+  id=1969  code=1.1.4.02.260     type=asset_current            dep=False name=IIBB withholding La Rioja incurred
+  id=1970  code=1.1.4.02.270     type=asset_current            dep=False name=Perception IIBB La Rioja incurred
+  id=1972  code=1.1.4.02.290     type=asset_current            dep=False name=IIBB withholding IIBB Salta incurred
+  id=1973  code=1.1.4.02.300     type=asset_current            dep=False name=Perception IIBB Salta incurred
+  id=1975  code=1.1.4.02.320     type=asset_current            dep=False name=IIBB withholding San Juan incurred
+  id=1976  code=1.1.4.02.330     type=asset_current            dep=False name=Perception IIBB San Juan incurred
+  id=1978  code=1.1.4.02.350     type=asset_current            dep=False name=IIBB withholding San Luis incurred
+  id=1979  code=1.1.4.02.360     type=asset_current            dep=False name=Perception IIBB San Luis incurred
+  id=1981  code=1.1.4.02.380     type=asset_current            dep=False name=Withholding IIBB Santa Fe incurred
+  id=1982  code=1.1.4.02.390     type=asset_current            dep=False name=Perception IIBB Santa Fe incurred
+  id=1984  code=1.1.4.02.410     type=asset_current            dep=False name=IIBB Santiago del Estero withholding incurred
+  id=1985  code=1.1.4.02.420     type=asset_current            dep=False name=Perception IIBB Santiago del Estero incurred
+  id=1987  code=1.1.4.02.440     type=asset_current            dep=False name=IIBB withholding Tucumán incurred
+  id=1988  code=1.1.4.02.450     type=asset_current            dep=False name=Perception IIBB Tucumán incurred
+  id=1990  code=1.1.4.02.470     type=asset_current            dep=False name=IIBB Chaco withholding incurred
+  id=1991  code=1.1.4.02.480     type=asset_current            dep=False name=Perception IIBB Chaco incurred
+  id=1993  code=1.1.4.02.500     type=asset_current            dep=False name=IIBB Chubut withholding incurred
+  id=1994  code=1.1.4.02.510     type=asset_current            dep=False name=Perception IIBB Chubut incurred
+  id=1996  code=1.1.4.02.530     type=asset_current            dep=False name=IIBB Formosa withholding incurred
+  id=1997  code=1.1.4.02.540     type=asset_current            dep=False name=Perception IIBB Formosa incurred
+  id=1999  code=1.1.4.02.560     type=asset_current            dep=False name=IIBB Misiones withholding incurred
+  id=2000  code=1.1.4.02.570     type=asset_current            dep=False name=Perception of IIBB Misiones incurred
+  id=2002  code=1.1.4.02.590     type=asset_current            dep=False name=IIBB withholding Neuquén incurred
+  id=2003  code=1.1.4.02.600     type=asset_current            dep=False name=Perception IIBB Neuquén incurred
+  id=2005  code=1.1.4.02.620     type=asset_current            dep=False name=IIBB withholding La Pampa incurred
+  id=2006  code=1.1.4.02.630     type=asset_current            dep=False name=Perception of IIBB La Pampa incurred
+  id=2008  code=1.1.4.02.650     type=asset_current            dep=False name=IIBB withholding Rio Negro incurred
+  id=2009  code=1.1.4.02.660     type=asset_current            dep=False name=Perception of IIBB Río Negro incurred
+  id=2011  code=1.1.4.02.680     type=asset_current            dep=False name=IIBB withholding Santa Cruz incurred
+  id=2012  code=1.1.4.02.690     type=asset_current            dep=False name=Perception IIBB Santa Cruz incurred
+  id=2014  code=1.1.4.02.710     type=asset_current            dep=False name=IIBB withholding Tierra del Fuego incurred
+  id=2015  code=1.1.4.02.720     type=asset_current            dep=False name=Perception IIBB Tierra del Fuego incurred
+  id=2018  code=1.1.4.03.020     type=asset_current            dep=False name=SUSS Withholding incurred
+  id=2228  code=1.1.4.04.020     type=asset_current            dep=False name=Perception VAT incurred
+  id=2229  code=1.1.4.04.030     type=asset_current            dep=False name=VAT withholding incurred
+  id=2165  code=1.1.4.05.020     type=asset_current            dep=False name=Perceptions of Earnings incurred
+  id=2166  code=1.1.4.05.030     type=asset_current            dep=False name=Withholdings of Profits incurred
+  id=2227  code=1.1.5.01.001     type=asset_current            dep=False name=IVA Credito Fiscal
+  id=3151  code=1.1.5.01.002     type=asset_current            dep=False name=Percepción IVA
+  id=3152  code=1.1.5.01.003     type=asset_current            dep=False name=Retención IVA
+  id=3153  code=1.1.5.01.004     type=asset_current            dep=False name=IVA Saldo Tecnico a Favor DDJJ
+  id=3154  code=1.1.5.01.005     type=asset_current            dep=False name=IVA Saldo de Libre Disponibilidad
+  id=3155  code=1.1.5.01.006     type=asset_current            dep=False name=IVA on Deferred Exploration
+  id=3156  code=1.1.5.01.007     type=asset_current            dep=False name=Anticipos Impuesto a las Ganancias
+  id=3157  code=1.1.5.01.008     type=asset_current            dep=False name=Percepción de Ganancias
+  id=3158  code=1.1.5.01.009     type=asset_current            dep=False name=Retención de Ganancias
+  id=2020  code=1.1.5.01.010     type=asset_current            dep=False name=Saldo a favor DDJJ Ganancias
+  id=3159  code=1.1.5.01.011     type=asset_current            dep=False name=Retención de Ingresos Brutos
+  id=3160  code=1.1.5.01.012     type=asset_current            dep=False name=Percepción de Ingresos Brutos
+  id=3161  code=1.1.5.01.013     type=asset_current            dep=False name=Ingresos Brutos Saldo a Favor DDJJ
+  id=3162  code=1.1.5.01.014     type=asset_current            dep=False name=TISSH - Percepcion
+  id=3163  code=1.1.5.01.015     type=asset_current            dep=False name=Impuesto déb. y créd. bcarios.
+  id=3164  code=1.1.5.01.016     type=asset_current            dep=False name=Bs.Ps. Acc. y Particip. a Cobr
+  id=2125  code=1.1.5.01.017     type=asset_current            dep=False name=Impuestos Internos
+  id=3165  code=1.1.5.01.018     type=asset_current            dep=False name=Retención SUSS
+  id=3166  code=1.1.5.01.019     type=asset_current            dep=False name=Otras retenciones
+  id=2023  code=1.1.6.01.001     type=asset_current            dep=False name=Productos Terminados
+  id=2022  code=1.1.6.01.002     type=asset_current            dep=False name=Productos en Proceso
+  id=3167  code=1.1.6.01.003     type=asset_current            dep=False name=Materias Primas
+  id=2025  code=1.1.6.01.041     type=expense                  dep=False name=Resale merchandise variation
+  id=3168  code=1.2.1.01.001     type=asset_non_current        dep=False name=Reg. Proy. AXI
+  id=3169  code=1.2.1.01.002     type=asset_non_current        dep=False name=Restauracion del Sitio
+  id=3170  code=1.2.1.01.003     type=asset_non_current        dep=False name=Equipos e Instrumentos Capitalizados
+  id=3171  code=1.2.1.01.004     type=asset_non_current        dep=False name=Alojamientos Capitalizados
+  id=3172  code=1.2.1.01.005     type=asset_non_current        dep=False name=Alquiler de Camionetas Capitalizados
+  id=3173  code=1.2.1.01.006     type=asset_non_current        dep=False name=Canones y Derechos Mineros Capitalizados
+  id=3174  code=1.2.1.01.007     type=asset_non_current        dep=False name=Combustibles Capitalizados
+  id=3175  code=1.2.1.01.008     type=asset_non_current        dep=False name=Comida y Agua Capitalizado
+  id=3176  code=1.2.1.01.009     type=asset_non_current        dep=False name=Comunicación Capitalizada
+  id=2027  code=1.2.1.01.010     type=asset_non_current        dep=False name=Servicios Profesionales Capitalizados
+  id=3177  code=1.2.1.01.011     type=asset_non_current        dep=False name=Envios Capitalizados
+  id=3178  code=1.2.1.01.012     type=asset_non_current        dep=False name=Servicios de Seguridad Capitalizados
+  id=3179  code=1.2.1.01.013     type=asset_non_current        dep=False name=Honorarios Legales Capitalizados
+  id=3180  code=1.2.1.01.014     type=asset_non_current        dep=False name=Reparación de Maquinarias Capitalizados
+  id=3181  code=1.2.1.01.015     type=asset_non_current        dep=False name=Gastos de Traslado Capitalizados
+  id=3182  code=1.2.1.01.016     type=asset_non_current        dep=False name=Seguro de rodados Capitalizados
+  id=3183  code=1.2.1.01.017     type=asset_non_current        dep=False name=Sueldos Capitalizados
+  id=3184  code=1.2.1.01.018     type=asset_non_current        dep=False name=Telefono Fijo Capitalizado
+  id=3185  code=1.2.1.01.019     type=asset_non_current        dep=False name=Gastos Varios Capitalizados
+  id=2028  code=1.2.1.01.020     type=asset_non_current        dep=False name=Servicio de Analisis de Rocas Capitalizados
+  id=3186  code=1.2.1.01.021     type=asset_non_current        dep=False name=Servicios por Caminos y Trincheras Capitalizados
+  id=3187  code=1.2.1.01.022     type=asset_non_current        dep=False name=Servicios por Informes geol.,mapas,fot.,c.miner. Capitalizad
+  id=3188  code=1.2.1.01.023     type=asset_non_current        dep=False name=Servicio por Perforaciones y geofísica Capitalizados
+  id=3189  code=1.2.1.01.024     type=asset_non_current        dep=False name=Servicios por Sellados, ped.cateo,prop. Capitalizados
+  id=3190  code=1.2.1.01.025     type=asset_non_current        dep=False name=Alquiler y Movilizacion de Maq Capitalizados
+  id=3191  code=1.2.1.01.026     type=asset_non_current        dep=False name=Equipamientos de Seguridad Capitalizados
+  id=3192  code=1.2.1.01.027     type=asset_non_current        dep=False name=Consultores/ Asesorías Capitalizados
+  id=3193  code=1.2.1.01.028     type=asset_non_current        dep=False name=Mantenim. de vehículos Capitalizados
+  id=3194  code=1.2.1.01.029     type=asset_non_current        dep=False name=Mantenimiento y Reparaciones Capitalizados
+  id=3195  code=1.2.1.01.030     type=asset_non_current        dep=False name=Pasajes aéreos Capitalizados
+  id=3196  code=1.2.1.01.031     type=asset_non_current        dep=False name=Servicios de Traslados Capitalizados
+  id=3197  code=1.2.1.01.032     type=asset_non_current        dep=False name=Taxis y Remises Capitalizados
+  id=3198  code=1.2.1.01.033     type=asset_non_current        dep=False name=Varios Capitalizados
+  id=3199  code=1.2.2.01.001     type=asset_non_current        dep=False name=OTROS CREDITOS NO CORRIENTES
+  id=3200  code=1.2.3.01.001     type=asset_fixed              dep=False name=Valor de Origen Terreno
+  id=3201  code=1.2.3.01.002     type=asset_fixed              dep=False name=Valor de Origen Edificio
+  id=3202  code=1.2.3.01.003     type=asset_fixed              dep=False name=Amortiz Acum Edificio
+  id=3203  code=1.2.3.02.001     type=asset_fixed              dep=False name=Valor de Origen Rodados
+  id=3204  code=1.2.3.02.002     type=asset_fixed              dep=False name=Amortiz Acum Rodados
+  id=3205  code=1.2.3.03.001     type=asset_fixed              dep=False name=Valor de Origen Maquinarias y Equipos
+  id=3206  code=1.2.3.03.002     type=asset_fixed              dep=False name=Amortiz Acum Maquinarias y Equipos
+  id=3207  code=1.2.3.04.001     type=asset_fixed              dep=False name=Valor de Origen Herramientas
+  id=3208  code=1.2.3.04.002     type=asset_fixed              dep=False name=Amortiz Acum Herramientas
+  id=3209  code=1.2.3.05.001     type=asset_fixed              dep=False name=Valor de Origen Muebles y Utiles
+  id=3210  code=1.2.3.05.002     type=asset_fixed              dep=False name=Amortiz Acum Muebles y Utiles
+  id=3211  code=1.2.3.06.001     type=asset_fixed              dep=False name=Valor de Origen Equipos de Computacion
+  id=3212  code=1.2.3.06.002     type=asset_fixed              dep=False name=Amortiz Acum Equipos de Computacion
+  id=3213  code=1.2.3.07.001     type=asset_fixed              dep=False name=Valor de Origen Instalaciones
+  id=3214  code=1.2.3.07.002     type=asset_fixed              dep=False name=Amortiz Acum Instalaciones
+  id=2037  code=2.1.1.01.001     type=liability_payable        dep=False name=Proveedores
+  id=3215  code=2.1.1.01.002     type=liability_current        dep=False name=Cheques Diferidos
+  id=2038  code=2.1.1.01.020     type=liability_current        dep=False name=Deferred checks payable
+  id=3216  code=2.1.2.01.001     type=liability_current        dep=False name=Obligaciones a Pagar Bancarias
+  id=3217  code=2.1.2.01.002     type=liability_current        dep=False name=Prestamos de Accionistas
+  id=3218  code=2.1.2.01.003     type=liability_current        dep=False name=Intereses a Pagar Prestamos
+  id=3219  code=2.1.2.01.004     type=liability_payable        dep=False name=TC ICBC
+  id=3220  code=2.1.2.01.005     type=liability_payable        dep=False name=TC Macro
+  id=3221  code=2.1.3.01.001     type=liability_payable        dep=False name=Sueldos a Pagar
+  id=3222  code=2.1.3.01.002     type=liability_payable        dep=False name=Contribución Obra Social a pagar
+  id=3223  code=2.1.3.01.003     type=liability_payable        dep=False name=Aporte Obra Social a pagar
+  id=3224  code=2.1.3.01.004     type=liability_payable        dep=False name=Contribución Seguridad Social a pagar
+  id=3225  code=2.1.3.01.005     type=liability_payable        dep=False name=Aporte Seguridad Social a pagar
+  id=2053  code=2.1.3.01.006     type=liability_payable        dep=False name=Seguro de Vida a pagar
+  id=2054  code=2.1.3.01.007     type=liability_payable        dep=False name=ART a pagar
+  id=3226  code=2.1.3.01.008     type=liability_payable        dep=False name=Sindicatos a pagar
+  id=3227  code=2.1.3.01.009     type=liability_current        dep=False name=Embargos Judiciales a Depositar
+  id=2047  code=2.1.3.01.010     type=liability_current        dep=False name=Retención de Ganancias sobre Sueldos (787)
+  id=3228  code=2.1.3.01.011     type=liability_current        dep=False name=Otros Ajustes de Sueldo Negativos
+  id=3229  code=2.1.3.01.012     type=liability_payable        dep=False name=Seguridad social a pagar
+  id=3230  code=2.1.3.01.013     type=liability_payable        dep=False name=Obra social a pagar
+  id=2169  code=2.1.3.02.030     type=liability_current        dep=False name=IIBB CABA withholding applied
+  id=2170  code=2.1.3.02.040     type=liability_current        dep=False name=Perception of IIBB CABA applied
+  id=2171  code=2.1.3.02.050     type=liability_current        dep=False name=IIBB P. Buenos Aires withholding applied
+  id=2172  code=2.1.3.02.060     type=liability_current        dep=False name=Perception IIBB P. Buenos Aires applied
+  id=2173  code=2.1.3.02.070     type=liability_current        dep=False name=IIBB withholding Catamarca applied
+  id=2174  code=2.1.3.02.080     type=liability_current        dep=False name=Perception IIBB Catamarca applied
+  id=2175  code=2.1.3.02.090     type=liability_current        dep=False name=IIBB Córdoba withholding applied
+  id=2176  code=2.1.3.02.100     type=liability_current        dep=False name=Perception IIBB Córdoba applied
+  id=2177  code=2.1.3.02.110     type=liability_current        dep=False name=IIBB Corrientes withholding applied
+  id=2178  code=2.1.3.02.120     type=liability_current        dep=False name=Perception of IIBB Corrientes applied
+  id=2179  code=2.1.3.02.130     type=liability_current        dep=False name=IIBB withholding Entre Río applied
+  id=2180  code=2.1.3.02.140     type=liability_current        dep=False name=Perception of IIBB Entre Río applied
+  id=2181  code=2.1.3.02.150     type=liability_current        dep=False name=IIBB Jujuy withholding applied
+  id=2182  code=2.1.3.02.160     type=liability_current        dep=False name=Perception IIBB Jujuy applied
+  id=2183  code=2.1.3.02.170     type=liability_current        dep=False name=IIBB Mendoza withholding applied
+  id=2184  code=2.1.3.02.180     type=liability_current        dep=False name=Perception IIBB Mendoza applied
+  id=2185  code=2.1.3.02.190     type=liability_current        dep=False name=IIBB withholding La Rioja applied
+  id=2186  code=2.1.3.02.200     type=liability_current        dep=False name=Perception IIBB La Rioja applied
+  id=2187  code=2.1.3.02.210     type=liability_current        dep=False name=IIBB withholding IIBB Salta applied
+  id=2188  code=2.1.3.02.220     type=liability_current        dep=False name=Perception IIBB Salta applied
+  id=2189  code=2.1.3.02.230     type=liability_current        dep=False name=IIBB withholding San Juan applied
+  id=2190  code=2.1.3.02.240     type=liability_current        dep=False name=Perception IIBB San Juan applied
+  id=2191  code=2.1.3.02.250     type=liability_current        dep=False name=IIBB withholding San Luis applied
+  id=2192  code=2.1.3.02.260     type=liability_current        dep=False name=Perception IIBB San Luis applied
+  id=2193  code=2.1.3.02.270     type=liability_current        dep=False name=Withholding IIBB Santa Fe applied
+  id=2194  code=2.1.3.02.280     type=liability_current        dep=False name=Perception IIBB Santa Fe applied
+  id=2195  code=2.1.3.02.290     type=liability_current        dep=False name=IIBB Santiago del Estero withholding applied
+  id=2196  code=2.1.3.02.300     type=liability_current        dep=False name=Perception IIBB Santiago del Estero applied
+  id=2197  code=2.1.3.02.310     type=liability_current        dep=False name=IIBB withholding Tucumán applied
+  id=2198  code=2.1.3.02.320     type=liability_current        dep=False name=Perception IIBB Tucumán applied
+  id=2199  code=2.1.3.02.330     type=liability_current        dep=False name=IIBB Chaco withholding applied
+  id=2200  code=2.1.3.02.340     type=liability_current        dep=False name=Perception IIBB Chaco applied
+  id=2201  code=2.1.3.02.350     type=liability_current        dep=False name=IIBB Chubut withholding applied
+  id=2202  code=2.1.3.02.360     type=liability_current        dep=False name=Perception IIBB Chubut applied
+  id=2203  code=2.1.3.02.370     type=liability_current        dep=False name=IIBB Formosa withholding applied
+  id=2204  code=2.1.3.02.380     type=liability_current        dep=False name=Perception IIBB Formosa applied
+  id=2205  code=2.1.3.02.390     type=liability_current        dep=False name=IIBB Misiones withholding applied
+  id=2206  code=2.1.3.02.400     type=liability_current        dep=False name=Perception IIBB Misiones applied
+  id=2207  code=2.1.3.02.410     type=liability_current        dep=False name=IIBB withholding Neuquén applied
+  id=2208  code=2.1.3.02.420     type=liability_current        dep=False name=Perception IIBB Neuquén applied
+  id=2209  code=2.1.3.02.430     type=liability_current        dep=False name=IIBB withholding La Pampa applied
+  id=2210  code=2.1.3.02.440     type=liability_current        dep=False name=Perception of IIBB La Pampa applied
+  id=2211  code=2.1.3.02.450     type=liability_current        dep=False name=IIBB withholding Rio Negro applied
+  id=2212  code=2.1.3.02.460     type=liability_current        dep=False name=Perception IIBB Río Negro applied
+  id=2213  code=2.1.3.02.470     type=liability_current        dep=False name=IIBB withholding Santa Cruz applied
+  id=2214  code=2.1.3.02.480     type=liability_current        dep=False name=Perception IIBB Santa Cruz applied
+  id=2215  code=2.1.3.02.490     type=liability_current        dep=False name=IIBB withholding Tierra del Fuego applied
+  id=2216  code=2.1.3.02.500     type=liability_current        dep=False name=Perception IIBB Tierra del Fuego applied
+  id=2218  code=2.1.3.03.030     type=liability_current        dep=False name=VAT withholding applied
+  id=2219  code=2.1.3.03.040     type=liability_current        dep=False name=Perception VAT applied
+  id=2221  code=2.1.3.04.020     type=liability_current        dep=False name=Withholding applied to earnings
+  id=2222  code=2.1.3.04.030     type=liability_current        dep=False name=Perception applied earnings
+  id=3231  code=2.1.4.01.001     type=liability_payable        dep=False name=IVA a pagar
+  id=2232  code=2.1.4.01.002     type=liability_current        dep=False name=IVA Debito Fiscal
+  id=3232  code=2.1.4.01.003     type=liability_current        dep=False name=IVA Percepciones realizadas
+  id=3233  code=2.1.4.01.004     type=liability_current        dep=False name=IVA Retenciones realizadas (767)
+  id=2220  code=2.1.4.01.005     type=liability_payable        dep=False name=Impuesto a las Ganancias a Pagar
+  id=3234  code=2.1.4.01.006     type=liability_current        dep=False name=Retenciones de Ganancias (217)
+  id=3235  code=2.1.4.01.007     type=liability_payable        dep=False name=Bienes Personales Acc. y Part. a pagar
+  id=3236  code=2.1.4.01.008     type=liability_payable        dep=False name=Intereses y multas a pagar
+  id=3237  code=2.1.4.01.009     type=liability_payable        dep=False name=Ingresos Brutos a Pagar
+  id=2051  code=2.1.4.01.010     type=liability_payable        dep=False name=SICORE a pagar
+  id=3238  code=2.1.4.01.011     type=liability_current        dep=False name=Percepción Ingresos Brutos
+  id=3239  code=2.1.4.01.012     type=liability_current        dep=False name=Retencion de Ingresos Brutos
+  id=3240  code=2.1.4.01.013     type=liability_current        dep=False name=Retención - Impuestos Mayor Ingresos
+  id=3241  code=2.1.4.01.014     type=liability_payable        dep=False name=Retenc. SUSS a pagar
+  id=3242  code=2.1.4.01.015     type=liability_current        dep=False name=Retencion Munic. Tolar Grande
+  id=3243  code=2.1.4.01.016     type=liability_payable        dep=False name=DGR Agente de Retención a Pagar
+  id=3244  code=2.1.4.01.017     type=liability_current        dep=False name=Pasivo Imp. Diferido
+  id=3245  code=2.1.5.01.001     type=liability_current        dep=False name=Anticipo de Clientes
+  id=3246  code=2.1.5.01.002     type=liability_current        dep=False name=Aldebaran Cta Particular
+  id=3259  code=5.1.1.01.001     type=expense                  dep=False name=Alquiler de oficina
+  id=3260  code=5.1.1.01.002     type=expense                  dep=False name=Alquiler - Varios
+  id=3261  code=5.1.1.01.003     type=expense                  dep=False name=Alquiler de Rodados
+  id=2082  code=5.1.1.01.030     type=expense                  dep=False name=Purchase of merchandise
+  id=3262  code=5.1.2.01.001     type=expense                  dep=False name=Electricidad
+  id=3263  code=5.1.2.01.002     type=expense                  dep=False name=Gas
+  id=3264  code=5.1.2.01.003     type=expense                  dep=False name=Servicios de Seguridad
+  id=3265  code=5.1.2.01.004     type=expense                  dep=False name=Agua
+  id=3266  code=5.1.2.01.005     type=expense                  dep=False name=Internet
+  id=3267  code=5.1.2.01.006     type=expense                  dep=False name=Telefonia
+  id=3268  code=5.1.2.01.007     type=expense                  dep=False name=Television
+  id=3269  code=5.1.3.01.001     type=expense                  dep=False name=Reparación de Maquinarias
+  id=3270  code=5.1.3.01.002     type=expense                  dep=False name=Reparacion y mantenimiento de oficina
+  id=3271  code=5.1.3.01.003     type=expense                  dep=False name=Repuestos
+  id=3272  code=5.1.3.01.004     type=expense                  dep=False name=Reparación Equipos de Computación
+  id=3273  code=5.1.3.01.005     type=expense                  dep=False name=Insumos para Mantenimiento
+  id=3274  code=5.1.3.01.006     type=expense                  dep=False name=Articulos de Limpieza
+  id=3275  code=5.1.4.01.001     type=expense                  dep=False name=Fletes
+  id=3276  code=5.1.4.01.002     type=expense                  dep=False name=Alojamiento
+  id=3277  code=5.2.1.01.001     type=expense                  dep=False name=Sueldos
+  id=3278  code=5.2.1.01.002     type=expense                  dep=False name=Contribución a la Seguridad Social
+  id=3279  code=5.2.1.01.003     type=expense                  dep=False name=Contribuciones Obra Social
+  id=3280  code=5.2.1.01.004     type=expense                  dep=False name=ART L. 24557
+  id=3281  code=5.2.1.01.005     type=expense                  dep=False name=Seguro de Vida Colectivo
+  id=3282  code=5.2.1.01.006     type=expense                  dep=False name=Otros Ajustes Sueldos Positivos
+  id=3283  code=5.2.1.01.007     type=expense                  dep=False name=Indemnizaciones
+  id=3284  code=5.2.1.01.008     type=expense                  dep=False name=Gastos de Juicios por Empleados
+  id=3285  code=5.2.1.01.009     type=expense                  dep=False name=SAC
+  id=3286  code=5.2.2.01.001     type=expense                  dep=False name=Honorarios de Contabilidad
+  id=3287  code=5.2.2.01.002     type=expense                  dep=False name=Honorarios Legales
+  id=3288  code=5.2.2.01.003     type=expense                  dep=False name=Escribania
+  id=3289  code=5.2.2.01.004     type=expense                  dep=False name=Honorarios Legales
+  id=3290  code=5.2.2.01.005     type=expense                  dep=False name=Honorarios de Director
+  id=3291  code=5.2.2.01.006     type=expense                  dep=False name=Servicios por Sellados, ped.cateo,prop.
+  id=3292  code=5.2.2.01.007     type=expense                  dep=False name=Honorarios de Consultoria
+  id=3293  code=5.2.2.01.008     type=expense                  dep=False name=Honorarios de Auditoria
+  id=3294  code=5.2.3.01.001     type=expense                  dep=False name=Seguro de incendio
+  id=3295  code=5.2.3.01.002     type=expense                  dep=False name=Seguro de rodados
+  id=3296  code=5.2.3.01.003     type=expense                  dep=False name=Seguro de robo
+  id=3297  code=5.2.3.01.004     type=expense                  dep=False name=Seguro técnico
+  id=3298  code=5.2.3.01.005     type=expense                  dep=False name=Seguro de Accidente de Trabajo
+  id=3299  code=5.2.3.01.006     type=expense                  dep=False name=Otros Seguros
+  id=2155  code=5.3.1.01.001     type=expense                  dep=False name=Gastos Bancarios
+  id=3300  code=5.3.1.01.002     type=expense                  dep=False name=Intereses Bancarios
+  id=3301  code=5.3.1.01.003     type=expense                  dep=False name=Comisiones Tarjetas de Crédito
+  id=3302  code=5.3.1.01.004     type=expense                  dep=False name=Comisiones Bancarios
+  id=3303  code=5.3.1.01.005     type=expense                  dep=False name=Servicios Interbancarios
+  id=3304  code=5.3.2.01.001     type=expense                  dep=False name=Intereses Proveedores
+  id=3305  code=5.3.2.01.002     type=expense                  dep=False name=Multas e Intereses Impositivos
+  id=3306  code=5.4.1.01.001     type=expense                  dep=False name=Publicidad y Propaganda
+  id=2124  code=5.4.1.01.020     type=expense                  dep=False name=Other taxes
+  id=3307  code=5.5.1.01.001     type=expense_depreciation     dep=False name=Amortización Inmuebles
+  id=2160  code=5.5.1.01.002     type=expense_depreciation     dep=False name=Amortización Rodados
+  id=2158  code=5.5.1.01.003     type=expense_depreciation     dep=False name=Amortización Maquinarias y Equipos
+  id=3308  code=5.5.1.01.004     type=expense_depreciation     dep=False name=Amortización Herramientas
+  id=2159  code=5.5.1.01.005     type=expense_depreciation     dep=False name=Amortización Muebles y Utiles
+  id=3309  code=5.5.1.01.006     type=expense_depreciation     dep=False name=Amortización Equipos de Computación
+  id=2157  code=5.5.1.01.007     type=expense_depreciation     dep=False name=Amortización Instalaciones
+  id=3310  code=5.5.2.01.001     type=expense                  dep=False name=Impuesto a las Ganancias
+  id=3311  code=5.5.2.01.002     type=expense                  dep=False name=Ingresos Brutos
+  id=3312  code=5.5.2.01.003     type=expense                  dep=False name=Impuesto Inmobiliario
+  id=3313  code=5.5.2.01.004     type=expense                  dep=False name=Regalías
+  id=3314  code=5.5.2.01.005     type=expense                  dep=False name=Impuesto a los Debitos Bancarios
+  id=3315  code=5.5.2.01.006     type=expense                  dep=False name=Impuesto a los Creditos Bancarios
+  id=3316  code=5.5.2.01.007     type=expense                  dep=False name=Otros Impuestos
+  id=3317  code=5.5.2.01.008     type=expense                  dep=False name=Impuesto a los sellos
+  id=3318  code=5.5.3.01.001     type=expense                  dep=False name=Capacitación
+  id=3319  code=5.5.3.01.002     type=expense                  dep=False name=Gastos Médicos
+  id=3320  code=5.5.3.01.003     type=expense                  dep=False name=Gastos de Traslado
+  id=3321  code=5.5.3.01.004     type=expense                  dep=False name=Gastos de Automotor del Personal
+  id=3322  code=5.5.3.01.005     type=expense                  dep=False name=Ropa de trabajo
+  id=3323  code=5.5.3.01.006     type=expense                  dep=False name=Otros gastos de rrhh
+  id=3324  code=5.5.3.01.007     type=expense                  dep=False name=Almuerzos vs del personal
+  id=3325  code=5.5.3.01.008     type=expense                  dep=False name=Autonomos del personal
+  id=3326  code=5.5.3.01.009     type=expense                  dep=False name=Resultado por Exposición a la Inflación
+  id=3327  code=5.5.3.01.010     type=expense                  dep=False name=Gastos Varios
+  id=3328  code=5.5.3.01.011     type=expense                  dep=False name=Deudores Incobrables
+  id=3329  code=5.5.3.01.012     type=expense                  dep=False name=Otros Juicios
+  id=3330  code=5.5.3.01.013     type=expense                  dep=False name=Combustibles
+  id=3331  code=5.5.3.01.014     type=expense                  dep=False name=Donaciones
+  id=3332  code=5.5.3.01.015     type=expense                  dep=False name=Memberships/Prof. Dues
+  id=3333  code=5.5.3.01.016     type=expense                  dep=False name=Subscriptions
+
+--- Categorias de producto (product.category) - Compania: MINERA EL TORO S.A. ---------------------
+  Total categorias: 20
+  id=27   prods=3    val=periodic     cost=standard   name=ALQUILERES                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=23   prods=3    val=periodic     cost=standard   name=ANTICIPOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=28   prods=6    val=periodic     cost=standard   name=BANCARIOS Y FINANCIEROS             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=22   prods=4    val=periodic     cost=standard   name=BANCO                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=25   prods=8    val=periodic     cost=standard   name=BIENES DE USO                       | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=24   prods=38   val=periodic     cost=standard   name=CAMPAMENTO                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=2    prods=0    val=periodic     cost=standard   name=Expenses                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=21   prods=10   val=periodic     cost=standard   name=FF                                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=29   prods=5    val=periodic     cost=standard   name=GASTOS DE OFICINA                   | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=1    prods=0    val=periodic     cost=standard   name=Goods                               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=30   prods=4    val=periodic     cost=standard   name=HONORARIOS                          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=31   prods=2    val=periodic     cost=standard   name=IMPUESTOS Y CONTRIBUCIONES          | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=32   prods=5    val=periodic     cost=standard   name=INSTITUCIONALES                     | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=33   prods=6    val=periodic     cost=standard   name=MANTENIMIENTO OFICINA               | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=34   prods=4    val=periodic     cost=standard   name=MOVILIDAD Y VIAJES                  | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=35   prods=4    val=periodic     cost=standard   name=PERSONAL                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=36   prods=2    val=periodic     cost=standard   name=SEGUROS                             | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=37   prods=3    val=periodic     cost=standard   name=SERVICIOS                           | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=3    prods=0    val=periodic     cost=standard   name=Services                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+  id=26   prods=2    val=periodic     cost=standard   name=TARJETAS                            | inc=4.1.1.01.010 Sale of merchandi | exp=5.1.1.01.030 Purchase of merchandise
+
+--- Productos existentes (product.template, active_test=False) ------------------------------------
+Total product.template: 109
+  id=110   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Javier Robeto                    | exp=False                            | inc=False
+  id=111   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Francisco Poodts                 | exp=False                            | inc=False
+  id=112   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Mariano Poodts                   | exp=False                            | inc=False
+  id=113   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Ramon Molina                     | exp=False                            | inc=False
+  id=114   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Gustavo Avila                    | exp=False                            | inc=False
+  id=115   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Moira Rothis                     | exp=False                            | inc=False
+  id=116   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Marcela Dan                      | exp=False                            | inc=False
+  id=117   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Nelson Caram                     | exp=False                            | inc=False
+  id=118   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Ignacio Butler                   | exp=False                            | inc=False
+  id=119   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=FF                     name=FF Dario Gonzalez                   | exp=False                            | inc=False
+  id=120   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCO                  name=ICBC Banco MET CC $ 0830/02101882/3 | exp=False                            | inc=False
+  id=121   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCO                  name=ICBC Banco MET U$S 0830/11111553/36 | exp=False                            | inc=False
+  id=122   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCO                  name=Banco Macro CC 312709425429513      | exp=False                            | inc=False
+  id=123   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCO                  name=Banco Macro U$S 212709612623863     | exp=False                            | inc=False
+  id=124   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ANTICIPOS              name=InterCompany Accounts               | exp=False                            | inc=False
+  id=125   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ANTICIPOS              name=Anticipos de Sueldos                | exp=False                            | inc=False
+  id=126   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ANTICIPOS              name=Anticipos a Proveedores             | exp=False                            | inc=False
+  id=127   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Pasajes avion                       | exp=False                            | inc=False
+  id=128   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Insumos campamento                  | exp=False                            | inc=False
+  id=129   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Fletes                              | exp=False                            | inc=False
+  id=130   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Servicios IT                        | exp=False                            | inc=False
+  id=131   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Alojamientos Campamento             | exp=False                            | inc=False
+  id=132   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Contratos temporales capitalizados  | exp=False                            | inc=False
+  id=133   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Honorarios profesionales capitaliza | exp=False                            | inc=False
+  id=134   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Telefono                            | exp=False                            | inc=False
+  id=135   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Internet                            | exp=False                            | inc=False
+  id=136   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Alquiler vehiculos campamento       | exp=False                            | inc=False
+  id=137   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Alquiler equipos campamento         | exp=False                            | inc=False
+  id=138   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Servicio vehiculos                  | exp=False                            | inc=False
+  id=139   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Servicio equipos                    | exp=False                            | inc=False
+  id=140   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Canon                               | exp=False                            | inc=False
+  id=141   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Licencias                           | exp=False                            | inc=False
+  id=142   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Permisos                            | exp=False                            | inc=False
+  id=143   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Perforación                         | exp=False                            | inc=False
+  id=144   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Insumos perforación                 | exp=False                            | inc=False
+  id=145   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Permisos perforación                | exp=False                            | inc=False
+  id=146   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Perforación pozos de agua           | exp=False                            | inc=False
+  id=147   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Laboratorio                         | exp=False                            | inc=False
+  id=148   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Servicio geofisica                  | exp=False                            | inc=False
+  id=149   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Combustible ciudad                  | exp=False                            | inc=False
+  id=150   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Combustible vehiculos campamento    | exp=False                            | inc=False
+  id=151   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=GOM                                 | exp=False                            | inc=False
+  id=152   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Catering campamento                 | exp=False                            | inc=False
+  id=153   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Comedor San Antonio                 | exp=False                            | inc=False
+  id=154   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Viandas para viaje                  | exp=False                            | inc=False
+  id=155   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Infraestructura insumos             | exp=False                            | inc=False
+  id=156   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Infraestructura servicios           | exp=False                            | inc=False
+  id=157   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=EPP                                 | exp=False                            | inc=False
+  id=158   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Ropa de trabajo                     | exp=False                            | inc=False
+  id=159   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Servicio higiene y seguridad        | exp=False                            | inc=False
+  id=160   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Sellados                            | exp=False                            | inc=False
+  id=161   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Medioambiente IIA                   | exp=False                            | inc=False
+  id=162   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Honorarios Legales                  | exp=False                            | inc=False
+  id=163   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Honorarios otros                    | exp=False                            | inc=False
+  id=164   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=CAMPAMENTO             name=Sueldos capitalizados               | exp=False                            | inc=False
+  id=165   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Rodados                      | exp=False                            | inc=False
+  id=166   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Maquinas                     | exp=False                            | inc=False
+  id=167   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Muebles                      | exp=False                            | inc=False
+  id=168   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Telefono                     | exp=False                            | inc=False
+  id=169   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Notebook                     | exp=False                            | inc=False
+  id=170   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Tablet                       | exp=False                            | inc=False
+  id=171   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Impresora                    | exp=False                            | inc=False
+  id=172   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BIENES DE USO          name=B. Uso Monitor                      | exp=False                            | inc=False
+  id=173   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=TARJETAS               name=TC ICBC a pagar                     | exp=False                            | inc=False
+  id=174   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=TARJETAS               name=TC MACRO a pagar                    | exp=False                            | inc=False
+  id=175   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ALQUILERES             name=Alquiler Oficina                    | exp=False                            | inc=False
+  id=176   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ALQUILERES             name=Alquiler Otros                      | exp=False                            | inc=False
+  id=177   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=ALQUILERES             name=Alquiler Vehiculo                   | exp=False                            | inc=False
+  id=178   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Gastos Bancarios                    | exp=False                            | inc=False
+  id=179   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Intereses Bancarios                 | exp=False                            | inc=False
+  id=180   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Comisiones Tarjetas de Crédito      | exp=False                            | inc=False
+  id=181   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Comisiones Bancarios                | exp=False                            | inc=False
+  id=182   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Servicios Interbancarios            | exp=False                            | inc=False
+  id=183   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=BANCARIOS Y FINANCIERO name=Intereses Proveedores               | exp=False                            | inc=False
+  id=184   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=GASTOS DE OFICINA      name=Articulos de Limpieza               | exp=False                            | inc=False
+  id=185   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=GASTOS DE OFICINA      name=Viveres Oficina                     | exp=False                            | inc=False
+  id=186   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=GASTOS DE OFICINA      name=Comidas Oficina                     | exp=False                            | inc=False
+  id=187   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=GASTOS DE OFICINA      name=Varios Oficina                      | exp=False                            | inc=False
+  id=188   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=GASTOS DE OFICINA      name=Librería                            | exp=False                            | inc=False
+  id=189   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=HONORARIOS             name=Honorarios Contables                | exp=False                            | inc=False
+  id=190   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=HONORARIOS             name=Honorarios Escribano                | exp=False                            | inc=False
+  id=191   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=HONORARIOS             name=Honorarios Director                 | exp=False                            | inc=False
+  id=192   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=HONORARIOS             name=Honorarios Consultor                | exp=False                            | inc=False
+  id=193   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=IMPUESTOS Y CONTRIBUCI name=Multas e Intereses Impositivos      | exp=False                            | inc=False
+  id=194   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=IMPUESTOS Y CONTRIBUCI name=Autonomos                           | exp=False                            | inc=False
+  id=195   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=INSTITUCIONALES        name=Publicidad y Propaganda             | exp=False                            | inc=False
+  id=196   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=INSTITUCIONALES        name=Regalos Corporativos                | exp=False                            | inc=False
+  id=197   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=INSTITUCIONALES        name=Donaciones                          | exp=False                            | inc=False
+  id=198   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=INSTITUCIONALES        name=Cuotas por Membresías               | exp=False                            | inc=False
+  id=199   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=INSTITUCIONALES        name=Otros gastos Membresías             | exp=False                            | inc=False
+  id=200   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Alarma Mantenimiento                | exp=False                            | inc=False
+  id=201   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Reparacion de Maquinaria            | exp=False                            | inc=False
+  id=202   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Reparacion y mantenimiento de ofici | exp=False                            | inc=False
+  id=203   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Repuestos                           | exp=False                            | inc=False
+  id=204   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Reparación Equipos de Computación   | exp=False                            | inc=False
+  id=205   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MANTENIMIENTO OFICINA  name=Insumos para Mantenimiento          | exp=False                            | inc=False
+  id=206   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MOVILIDAD Y VIAJES     name=Fletes y Envíos oficina             | exp=False                            | inc=False
+  id=207   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MOVILIDAD Y VIAJES     name=Alojamientos oficina                | exp=False                            | inc=False
+  id=208   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MOVILIDAD Y VIAJES     name=Remis Taxi                          | exp=False                            | inc=False
+  id=209   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=MOVILIDAD Y VIAJES     name=Combustible Oficina                 | exp=False                            | inc=False
+  id=210   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=PERSONAL               name=Sueldos                             | exp=False                            | inc=False
+  id=211   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=PERSONAL               name=Capacitacion                        | exp=False                            | inc=False
+  id=212   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=PERSONAL               name=Preocupacionales                    | exp=False                            | inc=False
+  id=213   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=PERSONAL               name=Ropa de Trabajo Oficina             | exp=False                            | inc=False
+  id=214   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=SEGUROS                name=Seguros Accidentes de Trabajo       | exp=False                            | inc=False
+  id=215   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=SEGUROS                name=Otros Seguros                       | exp=False                            | inc=False
+  id=216   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=SERVICIOS              name=Luz                                 | exp=False                            | inc=False
+  id=217   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=SERVICIOS              name=Alarma Servicio                     | exp=False                            | inc=False
+  id=218   act=True  code=-          type=service dtype=-       stor=False sale=False pur=True  cat=SERVICIOS              name=Agua                                | exp=False                            | inc=False

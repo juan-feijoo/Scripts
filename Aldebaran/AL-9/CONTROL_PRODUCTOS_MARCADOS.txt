@@ -1,0 +1,65 @@
+================================================================================
+ALDEBARAN ARGENTINA S.A. (AL-9) - CONTROL DE PRODUCTOS MARCADOS
+Compania objetivo: ALDEBARAN ARGENTINA S.A. (CUIT 30708947276, id=1)
+Total filas del Excel: 107
+================================================================================
+
+1) PRODUCTO CREADO CON CUENTA CONTABLE POR DEFECTO (SIN CUENTA EN EXCEL)
+--------------------------------------------------------------------------------
+  - Fila  11 | Categoria: BANCO | Producto: Banco Macro ALDE U$S 212709612623267
+    -> Queda con la cuenta por defecto de la categoria (heredada de ir.default: 5.1.1.01.030).
+
+2) PRODUCTOS RENOMBRADOS POR DUPLICADO EN EL EXCEL (6 registros)
+--------------------------------------------------------------------------------
+  - Fila  23 | Excel: 'Telefono' -> Odoo: 'Telefono Campamento' | Cat: CAMPAMENTO | Cuenta: 1.2.1.01.009 (Comunicaciones Capitalizado)
+  - Fila  24 | Excel: 'Internet' -> Odoo: 'Internet Campamento' | Cat: CAMPAMENTO | Cuenta: 1.2.1.01.009 (Comunicaciones Capitalizado)
+  - Fila  31 | Excel: 'Permisos' -> Odoo: 'Permisos (Licencias y Cateos)' | Cat: CAMPAMENTO | Cuenta: 1.2.1.01.012 (Licencias y Cateos Capitalizado)
+  - Fila  51 | Excel: 'Permisos' -> Odoo: 'Permisos (Impacto Ambiental)' | Cat: CAMPAMENTO | Cuenta: 1.2.1.01.021 (Impacto Ambiental Capitalizado)
+  - Fila 107 | Excel: 'Internet' -> Odoo: 'Internet Oficina' | Cat: SERVICIOS | Cuenta: 5.1.2.01.005 (Internet)
+  - Fila 108 | Excel: 'Telefono' -> Odoo: 'Telefono Oficina' | Cat: SERVICIOS | Cuenta: 5.1.2.01.006 (Telefonia)
+
+3) CARGADOS COMO SERVICIO PERO MARCADOS COMO CANDIDATOS A BIENES (consu)
+   (Evaluar si en el futuro llevan recepcion de almacen o control de inventario)
+--------------------------------------------------------------------------------
+  - Fila  18 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.002   | Insumos campamento
+  - Fila  33 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.013   | Insumos perforación
+  - Fila  37 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.014   | Combustible ciudad
+  - Fila  38 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.014   | Combustible vehiculos campamento
+  - Fila  39 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.014   | GOM
+  - Fila  43 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.016   | Infraestructura insumos
+  - Fila  45 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.017   | EPP
+  - Fila  46 | Cat: CAMPAMENTO           | Cuenta: 1.2.1.01.017   | Ropa de trabajo
+  - Fila  53 | Cat: BIENES DE USO        | Cuenta: 1.2.3.02.001   | B. Uso Rodados
+  - Fila  54 | Cat: BIENES DE USO        | Cuenta: 1.2.3.03.001   | B. Uso Maquinas
+  - Fila  55 | Cat: BIENES DE USO        | Cuenta: 1.2.3.05.001   | B. Uso Muebles
+  - Fila  56 | Cat: BIENES DE USO        | Cuenta: 1.2.3.06.001   | B. Uso Telefono
+  - Fila  57 | Cat: BIENES DE USO        | Cuenta: 1.2.3.06.001   | B. Uso Notebook
+  - Fila  58 | Cat: BIENES DE USO        | Cuenta: 1.2.3.06.001   | B. Uso Tablet
+  - Fila  59 | Cat: BIENES DE USO        | Cuenta: 1.2.3.06.001   | B. Uso Impresora
+  - Fila  60 | Cat: BIENES DE USO        | Cuenta: 1.2.3.06.001   | B. Uso Monitor
+  - Fila  72 | Cat: GASTOS DE OFICINA    | Cuenta: 5.1.3.01.006   | Articulos de Limpieza
+  - Fila  73 | Cat: GASTOS DE OFICINA    | Cuenta: 5.5.3.01.007   | Viveres Oficina
+  - Fila  74 | Cat: GASTOS DE OFICINA    | Cuenta: 5.5.3.01.007   | Comidas Oficina
+  - Fila  91 | Cat: MANTENIMIENTO        | Cuenta: 5.1.3.01.003   | Repuestos
+  - Fila  93 | Cat: MANTENIMIENTO        | Cuenta: 5.1.3.01.005   | Insumos para Mantenimiento
+  - Fila  97 | Cat: MOVILIDAD Y VIAJES   | Cuenta: 5.5.3.01.013   | Combustible Oficina
+  - Fila 101 | Cat: PERSONAL             | Cuenta: 5.5.3.01.005   | Ropa de Trabajo Oficina
+  Total marcados como posibles bienes: 23
+
+4) CATEGORIA NUEVA DE ALDEBARAN (NO SE USO MANTENIMIENTO OFICINA DE MET)
+--------------------------------------------------------------------------------
+  - Categoria creada: MANTENIMIENTO (filas 88 a 93 del Excel):
+    * Fila  88 | Alarma Mantenimiento -> 5.1.2.01.003 (Servicios de Seguridad)
+    * Fila  89 | Reparacion de Maquinaria -> 5.1.3.01.001 (Reparación de Maquinarias)
+    * Fila  90 | Reparacion y mantenimiento de oficina -> 5.1.3.01.002 (Reparacion y mantenimiento de oficina)
+    * Fila  91 | Repuestos -> 5.1.3.01.003 (Repuestos)
+    * Fila  92 | Reparación Equipos de Computación -> 5.1.3.01.004 (Reparación Equipos de Computación)
+    * Fila  93 | Insumos para Mantenimiento -> 5.1.3.01.005 (Insumos para Mantenimiento)
+
+5) NOTA CONTABLE PARA REVISION POSTERIOR (CUENTAS NO DE GASTO)
+--------------------------------------------------------------------------------
+  - Todos los productos se cargan con sale_ok=False, purchase_ok=True y la cuenta del Excel.
+  - Revisar con el equipo contable el circuito operativo de:
+    * BIENES DE USO (1.2.3.xx.001, asset_fixed): confirmar automatizacion en account_asset.
+    * TARJETAS (2.1.2.01.004 / 2.1.2.01.005, liability_payable): validar uso en facturas/rendiciones.
+    * FF / BANCO (1.1.1.01.xxx / 1.1.1.02.xxx, asset_cash): validar uso en facturas/rendiciones.

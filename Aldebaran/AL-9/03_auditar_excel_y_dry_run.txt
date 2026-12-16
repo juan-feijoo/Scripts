@@ -1,0 +1,602 @@
+
+====================================================================================================
+03 - AUDITORIA DEL EXCEL Y SIMULACION DRY-RUN
+====================================================================================================
+
+--- 1. Chequeo de integridad del Excel (107 filas) ------------------------------------------------
+Total filas en EXCEL_ROWS: 107
+Filas sin cuenta contable: 1
+  Fila 11: cat='BANCO' prod='Banco Macro ALDE U$S 212709612623267'
+Nombres de producto repetidos dentro del Excel: 3
+  Producto 'Internet' (2 veces):
+    - Fila 24  cat=CAMPAMENTO                cuenta=1.2.1.01.009   (Comunicaciones Capitalizado)
+    - Fila 107 cat=SERVICIOS                 cuenta=5.1.2.01.005   (Internet)
+  Producto 'Permisos' (2 veces):
+    - Fila 31  cat=CAMPAMENTO                cuenta=1.2.1.01.012   (Licencias y Cateos Capitalizado)
+    - Fila 51  cat=CAMPAMENTO                cuenta=1.2.1.01.021   (Impacto Ambiental Capitalizado)
+  Producto 'Telefono' (2 veces):
+    - Fila 23  cat=CAMPAMENTO                cuenta=1.2.1.01.009   (Comunicaciones Capitalizado)
+    - Fila 108 cat=SERVICIOS                 cuenta=5.1.2.01.006   (Telefonia)
+Categorias unicas en Excel (17): ['FF', 'BANCO', 'ANTICIPOS', 'CAMPAMENTO', 'BIENES DE USO', 'TARJETAS', 'ALQUILERES', 'BANCARIOS Y FINANCIEROS', 'GASTOS DE OFICINA', 'HONORARIOS', 'IMPUESTOS Y CONTRIBUCIONES', 'INSTITUCIONALES', 'MANTENIMIENTO', 'MOVILIDAD Y VIAJES', 'PERSONAL', 'SEGUROS', 'SERVICIOS']
+
+--- 2. Cruce de cuentas y categorias - Compania: ALDEBARAN ARGENTINA S.A. (id=1) ------------------
+  Categorias del Excel vs product.category:
+    [EXISTE] FF                           -> id=21 (FF)
+    [EXISTE] BANCO                        -> id=22 (BANCO)
+    [EXISTE] ANTICIPOS                    -> id=23 (ANTICIPOS)
+    [EXISTE] CAMPAMENTO                   -> id=24 (CAMPAMENTO)
+    [EXISTE] BIENES DE USO                -> id=25 (BIENES DE USO)
+    [EXISTE] TARJETAS                     -> id=26 (TARJETAS)
+    [EXISTE] ALQUILERES                   -> id=27 (ALQUILERES)
+    [EXISTE] BANCARIOS Y FINANCIEROS      -> id=28 (BANCARIOS Y FINANCIEROS)
+    [EXISTE] GASTOS DE OFICINA            -> id=29 (GASTOS DE OFICINA)
+    [EXISTE] HONORARIOS                   -> id=30 (HONORARIOS)
+    [EXISTE] IMPUESTOS Y CONTRIBUCIONES   -> id=31 (IMPUESTOS Y CONTRIBUCIONES)
+    [EXISTE] INSTITUCIONALES              -> id=32 (INSTITUCIONALES)
+    [NUEVA ] MANTENIMIENTO               
+    [EXISTE] MOVILIDAD Y VIAJES           -> id=34 (MOVILIDAD Y VIAJES)
+    [EXISTE] PERSONAL                     -> id=35 (PERSONAL)
+    [EXISTE] SEGUROS                      -> id=36 (SEGUROS)
+    [EXISTE] SERVICIOS                    -> id=37 (SERVICIOS)
+  Cuentas exactas encontradas: 106 / 106 (sin cuenta en Excel: 1)
+  Cuentas NO encontradas por codigo exacto: 0
+  Cuentas encontradas con nombre distinto al Excel: 46
+    Fila 2   cta=1.1.1.01.004   | Excel=FF JAVIER ROBETO                    | Odoo=JAVIER ROBETO (type=asset_cash)
+    Fila 3   cta=1.1.1.01.005   | Excel=FF FRANCISCO POODTS                 | Odoo=FRANCISCO POODTS (type=asset_cash)
+    Fila 4   cta=1.1.1.01.006   | Excel=FF MARIANO POODTS                   | Odoo=MARIANO POODTS (type=asset_cash)
+    Fila 5   cta=1.1.1.01.007   | Excel=FF RAMON MOLINA                     | Odoo=RAMON MOLINA (type=asset_cash)
+    Fila 6   cta=1.1.1.01.008   | Excel=FF GUSTAVO AVILA                    | Odoo=GUSTAVO AVILA (type=asset_cash)
+    Fila 7   cta=1.1.1.01.009   | Excel=FF MOIRA ROTHIS                     | Odoo=MOIRA ROTHIS (type=asset_cash)
+    Fila 8   cta=1.1.1.01.010   | Excel=FF MARCELA DAN                      | Odoo=MARCELA DAN (type=asset_cash)
+    Fila 9   cta=1.1.1.01.011   | Excel=FF NELSON CARAM                     | Odoo=NELSON CARAM (type=asset_cash)
+    Fila 16  cta=1.1.4.01.014   | Excel=Anticipos a Proveedores             | Odoo=AnticiposÊaÊProveedores (type=asset_current)
+    Fila 19  cta=1.2.1.01.003   | Excel=Apoyo Logístico Capitalizado        | Odoo=Apoyo Log’stico Capitalizado (type=asset_non_current)
+    Fila 20  cta=1.2.1.01.004   | Excel=Servicio de Computación Capitalizad | Odoo=Servicio de Computaci—n Capitalizado (type=asset_non_current)
+    Fila 25  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Alquiler y Reparaci—n Equipos Pesados Capitalizado (type=asset_non_current)
+    Fila 26  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Alquiler y Reparaci—n Equipos Pesados Capitalizado (type=asset_non_current)
+    Fila 27  cta=1.2.1.01.011   | Excel=Reparación de Vehículos Capitalizad | Odoo=Reparaci—n de Veh’culos Capitalizado (type=asset_non_current)
+    Fila 28  cta=1.2.1.01.011   | Excel=Reparación de Vehículos Capitalizad | Odoo=Reparaci—n de Veh’culos Capitalizado (type=asset_non_current)
+    Fila 40  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Comidas y V’veres Capitalizado (type=asset_non_current)
+    Fila 41  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Comidas y V’veres Capitalizado (type=asset_non_current)
+    Fila 42  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Comidas y V’veres Capitalizado (type=asset_non_current)
+    Fila 53  cta=1.2.3.02.001   | Excel=Valor de Origen Rodados             | Odoo=ValorÊdeÊOrigenÊRodados (type=asset_fixed)
+    Fila 54  cta=1.2.3.03.001   | Excel=Valor de Origen Maquinarias y Equip | Odoo=ValorÊdeÊOrigenÊMaquinarias y Equipos (type=asset_fixed)
+    Fila 55  cta=1.2.3.05.001   | Excel=Valor de Origen Muebles y Utiles    | Odoo=ValorÊdeÊOrigenÊMuebles y òtiles (type=asset_fixed)
+    Fila 56  cta=1.2.3.06.001   | Excel=Valor de Origen Equipos de Computac | Odoo=ValorÊdeÊOrigenÊEquipos de Computaci—n (type=asset_fixed)
+    Fila 57  cta=1.2.3.06.001   | Excel=Valor de Origen Equipos de Computac | Odoo=ValorÊdeÊOrigenÊEquipos de Computaci—n (type=asset_fixed)
+    Fila 58  cta=1.2.3.06.001   | Excel=Valor de Origen Equipos de Computac | Odoo=ValorÊdeÊOrigenÊEquipos de Computaci—n (type=asset_fixed)
+    Fila 59  cta=1.2.3.06.001   | Excel=Valor de Origen Equipos de Computac | Odoo=ValorÊdeÊOrigenÊEquipos de Computaci—n (type=asset_fixed)
+    Fila 60  cta=1.2.3.06.001   | Excel=Valor de Origen Equipos de Computac | Odoo=ValorÊdeÊOrigenÊEquipos de Computaci—n (type=asset_fixed)
+    Fila 61  cta=2.1.2.01.004   | Excel=TC ICBC a pagar                     | Odoo=TC ICBC (type=liability_payable)
+    Fila 62  cta=2.1.2.01.005   | Excel=TC MACRO a pagar                    | Odoo=TC MACRO (type=liability_payable)
+    Fila 66  cta=5.3.1.01.001   | Excel=Gastos Bancarios                    | Odoo=GastosÊBancarios (type=expense)
+    Fila 67  cta=5.3.1.01.002   | Excel=Intereses Bancarios                 | Odoo=InteresesÊBancarios (type=expense)
+    Fila 68  cta=5.3.1.01.003   | Excel=Comisiones Tarjetas de Crédito      | Odoo=Comisiones Tarjetas de CrŽdito (type=expense)
+    Fila 71  cta=5.3.2.01.001   | Excel=Intereses Proveedores               | Odoo=InteresesÊProveedores (type=expense)
+    Fila 72  cta=5.1.3.01.006   | Excel=Articulos de Limpieza               | Odoo=Art’culos de Limpieza (type=expense)
+    Fila 75  cta=5.5.3.01.011   | Excel=Deudores Incobrables                | Odoo=DeudoresÊIncobrables (type=expense)
+    Fila 78  cta=5.2.2.01.003   | Excel=Escribania                          | Odoo=Escriban’a (type=expense)
+    Fila 80  cta=5.2.2.01.006   | Excel=Honorarios de Consultoria           | Odoo=Honorarios de Consultor’a (type=expense)
+    Fila 81  cta=5.3.2.01.002   | Excel=Multas e Intereses Impositivos      | Odoo=MultasÊeÊInteresesÊImpositivos (type=expense)
+    Fila 82  cta=5.5.3.01.008   | Excel=Autonomos del personal              | Odoo=Aut—nomos del personal (type=expense)
+    Fila 84  cta=5.5.3.01.006   | Excel=Otros gastos de rrhh                | Odoo=Otros gastos de RR.HH. (type=expense)
+    Fila 89  cta=5.1.3.01.001   | Excel=Reparación de Maquinarias           | Odoo=Reparaci—nÊdeÊMaquinarias (type=expense)
+    Fila 90  cta=5.1.3.01.002   | Excel=Reparacion y mantenimiento de ofici | Odoo=Reparaci—n y mantenimiento de oficina (type=expense)
+    Fila 92  cta=5.1.3.01.004   | Excel=Reparación Equipos de Computación   | Odoo=Reparaci—n Equipos de Computaci—n (type=expense)
+    Fila 99  cta=5.5.3.01.001   | Excel=Capacitación                        | Odoo=Capacitaci—n (type=expense)
+    Fila 100 cta=5.5.3.01.002   | Excel=Gastos Médicos                      | Odoo=GastosÊMŽdicos (type=expense)
+    Fila 102 cta=5.2.3.01.005   | Excel=Seguro de Accidente de Trabajo      | Odoo=SeguroÊdeÊAccidenteÊdeÊTrabajo (type=expense)
+    Fila 108 cta=5.1.2.01.006   | Excel=Telefonia                           | Odoo=Telefon’a (type=expense)
+  Productos del Excel que ya existen por nombre en Odoo: 100
+    Fila 2   FF Javier Robeto                       -> id=110 cat=FF
+    Fila 3   FF Francisco Poodts                    -> id=111 cat=FF
+    Fila 4   FF Mariano Poodts                      -> id=112 cat=FF
+    Fila 5   FF Ramon Molina                        -> id=113 cat=FF
+    Fila 6   FF Gustavo Avila                       -> id=114 cat=FF
+    Fila 7   FF Moira Rothis                        -> id=115 cat=FF
+    Fila 8   FF Marcela Dan                         -> id=116 cat=FF
+    Fila 9   FF Nelson Caram                        -> id=117 cat=FF
+    Fila 14  InterCompany Accounts                  -> id=124 cat=ANTICIPOS
+    Fila 15  Anticipos de Sueldos                   -> id=125 cat=ANTICIPOS
+    Fila 16  Anticipos a Proveedores                -> id=126 cat=ANTICIPOS
+    Fila 17  Pasajes avion                          -> id=127 cat=CAMPAMENTO
+    Fila 18  Insumos campamento                     -> id=128 cat=CAMPAMENTO
+    Fila 19  Fletes                                 -> id=129 cat=CAMPAMENTO
+    Fila 20  Servicios IT                           -> id=130 cat=CAMPAMENTO
+    Fila 21  Contratos temporales capitalizados     -> id=132 cat=CAMPAMENTO
+    Fila 22  Honorarios profesionales capitalizados -> id=133 cat=CAMPAMENTO
+    Fila 23  Telefono                               -> id=134 cat=CAMPAMENTO
+    Fila 24  Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 25  Alquiler vehiculos campamento          -> id=136 cat=CAMPAMENTO
+    Fila 26  Alquiler equipos campamento            -> id=137 cat=CAMPAMENTO
+    Fila 27  Servicio vehiculos                     -> id=138 cat=CAMPAMENTO
+    Fila 28  Servicio equipos                       -> id=139 cat=CAMPAMENTO
+    Fila 29  Canon                                  -> id=140 cat=CAMPAMENTO
+    Fila 30  Licencias                              -> id=141 cat=CAMPAMENTO
+    Fila 31  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 32  Perforación                            -> id=143 cat=CAMPAMENTO
+    Fila 33  Insumos perforación                    -> id=144 cat=CAMPAMENTO
+    Fila 34  Permisos perforación                   -> id=145 cat=CAMPAMENTO
+    Fila 35  Perforación pozos de agua              -> id=146 cat=CAMPAMENTO
+    Fila 36  Servicio geofisica                     -> id=148 cat=CAMPAMENTO
+    Fila 37  Combustible ciudad                     -> id=149 cat=CAMPAMENTO
+    Fila 38  Combustible vehiculos campamento       -> id=150 cat=CAMPAMENTO
+    Fila 39  GOM                                    -> id=151 cat=CAMPAMENTO
+    Fila 40  Catering campamento                    -> id=152 cat=CAMPAMENTO
+    Fila 41  Comedor San Antonio                    -> id=153 cat=CAMPAMENTO
+    Fila 42  Viandas para viaje                     -> id=154 cat=CAMPAMENTO
+    Fila 43  Infraestructura insumos                -> id=155 cat=CAMPAMENTO
+    Fila 44  Infraestructura servicios              -> id=156 cat=CAMPAMENTO
+    Fila 45  EPP                                    -> id=157 cat=CAMPAMENTO
+    Fila 46  Ropa de trabajo                        -> id=158 cat=CAMPAMENTO
+    Fila 47  Servicio higiene y seguridad           -> id=159 cat=CAMPAMENTO
+    Fila 49  Medioambiente IIA                      -> id=161 cat=CAMPAMENTO
+    Fila 51  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 52  Sueldos capitalizados                  -> id=164 cat=CAMPAMENTO
+    Fila 53  B. Uso Rodados                         -> id=165 cat=BIENES DE USO
+    Fila 54  B. Uso Maquinas                        -> id=166 cat=BIENES DE USO
+    Fila 55  B. Uso Muebles                         -> id=167 cat=BIENES DE USO
+    Fila 56  B. Uso Telefono                        -> id=168 cat=BIENES DE USO
+    Fila 57  B. Uso Notebook                        -> id=169 cat=BIENES DE USO
+    Fila 58  B. Uso Tablet                          -> id=170 cat=BIENES DE USO
+    Fila 59  B. Uso Impresora                       -> id=171 cat=BIENES DE USO
+    Fila 60  B. Uso Monitor                         -> id=172 cat=BIENES DE USO
+    Fila 61  TC ICBC a pagar                        -> id=173 cat=TARJETAS
+    Fila 62  TC MACRO a pagar                       -> id=174 cat=TARJETAS
+    Fila 63  Alquiler Oficina                       -> id=175 cat=ALQUILERES
+    Fila 64  Alquiler Otros                         -> id=176 cat=ALQUILERES
+    Fila 65  Alquiler Vehiculo                      -> id=177 cat=ALQUILERES
+    Fila 66  Gastos Bancarios                       -> id=178 cat=BANCARIOS Y FINANCIEROS
+    Fila 67  Intereses Bancarios                    -> id=179 cat=BANCARIOS Y FINANCIEROS
+    Fila 68  Comisiones Tarjetas de Crédito         -> id=180 cat=BANCARIOS Y FINANCIEROS
+    Fila 69  Comisiones Bancarios                   -> id=181 cat=BANCARIOS Y FINANCIEROS
+    Fila 70  Servicios Interbancarios               -> id=182 cat=BANCARIOS Y FINANCIEROS
+    Fila 71  Intereses Proveedores                  -> id=183 cat=BANCARIOS Y FINANCIEROS
+    Fila 72  Articulos de Limpieza                  -> id=184 cat=GASTOS DE OFICINA
+    Fila 73  Viveres Oficina                        -> id=185 cat=GASTOS DE OFICINA
+    Fila 74  Comidas Oficina                        -> id=186 cat=GASTOS DE OFICINA
+    Fila 75  Varios Oficina                         -> id=187 cat=GASTOS DE OFICINA
+    Fila 76  Honorarios Contables                   -> id=189 cat=HONORARIOS
+    Fila 77  Honorarios Legales                     -> id=162 cat=CAMPAMENTO
+    Fila 78  Honorarios Escribano                   -> id=190 cat=HONORARIOS
+    Fila 79  Honorarios Director                    -> id=191 cat=HONORARIOS
+    Fila 80  Honorarios Consultor                   -> id=192 cat=HONORARIOS
+    Fila 81  Multas e Intereses Impositivos         -> id=193 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 82  Autonomos                              -> id=194 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 83  Publicidad y Propaganda                -> id=195 cat=INSTITUCIONALES
+    Fila 84  Regalos Corporativos                   -> id=196 cat=INSTITUCIONALES
+    Fila 85  Donaciones                             -> id=197 cat=INSTITUCIONALES
+    Fila 86  Cuotas por Membresías                  -> id=198 cat=INSTITUCIONALES
+    Fila 87  Otros gastos Membresías                -> id=199 cat=INSTITUCIONALES
+    Fila 88  Alarma Mantenimiento                   -> id=200 cat=MANTENIMIENTO OFICINA
+    Fila 89  Reparacion de Maquinaria               -> id=201 cat=MANTENIMIENTO OFICINA
+    Fila 90  Reparacion y mantenimiento de oficina  -> id=202 cat=MANTENIMIENTO OFICINA
+    Fila 91  Repuestos                              -> id=203 cat=MANTENIMIENTO OFICINA
+    Fila 92  Reparación Equipos de Computación      -> id=204 cat=MANTENIMIENTO OFICINA
+    Fila 93  Insumos para Mantenimiento             -> id=205 cat=MANTENIMIENTO OFICINA
+    Fila 95  Alojamientos oficina                   -> id=207 cat=MOVILIDAD Y VIAJES
+    Fila 96  Remis Taxi                             -> id=208 cat=MOVILIDAD Y VIAJES
+    Fila 97  Combustible Oficina                    -> id=209 cat=MOVILIDAD Y VIAJES
+    Fila 98  Sueldos                                -> id=210 cat=PERSONAL
+    Fila 99  Capacitacion                           -> id=211 cat=PERSONAL
+    Fila 100 Preocupacionales                       -> id=212 cat=PERSONAL
+    Fila 101 Ropa de Trabajo Oficina                -> id=213 cat=PERSONAL
+    Fila 102 Seguros Accidentes de Trabajo          -> id=214 cat=SEGUROS
+    Fila 103 Otros Seguros                          -> id=215 cat=SEGUROS
+    Fila 104 Luz                                    -> id=216 cat=SERVICIOS
+    Fila 105 Alarma Servicio                        -> id=217 cat=SERVICIOS
+    Fila 106 Agua                                   -> id=218 cat=SERVICIOS
+    Fila 107 Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 108 Telefono                               -> id=134 cat=CAMPAMENTO
+
+--- 2. Cruce de cuentas y categorias - Compania: MINERA PEREGRINE ARGENTINA S.A.U. (id=2) ---------
+  Categorias del Excel vs product.category:
+    [EXISTE] FF                           -> id=21 (FF)
+    [EXISTE] BANCO                        -> id=22 (BANCO)
+    [EXISTE] ANTICIPOS                    -> id=23 (ANTICIPOS)
+    [EXISTE] CAMPAMENTO                   -> id=24 (CAMPAMENTO)
+    [EXISTE] BIENES DE USO                -> id=25 (BIENES DE USO)
+    [EXISTE] TARJETAS                     -> id=26 (TARJETAS)
+    [EXISTE] ALQUILERES                   -> id=27 (ALQUILERES)
+    [EXISTE] BANCARIOS Y FINANCIEROS      -> id=28 (BANCARIOS Y FINANCIEROS)
+    [EXISTE] GASTOS DE OFICINA            -> id=29 (GASTOS DE OFICINA)
+    [EXISTE] HONORARIOS                   -> id=30 (HONORARIOS)
+    [EXISTE] IMPUESTOS Y CONTRIBUCIONES   -> id=31 (IMPUESTOS Y CONTRIBUCIONES)
+    [EXISTE] INSTITUCIONALES              -> id=32 (INSTITUCIONALES)
+    [NUEVA ] MANTENIMIENTO               
+    [EXISTE] MOVILIDAD Y VIAJES           -> id=34 (MOVILIDAD Y VIAJES)
+    [EXISTE] PERSONAL                     -> id=35 (PERSONAL)
+    [EXISTE] SEGUROS                      -> id=36 (SEGUROS)
+    [EXISTE] SERVICIOS                    -> id=37 (SERVICIOS)
+  Cuentas exactas encontradas: 6 / 106 (sin cuenta en Excel: 1)
+  Cuentas NO encontradas por codigo exacto: 100
+    Fila 2   prod=FF Javier Robeto                       excel_cta=1.1.1.01.004   (FF JAVIER ROBETO                ) | por nombre: ninguna por nombre
+    Fila 3   prod=FF Francisco Poodts                    excel_cta=1.1.1.01.005   (FF FRANCISCO POODTS             ) | por nombre: ninguna por nombre
+    Fila 4   prod=FF Mariano Poodts                      excel_cta=1.1.1.01.006   (FF MARIANO POODTS               ) | por nombre: ninguna por nombre
+    Fila 5   prod=FF Ramon Molina                        excel_cta=1.1.1.01.007   (FF RAMON MOLINA                 ) | por nombre: ninguna por nombre
+    Fila 6   prod=FF Gustavo Avila                       excel_cta=1.1.1.01.008   (FF GUSTAVO AVILA                ) | por nombre: ninguna por nombre
+    Fila 7   prod=FF Moira Rothis                        excel_cta=1.1.1.01.009   (FF MOIRA ROTHIS                 ) | por nombre: ninguna por nombre
+    Fila 8   prod=FF Marcela Dan                         excel_cta=1.1.1.01.010   (FF MARCELA DAN                  ) | por nombre: ninguna por nombre
+    Fila 9   prod=FF Nelson Caram                        excel_cta=1.1.1.01.011   (FF NELSON CARAM                 ) | por nombre: ninguna por nombre
+    Fila 14  prod=InterCompany Accounts                  excel_cta=1.1.4.01.007   (InterCompany Accounts           ) | por nombre: ninguna por nombre
+    Fila 15  prod=Anticipos de Sueldos                   excel_cta=1.1.4.01.008   (Anticipos de Sueldos            ) | por nombre: ninguna por nombre
+    Fila 16  prod=Anticipos a Proveedores                excel_cta=1.1.4.01.014   (Anticipos a Proveedores         ) | por nombre: ninguna por nombre
+    Fila 17  prod=Pasajes avion                          excel_cta=1.2.1.01.001   (Viajes Capitalizados            ) | por nombre: ninguna por nombre
+    Fila 18  prod=Insumos campamento                     excel_cta=1.2.1.01.002   (Insumos de Campo Capitalizados  ) | por nombre: ninguna por nombre
+    Fila 19  prod=Fletes                                 excel_cta=1.2.1.01.003   (Apoyo Logístico Capitalizado    ) | por nombre: ninguna por nombre
+    Fila 20  prod=Servicios IT                           excel_cta=1.2.1.01.004   (Servicio de Computación Capitali) | por nombre: ninguna por nombre
+    Fila 21  prod=Contratos temporales capitalizados     excel_cta=1.2.1.01.005   (Personal de Contrato Capitalizad) | por nombre: ninguna por nombre
+    Fila 22  prod=Honorarios profesionales capitalizados excel_cta=1.2.1.01.008   (Honorarios Consultores Capitaliz) | por nombre: ninguna por nombre
+    Fila 23  prod=Telefono                               excel_cta=1.2.1.01.009   (Comunicaciones Capitalizado     ) | por nombre: ninguna por nombre
+    Fila 24  prod=Internet                               excel_cta=1.2.1.01.009   (Comunicaciones Capitalizado     ) | por nombre: ninguna por nombre
+    Fila 27  prod=Servicio vehiculos                     excel_cta=1.2.1.01.011   (Reparación de Vehículos Capitali) | por nombre: ninguna por nombre
+    Fila 28  prod=Servicio equipos                       excel_cta=1.2.1.01.011   (Reparación de Vehículos Capitali) | por nombre: ninguna por nombre
+    Fila 29  prod=Canon                                  excel_cta=1.2.1.01.012   (Licencias y Cateos Capitalizado ) | por nombre: ninguna por nombre
+    Fila 30  prod=Licencias                              excel_cta=1.2.1.01.012   (Licencias y Cateos Capitalizado ) | por nombre: ninguna por nombre
+    Fila 31  prod=Permisos                               excel_cta=1.2.1.01.012   (Licencias y Cateos Capitalizado ) | por nombre: ninguna por nombre
+    Fila 32  prod=Perforación                            excel_cta=1.2.1.01.013   (Perforaciones Capitalizado      ) | por nombre: ninguna por nombre
+    Fila 33  prod=Insumos perforación                    excel_cta=1.2.1.01.013   (Perforaciones Capitalizado      ) | por nombre: ninguna por nombre
+    Fila 34  prod=Permisos perforación                   excel_cta=1.2.1.01.013   (Perforaciones Capitalizado      ) | por nombre: ninguna por nombre
+    Fila 35  prod=Perforación pozos de agua              excel_cta=1.2.1.01.013   (Perforaciones Capitalizado      ) | por nombre: ninguna por nombre
+    Fila 36  prod=Servicio geofisica                     excel_cta=1.2.1.01.013   (Perforaciones Capitalizado      ) | por nombre: ninguna por nombre
+    Fila 37  prod=Combustible ciudad                     excel_cta=1.2.1.01.014   (Combustibles Capitalizado       ) | por nombre: ninguna por nombre
+    Fila 38  prod=Combustible vehiculos campamento       excel_cta=1.2.1.01.014   (Combustibles Capitalizado       ) | por nombre: ninguna por nombre
+    Fila 39  prod=GOM                                    excel_cta=1.2.1.01.014   (Combustibles Capitalizado       ) | por nombre: ninguna por nombre
+    Fila 40  prod=Catering campamento                    excel_cta=1.2.1.01.015   (Comidas y Víveres Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 41  prod=Comedor San Antonio                    excel_cta=1.2.1.01.015   (Comidas y Víveres Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 42  prod=Viandas para viaje                     excel_cta=1.2.1.01.015   (Comidas y Víveres Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 43  prod=Infraestructura insumos                excel_cta=1.2.1.01.016   (Infraestructura de Campamentos C) | por nombre: ninguna por nombre
+    Fila 44  prod=Infraestructura servicios              excel_cta=1.2.1.01.016   (Infraestructura de Campamentos C) | por nombre: ninguna por nombre
+    Fila 45  prod=EPP                                    excel_cta=1.2.1.01.017   (Accesorios de Seguridad Capitali) | por nombre: ninguna por nombre
+    Fila 46  prod=Ropa de trabajo                        excel_cta=1.2.1.01.017   (Accesorios de Seguridad Capitali) | por nombre: ninguna por nombre
+    Fila 47  prod=Servicio higiene y seguridad           excel_cta=1.2.1.01.017   (Accesorios de Seguridad Capitali) | por nombre: ninguna por nombre
+    Fila 49  prod=Medioambiente IIA                      excel_cta=1.2.1.01.021   (Impacto Ambiental Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 50  prod=Honorarios                             excel_cta=1.2.1.01.021   (Impacto Ambiental Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 51  prod=Permisos                               excel_cta=1.2.1.01.021   (Impacto Ambiental Capitalizado  ) | por nombre: ninguna por nombre
+    Fila 52  prod=Sueldos capitalizados                  excel_cta=1.2.1.01.024   (Sueldos Capitalizados           ) | por nombre: ninguna por nombre
+    Fila 53  prod=B. Uso Rodados                         excel_cta=1.2.3.02.001   (Valor de Origen Rodados         ) | por nombre: ninguna por nombre
+    Fila 54  prod=B. Uso Maquinas                        excel_cta=1.2.3.03.001   (Valor de Origen Maquinarias y Eq) | por nombre: ninguna por nombre
+    Fila 55  prod=B. Uso Muebles                         excel_cta=1.2.3.05.001   (Valor de Origen Muebles y Utiles) | por nombre: ninguna por nombre
+    Fila 56  prod=B. Uso Telefono                        excel_cta=1.2.3.06.001   (Valor de Origen Equipos de Compu) | por nombre: ninguna por nombre
+    Fila 57  prod=B. Uso Notebook                        excel_cta=1.2.3.06.001   (Valor de Origen Equipos de Compu) | por nombre: ninguna por nombre
+    Fila 58  prod=B. Uso Tablet                          excel_cta=1.2.3.06.001   (Valor de Origen Equipos de Compu) | por nombre: ninguna por nombre
+    Fila 59  prod=B. Uso Impresora                       excel_cta=1.2.3.06.001   (Valor de Origen Equipos de Compu) | por nombre: ninguna por nombre
+    Fila 60  prod=B. Uso Monitor                         excel_cta=1.2.3.06.001   (Valor de Origen Equipos de Compu) | por nombre: ninguna por nombre
+    Fila 61  prod=TC ICBC a pagar                        excel_cta=2.1.2.01.004   (TC ICBC a pagar                 ) | por nombre: ninguna por nombre
+    Fila 62  prod=TC MACRO a pagar                       excel_cta=2.1.2.01.005   (TC MACRO a pagar                ) | por nombre: ninguna por nombre
+    Fila 63  prod=Alquiler Oficina                       excel_cta=5.1.1.01.001   (Alquiler de oficina             ) | por nombre: ninguna por nombre
+    Fila 64  prod=Alquiler Otros                         excel_cta=5.1.1.01.002   (Alquiler - Varios               ) | por nombre: ninguna por nombre
+    Fila 65  prod=Alquiler Vehiculo                      excel_cta=5.1.1.01.003   (Alquiler de Rodados             ) | por nombre: ninguna por nombre
+    Fila 66  prod=Gastos Bancarios                       excel_cta=5.3.1.01.001   (Gastos Bancarios                ) | por nombre: ninguna por nombre
+    Fila 67  prod=Intereses Bancarios                    excel_cta=5.3.1.01.002   (Intereses Bancarios             ) | por nombre: ninguna por nombre
+    Fila 68  prod=Comisiones Tarjetas de Crédito         excel_cta=5.3.1.01.003   (Comisiones Tarjetas de Crédito  ) | por nombre: ninguna por nombre
+    Fila 69  prod=Comisiones Bancarios                   excel_cta=5.3.1.01.004   (Comisiones Bancarios            ) | por nombre: ninguna por nombre
+    Fila 70  prod=Servicios Interbancarios               excel_cta=5.3.1.01.005   (Servicios Interbancarios        ) | por nombre: ninguna por nombre
+    Fila 71  prod=Intereses Proveedores                  excel_cta=5.3.2.01.001   (Intereses Proveedores           ) | por nombre: ninguna por nombre
+    Fila 72  prod=Articulos de Limpieza                  excel_cta=5.1.3.01.006   (Articulos de Limpieza           ) | por nombre: ninguna por nombre
+    Fila 73  prod=Viveres Oficina                        excel_cta=5.5.3.01.007   (Almuerzos vs del personal       ) | por nombre: ninguna por nombre
+    Fila 74  prod=Comidas Oficina                        excel_cta=5.5.3.01.007   (Almuerzos vs del personal       ) | por nombre: ninguna por nombre
+    Fila 75  prod=Varios Oficina                         excel_cta=5.5.3.01.011   (Deudores Incobrables            ) | por nombre: ninguna por nombre
+    Fila 76  prod=Honorarios Contables                   excel_cta=5.2.2.01.001   (Honorarios de Contabilidad      ) | por nombre: ninguna por nombre
+    Fila 77  prod=Honorarios Legales                     excel_cta=5.2.2.01.002   (Honorarios Legales              ) | por nombre: ninguna por nombre
+    Fila 78  prod=Honorarios Escribano                   excel_cta=5.2.2.01.003   (Escribania                      ) | por nombre: ninguna por nombre
+    Fila 79  prod=Honorarios Director                    excel_cta=5.2.2.01.004   (Honorarios de Director          ) | por nombre: ninguna por nombre
+    Fila 80  prod=Honorarios Consultor                   excel_cta=5.2.2.01.006   (Honorarios de Consultoria       ) | por nombre: ninguna por nombre
+    Fila 81  prod=Multas e Intereses Impositivos         excel_cta=5.3.2.01.002   (Multas e Intereses Impositivos  ) | por nombre: ninguna por nombre
+    Fila 82  prod=Autonomos                              excel_cta=5.5.3.01.008   (Autonomos del personal          ) | por nombre: ninguna por nombre
+    Fila 83  prod=Publicidad y Propaganda                excel_cta=5.4.1.01.001   (Publicidad y Propaganda         ) | por nombre: ninguna por nombre
+    Fila 84  prod=Regalos Corporativos                   excel_cta=5.5.3.01.006   (Otros gastos de rrhh            ) | por nombre: ninguna por nombre
+    Fila 85  prod=Donaciones                             excel_cta=5.5.3.01.014   (Donaciones                      ) | por nombre: ninguna por nombre
+    Fila 86  prod=Cuotas por Membresías                  excel_cta=5.5.3.01.015   (Memberships/Prof. Dues          ) | por nombre: ninguna por nombre
+    Fila 87  prod=Otros gastos Membresías                excel_cta=5.5.3.01.015   (Memberships/Prof. Dues          ) | por nombre: ninguna por nombre
+    Fila 88  prod=Alarma Mantenimiento                   excel_cta=5.1.2.01.003   (Servicios de Seguridad          ) | por nombre: ninguna por nombre
+    Fila 89  prod=Reparacion de Maquinaria               excel_cta=5.1.3.01.001   (Reparación de Maquinarias       ) | por nombre: ninguna por nombre
+    Fila 90  prod=Reparacion y mantenimiento de oficina  excel_cta=5.1.3.01.002   (Reparacion y mantenimiento de of) | por nombre: ninguna por nombre
+    Fila 91  prod=Repuestos                              excel_cta=5.1.3.01.003   (Repuestos                       ) | por nombre: ninguna por nombre
+    Fila 92  prod=Reparación Equipos de Computación      excel_cta=5.1.3.01.004   (Reparación Equipos de Computació) | por nombre: ninguna por nombre
+    Fila 93  prod=Insumos para Mantenimiento             excel_cta=5.1.3.01.005   (Insumos para Mantenimiento      ) | por nombre: ninguna por nombre
+    Fila 94  prod=Fletes oficina                         excel_cta=5.1.4.01.001   (Fletes                          ) | por nombre: ninguna por nombre
+    Fila 95  prod=Alojamientos oficina                   excel_cta=5.1.4.01.002   (Alojamiento                     ) | por nombre: ninguna por nombre
+    Fila 96  prod=Remis Taxi                             excel_cta=5.5.3.01.003   (Gastos de Traslado              ) | por nombre: ninguna por nombre
+    Fila 97  prod=Combustible Oficina                    excel_cta=5.5.3.01.013   (Combustibles                    ) | por nombre: ninguna por nombre
+    Fila 98  prod=Sueldos                                excel_cta=5.2.1.01.001   (Sueldos                         ) | por nombre: ninguna por nombre
+    Fila 99  prod=Capacitacion                           excel_cta=5.5.3.01.001   (Capacitación                    ) | por nombre: ninguna por nombre
+    Fila 100 prod=Preocupacionales                       excel_cta=5.5.3.01.002   (Gastos Médicos                  ) | por nombre: ninguna por nombre
+    Fila 101 prod=Ropa de Trabajo Oficina                excel_cta=5.5.3.01.005   (Ropa de trabajo                 ) | por nombre: ninguna por nombre
+    Fila 102 prod=Seguros Accidentes de Trabajo          excel_cta=5.2.3.01.005   (Seguro de Accidente de Trabajo  ) | por nombre: ninguna por nombre
+    Fila 103 prod=Otros Seguros                          excel_cta=5.2.3.01.006   (Otros Seguros                   ) | por nombre: ninguna por nombre
+    Fila 104 prod=Luz                                    excel_cta=5.1.2.01.001   (Electricidad                    ) | por nombre: ninguna por nombre
+    Fila 105 prod=Alarma Servicio                        excel_cta=5.1.2.01.003   (Servicios de Seguridad          ) | por nombre: ninguna por nombre
+    Fila 106 prod=Agua                                   excel_cta=5.1.2.01.004   (Agua                            ) | por nombre: ninguna por nombre
+    Fila 107 prod=Internet                               excel_cta=5.1.2.01.005   (Internet                        ) | por nombre: ninguna por nombre
+    Fila 108 prod=Telefono                               excel_cta=5.1.2.01.006   (Telefonia                       ) | por nombre: ninguna por nombre
+  Cuentas encontradas con nombre distinto al Excel: 6
+    Fila 10  cta=1.1.1.02.003   | Excel=Banco Macro Cte. Cte.               | Odoo=Outstanding Receipts (type=asset_current)
+    Fila 12  cta=1.1.1.02.001   | Excel=ICBC Banco ALDE CC 0830/02103254/07 | Odoo=Banco Galicia MPA CC $ 0021457-1 081-6 (type=asset_cash)
+    Fila 13  cta=1.1.1.02.002   | Excel=ICBC Banco ALDE U$S 0830/11107300/9 | Odoo=Bank Suspense Account (type=asset_current)
+    Fila 25  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Facilities (type=asset_fixed)
+    Fila 26  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Facilities (type=asset_fixed)
+    Fila 48  cta=1.2.1.01.020   | Excel=Alquiler de Inmueble Capitalizado   | Odoo=Accumulated depreciation of facilities (type=asset_fixed)
+  Productos del Excel que ya existen por nombre en Odoo: 100
+    Fila 2   FF Javier Robeto                       -> id=110 cat=FF
+    Fila 3   FF Francisco Poodts                    -> id=111 cat=FF
+    Fila 4   FF Mariano Poodts                      -> id=112 cat=FF
+    Fila 5   FF Ramon Molina                        -> id=113 cat=FF
+    Fila 6   FF Gustavo Avila                       -> id=114 cat=FF
+    Fila 7   FF Moira Rothis                        -> id=115 cat=FF
+    Fila 8   FF Marcela Dan                         -> id=116 cat=FF
+    Fila 9   FF Nelson Caram                        -> id=117 cat=FF
+    Fila 14  InterCompany Accounts                  -> id=124 cat=ANTICIPOS
+    Fila 15  Anticipos de Sueldos                   -> id=125 cat=ANTICIPOS
+    Fila 16  Anticipos a Proveedores                -> id=126 cat=ANTICIPOS
+    Fila 17  Pasajes avion                          -> id=127 cat=CAMPAMENTO
+    Fila 18  Insumos campamento                     -> id=128 cat=CAMPAMENTO
+    Fila 19  Fletes                                 -> id=129 cat=CAMPAMENTO
+    Fila 20  Servicios IT                           -> id=130 cat=CAMPAMENTO
+    Fila 21  Contratos temporales capitalizados     -> id=132 cat=CAMPAMENTO
+    Fila 22  Honorarios profesionales capitalizados -> id=133 cat=CAMPAMENTO
+    Fila 23  Telefono                               -> id=134 cat=CAMPAMENTO
+    Fila 24  Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 25  Alquiler vehiculos campamento          -> id=136 cat=CAMPAMENTO
+    Fila 26  Alquiler equipos campamento            -> id=137 cat=CAMPAMENTO
+    Fila 27  Servicio vehiculos                     -> id=138 cat=CAMPAMENTO
+    Fila 28  Servicio equipos                       -> id=139 cat=CAMPAMENTO
+    Fila 29  Canon                                  -> id=140 cat=CAMPAMENTO
+    Fila 30  Licencias                              -> id=141 cat=CAMPAMENTO
+    Fila 31  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 32  Perforación                            -> id=143 cat=CAMPAMENTO
+    Fila 33  Insumos perforación                    -> id=144 cat=CAMPAMENTO
+    Fila 34  Permisos perforación                   -> id=145 cat=CAMPAMENTO
+    Fila 35  Perforación pozos de agua              -> id=146 cat=CAMPAMENTO
+    Fila 36  Servicio geofisica                     -> id=148 cat=CAMPAMENTO
+    Fila 37  Combustible ciudad                     -> id=149 cat=CAMPAMENTO
+    Fila 38  Combustible vehiculos campamento       -> id=150 cat=CAMPAMENTO
+    Fila 39  GOM                                    -> id=151 cat=CAMPAMENTO
+    Fila 40  Catering campamento                    -> id=152 cat=CAMPAMENTO
+    Fila 41  Comedor San Antonio                    -> id=153 cat=CAMPAMENTO
+    Fila 42  Viandas para viaje                     -> id=154 cat=CAMPAMENTO
+    Fila 43  Infraestructura insumos                -> id=155 cat=CAMPAMENTO
+    Fila 44  Infraestructura servicios              -> id=156 cat=CAMPAMENTO
+    Fila 45  EPP                                    -> id=157 cat=CAMPAMENTO
+    Fila 46  Ropa de trabajo                        -> id=158 cat=CAMPAMENTO
+    Fila 47  Servicio higiene y seguridad           -> id=159 cat=CAMPAMENTO
+    Fila 49  Medioambiente IIA                      -> id=161 cat=CAMPAMENTO
+    Fila 51  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 52  Sueldos capitalizados                  -> id=164 cat=CAMPAMENTO
+    Fila 53  B. Uso Rodados                         -> id=165 cat=BIENES DE USO
+    Fila 54  B. Uso Maquinas                        -> id=166 cat=BIENES DE USO
+    Fila 55  B. Uso Muebles                         -> id=167 cat=BIENES DE USO
+    Fila 56  B. Uso Telefono                        -> id=168 cat=BIENES DE USO
+    Fila 57  B. Uso Notebook                        -> id=169 cat=BIENES DE USO
+    Fila 58  B. Uso Tablet                          -> id=170 cat=BIENES DE USO
+    Fila 59  B. Uso Impresora                       -> id=171 cat=BIENES DE USO
+    Fila 60  B. Uso Monitor                         -> id=172 cat=BIENES DE USO
+    Fila 61  TC ICBC a pagar                        -> id=173 cat=TARJETAS
+    Fila 62  TC MACRO a pagar                       -> id=174 cat=TARJETAS
+    Fila 63  Alquiler Oficina                       -> id=175 cat=ALQUILERES
+    Fila 64  Alquiler Otros                         -> id=176 cat=ALQUILERES
+    Fila 65  Alquiler Vehiculo                      -> id=177 cat=ALQUILERES
+    Fila 66  Gastos Bancarios                       -> id=178 cat=BANCARIOS Y FINANCIEROS
+    Fila 67  Intereses Bancarios                    -> id=179 cat=BANCARIOS Y FINANCIEROS
+    Fila 68  Comisiones Tarjetas de Crédito         -> id=180 cat=BANCARIOS Y FINANCIEROS
+    Fila 69  Comisiones Bancarios                   -> id=181 cat=BANCARIOS Y FINANCIEROS
+    Fila 70  Servicios Interbancarios               -> id=182 cat=BANCARIOS Y FINANCIEROS
+    Fila 71  Intereses Proveedores                  -> id=183 cat=BANCARIOS Y FINANCIEROS
+    Fila 72  Articulos de Limpieza                  -> id=184 cat=GASTOS DE OFICINA
+    Fila 73  Viveres Oficina                        -> id=185 cat=GASTOS DE OFICINA
+    Fila 74  Comidas Oficina                        -> id=186 cat=GASTOS DE OFICINA
+    Fila 75  Varios Oficina                         -> id=187 cat=GASTOS DE OFICINA
+    Fila 76  Honorarios Contables                   -> id=189 cat=HONORARIOS
+    Fila 77  Honorarios Legales                     -> id=162 cat=CAMPAMENTO
+    Fila 78  Honorarios Escribano                   -> id=190 cat=HONORARIOS
+    Fila 79  Honorarios Director                    -> id=191 cat=HONORARIOS
+    Fila 80  Honorarios Consultor                   -> id=192 cat=HONORARIOS
+    Fila 81  Multas e Intereses Impositivos         -> id=193 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 82  Autonomos                              -> id=194 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 83  Publicidad y Propaganda                -> id=195 cat=INSTITUCIONALES
+    Fila 84  Regalos Corporativos                   -> id=196 cat=INSTITUCIONALES
+    Fila 85  Donaciones                             -> id=197 cat=INSTITUCIONALES
+    Fila 86  Cuotas por Membresías                  -> id=198 cat=INSTITUCIONALES
+    Fila 87  Otros gastos Membresías                -> id=199 cat=INSTITUCIONALES
+    Fila 88  Alarma Mantenimiento                   -> id=200 cat=MANTENIMIENTO OFICINA
+    Fila 89  Reparacion de Maquinaria               -> id=201 cat=MANTENIMIENTO OFICINA
+    Fila 90  Reparacion y mantenimiento de oficina  -> id=202 cat=MANTENIMIENTO OFICINA
+    Fila 91  Repuestos                              -> id=203 cat=MANTENIMIENTO OFICINA
+    Fila 92  Reparación Equipos de Computación      -> id=204 cat=MANTENIMIENTO OFICINA
+    Fila 93  Insumos para Mantenimiento             -> id=205 cat=MANTENIMIENTO OFICINA
+    Fila 95  Alojamientos oficina                   -> id=207 cat=MOVILIDAD Y VIAJES
+    Fila 96  Remis Taxi                             -> id=208 cat=MOVILIDAD Y VIAJES
+    Fila 97  Combustible Oficina                    -> id=209 cat=MOVILIDAD Y VIAJES
+    Fila 98  Sueldos                                -> id=210 cat=PERSONAL
+    Fila 99  Capacitacion                           -> id=211 cat=PERSONAL
+    Fila 100 Preocupacionales                       -> id=212 cat=PERSONAL
+    Fila 101 Ropa de Trabajo Oficina                -> id=213 cat=PERSONAL
+    Fila 102 Seguros Accidentes de Trabajo          -> id=214 cat=SEGUROS
+    Fila 103 Otros Seguros                          -> id=215 cat=SEGUROS
+    Fila 104 Luz                                    -> id=216 cat=SERVICIOS
+    Fila 105 Alarma Servicio                        -> id=217 cat=SERVICIOS
+    Fila 106 Agua                                   -> id=218 cat=SERVICIOS
+    Fila 107 Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 108 Telefono                               -> id=134 cat=CAMPAMENTO
+
+--- 2. Cruce de cuentas y categorias - Compania: MINERA EL TORO S.A. (id=5) -----------------------
+  Categorias del Excel vs product.category:
+    [EXISTE] FF                           -> id=21 (FF)
+    [EXISTE] BANCO                        -> id=22 (BANCO)
+    [EXISTE] ANTICIPOS                    -> id=23 (ANTICIPOS)
+    [EXISTE] CAMPAMENTO                   -> id=24 (CAMPAMENTO)
+    [EXISTE] BIENES DE USO                -> id=25 (BIENES DE USO)
+    [EXISTE] TARJETAS                     -> id=26 (TARJETAS)
+    [EXISTE] ALQUILERES                   -> id=27 (ALQUILERES)
+    [EXISTE] BANCARIOS Y FINANCIEROS      -> id=28 (BANCARIOS Y FINANCIEROS)
+    [EXISTE] GASTOS DE OFICINA            -> id=29 (GASTOS DE OFICINA)
+    [EXISTE] HONORARIOS                   -> id=30 (HONORARIOS)
+    [EXISTE] IMPUESTOS Y CONTRIBUCIONES   -> id=31 (IMPUESTOS Y CONTRIBUCIONES)
+    [EXISTE] INSTITUCIONALES              -> id=32 (INSTITUCIONALES)
+    [NUEVA ] MANTENIMIENTO               
+    [EXISTE] MOVILIDAD Y VIAJES           -> id=34 (MOVILIDAD Y VIAJES)
+    [EXISTE] PERSONAL                     -> id=35 (PERSONAL)
+    [EXISTE] SEGUROS                      -> id=36 (SEGUROS)
+    [EXISTE] SERVICIOS                    -> id=37 (SERVICIOS)
+  Cuentas exactas encontradas: 106 / 106 (sin cuenta en Excel: 1)
+  Cuentas NO encontradas por codigo exacto: 0
+  Cuentas encontradas con nombre distinto al Excel: 51
+    Fila 2   cta=1.1.1.01.004   | Excel=FF JAVIER ROBETO                    | Odoo=JAVIER ROBETO (type=asset_cash)
+    Fila 3   cta=1.1.1.01.005   | Excel=FF FRANCISCO POODTS                 | Odoo=FRANCISCO POODTS (type=asset_cash)
+    Fila 4   cta=1.1.1.01.006   | Excel=FF MARIANO POODTS                   | Odoo=MARIANO POODTS (type=asset_cash)
+    Fila 5   cta=1.1.1.01.007   | Excel=FF RAMON MOLINA                     | Odoo=RAMON MOLINA (type=asset_cash)
+    Fila 6   cta=1.1.1.01.008   | Excel=FF GUSTAVO AVILA                    | Odoo=GUSTAVO AVILA (type=asset_cash)
+    Fila 7   cta=1.1.1.01.009   | Excel=FF MOIRA ROTHIS                     | Odoo=MOIRA ROTHIS (type=asset_cash)
+    Fila 8   cta=1.1.1.01.010   | Excel=FF MARCELA DAN                      | Odoo=MARCELA DAN (type=asset_cash)
+    Fila 9   cta=1.1.1.01.011   | Excel=FF NELSON CARAM                     | Odoo=NELSON CARAM (type=asset_cash)
+    Fila 10  cta=1.1.1.02.003   | Excel=Banco Macro Cte. Cte.               | Odoo=Banco Macro CC 312709425429513 (type=asset_cash)
+    Fila 12  cta=1.1.1.02.001   | Excel=ICBC Banco ALDE CC 0830/02103254/07 | Odoo=ICBC Banco MET CC $ 0830/02101882/37 (type=asset_cash)
+    Fila 13  cta=1.1.1.02.002   | Excel=ICBC Banco ALDE U$S 0830/11107300/9 | Odoo=ICBC Banco MET U$S 0830/11111553/36 (type=asset_cash)
+    Fila 17  cta=1.2.1.01.001   | Excel=Viajes Capitalizados                | Odoo=Reg. Proy. AXI (type=asset_non_current)
+    Fila 18  cta=1.2.1.01.002   | Excel=Insumos de Campo Capitalizados      | Odoo=Restauracion del Sitio (type=asset_non_current)
+    Fila 19  cta=1.2.1.01.003   | Excel=Apoyo Logístico Capitalizado        | Odoo=Equipos e Instrumentos Capitalizados (type=asset_non_current)
+    Fila 20  cta=1.2.1.01.004   | Excel=Servicio de Computación Capitalizad | Odoo=Alojamientos Capitalizados (type=asset_non_current)
+    Fila 21  cta=1.2.1.01.005   | Excel=Personal de Contrato Capitalizado   | Odoo=Alquiler de Camionetas Capitalizados (type=asset_non_current)
+    Fila 22  cta=1.2.1.01.008   | Excel=Honorarios Consultores Capitalizado | Odoo=Comida y Agua Capitalizado (type=asset_non_current)
+    Fila 23  cta=1.2.1.01.009   | Excel=Comunicaciones Capitalizado         | Odoo=Comunicación Capitalizada (type=asset_non_current)
+    Fila 24  cta=1.2.1.01.009   | Excel=Comunicaciones Capitalizado         | Odoo=Comunicación Capitalizada (type=asset_non_current)
+    Fila 25  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Servicios Profesionales Capitalizados (type=asset_non_current)
+    Fila 26  cta=1.2.1.01.010   | Excel=Aquiler y Reparación Equipos Pesado | Odoo=Servicios Profesionales Capitalizados (type=asset_non_current)
+    Fila 27  cta=1.2.1.01.011   | Excel=Reparación de Vehículos Capitalizad | Odoo=Envios Capitalizados (type=asset_non_current)
+    Fila 28  cta=1.2.1.01.011   | Excel=Reparación de Vehículos Capitalizad | Odoo=Envios Capitalizados (type=asset_non_current)
+    Fila 29  cta=1.2.1.01.012   | Excel=Licencias y Cateos Capitalizado     | Odoo=Servicios de Seguridad Capitalizados (type=asset_non_current)
+    Fila 30  cta=1.2.1.01.012   | Excel=Licencias y Cateos Capitalizado     | Odoo=Servicios de Seguridad Capitalizados (type=asset_non_current)
+    Fila 31  cta=1.2.1.01.012   | Excel=Licencias y Cateos Capitalizado     | Odoo=Servicios de Seguridad Capitalizados (type=asset_non_current)
+    Fila 32  cta=1.2.1.01.013   | Excel=Perforaciones Capitalizado          | Odoo=Honorarios Legales Capitalizados (type=asset_non_current)
+    Fila 33  cta=1.2.1.01.013   | Excel=Perforaciones Capitalizado          | Odoo=Honorarios Legales Capitalizados (type=asset_non_current)
+    Fila 34  cta=1.2.1.01.013   | Excel=Perforaciones Capitalizado          | Odoo=Honorarios Legales Capitalizados (type=asset_non_current)
+    Fila 35  cta=1.2.1.01.013   | Excel=Perforaciones Capitalizado          | Odoo=Honorarios Legales Capitalizados (type=asset_non_current)
+    Fila 36  cta=1.2.1.01.013   | Excel=Perforaciones Capitalizado          | Odoo=Honorarios Legales Capitalizados (type=asset_non_current)
+    Fila 37  cta=1.2.1.01.014   | Excel=Combustibles Capitalizado           | Odoo=Reparación de Maquinarias Capitalizados (type=asset_non_current)
+    Fila 38  cta=1.2.1.01.014   | Excel=Combustibles Capitalizado           | Odoo=Reparación de Maquinarias Capitalizados (type=asset_non_current)
+    Fila 39  cta=1.2.1.01.014   | Excel=Combustibles Capitalizado           | Odoo=Reparación de Maquinarias Capitalizados (type=asset_non_current)
+    Fila 40  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Gastos de Traslado Capitalizados (type=asset_non_current)
+    Fila 41  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Gastos de Traslado Capitalizados (type=asset_non_current)
+    Fila 42  cta=1.2.1.01.015   | Excel=Comidas y Víveres Capitalizado      | Odoo=Gastos de Traslado Capitalizados (type=asset_non_current)
+    Fila 43  cta=1.2.1.01.016   | Excel=Infraestructura de Campamentos Capi | Odoo=Seguro de rodados Capitalizados (type=asset_non_current)
+    Fila 44  cta=1.2.1.01.016   | Excel=Infraestructura de Campamentos Capi | Odoo=Seguro de rodados Capitalizados (type=asset_non_current)
+    Fila 45  cta=1.2.1.01.017   | Excel=Accesorios de Seguridad Capitalizad | Odoo=Sueldos Capitalizados (type=asset_non_current)
+    Fila 46  cta=1.2.1.01.017   | Excel=Accesorios de Seguridad Capitalizad | Odoo=Sueldos Capitalizados (type=asset_non_current)
+    Fila 47  cta=1.2.1.01.017   | Excel=Accesorios de Seguridad Capitalizad | Odoo=Sueldos Capitalizados (type=asset_non_current)
+    Fila 48  cta=1.2.1.01.020   | Excel=Alquiler de Inmueble Capitalizado   | Odoo=Servicio de Analisis de Rocas Capitalizados (type=asset_non_current)
+    Fila 49  cta=1.2.1.01.021   | Excel=Impacto Ambiental Capitalizado      | Odoo=Servicios por Caminos y Trincheras Capitalizados (type=asset_non_current)
+    Fila 50  cta=1.2.1.01.021   | Excel=Impacto Ambiental Capitalizado      | Odoo=Servicios por Caminos y Trincheras Capitalizados (type=asset_non_current)
+    Fila 51  cta=1.2.1.01.021   | Excel=Impacto Ambiental Capitalizado      | Odoo=Servicios por Caminos y Trincheras Capitalizados (type=asset_non_current)
+    Fila 52  cta=1.2.1.01.024   | Excel=Sueldos Capitalizados               | Odoo=Servicios por Sellados, ped.cateo,prop. Capitalizados (type=asset_non_current)
+    Fila 61  cta=2.1.2.01.004   | Excel=TC ICBC a pagar                     | Odoo=TC ICBC (type=liability_payable)
+    Fila 62  cta=2.1.2.01.005   | Excel=TC MACRO a pagar                    | Odoo=TC Macro (type=liability_payable)
+    Fila 79  cta=5.2.2.01.004   | Excel=Honorarios de Director              | Odoo=Honorarios Legales (type=expense)
+    Fila 80  cta=5.2.2.01.006   | Excel=Honorarios de Consultoria           | Odoo=Servicios por Sellados, ped.cateo,prop. (type=expense)
+  Productos del Excel que ya existen por nombre en Odoo: 100
+    Fila 2   FF Javier Robeto                       -> id=110 cat=FF
+    Fila 3   FF Francisco Poodts                    -> id=111 cat=FF
+    Fila 4   FF Mariano Poodts                      -> id=112 cat=FF
+    Fila 5   FF Ramon Molina                        -> id=113 cat=FF
+    Fila 6   FF Gustavo Avila                       -> id=114 cat=FF
+    Fila 7   FF Moira Rothis                        -> id=115 cat=FF
+    Fila 8   FF Marcela Dan                         -> id=116 cat=FF
+    Fila 9   FF Nelson Caram                        -> id=117 cat=FF
+    Fila 14  InterCompany Accounts                  -> id=124 cat=ANTICIPOS
+    Fila 15  Anticipos de Sueldos                   -> id=125 cat=ANTICIPOS
+    Fila 16  Anticipos a Proveedores                -> id=126 cat=ANTICIPOS
+    Fila 17  Pasajes avion                          -> id=127 cat=CAMPAMENTO
+    Fila 18  Insumos campamento                     -> id=128 cat=CAMPAMENTO
+    Fila 19  Fletes                                 -> id=129 cat=CAMPAMENTO
+    Fila 20  Servicios IT                           -> id=130 cat=CAMPAMENTO
+    Fila 21  Contratos temporales capitalizados     -> id=132 cat=CAMPAMENTO
+    Fila 22  Honorarios profesionales capitalizados -> id=133 cat=CAMPAMENTO
+    Fila 23  Telefono                               -> id=134 cat=CAMPAMENTO
+    Fila 24  Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 25  Alquiler vehiculos campamento          -> id=136 cat=CAMPAMENTO
+    Fila 26  Alquiler equipos campamento            -> id=137 cat=CAMPAMENTO
+    Fila 27  Servicio vehiculos                     -> id=138 cat=CAMPAMENTO
+    Fila 28  Servicio equipos                       -> id=139 cat=CAMPAMENTO
+    Fila 29  Canon                                  -> id=140 cat=CAMPAMENTO
+    Fila 30  Licencias                              -> id=141 cat=CAMPAMENTO
+    Fila 31  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 32  Perforación                            -> id=143 cat=CAMPAMENTO
+    Fila 33  Insumos perforación                    -> id=144 cat=CAMPAMENTO
+    Fila 34  Permisos perforación                   -> id=145 cat=CAMPAMENTO
+    Fila 35  Perforación pozos de agua              -> id=146 cat=CAMPAMENTO
+    Fila 36  Servicio geofisica                     -> id=148 cat=CAMPAMENTO
+    Fila 37  Combustible ciudad                     -> id=149 cat=CAMPAMENTO
+    Fila 38  Combustible vehiculos campamento       -> id=150 cat=CAMPAMENTO
+    Fila 39  GOM                                    -> id=151 cat=CAMPAMENTO
+    Fila 40  Catering campamento                    -> id=152 cat=CAMPAMENTO
+    Fila 41  Comedor San Antonio                    -> id=153 cat=CAMPAMENTO
+    Fila 42  Viandas para viaje                     -> id=154 cat=CAMPAMENTO
+    Fila 43  Infraestructura insumos                -> id=155 cat=CAMPAMENTO
+    Fila 44  Infraestructura servicios              -> id=156 cat=CAMPAMENTO
+    Fila 45  EPP                                    -> id=157 cat=CAMPAMENTO
+    Fila 46  Ropa de trabajo                        -> id=158 cat=CAMPAMENTO
+    Fila 47  Servicio higiene y seguridad           -> id=159 cat=CAMPAMENTO
+    Fila 49  Medioambiente IIA                      -> id=161 cat=CAMPAMENTO
+    Fila 51  Permisos                               -> id=142 cat=CAMPAMENTO
+    Fila 52  Sueldos capitalizados                  -> id=164 cat=CAMPAMENTO
+    Fila 53  B. Uso Rodados                         -> id=165 cat=BIENES DE USO
+    Fila 54  B. Uso Maquinas                        -> id=166 cat=BIENES DE USO
+    Fila 55  B. Uso Muebles                         -> id=167 cat=BIENES DE USO
+    Fila 56  B. Uso Telefono                        -> id=168 cat=BIENES DE USO
+    Fila 57  B. Uso Notebook                        -> id=169 cat=BIENES DE USO
+    Fila 58  B. Uso Tablet                          -> id=170 cat=BIENES DE USO
+    Fila 59  B. Uso Impresora                       -> id=171 cat=BIENES DE USO
+    Fila 60  B. Uso Monitor                         -> id=172 cat=BIENES DE USO
+    Fila 61  TC ICBC a pagar                        -> id=173 cat=TARJETAS
+    Fila 62  TC MACRO a pagar                       -> id=174 cat=TARJETAS
+    Fila 63  Alquiler Oficina                       -> id=175 cat=ALQUILERES
+    Fila 64  Alquiler Otros                         -> id=176 cat=ALQUILERES
+    Fila 65  Alquiler Vehiculo                      -> id=177 cat=ALQUILERES
+    Fila 66  Gastos Bancarios                       -> id=178 cat=BANCARIOS Y FINANCIEROS
+    Fila 67  Intereses Bancarios                    -> id=179 cat=BANCARIOS Y FINANCIEROS
+    Fila 68  Comisiones Tarjetas de Crédito         -> id=180 cat=BANCARIOS Y FINANCIEROS
+    Fila 69  Comisiones Bancarios                   -> id=181 cat=BANCARIOS Y FINANCIEROS
+    Fila 70  Servicios Interbancarios               -> id=182 cat=BANCARIOS Y FINANCIEROS
+    Fila 71  Intereses Proveedores                  -> id=183 cat=BANCARIOS Y FINANCIEROS
+    Fila 72  Articulos de Limpieza                  -> id=184 cat=GASTOS DE OFICINA
+    Fila 73  Viveres Oficina                        -> id=185 cat=GASTOS DE OFICINA
+    Fila 74  Comidas Oficina                        -> id=186 cat=GASTOS DE OFICINA
+    Fila 75  Varios Oficina                         -> id=187 cat=GASTOS DE OFICINA
+    Fila 76  Honorarios Contables                   -> id=189 cat=HONORARIOS
+    Fila 77  Honorarios Legales                     -> id=162 cat=CAMPAMENTO
+    Fila 78  Honorarios Escribano                   -> id=190 cat=HONORARIOS
+    Fila 79  Honorarios Director                    -> id=191 cat=HONORARIOS
+    Fila 80  Honorarios Consultor                   -> id=192 cat=HONORARIOS
+    Fila 81  Multas e Intereses Impositivos         -> id=193 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 82  Autonomos                              -> id=194 cat=IMPUESTOS Y CONTRIBUCIONES
+    Fila 83  Publicidad y Propaganda                -> id=195 cat=INSTITUCIONALES
+    Fila 84  Regalos Corporativos                   -> id=196 cat=INSTITUCIONALES
+    Fila 85  Donaciones                             -> id=197 cat=INSTITUCIONALES
+    Fila 86  Cuotas por Membresías                  -> id=198 cat=INSTITUCIONALES
+    Fila 87  Otros gastos Membresías                -> id=199 cat=INSTITUCIONALES
+    Fila 88  Alarma Mantenimiento                   -> id=200 cat=MANTENIMIENTO OFICINA
+    Fila 89  Reparacion de Maquinaria               -> id=201 cat=MANTENIMIENTO OFICINA
+    Fila 90  Reparacion y mantenimiento de oficina  -> id=202 cat=MANTENIMIENTO OFICINA
+    Fila 91  Repuestos                              -> id=203 cat=MANTENIMIENTO OFICINA
+    Fila 92  Reparación Equipos de Computación      -> id=204 cat=MANTENIMIENTO OFICINA
+    Fila 93  Insumos para Mantenimiento             -> id=205 cat=MANTENIMIENTO OFICINA
+    Fila 95  Alojamientos oficina                   -> id=207 cat=MOVILIDAD Y VIAJES
+    Fila 96  Remis Taxi                             -> id=208 cat=MOVILIDAD Y VIAJES
+    Fila 97  Combustible Oficina                    -> id=209 cat=MOVILIDAD Y VIAJES
+    Fila 98  Sueldos                                -> id=210 cat=PERSONAL
+    Fila 99  Capacitacion                           -> id=211 cat=PERSONAL
+    Fila 100 Preocupacionales                       -> id=212 cat=PERSONAL
+    Fila 101 Ropa de Trabajo Oficina                -> id=213 cat=PERSONAL
+    Fila 102 Seguros Accidentes de Trabajo          -> id=214 cat=SEGUROS
+    Fila 103 Otros Seguros                          -> id=215 cat=SEGUROS
+    Fila 104 Luz                                    -> id=216 cat=SERVICIOS
+    Fila 105 Alarma Servicio                        -> id=217 cat=SERVICIOS
+    Fila 106 Agua                                   -> id=218 cat=SERVICIOS
+    Fila 107 Internet                               -> id=135 cat=CAMPAMENTO
+    Fila 108 Telefono                               -> id=134 cat=CAMPAMENTO
+
+--- 3. Simulacion DRY-RUN ORM (con rollback obligatorio) en ALDEBARAN ARGENTINA S.A. --------------
+Resumen DRY-RUN (rollback ejecutado, 0 cambios guardados):
+  Categorias simuladas creadas: 1
+  Productos simulados creados : 103
+  Filas saltadas (sin cta / cta no encontrada / dup Excel): 4
+  Errores ORM                 : 0

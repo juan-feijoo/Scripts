@@ -1,0 +1,543 @@
+
+====================================================================================================
+01 - ENTORNO Y VERSION DE ODOO
+====================================================================================================
+Odoo release: 19.0+e
+Version info: (19, 0, 0, 'final', 0, 'e')
+DB: outsource-argentina-aldebaran-staging-42828904
+
+--- Companias (res.company) -----------------------------------------------------------------------
+  account_fiscal_country_id                     Argentina (id=10)
+  anglo_saxon_accounting                        False
+  chart_template                                ar_ri
+  country_id                                    Argentina (id=10)
+  currency_id                                   ARS (id=19)
+  id                                            1
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  name                                          ALDEBARAN ARGENTINA S.A.
+  vat                                           30708947276
+  account_fiscal_country_id                     Argentina (id=10)
+  anglo_saxon_accounting                        False
+  chart_template                                ar_ri
+  country_id                                    Argentina (id=10)
+  currency_id                                   ARS (id=19)
+  id                                            2
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  name                                          MINERA PEREGRINE ARGENTINA S.A.U.
+  vat                                           30709335363
+  account_fiscal_country_id                     Argentina (id=10)
+  anglo_saxon_accounting                        False
+  chart_template                                ar_ri
+  country_id                                    Argentina (id=10)
+  currency_id                                   ARS (id=19)
+  id                                            5
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  name                                          MINERA EL TORO S.A.
+  vat                                           30709707147
+
+--- Modulos clave instalados ----------------------------------------------------------------------
+  account                   state=installed    ver=19.0.1.5
+  account_accountant        state=installed    ver=19.0.1.1
+  account_asset             state=installed    ver=19.0.1.0
+  analytic                  state=installed    ver=19.0.1.2
+  l10n_ar                   state=installed    ver=19.0.3.7
+  l10n_ar_edi               state=installed    ver=19.0.1.1
+  l10n_ar_reports           state=installed    ver=19.0.1.0
+  product                   state=installed    ver=19.0.1.2
+  purchase                  state=installed    ver=19.0.1.2
+  sale                      state=installed    ver=19.0.1.2
+  sale_management           state=installed    ver=19.0.1.0
+  stock                     state=installed    ver=19.0.1.1
+  stock_account             state=installed    ver=19.0.1.1
+
+--- Modulos custom / terceros instalados ----------------------------------------------------------
+  account_accountant_ux               author=ADHOC SA                       ver=19.0.1.21.0
+  account_background_post             author=ADHOC SA                       ver=19.0.1.10.0
+  account_balance_import              author=ADHOC SA                       ver=19.0.1.10.0
+  account_balance_import_checks       author=ADHOC SA                       ver=19.0.1.3.0
+  account_internal_transfer           author=ADHOC SA                       ver=19.0.1.5.0
+  account_payment_pro                 author=ADHOC SA                       ver=19.0.3.4.0
+  account_payment_pro_receiptbook     author=ADHOC SA                       ver=19.0.2.6.0
+  account_payment_ux                  author=ADHOC SA                       ver=19.0.1.1.0
+  account_ux                          author=ADHOC SA                       ver=19.0.1.33.0
+  accountant_internal_transfer        author=ADHOC SA                       ver=19.0.1.0.0
+  html_editor                         author=odoo                           ver=19.0.1.0
+  l10n_ar                             author=ADHOC SA                       ver=19.0.3.7
+  l10n_ar_bank                        author=ADHOC SA                       ver=19.0.1.1.0
+  l10n_ar_currency_update             author=ADHOC SA,Odoo Community Association (OCA) ver=19.0.1.1.0
+  l10n_ar_edi                         author=ADHOC SA                       ver=19.0.1.1
+  l10n_ar_edi_payment_pro             author=ADHOC SA                       ver=19.0.1.0.0
+  l10n_ar_edi_ux                      author=ADHOC SA                       ver=19.0.1.9.0
+  l10n_ar_payment_bundle              author=ADHOC SA                       ver=19.0.1.15.0
+  l10n_ar_reports                     author=ADHOC SA                       ver=19.0.1.0
+  l10n_ar_tax                         author=ADHOC SA,Odoo Community Association (OCA) ver=19.0.1.39.0
+  l10n_ar_ux                          author=ADHOC SA                       ver=19.0.1.14.0
+  l10n_ar_withholding                 author=ADHOC SA                       ver=19.0.1.0
+  l10n_latam_check                    author=ADHOC SA                       ver=19.0.1.0.0
+  l10n_latam_check_ux                 author=ADHOC SA                       ver=19.0.2.5.0
+  l10n_latam_invoice_document         author=ADHOC SA                       ver=19.0.1.1
+  stock_account_ux                    author=ADHOC SA                       ver=19.0.1.7.0
+
+--- Campos clave en product.template --------------------------------------------------------------
+  name                             type=char         req=True  comp_dep=False
+  default_code                     type=char         req=False comp_dep=False
+  type                             type=selection    req=True  comp_dep=False selection=[('consu', 'Goods'), ('service', 'Service'), ('combo', 'Combo')]
+  detailed_type                    <NO EXISTE>
+  is_storable                      type=boolean      req=False comp_dep=False
+  categ_id                         type=many2one     req=False comp_dep=False
+  sale_ok                          type=boolean      req=False comp_dep=False
+  purchase_ok                      type=boolean      req=False comp_dep=False
+  uom_id                           type=many2one     req=True  comp_dep=False
+  uom_po_id                        <NO EXISTE>
+  company_id                       type=many2one     req=False comp_dep=False
+  property_account_income_id       type=many2one     req=False comp_dep=True 
+  property_account_expense_id      type=many2one     req=False comp_dep=True 
+  taxes_id                         type=many2many    req=False comp_dep=False
+  supplier_taxes_id                type=many2many    req=False comp_dep=False
+  asset_category_id                <NO EXISTE>
+  can_be_expensed                  <NO EXISTE>
+
+--- Campos custom / l10n en product.template ------------------------------------------------------
+  l10n_ar_ncm_code                    type=char         req=False
+
+--- Campos clave en product.category --------------------------------------------------------------
+  name                                     type=char         comp_dep=False
+  complete_name                            type=char         comp_dep=False
+  parent_id                                type=many2one     comp_dep=False
+  property_account_income_categ_id         type=many2one     comp_dep=True
+  property_account_expense_categ_id        type=many2one     comp_dep=True
+  property_valuation                       type=selection    comp_dep=True
+  property_cost_method                     type=selection    comp_dep=True
+  property_stock_account_input_categ_id    <NO EXISTE>
+  property_stock_account_output_categ_id   <NO EXISTE>
+  property_stock_valuation_account_id      type=many2one     comp_dep=True
+
+--- Campos clave en account.account ---------------------------------------------------------------
+  code                      type=char         req=False
+  name                      type=char         req=True
+  account_type              type=selection    req=True
+  company_id                <NO EXISTE>
+  company_ids               type=many2many    req=True
+  deprecated                <NO EXISTE>
+  reconcile                 type=boolean      req=False
+
+--- Impuestos activos (account.tax) ---------------------------------------------------------------
+  [Compania ALDEBARAN ARGENTINA S.A. (id=1)]
+    id=78   use=none       amt=0.0     name=WTH SUSS
+    id=79   use=none       amt=1.0     name=IIBB WTH CABA
+    id=80   use=none       amt=1.0     name=IIBB WTH PBA
+    id=81   use=none       amt=1.0     name=IIBB WTH C
+    id=82   use=none       amt=1.0     name=IIBB WTH CBA
+    id=83   use=none       amt=1.0     name=IIBB WTH CTS
+    id=84   use=none       amt=1.0     name=IIBB WTH ER
+    id=85   use=none       amt=1.0     name=IIBB WTH J
+    id=86   use=none       amt=1.0     name=IIBB WTH MZA
+    id=87   use=none       amt=1.0     name=IIBB WTH LR
+    id=88   use=none       amt=1.0     name=IIBB WTH S
+    id=89   use=none       amt=1.0     name=IIBB WTH SJ
+    id=90   use=none       amt=1.0     name=IIBB WTH SL
+    id=91   use=none       amt=1.0     name=IIBB WTH SF
+    id=92   use=none       amt=1.0     name=IIBB WTH SE
+    id=93   use=none       amt=1.0     name=IIBB WTH T
+    id=94   use=none       amt=1.0     name=IIBB WTH CHO
+    id=95   use=none       amt=1.0     name=IIBB WTH CHT
+    id=96   use=none       amt=1.0     name=IIBB WTH F
+    id=97   use=none       amt=1.0     name=IIBB WTH MS
+    id=98   use=none       amt=1.0     name=IIBB WTH N
+    id=99   use=none       amt=1.0     name=IIBB WTH LP
+    id=100  use=none       amt=1.0     name=IIBB WTH RN
+    id=101  use=none       amt=1.0     name=IIBB WTH SC
+    id=102  use=none       amt=1.0     name=IIBB WTH TAIS
+    id=103  use=none       amt=0.0     name=WTH SUSS
+    id=104  use=none       amt=0.0     name=Profits WTH
+    id=105  use=none       amt=0.0     name=IIBB WTH CABA 0%
+    id=106  use=none       amt=0.0     name=IIBB WTH PBA 0%
+    id=107  use=none       amt=0.0     name=IIBB WTH C 0%
+    id=108  use=none       amt=0.0     name=IIBB WTH CBA 0%
+    id=109  use=none       amt=0.0     name=IIBB WTH CTS 0%
+    id=110  use=none       amt=0.0     name=IIBB WTH ER 0%
+    id=111  use=none       amt=0.0     name=IIBB WTH J 0%
+    id=112  use=none       amt=0.0     name=IIBB WTH MZA 0%
+    id=113  use=none       amt=0.0     name=IIBB WTH LR 0%
+    id=114  use=none       amt=0.0     name=IIBB WTH S 0%
+    id=115  use=none       amt=0.0     name=IIBB WTH SJ 0%
+    id=116  use=none       amt=0.0     name=IIBB WTH SL 0%
+    id=117  use=none       amt=0.0     name=IIBB WTH SF 0%
+    id=118  use=none       amt=0.0     name=IIBB WTH SE 0%
+    id=119  use=none       amt=0.0     name=IIBB WTH T 0%
+    id=120  use=none       amt=0.0     name=IIBB WTH CHO 0%
+    id=121  use=none       amt=0.0     name=IIBB WTH CHT 0%
+    id=122  use=none       amt=0.0     name=IIBB WTH F 0%
+    id=123  use=none       amt=0.0     name=IIBB WTH MS 0%
+    id=124  use=none       amt=0.0     name=IIBB WTH N 0%
+    id=125  use=none       amt=0.0     name=IIBB WTH LP 0%
+    id=126  use=none       amt=0.0     name=IIBB WTH RN 0%
+    id=127  use=none       amt=0.0     name=IIBB WTH SC 0%
+    id=128  use=none       amt=0.0     name=IIBB WTH TAIS 0%
+    id=129  use=none       amt=0.0     name=VAT WTH
+    id=130  use=none       amt=3.0     name=Profits WTH regimen 19 inscripto
+    id=131  use=none       amt=6.0     name=Profits WTH regimen 21 inscripto
+    id=132  use=none       amt=6.0     name=Profits WTH regimen 30 inscripto
+    id=133  use=none       amt=6.0     name=Profits WTH regimen 31 inscripto
+    id=134  use=none       amt=6.0     name=Profits WTH regimen 32 inscripto
+    id=135  use=none       amt=6.0     name=Profits WTH regimen 35 inscripto
+    id=136  use=none       amt=6.0     name=Profits WTH regimen 43 inscripto
+    id=137  use=none       amt=6.0     name=Profits WTH regimen 51 inscripto
+    id=138  use=none       amt=2.0     name=Profits WTH regimen 78 inscripto
+    id=139  use=none       amt=2.0     name=Profits WTH regimen 86 inscripto
+    id=140  use=none       amt=-1.0    name=Profits WTH regimen 110 inscripto
+    id=141  use=none       amt=2.0     name=Profits WTH regimen 94 inscripto
+    id=142  use=none       amt=-1.0    name=Profits WTH regimen 25 inscripto
+    id=143  use=none       amt=-1.0    name=Profits WTH regimen 116I inscripto
+    id=144  use=none       amt=-1.0    name=Profits WTH regimen 116II inscripto
+    id=145  use=none       amt=-1.0    name=Profits WTH regimen 119 inscripto
+    id=146  use=none       amt=-1.0    name=Profits WTH regimen 124 inscripto
+    id=147  use=none       amt=0.25    name=Profits WTH regimen 95 inscripto
+    id=148  use=none       amt=0.5     name=Profits WTH regimen 53 inscripto
+    id=149  use=none       amt=0.5     name=Profits WTH regimen 55 inscripto
+    id=150  use=none       amt=7.0     name=Profits WTH regimen 60 inscripto
+    id=151  use=none       amt=13.0    name=Profits WTH regimen 61 inscripto
+    id=152  use=none       amt=0.5     name=Profits WTH regimen 111 inscripto
+    id=153  use=none       amt=3.0     name=Profits WTH regimen 112 inscripto
+    id=154  use=none       amt=3.0     name=Profits WTH regimen 113 inscripto
+    id=155  use=none       amt=2.0     name=Profits WTH regimen 779 inscripto
+    id=156  use=none       amt=2.0     name=Profits WTH regimen 780 inscripto
+    id=157  use=none       amt=6.0     name=Profits WTH regimen 99 inscripto
+    id=158  use=none       amt=3.0     name=Profits WTH regimen 965 inscripto
+    id=159  use=none       amt=0.0     name=VAT WTH
+    id=5    use=purchase   amt=1.0     name=P. IIBB CABA
+    id=6    use=purchase   amt=1.0     name=P. IIBB PBA
+    id=7    use=purchase   amt=1.0     name=P. IIBB C
+    id=8    use=purchase   amt=1.0     name=P. IIBB CBA
+    id=9    use=purchase   amt=1.0     name=P. IIBB CTS
+    id=10   use=purchase   amt=1.0     name=P. IIBB ER
+    id=11   use=purchase   amt=1.0     name=P. IIBB J
+    id=12   use=purchase   amt=1.0     name=P. IIBB MZA
+    id=13   use=purchase   amt=1.0     name=P. IIBB LR
+    id=14   use=purchase   amt=1.0     name=P. IIBB S
+    id=15   use=purchase   amt=1.0     name=P. IIBB SJ
+    id=16   use=purchase   amt=1.0     name=P. IIBB SL
+    id=17   use=purchase   amt=1.0     name=P. IIBB SF
+    id=18   use=purchase   amt=1.0     name=P. IIBB SE
+    id=19   use=purchase   amt=1.0     name=P. IIBB T
+    id=20   use=purchase   amt=1.0     name=P. IIBB CHO
+    id=21   use=purchase   amt=1.0     name=P. IIBB CHT
+    id=22   use=purchase   amt=1.0     name=P. IIBB F
+    id=23   use=purchase   amt=1.0     name=P. IIBB MS
+    id=24   use=purchase   amt=1.0     name=P. IIBB N
+    id=25   use=purchase   amt=1.0     name=P. IIBB LP
+    id=26   use=purchase   amt=1.0     name=P. IIBB RN
+    id=27   use=purchase   amt=1.0     name=P. IIBB SC
+    id=28   use=purchase   amt=1.0     name=P. IIBB TAIS
+    id=29   use=purchase   amt=1.0     name=Other taxes
+    id=30   use=purchase   amt=1.0     name=Internal taxes
+    id=33   use=purchase   amt=1.0     name=Perc Profits
+    id=59   use=purchase   amt=0.0     name=0% NA
+    id=61   use=purchase   amt=0.0     name=0% NT
+    id=63   use=purchase   amt=0.0     name=0% EXEMPT
+    id=65   use=purchase   amt=0.0     name=VAT 0%
+    id=67   use=purchase   amt=10.5    name=VAT 10.5%
+    id=69   use=purchase   amt=21.0    name=VAT 21%
+    id=71   use=purchase   amt=27.0    name=VAT 27%
+    id=76   use=purchase   amt=1.0     name=Perc VAT
+    id=77   use=purchase   amt=20.0    name=VAT 20%
+    id=60   use=sale       amt=0.0     name=0% NT
+    id=62   use=sale       amt=0.0     name=0% EXEMPT
+    id=64   use=sale       amt=0.0     name=VAT 0%
+    id=66   use=sale       amt=10.5    name=VAT 10.5%
+    id=68   use=sale       amt=21.0    name=VAT 21%
+    id=70   use=sale       amt=27.0    name=VAT 27%
+  [Compania MINERA PEREGRINE ARGENTINA S.A.U. (id=2)]
+    id=853  use=none       amt=0.0     name=WTH SUSS
+    id=854  use=none       amt=1.0     name=IIBB WTH CABA
+    id=855  use=none       amt=1.0     name=IIBB WTH PBA
+    id=856  use=none       amt=1.0     name=IIBB WTH C
+    id=857  use=none       amt=1.0     name=IIBB WTH CBA
+    id=858  use=none       amt=1.0     name=IIBB WTH CTS
+    id=859  use=none       amt=1.0     name=IIBB WTH ER
+    id=860  use=none       amt=1.0     name=IIBB WTH J
+    id=861  use=none       amt=1.0     name=IIBB WTH MZA
+    id=862  use=none       amt=1.0     name=IIBB WTH LR
+    id=863  use=none       amt=1.0     name=IIBB WTH S
+    id=864  use=none       amt=1.0     name=IIBB WTH SJ
+    id=865  use=none       amt=1.0     name=IIBB WTH SL
+    id=866  use=none       amt=1.0     name=IIBB WTH SF
+    id=867  use=none       amt=1.0     name=IIBB WTH SE
+    id=868  use=none       amt=1.0     name=IIBB WTH T
+    id=869  use=none       amt=1.0     name=IIBB WTH CHO
+    id=870  use=none       amt=1.0     name=IIBB WTH CHT
+    id=871  use=none       amt=1.0     name=IIBB WTH F
+    id=872  use=none       amt=1.0     name=IIBB WTH MS
+    id=873  use=none       amt=1.0     name=IIBB WTH N
+    id=874  use=none       amt=1.0     name=IIBB WTH LP
+    id=875  use=none       amt=1.0     name=IIBB WTH RN
+    id=876  use=none       amt=1.0     name=IIBB WTH SC
+    id=877  use=none       amt=1.0     name=IIBB WTH TAIS
+    id=878  use=none       amt=0.0     name=WTH SUSS
+    id=879  use=none       amt=0.0     name=Profits WTH
+    id=880  use=none       amt=0.0     name=IIBB WTH CABA 0%
+    id=881  use=none       amt=0.0     name=IIBB WTH PBA 0%
+    id=882  use=none       amt=0.0     name=IIBB WTH C 0%
+    id=883  use=none       amt=0.0     name=IIBB WTH CBA 0%
+    id=884  use=none       amt=0.0     name=IIBB WTH CTS 0%
+    id=885  use=none       amt=0.0     name=IIBB WTH ER 0%
+    id=886  use=none       amt=0.0     name=IIBB WTH J 0%
+    id=887  use=none       amt=0.0     name=IIBB WTH MZA 0%
+    id=888  use=none       amt=0.0     name=IIBB WTH LR 0%
+    id=889  use=none       amt=0.0     name=IIBB WTH S 0%
+    id=890  use=none       amt=0.0     name=IIBB WTH SJ 0%
+    id=891  use=none       amt=0.0     name=IIBB WTH SL 0%
+    id=892  use=none       amt=0.0     name=IIBB WTH SF 0%
+    id=893  use=none       amt=0.0     name=IIBB WTH SE 0%
+    id=894  use=none       amt=0.0     name=IIBB WTH T 0%
+    id=895  use=none       amt=0.0     name=IIBB WTH CHO 0%
+    id=896  use=none       amt=0.0     name=IIBB WTH CHT 0%
+    id=897  use=none       amt=0.0     name=IIBB WTH F 0%
+    id=898  use=none       amt=0.0     name=IIBB WTH MS 0%
+    id=899  use=none       amt=0.0     name=IIBB WTH N 0%
+    id=900  use=none       amt=0.0     name=IIBB WTH LP 0%
+    id=901  use=none       amt=0.0     name=IIBB WTH RN 0%
+    id=902  use=none       amt=0.0     name=IIBB WTH SC 0%
+    id=903  use=none       amt=0.0     name=IIBB WTH TAIS 0%
+    id=904  use=none       amt=0.0     name=VAT WTH
+    id=905  use=none       amt=3.0     name=Profits WTH regimen 19 inscripto
+    id=906  use=none       amt=6.0     name=Profits WTH regimen 21 inscripto
+    id=907  use=none       amt=6.0     name=Profits WTH regimen 30 inscripto
+    id=908  use=none       amt=6.0     name=Profits WTH regimen 31 inscripto
+    id=909  use=none       amt=6.0     name=Profits WTH regimen 32 inscripto
+    id=910  use=none       amt=6.0     name=Profits WTH regimen 35 inscripto
+    id=911  use=none       amt=6.0     name=Profits WTH regimen 43 inscripto
+    id=912  use=none       amt=6.0     name=Profits WTH regimen 51 inscripto
+    id=913  use=none       amt=2.0     name=Profits WTH regimen 78 inscripto
+    id=914  use=none       amt=2.0     name=Profits WTH regimen 86 inscripto
+    id=915  use=none       amt=-1.0    name=Profits WTH regimen 110 inscripto
+    id=916  use=none       amt=2.0     name=Profits WTH regimen 94 inscripto
+    id=917  use=none       amt=-1.0    name=Profits WTH regimen 25 inscripto
+    id=918  use=none       amt=-1.0    name=Profits WTH regimen 116I inscripto
+    id=919  use=none       amt=-1.0    name=Profits WTH regimen 116II inscripto
+    id=920  use=none       amt=-1.0    name=Profits WTH regimen 119 inscripto
+    id=921  use=none       amt=-1.0    name=Profits WTH regimen 124 inscripto
+    id=922  use=none       amt=0.25    name=Profits WTH regimen 95 inscripto
+    id=923  use=none       amt=0.5     name=Profits WTH regimen 53 inscripto
+    id=924  use=none       amt=0.5     name=Profits WTH regimen 55 inscripto
+    id=925  use=none       amt=7.0     name=Profits WTH regimen 60 inscripto
+    id=926  use=none       amt=13.0    name=Profits WTH regimen 61 inscripto
+    id=927  use=none       amt=0.5     name=Profits WTH regimen 111 inscripto
+    id=928  use=none       amt=3.0     name=Profits WTH regimen 112 inscripto
+    id=929  use=none       amt=3.0     name=Profits WTH regimen 113 inscripto
+    id=930  use=none       amt=2.0     name=Profits WTH regimen 779 inscripto
+    id=931  use=none       amt=2.0     name=Profits WTH regimen 780 inscripto
+    id=932  use=none       amt=6.0     name=Profits WTH regimen 99 inscripto
+    id=933  use=none       amt=3.0     name=Profits WTH regimen 965 inscripto
+    id=934  use=none       amt=0.0     name=VAT WTH
+    id=780  use=purchase   amt=1.0     name=P. IIBB CABA
+    id=781  use=purchase   amt=1.0     name=P. IIBB PBA
+    id=782  use=purchase   amt=1.0     name=P. IIBB C
+    id=783  use=purchase   amt=1.0     name=P. IIBB CBA
+    id=784  use=purchase   amt=1.0     name=P. IIBB CTS
+    id=785  use=purchase   amt=1.0     name=P. IIBB ER
+    id=786  use=purchase   amt=1.0     name=P. IIBB J
+    id=787  use=purchase   amt=1.0     name=P. IIBB MZA
+    id=788  use=purchase   amt=1.0     name=P. IIBB LR
+    id=789  use=purchase   amt=1.0     name=P. IIBB S
+    id=790  use=purchase   amt=1.0     name=P. IIBB SJ
+    id=791  use=purchase   amt=1.0     name=P. IIBB SL
+    id=792  use=purchase   amt=1.0     name=P. IIBB SF
+    id=793  use=purchase   amt=1.0     name=P. IIBB SE
+    id=794  use=purchase   amt=1.0     name=P. IIBB T
+    id=795  use=purchase   amt=1.0     name=P. IIBB CHO
+    id=796  use=purchase   amt=1.0     name=P. IIBB CHT
+    id=797  use=purchase   amt=1.0     name=P. IIBB F
+    id=798  use=purchase   amt=1.0     name=P. IIBB MS
+    id=799  use=purchase   amt=1.0     name=P. IIBB N
+    id=800  use=purchase   amt=1.0     name=P. IIBB LP
+    id=801  use=purchase   amt=1.0     name=P. IIBB RN
+    id=802  use=purchase   amt=1.0     name=P. IIBB SC
+    id=803  use=purchase   amt=1.0     name=P. IIBB TAIS
+    id=804  use=purchase   amt=1.0     name=Other taxes
+    id=805  use=purchase   amt=1.0     name=Internal taxes
+    id=808  use=purchase   amt=1.0     name=Perc Profits
+    id=834  use=purchase   amt=0.0     name=0% NA
+    id=836  use=purchase   amt=0.0     name=0% NT
+    id=838  use=purchase   amt=0.0     name=0% EXEMPT
+    id=840  use=purchase   amt=0.0     name=VAT 0%
+    id=842  use=purchase   amt=10.5    name=VAT 10.5%
+    id=844  use=purchase   amt=21.0    name=VAT 21%
+    id=846  use=purchase   amt=27.0    name=VAT 27%
+    id=851  use=purchase   amt=1.0     name=Perc VAT
+    id=852  use=purchase   amt=20.0    name=VAT 20%
+    id=835  use=sale       amt=0.0     name=0% NT
+    id=837  use=sale       amt=0.0     name=0% EXEMPT
+    id=839  use=sale       amt=0.0     name=VAT 0%
+    id=841  use=sale       amt=10.5    name=VAT 10.5%
+    id=843  use=sale       amt=21.0    name=VAT 21%
+    id=845  use=sale       amt=27.0    name=VAT 27%
+  [Compania MINERA EL TORO S.A. (id=5)]
+    id=1008 use=none       amt=0.0     name=WTH SUSS
+    id=1009 use=none       amt=1.0     name=IIBB WTH CABA
+    id=1010 use=none       amt=1.0     name=IIBB WTH PBA
+    id=1011 use=none       amt=1.0     name=IIBB WTH C
+    id=1012 use=none       amt=1.0     name=IIBB WTH CBA
+    id=1013 use=none       amt=1.0     name=IIBB WTH CTS
+    id=1014 use=none       amt=1.0     name=IIBB WTH ER
+    id=1015 use=none       amt=1.0     name=IIBB WTH J
+    id=1016 use=none       amt=1.0     name=IIBB WTH MZA
+    id=1017 use=none       amt=1.0     name=IIBB WTH LR
+    id=1018 use=none       amt=1.0     name=IIBB WTH S
+    id=1019 use=none       amt=1.0     name=IIBB WTH SJ
+    id=1020 use=none       amt=1.0     name=IIBB WTH SL
+    id=1021 use=none       amt=1.0     name=IIBB WTH SF
+    id=1022 use=none       amt=1.0     name=IIBB WTH SE
+    id=1023 use=none       amt=1.0     name=IIBB WTH T
+    id=1024 use=none       amt=1.0     name=IIBB WTH CHO
+    id=1025 use=none       amt=1.0     name=IIBB WTH CHT
+    id=1026 use=none       amt=1.0     name=IIBB WTH F
+    id=1027 use=none       amt=1.0     name=IIBB WTH MS
+    id=1028 use=none       amt=1.0     name=IIBB WTH N
+    id=1029 use=none       amt=1.0     name=IIBB WTH LP
+    id=1030 use=none       amt=1.0     name=IIBB WTH RN
+    id=1031 use=none       amt=1.0     name=IIBB WTH SC
+    id=1032 use=none       amt=1.0     name=IIBB WTH TAIS
+    id=1033 use=none       amt=0.0     name=WTH SUSS
+    id=1034 use=none       amt=0.0     name=Profits WTH
+    id=1035 use=none       amt=0.0     name=IIBB WTH CABA 0%
+    id=1036 use=none       amt=0.0     name=IIBB WTH PBA 0%
+    id=1037 use=none       amt=0.0     name=IIBB WTH C 0%
+    id=1038 use=none       amt=0.0     name=IIBB WTH CBA 0%
+    id=1039 use=none       amt=0.0     name=IIBB WTH CTS 0%
+    id=1040 use=none       amt=0.0     name=IIBB WTH ER 0%
+    id=1041 use=none       amt=0.0     name=IIBB WTH J 0%
+    id=1042 use=none       amt=0.0     name=IIBB WTH MZA 0%
+    id=1043 use=none       amt=0.0     name=IIBB WTH LR 0%
+    id=1044 use=none       amt=0.0     name=IIBB WTH S 0%
+    id=1045 use=none       amt=0.0     name=IIBB WTH SJ 0%
+    id=1046 use=none       amt=0.0     name=IIBB WTH SL 0%
+    id=1047 use=none       amt=0.0     name=IIBB WTH SF 0%
+    id=1048 use=none       amt=0.0     name=IIBB WTH SE 0%
+    id=1049 use=none       amt=0.0     name=IIBB WTH T 0%
+    id=1050 use=none       amt=0.0     name=IIBB WTH CHO 0%
+    id=1051 use=none       amt=0.0     name=IIBB WTH CHT 0%
+    id=1052 use=none       amt=0.0     name=IIBB WTH F 0%
+    id=1053 use=none       amt=0.0     name=IIBB WTH MS 0%
+    id=1054 use=none       amt=0.0     name=IIBB WTH N 0%
+    id=1055 use=none       amt=0.0     name=IIBB WTH LP 0%
+    id=1056 use=none       amt=0.0     name=IIBB WTH RN 0%
+    id=1057 use=none       amt=0.0     name=IIBB WTH SC 0%
+    id=1058 use=none       amt=0.0     name=IIBB WTH TAIS 0%
+    id=1059 use=none       amt=0.0     name=VAT WTH
+    id=1060 use=none       amt=3.0     name=Profits WTH regimen 19 inscripto
+    id=1061 use=none       amt=6.0     name=Profits WTH regimen 21 inscripto
+    id=1062 use=none       amt=6.0     name=Profits WTH regimen 30 inscripto
+    id=1063 use=none       amt=6.0     name=Profits WTH regimen 31 inscripto
+    id=1064 use=none       amt=6.0     name=Profits WTH regimen 32 inscripto
+    id=1065 use=none       amt=6.0     name=Profits WTH regimen 35 inscripto
+    id=1066 use=none       amt=6.0     name=Profits WTH regimen 43 inscripto
+    id=1067 use=none       amt=6.0     name=Profits WTH regimen 51 inscripto
+    id=1068 use=none       amt=2.0     name=Profits WTH regimen 78 inscripto
+    id=1069 use=none       amt=2.0     name=Profits WTH regimen 86 inscripto
+    id=1070 use=none       amt=-1.0    name=Profits WTH regimen 110 inscripto
+    id=1071 use=none       amt=2.0     name=Profits WTH regimen 94 inscripto
+    id=1072 use=none       amt=-1.0    name=Profits WTH regimen 25 inscripto
+    id=1073 use=none       amt=-1.0    name=Profits WTH regimen 116I inscripto
+    id=1074 use=none       amt=-1.0    name=Profits WTH regimen 116II inscripto
+    id=1075 use=none       amt=-1.0    name=Profits WTH regimen 119 inscripto
+    id=1076 use=none       amt=-1.0    name=Profits WTH regimen 124 inscripto
+    id=1077 use=none       amt=0.25    name=Profits WTH regimen 95 inscripto
+    id=1078 use=none       amt=0.5     name=Profits WTH regimen 53 inscripto
+    id=1079 use=none       amt=0.5     name=Profits WTH regimen 55 inscripto
+    id=1080 use=none       amt=7.0     name=Profits WTH regimen 60 inscripto
+    id=1081 use=none       amt=13.0    name=Profits WTH regimen 61 inscripto
+    id=1082 use=none       amt=0.5     name=Profits WTH regimen 111 inscripto
+    id=1083 use=none       amt=3.0     name=Profits WTH regimen 112 inscripto
+    id=1084 use=none       amt=3.0     name=Profits WTH regimen 113 inscripto
+    id=1085 use=none       amt=2.0     name=Profits WTH regimen 779 inscripto
+    id=1086 use=none       amt=2.0     name=Profits WTH regimen 780 inscripto
+    id=1087 use=none       amt=6.0     name=Profits WTH regimen 99 inscripto
+    id=1088 use=none       amt=3.0     name=Profits WTH regimen 965 inscripto
+    id=1089 use=none       amt=0.0     name=VAT WTH
+    id=935  use=purchase   amt=1.0     name=P. IIBB CABA
+    id=936  use=purchase   amt=1.0     name=P. IIBB PBA
+    id=937  use=purchase   amt=1.0     name=P. IIBB C
+    id=938  use=purchase   amt=1.0     name=P. IIBB CBA
+    id=939  use=purchase   amt=1.0     name=P. IIBB CTS
+    id=940  use=purchase   amt=1.0     name=P. IIBB ER
+    id=941  use=purchase   amt=1.0     name=P. IIBB J
+    id=942  use=purchase   amt=1.0     name=P. IIBB MZA
+    id=943  use=purchase   amt=1.0     name=P. IIBB LR
+    id=944  use=purchase   amt=1.0     name=P. IIBB S
+    id=945  use=purchase   amt=1.0     name=P. IIBB SJ
+    id=946  use=purchase   amt=1.0     name=P. IIBB SL
+    id=947  use=purchase   amt=1.0     name=P. IIBB SF
+    id=948  use=purchase   amt=1.0     name=P. IIBB SE
+    id=949  use=purchase   amt=1.0     name=P. IIBB T
+    id=950  use=purchase   amt=1.0     name=P. IIBB CHO
+    id=951  use=purchase   amt=1.0     name=P. IIBB CHT
+    id=952  use=purchase   amt=1.0     name=P. IIBB F
+    id=953  use=purchase   amt=1.0     name=P. IIBB MS
+    id=954  use=purchase   amt=1.0     name=P. IIBB N
+    id=955  use=purchase   amt=1.0     name=P. IIBB LP
+    id=956  use=purchase   amt=1.0     name=P. IIBB RN
+    id=957  use=purchase   amt=1.0     name=P. IIBB SC
+    id=958  use=purchase   amt=1.0     name=P. IIBB TAIS
+    id=959  use=purchase   amt=1.0     name=Other taxes
+    id=960  use=purchase   amt=1.0     name=Internal taxes
+    id=963  use=purchase   amt=1.0     name=Perc Profits
+    id=989  use=purchase   amt=0.0     name=0% NA
+    id=991  use=purchase   amt=0.0     name=0% NT
+    id=993  use=purchase   amt=0.0     name=0% EXEMPT
+    id=995  use=purchase   amt=0.0     name=VAT 0%
+    id=997  use=purchase   amt=10.5    name=VAT 10.5%
+    id=999  use=purchase   amt=21.0    name=VAT 21%
+    id=1001 use=purchase   amt=27.0    name=VAT 27%
+    id=1006 use=purchase   amt=1.0     name=Perc VAT
+    id=1007 use=purchase   amt=20.0    name=VAT 20%
+    id=990  use=sale       amt=0.0     name=0% NT
+    id=992  use=sale       amt=0.0     name=0% EXEMPT
+    id=994  use=sale       amt=0.0     name=VAT 0%
+    id=996  use=sale       amt=10.5    name=VAT 10.5%
+    id=998  use=sale       amt=21.0    name=VAT 21%
+    id=1000 use=sale       amt=27.0    name=VAT 27%
+
+--- Valores por defecto (ir.default) en product.template / product.category -----------------------
+  model=product.category   field=property_account_expense_categ_id company=ALDEBARAN ARGENTINA S.A. json=198
+  model=product.category   field=property_account_income_categ_id company=ALDEBARAN ARGENTINA S.A. json=188
+  model=product.category   field=property_account_expense_categ_id company=MINERA PEREGRINE ARGENTINA S.A.U. json=1768
+  model=product.category   field=property_account_income_categ_id company=MINERA PEREGRINE ARGENTINA S.A.U. json=1758
+  model=product.category   field=property_account_expense_categ_id company=MINERA EL TORO S.A. json=2082
+  model=product.category   field=property_account_income_categ_id company=MINERA EL TORO S.A. json=2072
+  model=product.template   field=property_stock_inventory         company=ALDEBARAN ARGENTINA S.A. json=13
+  model=product.template   field=property_stock_inventory         company=MINERA EL TORO S.A. json=14
+  model=product.template   field=property_stock_inventory         company=MINERA PEREGRINE ARGENTINA S.A.U. json=15
+  model=product.template   field=property_stock_production        company=ALDEBARAN ARGENTINA S.A. json=16
+  model=product.template   field=property_stock_production        company=MINERA EL TORO S.A. json=17
+  model=product.template   field=property_stock_production        company=MINERA PEREGRINE ARGENTINA S.A.U. json=18
+  model=product.category   field=property_cost_method             company=ALL json="standard"
+  model=product.category   field=property_valuation               company=ALL json="periodic"
+  model=product.category   field=property_valuation               company=ALDEBARAN ARGENTINA S.A. json="periodic"
+  model=product.category   field=property_cost_method             company=ALDEBARAN ARGENTINA S.A. json="standard"
+  model=product.category   field=property_stock_journal           company=ALDEBARAN ARGENTINA S.A. json=102
+  model=product.category   field=property_stock_valuation_account_id company=ALDEBARAN ARGENTINA S.A. json=140
+  model=product.category   field=property_valuation               company=MINERA PEREGRINE ARGENTINA S.A.U. json="periodic"
+  model=product.category   field=property_cost_method             company=MINERA PEREGRINE ARGENTINA S.A.U. json="standard"
+  model=product.category   field=property_stock_journal           company=MINERA PEREGRINE ARGENTINA S.A.U. json=103
+  model=product.category   field=property_stock_valuation_account_id company=MINERA PEREGRINE ARGENTINA S.A.U. json=1710
+  model=product.category   field=property_valuation               company=MINERA EL TORO S.A. json="periodic"
+  model=product.category   field=property_cost_method             company=MINERA EL TORO S.A. json="standard"
+  model=product.category   field=property_stock_journal           company=MINERA EL TORO S.A. json=104
+  model=product.category   field=property_stock_valuation_account_id company=MINERA EL TORO S.A. json=2024
+
+--- Unidades de medida (uom.uom) principales ------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 148, in shell
+    self.console(local_vars)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 82, in console
+    exec(sys.stdin.read(), local_vars)
+  File "<string>", line 1, in <module>
+  File "<string>", line 101, in <module>
+AttributeError: 'uom.uom' object has no attribute 'category_id'
