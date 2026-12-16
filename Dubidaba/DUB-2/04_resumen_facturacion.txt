@@ -1,0 +1,26 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+04 - RESUMEN GENERAL DE FACTURACIÓN POR DIARIO, DOCUMENTO Y ESTADO
+====================================================================================================
+
+--- Compañía: JUMP NB SRL (id=1) ------------------------------------------------------------------
+  Diario                           | Doc   | Estado   | ConCAE  |   Cant |          Total
+  ------------------------------------------------------------------------------------
+  00003 - Facturacion Electronica  | 1     | posted   | SI      |     22 |     9128046.77
+  00003 - Facturacion Electronica  | 3     | posted   | SI      |      3 |     1419473.60
+  00003 - Facturacion Electronica  | 6     | posted   | SI      |   1658 |    73211502.37
+  00003 - Facturacion Electronica  | 8     | posted   | SI      |      8 |      529101.23
+  00004 - Facturacion Electronica  | 1     | posted   | SI      |      7 |      226500.01
+  00004 - Facturacion Electronica  | 6     | posted   | SI      |   1144 |    24054479.08
+  Comprobante de Venta             | -     | cancel   | NO      |      1 |      300000.00
+  Comprobante de Venta             | -     | draft    | NO      |      1 |       95000.00
+  Comprobante de Venta             | -     | posted   | NO      |     64 |     3792000.09
+  Facturacion Electronica Resto    | 1     | cancel   | NO      |      1 |      325499.99
+  Facturacion Electronica Resto    | 1     | draft    | NO      |     10 |     1056000.02
+  Facturacion Electronica Resto    | 1     | posted   | SI      |    121 |     8569100.21
+  Facturacion Electronica Resto    | 3     | posted   | SI      |      1 |       42000.00
+  Facturacion Electronica Resto    | 6     | cancel   | NO      |      2 |      274876.03
+  Facturacion Electronica Resto    | 6     | draft    | NO      |    104 |     5674314.21
+  Facturacion Electronica Resto    | 6     | posted   | SI      |   3089 |    74350737.92
+  Facturacion Electronica Resto    | 8     | posted   | SI      |      1 |      144000.01

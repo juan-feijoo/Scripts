@@ -1,0 +1,149 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - AUDITORÍA DE FACTURAS SIN CAE, BORRADORES NUMERADOS, DUPLICADOS Y HUECOS
+====================================================================================================
+
+--- Compañía: JUMP NB SRL (id=1) ------------------------------------------------------------------
+Diarios con PdV: [(23, 'Facturacion Electronica Resto', 2, 'wsfe'), (24, '00003 - Facturacion Electronica Caja 1', 3, 'wsfe'), (25, '00003 - Facturacion Electronica Caja 1', 4, 'wsfe'), (196, '00004 - Facturacion Electronica Caja 2', 7, 'wsfe')]
+
+--- 1) Comprobantes PUBLICADOS sin CAE o con resultado ARCA != A ----------------------------------
+Total encontrados: 4
+  id=19707  | FA-B 00002-00002092  | 2026-07-21 | 6 | Rebeca                         | $  72000.00 | CAE=86294798120464 | res=VACIO | origen=S00960
+  id=22354  | FA-A 00002-00000086  | 2026-07-23 | 1 | Mariana Machado                | $  78000.00 | CAE=86305080836464 | res=VACIO | origen=S01054
+  id=22189  | FA-B 00002-00002326  | 2026-07-24 | 6 | Delfina Marinaro               | $  18000.00 | CAE=86305213286921 | res=VACIO | origen=-
+  id=34383  | FA-B 00002-00002927  | 2026-08-16 | 6 | Karen Lorena Villacorta        | $ 144000.01 | CAE=86338607525696 | res=VACIO | origen=-
+
+--- 2) Borradores / Cancelados con número asignado (!= "/") o con CAE -----------------------------
+Borradores/Cancelados con número o CAE: 0
+Borradores sin número ("/") y sin CAE con origen: 114
+  id=768    | 2026-04-23 | Alba                           | $  90000.01 | origen=S00044 | doc=?(172)
+  id=1766   | 2026-05-02 | Ramiro                         | $  48000.01 | origen=S00129 | doc=?(1234566777)
+  id=1843   | 2026-05-02 | Lorena Rodríguez Dagum         | $  36000.00 | origen=S00132 | doc=96(26485092)
+  id=2528   | 2026-05-03 | Isabel                         | $  24000.00 | origen=S00178 | doc=96(28824804)
+  id=3197   | 2026-05-03 | Maria belen aparicio           | $  36000.00 | origen=S00175 | doc=96(36508871)
+  id=4166   | 2026-05-04 | Diego Cieri                    | $ 168000.00 | origen=S00187 | doc=96(27973091)
+  id=4308   | 2026-05-06 | Jacinta Villanueva             | $ 108000.01 | origen=S00209 | doc=?(21)
+  id=4606   | 2026-05-09 | Lourdes                        | $  72000.00 | origen=S00238 | doc=?(484 a casa 29)
+  id=4927   | 2026-05-10 | Agustina Cirer                 | $  24000.00 | origen=S00269 | doc=?(135)
+  id=5268   | 2026-05-15 | Florencia marcilese            | $  96000.00 | origen=S00312 | doc=?(230)
+  id=5440   | 2026-05-15 | PAULA M BARBARAN               | $  42000.00 | origen=S00315 | doc=?(154)
+  id=5457   | 2026-05-16 | María jose Ortega              | $ 179999.99 | origen=S00325 | doc=96(0000000)
+  id=5705   | 2026-05-16 | Ana Laura                      | $  24000.00 | origen=S00335 | doc=?(73)
+  id=5940   | 2026-05-18 | Monserrat Visuara              | $  18000.00 | origen=S00363 | doc=?(175)
+  id=6029   | 2026-05-18 | Monserrat Visuara              | $  36000.00 | origen=S00359 | doc=?(175)
+  id=6375   | 2026-05-22 | Daniela Coutada Foosnes        | $  90000.00 | origen=S00402 | doc=96(31948746)
+  id=7377   | 2026-05-31 | Socorro Gomez Naar             | $  96000.00 | origen=S00490 | doc=96(33090471)
+  id=7764   | 2026-06-01 | Silvia Anauati                 | $  42000.00 | origen=S00502 | doc=96(31397075)
+  id=7981   | 2026-06-01 | Maria Jose Povolo              | $  36000.00 | origen=S00501 | doc=96(26293169)
+  id=8128   | 2026-06-02 | Enrique                        | $ 240000.00 | origen=S00498 | doc=80(30711644705)
+  id=8370   | 2026-06-03 | Noelia Flores                  | $  48000.01 | origen=S00505 | doc=80(27348685215)
+  id=8499   | 2026-06-03 | Rocio                          | $  42000.00 | origen=S00511 | doc=96(39781901)
+  id=8834   | 2026-06-05 | Yamile                         | $  48000.01 | origen=S00534 | doc=?(461)
+  id=9848   | 2026-06-13 | Micol Nieto Balverdi           | $  48000.00 | origen=S00597 | doc=?(3874558623)
+  id=10215  | 2026-06-14 | Lourdes López                  | $  72000.00 | origen=S00611 | doc=96(31067353)
+  id=10669  | 2026-06-14 | Mercedes                       | $  72000.01 | origen=S00615 | doc=96(32498784)
+  id=11739  | 2026-06-15 | Nicolas Zamarian               | $  60000.00 | origen=S00627 | doc=96(31948079)
+  id=12769  | 2026-06-15 | Laila Elizabet Yarade          | $  18000.00 | origen=S00424 | doc=?(379)
+  id=13106  | 2026-06-17 | Benjamin Quinteros             | $  96000.00 | origen=S00643 | doc=?(60)
+  id=13325  | 2026-06-17 | Maidana Lucio Alejandro        | $  24000.00 | origen=S00651 | doc=?(349)
+  id=13922  | 2026-06-21 | Noelia Azcona                  | $ 144000.01 | origen=S00679 | doc=?(27283437138)
+  id=14003  | 2026-06-21 | Paula Rodriguez                | $  48000.01 | origen=S00688 | doc=?(170)
+  id=14421  | 2026-06-27 | Mariana Dantur                 | $  18000.00 | origen=S00707 | doc=?(1127)
+  id=14820  | 2026-07-01 | Maidana Lucio Alejandro        | $  18000.00 | origen=S00736 | doc=?(349)
+  id=16798  | 2026-07-16 | Julia Gimenez                  | $  96000.00 | origen=S00874 | doc=?(476)
+  id=17438  | 2026-07-17 | Pamela Murillo                 | $  72000.00 | origen=S00909 | doc=?(441)
+  id=17516  | 2026-07-18 | Carolina Felice                | $  24000.00 | origen=S00902 | doc=?(8)
+  id=17979  | 2026-07-18 | LOPEZ CARLETTO MARIA LAURA     | $  42000.00 | origen=S00937 | doc=?(1775)
+  id=18142  | 2026-07-19 | Elena Cornejo                  | $  48000.00 | origen=S00924 | doc=?(232)
+  id=18216  | 2026-07-19 | Jacinta Larran                 | $  96000.02 | origen=S00920 | doc=?(126)
+  id=18988  | 2026-07-21 | Facundo Diaz Gomez             | $  36000.00 | origen=S00973 | doc=96(33753103)
+  id=20126  | 2026-07-22 | Delfina                        | $ 192000.01 | origen=S00992 | doc=?(1346)
+  id=20372  | 2026-07-23 | Guadalupe                      | $  18000.00 | origen=S01039 | doc=?(16)
+  id=21079  | 2026-07-23 | Noelia cañazares otero         | $  66000.00 | origen=S01066 | doc=80(27332361053)
+  id=21680  | 2026-07-24 | Jesica Lema                    | $  84000.01 | origen=S01083 | doc=?(Sixto Fernández 481)
+  id=22614  | 2026-07-24 | Alejo Medina                   | $  24000.00 | origen=S01105 | doc=?(20)
+  id=22994  | 2026-07-25 | Celeste                        | $  18000.00 | origen=S01005 | doc=?(33984654)
+  id=23677  | 2026-07-26 | Maira Molina                   | $  48000.01 | origen=S01124 | doc=?(36337613)
+  id=24083  | 2026-07-26 | Maria Paula Isella             | $  24000.00 | origen=S01048 | doc=?(105)
+  id=25133  | 2026-08-02 | Lourdes Rosales                | $  48000.01 | origen=S01213 | doc=?(10)
+  id=25348  | 2026-08-03 | Erika Aponte                   | $  48000.01 | origen=S01227 | doc=?(1959)
+  id=26660  | 2026-08-15 | Veronica Baz                   | $  48000.00 | origen=S01320 | doc=?(6)
+  id=26677  | 2026-08-15 | María Laura Marin              | $  72000.00 | origen=S01327 | doc=?(242)
+  id=26832  | 2026-08-16 | Lorena Martínez Ferrer         | $  54000.00 | origen=S00959 | doc=96(34244146)
+  id=28457  | 2026-08-17 | Flavia Tejerina                | $  48000.01 | origen=S01406 | doc=96(34022158)
+  id=30323  | 2026-08-17 | Maria Marta Rodriguez          | $  54000.00 | origen=S01410 | doc=96(27728452)
+  id=34790  | 2026-08-18 | Celina                         | $  42000.00 | origen=S01373 | doc=?(4083)
+  id=34871  | 2026-08-19 | Antonella Gianelli             | $  36000.00 | origen=S01359 | doc=?(2243)
+  id=35387  | 2026-08-22 | Melina Terradas                | $  18000.00 | origen=S01452 | doc=96(32890821)
+  id=35875  | 2026-08-23 | Stella                         | $  48000.01 | origen=S01458 | doc=96(31904076)
+  id=36103  | 2026-08-23 | Camila López                   | $ 144000.00 | origen=S01431 | doc=96(40148068)
+  id=36435  | 2026-08-24 | Melina Terradas                | $  24000.00 | origen=S01454 | doc=96(32890821)
+  id=36613  | 2026-08-24 | Santiago Gaston Leiva          | $  36000.00 | origen=S01464 | doc=96(35887961)
+  id=36753  | 2026-08-25 | Victoria Amieva                | $  96000.00 | origen=S01471 | doc=96(32804090)
+  id=37094  | 2026-08-28 | Maria Camila Tache             | $  18000.00 | origen=S01481 | doc=96(33041158)
+  id=37313  | 2026-08-30 | Marina Sanchez                 | $ 120000.00 | origen=S01487 | doc=96(28815398)
+  id=37390  | 2026-08-30 | Fernando Bastardas             | $  18000.00 | origen=S01485 | doc=96(26123623)
+  id=37682  | 2026-08-31 | Mauro Federico Vinabal         | $  72000.00 | origen=S01491 | doc=96(36419542)
+  id=37918  | 2026-08-31 | Solana Visuara                 | $  36000.00 | origen=S01492 | doc=96(31193018)
+  id=38083  | 2026-09-01 | Sofia                          | $  72000.00 | origen=S01490 | doc=96(38276955)
+  id=38175  | 2026-09-01 | Erika Nicole                   | $  72000.00 | origen=S01488 | doc=96(45971740)
+  id=38393  | 2026-09-02 | Sofia Patron                   | $  54000.00 | origen=S01496 | doc=96(43640108)
+  id=38557  | 2026-09-02 | Eliana Coronel                 | $  72000.00 | origen=S01501 | doc=96(38214666)
+  id=38682  | 2026-09-03 | Maria Emilia Lopez             | $  48000.00 | origen=S01502 | doc=96(37602941)
+  id=38783  | 2026-09-04 | Andrea                         | $  96000.00 | origen=S01506 | doc=96(35478421)
+  id=38968  | 2026-09-05 | FERNANDA PEREZ LAYUN           | $  54000.00 | origen=S01519 | doc=96(29738657)
+  id=39067  | 2026-09-05 | LAURA ARACELI DEL CONT         | $  18000.00 | origen=S01528 | doc=?(2)
+  id=39241  | 2026-09-06 | ANA PAULA ROMERO               | $  24000.00 | origen=S01299 | doc=?(11)
+  id=39597  | 2026-09-11 | Alba                           | $  48000.01 | origen=S01562 | doc=?(172)
+  id=39899  | 2026-09-13 | Diego tapia                    | $  19834.71 | origen=S01575 | doc=96(32347482)
+  id=40371  | 2026-09-14 | Martin                         | $  36000.00 | origen=S01586 | doc=?(1)
+  id=40603  | 2026-09-14 | Noelia                         | $  90000.00 | origen=S01579 | doc=?(36037664)
+  id=40871  | 2026-09-15 | Paula jarsun                   | $  18000.00 | origen=S01569 | doc=?(40158070)
+  id=40944  | 2026-09-15 | Lucía Escudero                 | $  24000.00 | origen=S01578 | doc=?(18)
+  id=41521  | 2026-09-20 | Analia Palomo                  | $  19834.71 | origen=S01617 | doc=86(2731864408-5)
+  id=41594  | 2026-09-20 | Analia Palomo                  | $  79338.84 | origen=S01615 | doc=86(2731864408-5)
+  id=41740  | 2026-09-21 | Diego tapia                    | $  14876.03 | origen=S01623 | doc=96(32347482)
+  id=41850  | 2026-09-21 | Diego tapia                    | $  14876.03 | origen=S01622 | doc=96(32347482)
+  id=42718  | 2026-10-01 | Diego tapia                    | $  14876.03 | origen=S01653 | doc=96(32347482)
+  id=43056  | 2026-10-03 | Daiana copa                    | $ 126000.00 | origen=S01667 | doc=?(1)
+  id=43484  | 2026-10-08 | Diego tapia                    | $  14876.03 | origen=S01682 | doc=96(32347482)
+  id=43904  | 2026-10-12 | Francisco Guyer                | $  36000.00 | origen=S01702 | doc=?(659)
+  id=43981  | 2026-10-12 | Paula Rodriguez                | $  36000.00 | origen=S01701 | doc=?(170)
+  id=44236  | 2026-10-14 | ALLEGRA                        | $  29752.07 | origen=S01728 | doc=96(96484656)
+  id=44476  | 2026-10-17 | Diego Gimenez                  | $ 138000.00 | origen=S01690 | doc=?(1290)
+  id=44498  | 2026-10-17 | Eugenia Espinosa               | $  42000.00 | origen=S01746 | doc=80(27258840653)
+  id=45335  | 2026-10-25 | Melisa                         | $  24000.00 | origen=S01771 | doc=?(1)
+  id=45349  | 2026-10-25 | Janet Vitry Korman             | $ 132000.00 | origen=S01776 | doc=80(27390399818)
+  id=45809  | 2026-10-30 | Diego tapia                    | $  14876.03 | origen=S01793 | doc=96(32347482)
+  id=46746  | 2026-11-09 | Tomas Juarez Hernandez         | $  24000.00 | origen=S01822 | doc=?(3387)
+  id=47451  | 2026-11-14 | Guadalupe Alanis               | $  36000.00 | origen=S01852 | doc=96(30973110)
+  id=47754  | 2026-11-15 | María Belén Selis              | $  18000.00 | origen=S01849 | doc=?(3251)
+  id=47959  | 2026-11-15 | arturo cabrera                 | $  48000.01 | origen=S01860 | doc=80(20286334602)
+  id=48058  | 2026-11-16 | María Belén Selis              | $  24000.00 | origen=S01848 | doc=?(3251)
+  id=48509  | 2026-11-20 | natacha scauso                 | $  48000.01 | origen=S01872 | doc=80(27310624921)
+  id=48562  | 2026-11-20 | Diego tapia                    | $  14876.03 | origen=S01876 | doc=96(32347482)
+  id=48680  | 2026-11-21 | Diego tapia                    | $  14876.03 | origen=S01877 | doc=96(32347482)
+  id=49506  | 2026-12-02 | Nicole Florencia Diaz          | $ 288000.00 | origen=S01915 | doc=80(27386495837)
+  id=49998  | 2026-12-05 | Cesar Salazar                  | $ 180000.00 | origen=S00271 | doc=80(20284445938)
+  id=50080  | 2026-12-05 | Cesar Salazar                  | $  54000.00 | origen=S01930 | doc=80(20284445938)
+  id=50738  | 2026-12-12 | pablo ramon butler             | $ 126000.00 | origen=S01959 | doc=80(20264212910)
+  id=51169  | 2026-12-13 | Daniel Moreno                  | $  72000.00 | origen=S01962 | doc=80(30690657585)
+  id=51316  | 2026-12-13 | Diego tapia                    | $  29752.07 | origen=S01958 | doc=96(32347482)
+  id=51430  | 2026-12-14 | Diego tapia                    | $  39669.43 | origen=S01957 | doc=96(32347482)
+
+--- 3) Duplicados y huecos de secuencia en comprobantes PUBLICADOS --------------------------------
+  Diario [23] Facturacion Electronica Resto | Doc 1 (INVOICES A) | PdV 00002 | cant=121 | rango=1..121 | duplicados=0 | huecos=0
+  Diario [23] Facturacion Electronica Resto | Doc 3 (CREDIT NOTES A) | PdV 00002 | cant=1 | rango=1..1 | duplicados=0 | huecos=0
+  Diario [23] Facturacion Electronica Resto | Doc 6 (INVOICES B) | PdV 00002 | cant=3089 | rango=1..3089 | duplicados=0 | huecos=0
+  Diario [23] Facturacion Electronica Resto | Doc 8 (CREDIT NOTES B) | PdV 00002 | cant=1 | rango=1..1 | duplicados=0 | huecos=0
+  Diario [24] 00003 - Facturacion Electronica Caja 1 | Doc 1 (INVOICES A) | PdV 00003 | cant=9 | rango=1..9 | duplicados=0 | huecos=0
+  Diario [24] 00003 - Facturacion Electronica Caja 1 | Doc 3 (CREDIT NOTES A) | PdV 00003 | cant=2 | rango=1..2 | duplicados=0 | huecos=0
+  Diario [24] 00003 - Facturacion Electronica Caja 1 | Doc 6 (INVOICES B) | PdV 00003 | cant=928 | rango=1..928 | duplicados=0 | huecos=0
+  Diario [24] 00003 - Facturacion Electronica Caja 1 | Doc 8 (CREDIT NOTES B) | PdV 00003 | cant=7 | rango=1..7 | duplicados=0 | huecos=0
+  Diario [25] 00003 - Facturacion Electronica Caja 1 | Doc 1 (INVOICES A) | PdV 00004 | cant=13 | rango=1..13 | duplicados=0 | huecos=0
+  Diario [25] 00003 - Facturacion Electronica Caja 1 | Doc 3 (CREDIT NOTES A) | PdV 00004 | cant=1 | rango=1..1 | duplicados=0 | huecos=0
+  Diario [25] 00003 - Facturacion Electronica Caja 1 | Doc 6 (INVOICES B) | PdV 00004 | cant=730 | rango=1..730 | duplicados=0 | huecos=0
+  Diario [25] 00003 - Facturacion Electronica Caja 1 | Doc 8 (CREDIT NOTES B) | PdV 00004 | cant=1 | rango=1..1 | duplicados=0 | huecos=0
+  Diario [196] 00004 - Facturacion Electronica Caja 2 | Doc 1 (INVOICES A) | PdV 00007 | cant=7 | rango=1..7 | duplicados=0 | huecos=0
+  Diario [196] 00004 - Facturacion Electronica Caja 2 | Doc 6 (INVOICES B) | PdV 00007 | cant=1144 | rango=1..1144 | duplicados=0 | huecos=0

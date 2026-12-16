@@ -1,0 +1,49 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - DIARIOS DE VENTA ELECTRÓNICOS Y ÚLTIMOS NÚMEROS ODOO VS ARCA
+====================================================================================================
+Compañías encontradas: [(1, 'JUMP NB SRL', '30718870727')]
+
+--- Compañía: JUMP NB SRL (id=1) ------------------------------------------------------------------
+  Ambiente WS ARCA: production
+
+  Diario [23] Facturacion Electronica Resto | use_docs=True | PdV=2 | sistema=RAW_MAW | ws=wsfe
+    Odoo -> DocType [1] INVOICES A: 121 comprobantes | último=FA-A 00002-00000121 (fecha=2026-10-12, CAE=86417367035580)
+    Odoo -> DocType [3] CREDIT NOTES A: 1 comprobantes | último=NC-A 00002-00000001 (fecha=2026-07-18, CAE=86294466492008)
+    Odoo -> DocType [6] INVOICES B: 3089 comprobantes | último=FA-B 00002-00003089 (fecha=2026-12-15, CAE=86508057275332)
+    Odoo -> DocType [8] CREDIT NOTES B: 1 comprobantes | último=NC-B 00002-00000001 (fecha=2026-08-18, CAE=86338815153557)
+    ARCA -> PdV 2 CbteTipo 1: UltimoAutorizado = 122
+    ARCA -> PdV 2 CbteTipo 3: UltimoAutorizado = 1
+    ARCA -> PdV 2 CbteTipo 6: UltimoAutorizado = 3089
+    ARCA -> PdV 2 CbteTipo 8: UltimoAutorizado = 1
+
+  Diario [24] 00003 - Facturacion Electronica Caja 1 | use_docs=True | PdV=3 | sistema=RAW_MAW | ws=wsfe
+    Odoo -> DocType [1] INVOICES A: 9 comprobantes | último=FA-A 00003-00000009 (fecha=2026-11-21, CAE=86473874255025)
+    Odoo -> DocType [3] CREDIT NOTES A: 2 comprobantes | último=NC-A 00003-00000002 (fecha=2026-09-16, CAE=86373361787199)
+    Odoo -> DocType [6] INVOICES B: 928 comprobantes | último=FA-B 00003-00000928 (fecha=2026-12-15, CAE=86508061043991)
+    Odoo -> DocType [8] CREDIT NOTES B: 7 comprobantes | último=NC-B 00003-00000007 (fecha=2026-11-07, CAE=86451670065512)
+    ARCA -> PdV 3 CbteTipo 1: UltimoAutorizado = 9
+    ARCA -> PdV 3 CbteTipo 3: UltimoAutorizado = 2
+    ARCA -> PdV 3 CbteTipo 6: UltimoAutorizado = 928
+    ARCA -> PdV 3 CbteTipo 8: UltimoAutorizado = 7
+
+  Diario [25] 00003 - Facturacion Electronica Caja 1 | use_docs=True | PdV=4 | sistema=RAW_MAW | ws=wsfe
+    Odoo -> DocType [1] INVOICES A: 13 comprobantes | último=FA-A 00004-00000013 (fecha=2026-12-15, CAE=86508074338227)
+    Odoo -> DocType [3] CREDIT NOTES A: 1 comprobantes | último=NC-A 00004-00000001 (fecha=2026-09-11, CAE=86372617303902)
+    Odoo -> DocType [6] INVOICES B: 730 comprobantes | último=FA-B 00004-00000730 (fecha=2026-12-15, CAE=86508079279401)
+    Odoo -> DocType [8] CREDIT NOTES B: 1 comprobantes | último=NC-B 00004-00000001 (fecha=2026-09-26, CAE=86394866326031)
+    ARCA -> PdV 4 CbteTipo 1: UltimoAutorizado = 13
+    ARCA -> PdV 4 CbteTipo 3: UltimoAutorizado = 1
+    ARCA -> PdV 4 CbteTipo 6: UltimoAutorizado = 730
+    ARCA -> PdV 4 CbteTipo 8: UltimoAutorizado = 1
+
+  Diario [32] Factura Preimpresa | use_docs=True | PdV=0 | sistema=False | ws=False
+
+  Diario [33] Comprobante de Venta | use_docs=False | PdV=0 | sistema=False | ws=False
+
+  Diario [196] 00004 - Facturacion Electronica Caja 2 | use_docs=True | PdV=7 | sistema=RAW_MAW | ws=wsfe
+    Odoo -> DocType [1] INVOICES A: 7 comprobantes | último=FA-A 00007-00000007 (fecha=2026-12-15, CAE=86508084382771)
+    Odoo -> DocType [6] INVOICES B: 1144 comprobantes | último=FA-B 00007-00001144 (fecha=2026-12-15, CAE=86508081820914)
+    ARCA -> PdV 7 CbteTipo 1: UltimoAutorizado = 7
+    ARCA -> PdV 7 CbteTipo 6: UltimoAutorizado = 1144

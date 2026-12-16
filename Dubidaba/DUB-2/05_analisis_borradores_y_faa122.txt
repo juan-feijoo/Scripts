@@ -1,0 +1,304 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+05 - ANÁLISIS PROFUNDO: BORRADORES WEB Y FA-A 00002-00000122
+====================================================================================================
+
+--- 1) Consulta en ARCA: FA-A 00002-00000122 ------------------------------------------------------
+OrderedDict({'ResultGet': OrderedDict({'Concepto': 3, 'DocTipo': 80, 'DocNro': 27258840653, 'CbteDesde': 122, 'CbteHasta': 122, 'CbteFch': '20261017', 'ImpTotal': 42000.0, 'ImpTotConc': 0.0, 'ImpNeto': 34710.75, 'ImpOpEx': 0.0, 'ImpTrib': 0.0, 'ImpIVA': 7289.25, 'FchServDesde': '20261001', 'FchServHasta': '20261031', 'FchVtoPago': '20261017', 'MonId': 'PES', 'MonCotiz': 1.0, 'CanMisMonExt': None, 'CondicionIVAReceptorId': 16, 'CbtesAsoc': None, 'Tributos': None, 'Iva': OrderedDict({'AlicIva': [OrderedDict({'Id': 5, 'BaseImp': 34710.75, 'Importe': 7289.25})]}), 'Opcionales': None, 'Compradores': None, 'PeriodoAsoc': None, 'Actividades': None, 'Resultado': 'A', 'CodAutorizacion': '86428190258990', 'EmisionTipo': 'CAE', 'FchVto': '20261027', 'FchProceso': '20261017143619', 'Observaciones': OrderedDict({'Obs': [OrderedDict({'Code': 10217, 'Msg': 'El credito fiscal discriminado en el presente comprobante solo podra ser computado a efectos del Procedimiento permanente de transicion al Regimen General.'})]}), 'PtoVta': 2, 'CbteTipo': 1}), 'Errors': None, 'Events': None})
+
+--- 2) Análisis de los 114 borradores en PdV 2 (¿la venta ya tiene otra factura posted?) ----------
+Total borradores en PdV 2: 114
+
+RESUMEN BORRADORES:
+  - Ya tienen OTRA factura posted en la misma SO (posible borrador sobrante): 0
+  - NO tienen ninguna factura posted (ventas realmente sin facturar en ARCA): 114 | Total: $6730314.23
+  - Sin SO vinculada: 0
+
+--- 2A) Detalle: Ventas que YA tienen otra factura posted (0) -------------------------------------
+
+--- 2B) Resumen por mes y por motivo de las 114 ventas SIN factura posted -------------------------
+Por mes:
+  2026-04:   1 facturas | $    90000.01
+  2026-05:  16 facturas | $  1098000.01
+  2026-06:  16 facturas | $  1056000.05
+  2026-07:  16 facturas | $   906000.05
+  2026-08:  20 facturas | $  1080000.04
+  2026-09:  19 facturas | $   874760.33
+  2026-10:  11 facturas | $   608380.16
+  2026-11:   8 facturas | $   227752.08
+  2026-12:   7 facturas | $   789421.50
+
+Por estado de documento del cliente:
+  OK                                      : 60
+  DocTipo=False con vat='1'               : 3
+  DocTipo=False con vat='172'             : 2
+  DocTipo=False con vat='175'             : 2
+  DocTipo=False con vat='349'             : 2
+  DocTipo=False con vat='170'             : 2
+  DocTipo=False con vat='3251'            : 2
+  DocTipo=False con vat='1234566777'      : 1
+  DocTipo=False con vat='21'              : 1
+  DocTipo=False con vat='484 a casa 29'   : 1
+  DocTipo=False con vat='135'             : 1
+  DocTipo=False con vat='230'             : 1
+  DocTipo=False con vat='154'             : 1
+  DNI invalido ('0000000')                : 1
+  DocTipo=False con vat='73'              : 1
+  DocTipo=False con vat='461'             : 1
+  DocTipo=False con vat='3874558623'      : 1
+  DocTipo=False con vat='379'             : 1
+  DocTipo=False con vat='60'              : 1
+  DocTipo=False con vat='27283437138'     : 1
+  DocTipo=False con vat='1127'            : 1
+  DocTipo=False con vat='476'             : 1
+  DocTipo=False con vat='441'             : 1
+  DocTipo=False con vat='8'               : 1
+  DocTipo=False con vat='1775'            : 1
+  DocTipo=False con vat='232'             : 1
+  DocTipo=False con vat='126'             : 1
+  DocTipo=False con vat='1346'            : 1
+  DocTipo=False con vat='16'              : 1
+  DocTipo=False con vat='Sixto Fernández 481': 1
+  DocTipo=False con vat='20'              : 1
+  DocTipo=False con vat='33984654'        : 1
+  DocTipo=False con vat='36337613'        : 1
+  DocTipo=False con vat='105'             : 1
+  DocTipo=False con vat='10'              : 1
+  DocTipo=False con vat='1959'            : 1
+  DocTipo=False con vat='6'               : 1
+  DocTipo=False con vat='242'             : 1
+  DocTipo=False con vat='4083'            : 1
+  DocTipo=False con vat='2243'            : 1
+  DocTipo=False con vat='2'               : 1
+  DocTipo=False con vat='11'              : 1
+  DocTipo=False con vat='36037664'        : 1
+  DocTipo=False con vat='40158070'        : 1
+  DocTipo=False con vat='18'              : 1
+  DocTipo=False con vat='659'             : 1
+  DocTipo=False con vat='1290'            : 1
+  DocTipo=False con vat='3387'            : 1
+
+--- 2C) Detalle de las 114 ventas SIN factura posted (con pago y chatter) -------------------------
+  id=768    | doc=6 | 2026-04-23 | $  90000.01 | SO=S00044 (sale) | pay=NO | Alba                       | DocTipo=False con vat='172' | msg=This journal entry has been created from:
+                      S00044 | Invoice Created
+  id=1766   | doc=6 | 2026-05-02 | $  48000.01 | SO=S00129 (sale) | pay=NO | Ramiro                     | DocTipo=False con vat='1234566777' | msg=This journal entry has been created from:
+                      S00129 | Invoice Created
+  id=1843   | doc=6 | 2026-05-02 | $  36000.00 | SO=S00132 (sale) | pay=NO | Lorena Rodríguez Dagum     | OK | msg=Auditoría FB 2-3053: el número FA-B 00002-00000349 está autorizado en ARCA para otro comprobante (duplicado de FA-B 0000
+  id=2528   | doc=6 | 2026-05-03 | $  24000.00 | SO=S00178 (sale) | pay=NO | Isabel                     | OK | msg=This journal entry has been created from:
+                      S00178 | Invoice Created
+  id=3197   | doc=6 | 2026-05-03 | $  36000.00 | SO=S00175 (sale) | pay=NO | Maria belen aparicio       | OK | msg=This journal entry has been created from:
+                      S00175 | Invoice Created
+  id=4166   | doc=6 | 2026-05-04 | $ 168000.00 | SO=S00187 (sale) | pay=NO | Diego Cieri                | OK | msg=Auditoría FB 2-3053: el número FA-B 00002-00000356 está autorizado en ARCA para otro comprobante (duplicado de FA-B 0000
+  id=4308   | doc=6 | 2026-05-06 | $ 108000.01 | SO=S00209 (sale) | pay=NO | Jacinta Villanueva         | DocTipo=False con vat='21' | msg=This journal entry has been created from:
+                      S00209 | Invoice Created
+  id=4606   | doc=6 | 2026-05-09 | $  72000.00 | SO=S00238 (sale) | pay=NO | Lourdes                    | DocTipo=False con vat='484 a casa 29' | msg=This journal entry has been created from:
+                      S00238 | Invoice Created
+  id=4927   | doc=6 | 2026-05-10 | $  24000.00 | SO=S00269 (sale) | pay=NO | Agustina Cirer             | DocTipo=False con vat='135' | msg=This journal entry has been created from:
+                      S00269 | Invoice Created
+  id=5268   | doc=6 | 2026-05-15 | $  96000.00 | SO=S00312 (sale) | pay=NO | Florencia marcilese        | DocTipo=False con vat='230' | msg=Este asiento contable se creó a partir de:
+                      S00312 | Factura creada
+  id=5440   | doc=6 | 2026-05-15 | $  42000.00 | SO=S00315 (sale) | pay=NO | PAULA M BARBARAN           | DocTipo=False con vat='154' | msg=This journal entry has been created from:
+                      S00315 | Invoice Created
+  id=5457   | doc=6 | 2026-05-16 | $ 179999.99 | SO=S00325 (sale) | pay=NO | María jose Ortega          | DNI invalido ('0000000') | msg=This journal entry has been created from:
+                      S00325 | Invoice Created
+  id=5705   | doc=6 | 2026-05-16 | $  24000.00 | SO=S00335 (sale) | pay=NO | Ana Laura                  | DocTipo=False con vat='73' | msg=This journal entry has been created from:
+                      S00335 | Invoice Created
+  id=5940   | doc=6 | 2026-05-18 | $  18000.00 | SO=S00363 (sale) | pay=NO | Monserrat Visuara          | DocTipo=False con vat='175' | msg=This journal entry has been created from:
+                      S00363 | Invoice Created
+  id=6029   | doc=6 | 2026-05-18 | $  36000.00 | SO=S00359 (sale) | pay=NO | Monserrat Visuara          | DocTipo=False con vat='175' | msg=This journal entry has been created from:
+                      S00359 | Invoice Created
+  id=6375   | doc=6 | 2026-05-22 | $  90000.00 | SO=S00402 (sale) | pay=NO | Daniela Coutada Foosnes    | OK | msg=This journal entry has been created from:
+                      S00402 | Invoice Created
+  id=7377   | doc=6 | 2026-05-31 | $  96000.00 | SO=S00490 (sale) | pay=NO | Socorro Gomez Naar         | OK | msg=This journal entry has been created from:
+                      S00490 | Invoice Created
+  id=7764   | doc=6 | 2026-06-01 | $  42000.00 | SO=S00502 (sale) | pay=NO | Silvia Anauati             | OK | msg=This journal entry has been created from:
+                      S00502 | Invoice Created
+  id=7981   | doc=6 | 2026-06-01 | $  36000.00 | SO=S00501 (sale) | pay=NO | Maria Jose Povolo          | OK | msg=This journal entry has been created from:
+                      S00501 | Invoice Created
+  id=8128   | doc=6 | 2026-06-02 | $ 240000.00 | SO=S00498 (sale) | pay=NO | Enrique                    | OK | msg=This journal entry has been created from:
+                      S00498 | Invoice Created
+  id=8370   | doc=6 | 2026-06-03 | $  48000.01 | SO=S00505 (sale) | pay=NO | Noelia Flores              | OK | msg=This journal entry has been created from:
+                      S00505 | Invoice Created
+  id=8499   | doc=6 | 2026-06-03 | $  42000.00 | SO=S00511 (sale) | pay=NO | Rocio                      | OK | msg=Auditoría FB 2-3053: el número FA-B 00002-00000915 está autorizado en ARCA para otro comprobante (factura de Darío Alfre
+  id=8834   | doc=6 | 2026-06-05 | $  48000.01 | SO=S00534 (sale) | pay=NO | Yamile                     | DocTipo=False con vat='461' | msg=This journal entry has been created from:
+                      S00534 | Invoice Created
+  id=9848   | doc=6 | 2026-06-13 | $  48000.00 | SO=S00597 (sale) | pay=NO | Micol Nieto Balverdi       | DocTipo=False con vat='3874558623' | msg=Este asiento contable se creó a partir de:
+                      S00597 | Factura creada
+  id=10215  | doc=6 | 2026-06-14 | $  72000.00 | SO=S00611 (sale) | pay=NO | Lourdes López              | OK | msg=This journal entry has been created from:
+                      S00611 | Invoice Created
+  id=10669  | doc=6 | 2026-06-14 | $  72000.01 | SO=S00615 (sale) | pay=NO | Mercedes                   | OK | msg=This journal entry has been created from:
+                      S00615 | Invoice Created
+  id=11739  | doc=6 | 2026-06-15 | $  60000.00 | SO=S00627 (sale) | pay=NO | Nicolas Zamarian           | OK | msg=This journal entry has been created from:
+                      S00627 | Invoice Created
+  id=12769  | doc=6 | 2026-06-15 | $  18000.00 | SO=S00424 (sale) | pay=NO | Laila Elizabet Yarade      | DocTipo=False con vat='379' | msg=Auditoría FB 2-3053: el número FA-B 00002-00001091 está autorizado en ARCA para otro comprobante (factura de Sebastian).
+  id=13106  | doc=6 | 2026-06-17 | $  96000.00 | SO=S00643 (sale) | pay=NO | Benjamin Quinteros         | DocTipo=False con vat='60' | msg=This journal entry has been created from:
+                      S00643 | Invoice Created
+  id=13325  | doc=6 | 2026-06-17 | $  24000.00 | SO=S00651 (sale) | pay=NO | Maidana Lucio Alejandro    | DocTipo=False con vat='349' | msg=This journal entry has been created from:
+                      S00651 | Invoice Created
+  id=13922  | doc=6 | 2026-06-21 | $ 144000.01 | SO=S00679 (sale) | pay=NO | Noelia Azcona              | DocTipo=False con vat='27283437138' | msg=This journal entry has been created from:
+                      S00679 | Invoice Created
+  id=14003  | doc=6 | 2026-06-21 | $  48000.01 | SO=S00688 (sale) | pay=NO | Paula Rodriguez            | DocTipo=False con vat='170' | msg=This journal entry has been created from:
+                      S00688 | Invoice Created
+  id=14421  | doc=6 | 2026-06-27 | $  18000.00 | SO=S00707 (sale) | pay=NO | Mariana Dantur             | DocTipo=False con vat='1127' | msg=This journal entry has been created from:
+                      S00707 | Invoice Created
+  id=14820  | doc=6 | 2026-07-01 | $  18000.00 | SO=S00736 (sale) | pay=NO | Maidana Lucio Alejandro    | DocTipo=False con vat='349' | msg=This journal entry has been created from:
+                      S00736 | Invoice Created
+  id=16798  | doc=6 | 2026-07-16 | $  96000.00 | SO=S00874 (sale) | pay=NO | Julia Gimenez              | DocTipo=False con vat='476' | msg=Este asiento contable se creó a partir de:
+                      S00874 | Factura creada
+  id=17438  | doc=6 | 2026-07-17 | $  72000.00 | SO=S00909 (sale) | pay=NO | Pamela Murillo             | DocTipo=False con vat='441' | msg=This journal entry has been created from:
+                      S00909 | Invoice Created
+  id=17516  | doc=6 | 2026-07-18 | $  24000.00 | SO=S00902 (sale) | pay=NO | Carolina Felice            | DocTipo=False con vat='8' | msg=This journal entry has been created from:
+                      S00902 | Invoice Created
+  id=17979  | doc=6 | 2026-07-18 | $  42000.00 | SO=S00937 (sale) | pay=NO | LOPEZ CARLETTO MARIA LAURA | DocTipo=False con vat='1775' | msg=This journal entry has been created from:
+                      S00937 | Invoice Created
+  id=18142  | doc=6 | 2026-07-19 | $  48000.00 | SO=S00924 (sale) | pay=NO | Elena Cornejo              | DocTipo=False con vat='232' | msg=This journal entry has been created from:
+                      S00924 | Invoice Created
+  id=18216  | doc=6 | 2026-07-19 | $  96000.02 | SO=S00920 (sale) | pay=NO | Jacinta Larran             | DocTipo=False con vat='126' | msg=This journal entry has been created from:
+                      S00920 | Invoice Created
+  id=18988  | doc=6 | 2026-07-21 | $  36000.00 | SO=S00973 (sale) | pay=NO | Facundo Diaz Gomez         | OK | msg=This journal entry has been created from:
+                      S00973 | Invoice Created
+  id=20126  | doc=6 | 2026-07-22 | $ 192000.01 | SO=S00992 (sale) | pay=NO | Delfina                    | DocTipo=False con vat='1346' | msg=This journal entry has been created from:
+                      S00992 | Invoice Created
+  id=20372  | doc=6 | 2026-07-23 | $  18000.00 | SO=S01039 (sale) | pay=NO | Guadalupe                  | DocTipo=False con vat='16' | msg=This journal entry has been created from:
+                      S01039 | Invoice Created
+  id=21079  | doc=1 | 2026-07-23 | $  66000.00 | SO=S01066 (sale) | pay=NO | Noelia cañazares otero     | OK | msg=This journal entry has been created from:
+                      S01066 | Invoice Created
+  id=21680  | doc=6 | 2026-07-24 | $  84000.01 | SO=S01083 (sale) | pay=NO | Jesica Lema                | DocTipo=False con vat='Sixto Fernández 481' | msg=This journal entry has been created from:
+                      S01083 | Invoice Created
+  id=22614  | doc=6 | 2026-07-24 | $  24000.00 | SO=S01105 (sale) | pay=NO | Alejo Medina               | DocTipo=False con vat='20' | msg=This journal entry has been created from:
+                      S01105 | Invoice Created
+  id=22994  | doc=6 | 2026-07-25 | $  18000.00 | SO=S01005 (sale) | pay=NO | Celeste                    | DocTipo=False con vat='33984654' | msg=This journal entry has been created from:
+                      S01005 | Invoice Created
+  id=23677  | doc=6 | 2026-07-26 | $  48000.01 | SO=S01124 (sale) | pay=NO | Maira Molina               | DocTipo=False con vat='36337613' | msg=This journal entry has been created from:
+                      S01124 | Invoice Created
+  id=24083  | doc=6 | 2026-07-26 | $  24000.00 | SO=S01048 (sale) | pay=NO | Maria Paula Isella         | DocTipo=False con vat='105' | msg=This journal entry has been created from:
+                      S01048 | Invoice Created
+  id=25133  | doc=6 | 2026-08-02 | $  48000.01 | SO=S01213 (sale) | pay=NO | Lourdes Rosales            | DocTipo=False con vat='10' | msg=This journal entry has been created from:
+                      S01213 | Invoice Created
+  id=25348  | doc=6 | 2026-08-03 | $  48000.01 | SO=S01227 (sale) | pay=NO | Erika Aponte               | DocTipo=False con vat='1959' | msg=This journal entry has been created from:
+                      S01227 | Invoice Created
+  id=26660  | doc=6 | 2026-08-15 | $  48000.00 | SO=S01320 (sale) | pay=NO | Veronica Baz               | DocTipo=False con vat='6' | msg=This journal entry has been created from:
+                      S01320 | Invoice Created
+  id=26677  | doc=6 | 2026-08-15 | $  72000.00 | SO=S01327 (sale) | pay=NO | María Laura Marin          | DocTipo=False con vat='242' | msg=This journal entry has been created from:
+                      S01327 | Invoice Created
+  id=26832  | doc=6 | 2026-08-16 | $  54000.00 | SO=S00959 (sale) | pay=NO | Lorena Martínez Ferrer     | OK | msg=Este asiento contable se creó a partir de:
+                      S00959 | Factura creada
+  id=28457  | doc=6 | 2026-08-17 | $  48000.01 | SO=S01406 (sale) | pay=NO | Flavia Tejerina            | OK | msg=This journal entry has been created from:
+                      S01406 | Invoice Created
+  id=30323  | doc=6 | 2026-08-17 | $  54000.00 | SO=S01410 (sale) | pay=NO | Maria Marta Rodriguez      | OK | msg=This journal entry has been created from:
+                      S01410 | Invoice Created
+  id=34790  | doc=6 | 2026-08-18 | $  42000.00 | SO=S01373 (sale) | pay=NO | Celina                     | DocTipo=False con vat='4083' | msg=This journal entry has been created from:
+                      S01373 | Invoice Created
+  id=34871  | doc=6 | 2026-08-19 | $  36000.00 | SO=S01359 (sale) | pay=NO | Antonella Gianelli         | DocTipo=False con vat='2243' | msg=This journal entry has been created from:
+                      S01359 | Invoice Created
+  id=35387  | doc=6 | 2026-08-22 | $  18000.00 | SO=S01452 (sale) | pay=NO | Melina Terradas            | OK | msg=This journal entry has been created from:
+                      S01452 | Invoice Created
+  id=35875  | doc=6 | 2026-08-23 | $  48000.01 | SO=S01458 (sale) | pay=NO | Stella                     | OK | msg=This journal entry has been created from:
+                      S01458 | Invoice Created
+  id=36103  | doc=6 | 2026-08-23 | $ 144000.00 | SO=S01431 (sale) | pay=NO | Camila López               | OK | msg=This journal entry has been created from:
+                      S01431 | Invoice Created
+  id=36435  | doc=6 | 2026-08-24 | $  24000.00 | SO=S01454 (sale) | pay=NO | Melina Terradas            | OK | msg=This journal entry has been created from:
+                      S01454 | Invoice Created
+  id=36613  | doc=6 | 2026-08-24 | $  36000.00 | SO=S01464 (sale) | pay=NO | Santiago Gaston Leiva      | OK | msg=This journal entry has been created from:
+                      S01464 | Invoice Created
+  id=36753  | doc=6 | 2026-08-25 | $  96000.00 | SO=S01471 (sale) | pay=NO | Victoria Amieva            | OK | msg=This journal entry has been created from:
+                      S01471 | Invoice Created
+  id=37094  | doc=6 | 2026-08-28 | $  18000.00 | SO=S01481 (sale) | pay=NO | Maria Camila Tache         | OK | msg=This journal entry has been created from:
+                      S01481 | Invoice Created
+  id=37313  | doc=6 | 2026-08-30 | $ 120000.00 | SO=S01487 (sale) | pay=NO | Marina Sanchez             | OK | msg=This journal entry has been created from:
+                      S01487 | Invoice Created
+  id=37390  | doc=6 | 2026-08-30 | $  18000.00 | SO=S01485 (sale) | pay=NO | Fernando Bastardas         | OK | msg=This journal entry has been created from:
+                      S01485 | Invoice Created
+  id=37682  | doc=6 | 2026-08-31 | $  72000.00 | SO=S01491 (sale) | pay=NO | Mauro Federico Vinabal     | OK | msg=This journal entry has been created from:
+                      S01491 | Invoice Created
+  id=37918  | doc=6 | 2026-08-31 | $  36000.00 | SO=S01492 (sale) | pay=NO | Solana Visuara             | OK | msg=This journal entry has been created from:
+                      S01492 | Invoice Created
+  id=38083  | doc=6 | 2026-09-01 | $  72000.00 | SO=S01490 (sale) | pay=NO | Sofia                      | OK | msg=This journal entry has been created from:
+                      S01490 | Invoice Created
+  id=38175  | doc=6 | 2026-09-01 | $  72000.00 | SO=S01488 (sale) | pay=NO | Erika Nicole               | OK | msg=This journal entry has been created from:
+                      S01488 | Invoice Created
+  id=38393  | doc=6 | 2026-09-02 | $  54000.00 | SO=S01496 (sale) | pay=NO | Sofia Patron               | OK | msg=This journal entry has been created from:
+                      S01496 | Invoice Created
+  id=38557  | doc=6 | 2026-09-02 | $  72000.00 | SO=S01501 (sale) | pay=NO | Eliana Coronel             | OK | msg=This journal entry has been created from:
+                      S01501 | Invoice Created
+  id=38682  | doc=6 | 2026-09-03 | $  48000.00 | SO=S01502 (sale) | pay=NO | Maria Emilia Lopez         | OK | msg=This journal entry has been created from:
+                      S01502 | Invoice Created
+  id=38783  | doc=6 | 2026-09-04 | $  96000.00 | SO=S01506 (sale) | pay=NO | Andrea                     | OK | msg=Este asiento contable se creó a partir de:
+                      S01506 | Factura creada
+  id=38968  | doc=6 | 2026-09-05 | $  54000.00 | SO=S01519 (sale) | pay=NO | FERNANDA PEREZ LAYUN       | OK | msg=This journal entry has been created from:
+                      S01519 | Invoice Created
+  id=39067  | doc=6 | 2026-09-05 | $  18000.00 | SO=S01528 (sale) | pay=NO | LAURA ARACELI DEL CONT     | DocTipo=False con vat='2' | msg=Auditoría FB 2-3053: el número FA-B 00002-00002972 está autorizado en ARCA para otro comprobante (factura de Lety). Esta
+  id=39241  | doc=6 | 2026-09-06 | $  24000.00 | SO=S01299 (sale) | pay=NO | ANA PAULA ROMERO           | DocTipo=False con vat='11' | msg=This journal entry has been created from:
+                      S01299 | Invoice Created
+  id=39597  | doc=6 | 2026-09-11 | $  48000.01 | SO=S01562 (sale) | pay=NO | Alba                       | DocTipo=False con vat='172' | msg=This journal entry has been created from:
+                      S01562 | Invoice Created
+  id=39899  | doc=6 | 2026-09-13 | $  19834.71 | SO=S01575 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01575 | Invoice Created
+  id=40371  | doc=6 | 2026-09-14 | $  36000.00 | SO=S01586 (sale) | pay=NO | Martin                     | DocTipo=False con vat='1' | msg=This journal entry has been created from:
+                      S01586 | Invoice Created
+  id=40603  | doc=6 | 2026-09-14 | $  90000.00 | SO=S01579 (sale) | pay=NO | Noelia                     | DocTipo=False con vat='36037664' | msg=This journal entry has been created from:
+                      S01579 | Invoice Created
+  id=40871  | doc=6 | 2026-09-15 | $  18000.00 | SO=S01569 (sale) | pay=NO | Paula jarsun               | DocTipo=False con vat='40158070' | msg=This journal entry has been created from:
+                      S01569 | Invoice Created
+  id=40944  | doc=6 | 2026-09-15 | $  24000.00 | SO=S01578 (sale) | pay=NO | Lucía Escudero             | DocTipo=False con vat='18' | msg=This journal entry has been created from:
+                      S01578 | Invoice Created
+  id=41521  | doc=6 | 2026-09-20 | $  19834.71 | SO=S01617 (sale) | pay=NO | Analia Palomo              | OK | msg=This journal entry has been created from:
+                      S01617 | Invoice Created
+  id=41594  | doc=6 | 2026-09-20 | $  79338.84 | SO=S01615 (sale) | pay=NO | Analia Palomo              | OK | msg=This journal entry has been created from:
+                      S01615 | Invoice Created
+  id=41740  | doc=6 | 2026-09-21 | $  14876.03 | SO=S01623 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01623 | Invoice Created
+  id=41850  | doc=6 | 2026-09-21 | $  14876.03 | SO=S01622 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01622 | Invoice Created
+  id=42718  | doc=6 | 2026-10-01 | $  14876.03 | SO=S01653 (sale) | pay=NO | Diego tapia                | OK | msg=Este asiento contable se creó a partir de:
+                      S01653 | Factura creada
+  id=43056  | doc=6 | 2026-10-03 | $ 126000.00 | SO=S01667 (sale) | pay=NO | Daiana copa                | DocTipo=False con vat='1' | msg=This journal entry has been created from:
+                      S01667 | Invoice Created
+  id=43484  | doc=6 | 2026-10-08 | $  14876.03 | SO=S01682 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01682 | Invoice Created
+  id=43904  | doc=6 | 2026-10-12 | $  36000.00 | SO=S01702 (sale) | pay=NO | Francisco Guyer            | DocTipo=False con vat='659' | msg=This journal entry has been created from:
+                      S01702 | Invoice Created
+  id=43981  | doc=6 | 2026-10-12 | $  36000.00 | SO=S01701 (sale) | pay=NO | Paula Rodriguez            | DocTipo=False con vat='170' | msg=This journal entry has been created from:
+                      S01701 | Invoice Created
+  id=44236  | doc=6 | 2026-10-14 | $  29752.07 | SO=S01728 (sale) | pay=NO | ALLEGRA                    | OK | msg=This journal entry has been created from:
+                      S01728 | Invoice Created
+  id=44476  | doc=6 | 2026-10-17 | $ 138000.00 | SO=S01690 (sale) | pay=NO | Diego Gimenez              | DocTipo=False con vat='1290' | msg=This journal entry has been created from:
+                      S01690 | Invoice Created
+  id=44498  | doc=1 | 2026-10-17 | $  42000.00 | SO=S01746 (sale) | pay=NO | Eugenia Espinosa           | OK | msg=This journal entry has been created from:
+                      S01746 | Invoice Created
+  id=45335  | doc=6 | 2026-10-25 | $  24000.00 | SO=S01771 (sale) | pay=NO | Melisa                     | DocTipo=False con vat='1' | msg=This journal entry has been created from:
+                      S01771 | Invoice Created
+  id=45349  | doc=1 | 2026-10-25 | $ 132000.00 | SO=S01776 (sale) | pay=NO | Janet Vitry Korman         | OK | msg=This journal entry has been created from:
+                      S01776 | Invoice Created
+  id=45809  | doc=6 | 2026-10-30 | $  14876.03 | SO=S01793 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01793 | Invoice Created
+  id=46746  | doc=6 | 2026-11-09 | $  24000.00 | SO=S01822 (sale) | pay=NO | Tomas Juarez Hernandez     | DocTipo=False con vat='3387' | msg=This journal entry has been created from:
+                      S01822 | Invoice Created
+  id=47451  | doc=6 | 2026-11-14 | $  36000.00 | SO=S01852 (sale) | pay=NO | Guadalupe Alanis           | OK | msg=This journal entry has been created from:
+                      S01852 | Invoice Created
+  id=47754  | doc=6 | 2026-11-15 | $  18000.00 | SO=S01849 (sale) | pay=NO | María Belén Selis          | DocTipo=False con vat='3251' | msg=Auditoría FB 2-3053: el número FA-B 00002-00003053 está autorizado en ARCA para otro comprobante (duplicado de FA-B 0000
+  id=47959  | doc=1 | 2026-11-15 | $  48000.01 | SO=S01860 (sale) | pay=NO | arturo cabrera             | OK | msg=This journal entry has been created from:
+                      S01860 | Invoice Created
+  id=48058  | doc=6 | 2026-11-16 | $  24000.00 | SO=S01848 (sale) | pay=NO | María Belén Selis          | DocTipo=False con vat='3251' | msg=This journal entry has been created from:
+                      S01848 | Invoice Created
+  id=48509  | doc=1 | 2026-11-20 | $  48000.01 | SO=S01872 (sale) | pay=NO | natacha scauso             | OK | msg=This journal entry has been created from:
+                      S01872 | Invoice Created
+  id=48562  | doc=6 | 2026-11-20 | $  14876.03 | SO=S01876 (sale) | pay=NO | Diego tapia                | OK | msg=Este asiento contable se creó a partir de:
+                      S01876 | Factura creada
+  id=48680  | doc=6 | 2026-11-21 | $  14876.03 | SO=S01877 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01877 | Invoice Created
+  id=49506  | doc=1 | 2026-12-02 | $ 288000.00 | SO=S01915 (sale) | pay=NO | Nicole Florencia Diaz      | OK | msg=Este asiento contable se creó a partir de:
+                      S01915 | Factura creada
+  id=49998  | doc=1 | 2026-12-05 | $ 180000.00 | SO=S00271 (sale) | pay=NO | Cesar Salazar              | OK | msg=This journal entry has been created from:
+                      S00271 | Invoice Created
+  id=50080  | doc=1 | 2026-12-05 | $  54000.00 | SO=S01930 (sale) | pay=NO | Cesar Salazar              | OK | msg=This journal entry has been created from:
+                      S01930 | Invoice Created
+  id=50738  | doc=1 | 2026-12-12 | $ 126000.00 | SO=S01959 (sale) | pay=NO | pablo ramon butler         | OK | msg=This journal entry has been created from:
+                      S01959 | Invoice Created
+  id=51169  | doc=1 | 2026-12-13 | $  72000.00 | SO=S01962 (sale) | pay=NO | Daniel Moreno              | OK | msg=This journal entry has been created from:
+                      S01962 | Invoice Created
+  id=51316  | doc=6 | 2026-12-13 | $  29752.07 | SO=S01958 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01958 | Invoice Created
+  id=51430  | doc=6 | 2026-12-14 | $  39669.43 | SO=S01957 (sale) | pay=NO | Diego tapia                | OK | msg=This journal entry has been created from:
+                      S01957 | Invoice Created

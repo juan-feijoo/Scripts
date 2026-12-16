@@ -1,0 +1,15 @@
+Fecha: Tue Dec 15 08:04:30 PM UTC 2026
+Host: ampp302
+DB: outsource-argentina-dubidaba-produccion-28173448
+
+### odoo-bin --version
+Odoo Server 18.0
+
+### src/user
+total 16
+drwxr-xr-x  3 odoo odoo   81 Sep 17 19:38 .
+drwxr-xr-x  6 odoo odoo   62 Feb  2  2026 ..
+-rw-r--r--  1 odoo odoo  137 Sep 17 19:39 .git
+-rw-r--r--  1 odoo odoo 3446 Sep 17 19:38 .gitmodules
+drwxr-xr-x 18 odoo odoo 4096 Sep 17 19:38 Outsource-Argentina
+-rw-r--r--  1 odoo odoo   10 Sep 17 19:38 README.md
