@@ -1,0 +1,271 @@
+2026-12-15 14:04:34,594 1000 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:34,594 1000 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:34,594 1000 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:34,594 1000 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:34,594 1000 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+04 - LISTAS DE PRECIOS (product.pricelist)
+====================================================================================================
+Total listas de precios: 2
+
+--- [id=3] Predeterminado | comp=99 - PRUEBA | currency=ARS | active=True | items=0 ---------------
+  active                                        True
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  company_id                                    99 - PRUEBA (id=2)
+  country_group_ids                             []
+  create_date                                   2026-12-01 18:09:32.748788
+  create_uid                                    Administrator (id=2)
+  currency_id                                   ARS (id=19)
+  display_name                                  Predeterminado (ARS)
+  has_message                                   True
+  id                                            3
+  item_ids                                      []
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Administrator(id=117)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=4110)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Administrator(id=3)
+  my_activity_date_deadline                     False
+  name                                          Predeterminado
+  rating_ids                                    []
+  sequence                                      10
+  website_message_ids                           []
+  write_date                                    2026-12-01 18:09:32.748788
+  write_uid                                     Administrator (id=2)
+
+--- [id=1] Default | comp=BETON SRL | currency=ARS | active=True | items=14 -----------------------
+  active                                        True
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  company_id                                    BETON SRL (id=1)
+  country_group_ids                             []
+  create_date                                   2026-10-01 20:30:49.155042
+  create_uid                                    Administrator (id=2)
+  currency_id                                   ARS (id=19)
+  display_name                                  Default (ARS)
+  has_message                                   False
+  id                                            1
+  item_ids                                      14 registros: ISOCRET(id=40), INSTALACION DE BOMBA(id=39), SERVICIO DE BOMBEO(id=38), [H45] SERVICIO DE COLADO DE HORMIGÓN(id=37), [H35] SERVICIO DE COLADO DE HORMIGÓN(id=36), [H30] SERVICIO DE COLADO DE HORMIGÓN(id=35), [H25] SERVICIO DE COLADO DE HORMIGÓN(id=34), [H21] SERVICIO DE COLADO DE HORMIGÓN(id=33), [H20] SERVICIO DE COLADO DE HORMIGÓN(id=32), [H17] SERVICIO DE COLADO DE HORMIGÓN(id=31), [H15] SERVICIO DE COLADO DE HORMIGÓN(id=30), [H13] SERVICIO DE COLADO DE HORMIGÓN(id=29), [H10] SERVICIO DE COLADO DE HORMIGÓN(id=28), [H8] SERVICIO DE COLADO DE HORMIGÓN(id=27)
+  message_attachment_count                      0
+  message_follower_ids                          []
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   []
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           []
+  my_activity_date_deadline                     False
+  name                                          Default
+  rating_ids                                    []
+  sequence                                      10
+  website_message_ids                           []
+  write_date                                    2026-12-02 15:52:34.070304
+  write_uid                                     Administrator (id=2)
+    item[id=40] applied_on=1_product compute_price=fixed fixed=218900.0 pct=0.0 prod=ISOCRET categ=False
+    item[id=39] applied_on=1_product compute_price=fixed fixed=153500.0 pct=0.0 prod=INSTALACION DE BOMBA categ=False
+    item[id=38] applied_on=1_product compute_price=fixed fixed=15350.0 pct=0.0 prod=SERVICIO DE BOMBEO categ=False
+    item[id=37] applied_on=1_product compute_price=fixed fixed=0.0 pct=0.0 prod=[H45] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=36] applied_on=1_product compute_price=fixed fixed=171800.0 pct=0.0 prod=[H35] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=35] applied_on=1_product compute_price=fixed fixed=162300.0 pct=0.0 prod=[H30] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=34] applied_on=1_product compute_price=fixed fixed=155200.0 pct=0.0 prod=[H25] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=33] applied_on=1_product compute_price=fixed fixed=147900.0 pct=0.0 prod=[H21] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=32] applied_on=1_product compute_price=fixed fixed=143400.0 pct=0.0 prod=[H20] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=31] applied_on=1_product compute_price=fixed fixed=141000.0 pct=0.0 prod=[H17] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=30] applied_on=1_product compute_price=fixed fixed=138600.0 pct=0.0 prod=[H15] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=29] applied_on=1_product compute_price=fixed fixed=138300.0 pct=0.0 prod=[H13] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=28] applied_on=1_product compute_price=fixed fixed=125500.0 pct=0.0 prod=[H10] SERVICIO DE COLADO DE HORMIGÓN categ=False
+    item[id=27] applied_on=1_product compute_price=fixed fixed=112600.0 pct=0.0 prod=[H8] SERVICIO DE COLADO DE HORMIGÓN categ=False
+
+====================================================================================================
+04B - PLANTILLAS DE PRESUPUESTO Y EQUIPOS DE VENTA
+====================================================================================================
+
+--- sale.order.template ---------------------------------------------------------------------------
+
+--- crm.team --------------------------------------------------------------------------------------
+  [id=1] comp=GLOBAL active=True name=Sales members=['admin']
+  [id=3] comp=GLOBAL active=False name=Point of Sale members=[]
+  [id=2] comp=GLOBAL active=False name=Website members=[]
+
+====================================================================================================
+04C - INVENTARIO (almacenes, ubicaciones, tipos de operación)
+====================================================================================================
+
+--- stock.warehouse -------------------------------------------------------------------------------
+  active                                        True
+  code                                          BT99
+  company_id                                    99 - PRUEBA (id=2)
+  delivery_steps                                ship_only
+  lot_stock_id                                  BT99/Existencias (id=106)
+  name                                          BETON 99
+  reception_steps                               one_step
+  view_location_id                              BT99 (id=105)
+  active                                        True
+  code                                          BT 1
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  BT 1/Stock (id=5)
+  name                                          BETON
+  reception_steps                               one_step
+  view_location_id                              BT 1 (id=4)
+  active                                        True
+  code                                          PC
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  PC/Existencias (id=44)
+  name                                          PAÑOL CENTRAL
+  reception_steps                               one_step
+  view_location_id                              PC (id=43)
+  active                                        True
+  code                                          ALB
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  ALB/Existencias (id=50)
+  name                                          OBRA ALBERDI
+  reception_steps                               one_step
+  view_location_id                              ALB (id=49)
+  active                                        True
+  code                                          EXC
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  EXC/Existencias (id=56)
+  name                                          OBRA EX COMBATIENTES
+  reception_steps                               one_step
+  view_location_id                              EXC (id=55)
+  active                                        True
+  code                                          PRZ
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  PRZ/Existencias (id=62)
+  name                                          OBRA PEREYRA ROZAS
+  reception_steps                               one_step
+  view_location_id                              PRZ (id=61)
+  active                                        True
+  code                                          SOF
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  SOF/Existencias (id=68)
+  name                                          OBRA SOFIA
+  reception_steps                               one_step
+  view_location_id                              SOF (id=67)
+  active                                        True
+  code                                          BETON
+  company_id                                    BETON SRL (id=1)
+  delivery_steps                                ship_only
+  lot_stock_id                                  BETON/Existencias (id=90)
+  name                                          BETON SRL
+  reception_steps                               one_step
+  view_location_id                              BETON (id=89)
+
+--- stock.picking.type de BETON SRL ---------------------------------------------------------------
+  [id=1   ] code=incoming   seq_code=IN         active=True  name=Receipts
+  [id=5   ] code=internal   seq_code=QC         active=False name=Quality Control
+  [id=6   ] code=internal   seq_code=STOR       active=False name=Storage
+  [id=7   ] code=internal   seq_code=INT        active=True  name=Internal Transfers
+  [id=3   ] code=internal   seq_code=PICK       active=False name=Pick
+  [id=4   ] code=internal   seq_code=PACK       active=False name=Pack
+  [id=2   ] code=outgoing   seq_code=OUT        active=True  name=Delivery Orders
+  [id=8   ] code=internal   seq_code=XD         active=False name=Cross Dock
+  [id=49  ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=53  ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=54  ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=55  ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=51  ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=52  ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=50  ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=56  ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=57  ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=61  ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=62  ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=63  ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=59  ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=60  ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=58  ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=64  ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=65  ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=69  ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=70  ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=71  ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=67  ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=68  ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=66  ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=72  ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=73  ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=77  ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=78  ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=79  ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=75  ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=76  ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=74  ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=80  ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=81  ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=85  ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=86  ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=87  ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=83  ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=84  ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=82  ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=88  ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=89  ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=91  ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=90  ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=92  ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=94  ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=93  ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=95  ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=97  ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=96  ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=98  ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=100 ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=99  ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=101 ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=103 ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=102 ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=104 ] code=internal   seq_code=PC         active=False name=Pick Components
+  [id=106 ] code=mrp_operation seq_code=MO         active=True  name=Manufacturing
+  [id=105 ] code=internal   seq_code=SFP        active=False name=Store Finished Product
+  [id=107 ] code=incoming   seq_code=IN         active=True  name=Recepciones
+  [id=111 ] code=internal   seq_code=QC         active=False name=Control de calidad
+  [id=112 ] code=internal   seq_code=STOR       active=False name=Almacenamiento
+  [id=113 ] code=internal   seq_code=INT        active=True  name=Traslados internos
+  [id=109 ] code=internal   seq_code=PICK       active=False name=Recolectar
+  [id=110 ] code=internal   seq_code=PACK       active=False name=Empaquetar
+  [id=108 ] code=outgoing   seq_code=OUT        active=True  name=Órdenes de entrega
+  [id=114 ] code=internal   seq_code=XD         active=False name=Sin almacenaje intermedio (cross dock)
+  [id=115 ] code=internal   seq_code=PC         active=False name=Elegir componentes
+  [id=117 ] code=mrp_operation seq_code=MO         active=True  name=Manufactura
+  [id=116 ] code=internal   seq_code=SFP        active=False name=Almacenar producto terminado
+
+====================================================================================================
+04D - ESTADÍSTICAS DE DATOS MAESTROS Y TRANSACCIONALES
+====================================================================================================
+  product.template     total=2477   sin_compania=2477   solo_BETON SRL=0     
+  res.partner          total=331    sin_compania=314    solo_BETON SRL=17    
+  sale.order           total=34     en_BETON SRL=32
+  purchase.order       total=87     en_BETON SRL=87
+  account.move         total=303    en_BETON SRL=303
+  account.payment      total=114    en_BETON SRL=114
+  stock.picking        total=107    en_BETON SRL=107

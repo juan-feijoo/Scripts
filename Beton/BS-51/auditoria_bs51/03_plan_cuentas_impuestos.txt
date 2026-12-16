@@ -1,0 +1,1522 @@
+2026-12-15 14:04:30,705 992 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:30,705 992 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:30,705 992 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:30,705 992 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:30,705 992 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+03 - PLAN DE CUENTAS DE BETON SRL (id=1)
+====================================================================================================
+Total cuentas en BETON SRL: 462
+Resumen por account_type: {'asset_cash': 35, 'asset_current': 126, 'liability_credit_card': 2, 'asset_receivable': 5, 'expense': 112, 'asset_fixed': 22, 'liability_payable': 27, 'liability_current': 77, 'liability_non_current': 12, 'equity': 11, 'equity_unaffected': 1, 'income': 5, 'income_other': 18, 'expense_depreciation': 9}
+
+--- Listado de cuentas ----------------------------------------------------------------------------
+  [id=907 ] 1.1.1.01.001   Third Party Checks                                      asset_cash             - act=True  comps=[1]
+  [id=908 ] 1.1.1.01.002   Rejected Third Party Checks                             asset_cash             - act=True  comps=[1]
+  [id=922 ] 1.1.1.01.101   Caja Central                                            asset_cash             - act=True  comps=[1]
+  [id=923 ] 1.1.1.01.102   Caja Dólares                                            asset_cash             - act=True  comps=[1]
+  [id=924 ] 1.1.1.01.103   Caja Euros                                              asset_cash             - act=True  comps=[1]
+  [id=928 ] 1.1.1.01.104   Caja Chica - Pañol                                      asset_cash             - act=True  comps=[1]
+  [id=930 ] 1.1.1.01.105   Caja chica - PH                                         asset_cash             - act=True  comps=[1]
+  [id=931 ] 1.1.1.01.106   Caja Chica - Of. Tecnica                                asset_cash             - act=True  comps=[1]
+  [id=932 ] 1.1.1.01.107   Caja Chica - Obra                                       asset_cash             - act=True  comps=[1]
+  [id=906 ] 1.1.1.02.001   Banco                                                   asset_cash             - act=True  comps=[1]
+  [id=910 ] 1.1.1.02.002   Cuenta transitoria                                      asset_current          - act=True  comps=[1]
+  [id=903 ] 1.1.1.02.003   Recibos pendientes                                      asset_current          R act=True  comps=[1]
+  [id=904 ] 1.1.1.02.004   Pagos pendientes                                        asset_current          R act=True  comps=[1]
+  [id=916 ] 1.1.1.02.005   Caja central pesos                                      asset_cash             - act=True  comps=[1]
+  [id=917 ] 1.1.1.02.006   Caja central dólares                                    asset_cash             - act=True  comps=[1]
+  [id=927 ] 1.1.1.02.007   Caja central euros                                      asset_cash             - act=True  comps=[1]
+  [id=1068] 1.1.1.02.008   TARJETA DE CRÉDITO VISA MACRO                           liability_credit_card  - act=True  comps=[1]
+  [id=604 ] 1.1.1.02.010   Caja secundaria pesos                                   asset_cash             - act=True  comps=[1]
+  [id=933 ] 1.1.1.02.011   Caja secundaria dólares                                 asset_cash             - act=True  comps=[1]
+  [id=934 ] 1.1.1.02.012   Caja secundaria euros                                   asset_cash             - act=True  comps=[1]
+  [id=605 ] 1.1.1.02.020   Caja chica pesos                                        asset_cash             - act=True  comps=[1]
+  [id=935 ] 1.1.1.02.021   Caja chica dólares                                      asset_cash             - act=True  comps=[1]
+  [id=936 ] 1.1.1.02.022   Caja chica euros                                        asset_cash             - act=True  comps=[1]
+  [id=937 ] 1.1.1.02.030   Fondo fijo                                              asset_cash             - act=True  comps=[1]
+  [id=938 ] 1.1.1.02.040   Banco Macro cta. cte. pesos                             asset_cash             - act=True  comps=[1]
+  [id=939 ] 1.1.1.02.041   Banco Macro cta. cte. especial pesos                    asset_cash             - act=True  comps=[1]
+  [id=940 ] 1.1.1.02.042   Banco Macro cta. cte. especial dólares                  asset_cash             - act=True  comps=[1]
+  [id=941 ] 1.1.1.02.043   Banco Macro CA USD cta. esp. reg. act.                  asset_cash             - act=True  comps=[1]
+  [id=942 ] 1.1.1.02.050   Banco Industrial cta. cte. pesos                        asset_cash             - act=True  comps=[1]
+  [id=943 ] 1.1.1.02.060   Banco Nación cta. cte. pesos                            asset_cash             - act=True  comps=[1]
+  [id=944 ] 1.1.1.02.070   Banco Santander cta. cte. pesos                         asset_cash             - act=True  comps=[1]
+  [id=945 ] 1.1.1.02.080   Macro Securities pesos                                  asset_cash             - act=True  comps=[1]
+  [id=946 ] 1.1.1.02.081   Macro Securities dólares                                asset_cash             - act=True  comps=[1]
+  [id=918 ] 1.1.1.02.101   Banco Macro Cta Cte Pesos - 310009400395848             asset_cash             - act=True  comps=[1]
+  [id=919 ] 1.1.1.02.102   Banco Macro Cta  Cte Especial Dólares - 212709499823356 asset_cash             - act=True  comps=[1]
+  [id=920 ] 1.1.1.02.104   Banco Industrial Cta Cte Pesos 31-2081/1                asset_cash             - act=True  comps=[1]
+  [id=921 ] 1.1.1.02.105   Banco Nación Cta Cte Pesos 30704530222206               asset_cash             - act=True  comps=[1]
+  [id=947 ] 1.1.1.02.200   Cheques de Terceros                                     asset_cash             - act=True  comps=[1]
+  [id=948 ] 1.1.1.02.201   Cheques de Terceros Rechazados                          asset_current          - act=True  comps=[1]
+  [id=606 ] 1.1.2.01.010   Fondo común de inversión                                asset_current          - act=True  comps=[1]
+  [id=607 ] 1.1.2.01.020   Plazo fijo                                              asset_current          - act=True  comps=[1]
+  [id=949 ] 1.1.2.01.030   Inversiones TCI BETON SRL UT                            asset_current          - act=True  comps=[1]
+  [id=608 ] 1.1.3.01.010   Créditos por ventas                                     asset_receivable       R act=True  comps=[1]
+  [id=950 ] 1.1.3.01.012   Deudores en gestion judicial                            asset_receivable       R act=True  comps=[1]
+  [id=951 ] 1.1.3.01.013   Ingresos varios                                         asset_current          R act=True  comps=[1]
+  [id=609 ] 1.1.3.01.020   Créditos por ventas (PoS)                               asset_receivable       R act=True  comps=[1]
+  [id=610 ] 1.1.4.01.010   Retencion Tasa Municipal                                asset_current          - act=True  comps=[1]
+  [id=952 ] 1.1.4.01.011   Percepcion Tasa Municipal                               asset_current          - act=True  comps=[1]
+  [id=611 ] 1.1.4.01.020   Saldo a favor Tasa Municipal                            asset_current          - act=True  comps=[1]
+  [id=612 ] 1.1.4.02.010   Saldo a favor IIBB CABA                                 asset_current          - act=True  comps=[1]
+  [id=613 ] 1.1.4.02.020   Retención IIBB CABA sufrida                             asset_current          - act=True  comps=[1]
+  [id=614 ] 1.1.4.02.030   Percepción IIBB CABA sufrida                            asset_current          - act=True  comps=[1]
+  [id=615 ] 1.1.4.02.040   Saldo a favor IIBB Buenos Aires                         asset_current          - act=True  comps=[1]
+  [id=616 ] 1.1.4.02.050   Retención IIBB Buenos Aires sufrida                     asset_current          - act=True  comps=[1]
+  [id=617 ] 1.1.4.02.060   Percepción IIBB Buenos Aires sufrida                    asset_current          - act=True  comps=[1]
+  [id=618 ] 1.1.4.02.070   Saldo a favor IIBB Catamarca                            asset_current          - act=True  comps=[1]
+  [id=619 ] 1.1.4.02.080   Retención IIBB Catamarca sufrida                        asset_current          - act=True  comps=[1]
+  [id=620 ] 1.1.4.02.090   Percepción IIBB Catamarca sufrida                       asset_current          - act=True  comps=[1]
+  [id=621 ] 1.1.4.02.100   Saldo a favor IIBB Córdoba                              asset_current          - act=True  comps=[1]
+  [id=622 ] 1.1.4.02.110   Retención IIBB Córdoba sufrida                          asset_current          - act=True  comps=[1]
+  [id=623 ] 1.1.4.02.120   Percepción IIBB Córdoba sufrida                         asset_current          - act=True  comps=[1]
+  [id=624 ] 1.1.4.02.130   Saldo a favor IIBB Corrientes                           asset_current          - act=True  comps=[1]
+  [id=625 ] 1.1.4.02.140   Retención IIBB Corrientes sufrida                       asset_current          - act=True  comps=[1]
+  [id=626 ] 1.1.4.02.150   Percepción IIBB Corrientes sufrida                      asset_current          - act=True  comps=[1]
+  [id=627 ] 1.1.4.02.160   Saldo a favor IIBB Entre Ríos                           asset_current          - act=True  comps=[1]
+  [id=628 ] 1.1.4.02.170   Retención IIBB Entre Ríos sufrida                       asset_current          - act=True  comps=[1]
+  [id=629 ] 1.1.4.02.180   Percepción IIBB Entre Ríos sufrida                      asset_current          - act=True  comps=[1]
+  [id=630 ] 1.1.4.02.190   Saldo a favor IIBB Jujuy                                asset_current          - act=True  comps=[1]
+  [id=631 ] 1.1.4.02.200   Retención IIBB Jujuy sufrida                            asset_current          - act=True  comps=[1]
+  [id=632 ] 1.1.4.02.210   Percepción IIBB Jujuy sufrida                           asset_current          - act=True  comps=[1]
+  [id=633 ] 1.1.4.02.220   Saldo a favor IIBB Mendoza                              asset_current          - act=True  comps=[1]
+  [id=634 ] 1.1.4.02.230   Retención IIBB Mendoza sufrida                          asset_current          - act=True  comps=[1]
+  [id=635 ] 1.1.4.02.240   Percepción IIBB Mendoza sufrida                         asset_current          - act=True  comps=[1]
+  [id=636 ] 1.1.4.02.250   Saldo a favor IIBB La Rioja                             asset_current          - act=True  comps=[1]
+  [id=637 ] 1.1.4.02.260   Retención IIBB La Rioja sufrida                         asset_current          - act=True  comps=[1]
+  [id=638 ] 1.1.4.02.270   Percepción IIBB La Rioja sufrida                        asset_current          - act=True  comps=[1]
+  [id=639 ] 1.1.4.02.280   Saldo a favor IIBB Salta                                asset_current          - act=True  comps=[1]
+  [id=640 ] 1.1.4.02.290   Retención IIBB Salta sufrida                            asset_current          - act=True  comps=[1]
+  [id=641 ] 1.1.4.02.300   Percepción IIBB Salta sufrida                           asset_current          - act=True  comps=[1]
+  [id=642 ] 1.1.4.02.310   Saldo a favor IIBB San Juan                             asset_current          - act=True  comps=[1]
+  [id=643 ] 1.1.4.02.320   Retención IIBB San Juan sufrida                         asset_current          - act=True  comps=[1]
+  [id=644 ] 1.1.4.02.330   Percepción IIBB San Juan sufrida                        asset_current          - act=True  comps=[1]
+  [id=645 ] 1.1.4.02.340   Saldo a favor IIBB San Luis                             asset_current          - act=True  comps=[1]
+  [id=646 ] 1.1.4.02.350   Retención IIBB San Luis sufrida                         asset_current          - act=True  comps=[1]
+  [id=647 ] 1.1.4.02.360   Percepción IIBB San Luis sufrida                        asset_current          - act=True  comps=[1]
+  [id=648 ] 1.1.4.02.370   Saldo a favor IIBB Santa Fe                             asset_current          - act=True  comps=[1]
+  [id=649 ] 1.1.4.02.380   Retención IIBB Santa Fe sufrida                         asset_current          - act=True  comps=[1]
+  [id=650 ] 1.1.4.02.390   Percepción IIBB Santa Fe sufrida                        asset_current          - act=True  comps=[1]
+  [id=651 ] 1.1.4.02.400   Saldo a favor IIBB Santiago del Estero                  asset_current          - act=True  comps=[1]
+  [id=652 ] 1.1.4.02.410   Retención IIBB Santiago del Estero sufrida              asset_current          - act=True  comps=[1]
+  [id=653 ] 1.1.4.02.420   Percepción IIBB Santiago del Estero sufrida             asset_current          - act=True  comps=[1]
+  [id=654 ] 1.1.4.02.430   Saldo a favor IIBB Tucumán                              asset_current          - act=True  comps=[1]
+  [id=655 ] 1.1.4.02.440   Retención IIBB Tucumán sufrida                          asset_current          - act=True  comps=[1]
+  [id=656 ] 1.1.4.02.450   Percepción IIBB Tucumán sufrida                         asset_current          - act=True  comps=[1]
+  [id=657 ] 1.1.4.02.460   Saldo a favor IIBB Chaco                                asset_current          - act=True  comps=[1]
+  [id=658 ] 1.1.4.02.470   Retención IIBB Chaco sufrida                            asset_current          - act=True  comps=[1]
+  [id=659 ] 1.1.4.02.480   Percepción IIBB Chaco sufrida                           asset_current          - act=True  comps=[1]
+  [id=660 ] 1.1.4.02.490   Saldo a favor IIBB Chubut                               asset_current          - act=True  comps=[1]
+  [id=661 ] 1.1.4.02.500   Retención IIBB Chubut sufrida                           asset_current          - act=True  comps=[1]
+  [id=662 ] 1.1.4.02.510   Percepción IIBB Chubut sufrida                          asset_current          - act=True  comps=[1]
+  [id=663 ] 1.1.4.02.520   Saldo a favor IIBB Formosa                              asset_current          - act=True  comps=[1]
+  [id=664 ] 1.1.4.02.530   Retención IIBB Formosa sufrida                          asset_current          - act=True  comps=[1]
+  [id=665 ] 1.1.4.02.540   Percepción IIBB Formosa sufrida                         asset_current          - act=True  comps=[1]
+  [id=666 ] 1.1.4.02.550   Saldo a favor IIBB Misiones                             asset_current          - act=True  comps=[1]
+  [id=667 ] 1.1.4.02.560   Retención IIBB Misiones sufrida                         asset_current          - act=True  comps=[1]
+  [id=668 ] 1.1.4.02.570   Percepción IIBB Misiones sufrida                        asset_current          - act=True  comps=[1]
+  [id=669 ] 1.1.4.02.580   Saldo a favor IIBB Neuquén                              asset_current          - act=True  comps=[1]
+  [id=670 ] 1.1.4.02.590   Retención IIBB Neuquén sufrida                          asset_current          - act=True  comps=[1]
+  [id=671 ] 1.1.4.02.600   Percepción IIBB Neuquén sufrida                         asset_current          - act=True  comps=[1]
+  [id=672 ] 1.1.4.02.610   Saldo a favor IIBB La Pampa                             asset_current          - act=True  comps=[1]
+  [id=673 ] 1.1.4.02.620   Retención IIBB La Pampa sufrida                         asset_current          - act=True  comps=[1]
+  [id=674 ] 1.1.4.02.630   Percepción IIBB La Pampa sufrida                        asset_current          - act=True  comps=[1]
+  [id=675 ] 1.1.4.02.640   Saldo a favor IIBB Río Negro                            asset_current          - act=True  comps=[1]
+  [id=676 ] 1.1.4.02.650   Retención IIBB Río Negro sufrida                        asset_current          - act=True  comps=[1]
+  [id=677 ] 1.1.4.02.660   Percepción IIBB Río Negro sufrida                       asset_current          - act=True  comps=[1]
+  [id=678 ] 1.1.4.02.670   Saldo a favor IIBB Santa Cruz                           asset_current          - act=True  comps=[1]
+  [id=679 ] 1.1.4.02.680   Retención IIBB Santa Cruz sufrida                       asset_current          - act=True  comps=[1]
+  [id=680 ] 1.1.4.02.690   Percepción IIBB Santa Cruz sufrida                      asset_current          - act=True  comps=[1]
+  [id=681 ] 1.1.4.02.700   Saldo a favor IIBB Tierra del Fuego                     asset_current          - act=True  comps=[1]
+  [id=682 ] 1.1.4.02.710   Retención IIBB Tierra del Fuego sufrida                 asset_current          - act=True  comps=[1]
+  [id=683 ] 1.1.4.02.720   Percepción IIBB Tierra del Fuego sufrida                asset_current          - act=True  comps=[1]
+  [id=684 ] 1.1.4.02.730   SIRCREB                                                 asset_current          - act=True  comps=[1]
+  [id=685 ] 1.1.4.03.010   Saldo a favor SUSS                                      asset_current          - act=True  comps=[1]
+  [id=686 ] 1.1.4.03.020   Retención SUSS Sufrida                                  asset_current          - act=True  comps=[1]
+  [id=895 ] 1.1.4.04.010   IVA crédito fiscal                                      asset_current          - act=True  comps=[1]
+  [id=953 ] 1.1.4.04.011   IVA credito fiscal pendiente                            asset_current          - act=True  comps=[1]
+  [id=896 ] 1.1.4.04.020   Percepción IVA Sufrida                                  asset_current          - act=True  comps=[1]
+  [id=897 ] 1.1.4.04.030   Retención IVA Sufrida                                   asset_current          - act=True  comps=[1]
+  [id=898 ] 1.1.4.04.040   IVA Saldo técnico                                       asset_receivable       R act=True  comps=[1]
+  [id=899 ] 1.1.4.04.050   IVA Saldo Libre Disponibilidad                          asset_current          - act=True  comps=[1]
+  [id=832 ] 1.1.4.05.010   Anticipo ganancias                                      asset_current          - act=True  comps=[1]
+  [id=833 ] 1.1.4.05.020   Percepciones de Ganancias Sufridas                      asset_current          - act=True  comps=[1]
+  [id=834 ] 1.1.4.05.030   Retenciones de Ganancias Sufridas                       asset_current          - act=True  comps=[1]
+  [id=835 ] 1.1.4.05.040   Saldo a favor Ganancias                                 asset_current          - act=True  comps=[1]
+  [id=687 ] 1.1.4.05.050   Impuesto a los Débitos Computables                      asset_current          - act=True  comps=[1]
+  [id=688 ] 1.1.5.01.010   Deudores Varios                                         asset_receivable       R act=True  comps=[1]
+  [id=954 ] 1.1.5.01.020   Intereses a devengar                                    asset_current          - act=True  comps=[1]
+  [id=955 ] 1.1.5.01.021   Seguros a devengar                                      asset_current          - act=True  comps=[1]
+  [id=956 ] 1.1.5.01.022   Alquileres adelantados                                  asset_current          - act=True  comps=[1]
+  [id=957 ] 1.1.5.01.030   Credito beneficio ATP                                   asset_current          - act=True  comps=[1]
+  [id=958 ] 1.1.5.01.031   Otros creditos                                          asset_current          - act=True  comps=[1]
+  [id=959 ] 1.1.5.01.040   Ret Camara de la Construccion                           asset_current          - act=True  comps=[1]
+  [id=960 ] 1.1.5.01.050   Creditos rdos. UT                                       asset_current          R act=True  comps=[1]
+  [id=961 ] 1.1.5.01.051   Inter cia UT                                            asset_current          R act=True  comps=[1]
+  [id=962 ] 1.1.5.01.060   PABLO MOVSOVICH - CTA PART                              asset_current          R act=True  comps=[1]
+  [id=963 ] 1.1.5.01.061   JOSE PALOPOLI - CTA PART                                asset_current          R act=True  comps=[1]
+  [id=964 ] 1.1.5.01.062   RUBEN LEVIN - CTA PART                                  asset_current          R act=True  comps=[1]
+  [id=965 ] 1.1.5.01.063   INGENIEROS PALOPOLI /MOVSOVICH                          asset_current          R act=True  comps=[1]
+  [id=966 ] 1.1.5.01.064   PRESTAMO DIESEL                                         asset_current          R act=True  comps=[1]
+  [id=967 ] 1.1.5.01.065   PRESTAMOS PERSONALES SG                                 asset_current          R act=True  comps=[1]
+  [id=689 ] 1.1.6.01.010   Materia Prima                                           asset_current          - act=True  comps=[1]
+  [id=968 ] 1.1.6.01.011   Materiales                                              asset_current          - act=True  comps=[1]
+  [id=969 ] 1.1.6.01.012   Flete Materia Prima                                     asset_current          - act=True  comps=[1]
+  [id=690 ] 1.1.6.01.020   Productos en proceso                                    asset_current          - act=True  comps=[1]
+  [id=691 ] 1.1.6.01.030   Productos terminados                                    asset_current          - act=True  comps=[1]
+  [id=692 ] 1.1.6.01.040   Mercaderia de reventa                                   asset_current          - act=True  comps=[1]
+  [id=693 ] 1.1.6.01.041   Resale merchandise variation                            expense                - act=True  comps=[1]
+  [id=694 ] 1.1.6.01.050   Anticipo a Proveedores                                  asset_current          - act=True  comps=[1]
+  [id=970 ] 1.1.6.01.060   Repuestos                                               asset_current          - act=True  comps=[1]
+  [id=971 ] 1.1.6.01.062   Combustibles                                            asset_current          - act=True  comps=[1]
+  [id=972 ] 1.1.6.01.063   Lubricantes                                             asset_current          - act=True  comps=[1]
+  [id=973 ] 1.1.6.01.064   Herramientas menores                                    asset_current          - act=True  comps=[1]
+  [id=974 ] 1.1.6.01.065   Filtros                                                 asset_current          - act=True  comps=[1]
+  [id=975 ] 1.1.6.01.067   Elementos de seguridad y EPP                            asset_current          - act=True  comps=[1]
+  [id=695 ] 1.2.1.01.010   Instalaciones                                           asset_fixed            - act=True  comps=[1]
+  [id=696 ] 1.2.1.01.020   Amortización acumulada instalaciones                    asset_fixed            - act=True  comps=[1]
+  [id=697 ] 1.2.1.02.010   Maquinarias y equipos                                   asset_fixed            - act=True  comps=[1]
+  [id=698 ] 1.2.1.02.020   Amortización acumulada maquinarias y equipos            asset_fixed            - act=True  comps=[1]
+  [id=699 ] 1.2.1.03.010   Muebles y útiles                                        asset_fixed            - act=True  comps=[1]
+  [id=700 ] 1.2.1.03.020   Amortización acumulada muebles y útiles                 asset_fixed            - act=True  comps=[1]
+  [id=701 ] 1.2.1.04.010   Rodados                                                 asset_fixed            - act=True  comps=[1]
+  [id=702 ] 1.2.1.04.020   Amortización acumulada rodados                          asset_fixed            - act=True  comps=[1]
+  [id=976 ] 1.2.1.05.010   Herramientas                                            asset_fixed            - act=True  comps=[1]
+  [id=977 ] 1.2.1.05.020   Amortizacion acumulada herramientas                     asset_fixed            - act=True  comps=[1]
+  [id=978 ] 1.2.1.06.010   Mejoras bienes de uso                                   asset_fixed            - act=True  comps=[1]
+  [id=979 ] 1.2.1.06.020   Amortizacion acumulada mejoras bienes de uso            asset_fixed            - act=True  comps=[1]
+  [id=980 ] 1.2.1.07.010   Equipos de computacion                                  asset_fixed            - act=True  comps=[1]
+  [id=981 ] 1.2.1.07.020   Amortizacion acumulada equipos de computacion           asset_fixed            - act=True  comps=[1]
+  [id=982 ] 1.2.1.08.010   Equipos moviles                                         asset_fixed            - act=True  comps=[1]
+  [id=983 ] 1.2.1.08.020   Amortizacion acumulada equipos moviles                  asset_fixed            - act=True  comps=[1]
+  [id=984 ] 1.2.1.09.010   Ajuste por inflacion bienes de uso                      asset_fixed            - act=True  comps=[1]
+  [id=985 ] 1.2.1.10.010   Inmuebles y terrenos                                    asset_fixed            - act=True  comps=[1]
+  [id=703 ] 1.2.2.01.010   Derechos de marca                                       asset_fixed            - act=True  comps=[1]
+  [id=704 ] 1.2.2.01.020   Amortización acumulada Derechos de marca                asset_fixed            - act=True  comps=[1]
+  [id=986 ] 1.2.2.02.010   Sistemas                                                asset_fixed            - act=True  comps=[1]
+  [id=987 ] 1.2.2.02.020   Amortizacion acumulada sistemas                         asset_fixed            - act=True  comps=[1]
+  [id=705 ] 2.1.1.01.010   Proveedores                                             liability_payable      R act=True  comps=[1]
+  [id=706 ] 2.1.1.01.020   Cheques diferidos a pagar                               liability_current      R act=True  comps=[1]
+  [id=707 ] 2.1.1.01.030   Cheques Rechazados                                      liability_current      - act=True  comps=[1]
+  [id=708 ] 2.1.1.01.040   Anticipos de clientes                                   liability_current      - act=True  comps=[1]
+  [id=709 ] 2.1.1.01.050   Alquileres a pagar                                      liability_payable      R act=True  comps=[1]
+  [id=710 ] 2.1.2.01.010   Intereses a pagar                                       liability_current      - act=True  comps=[1]
+  [id=711 ] 2.1.2.01.020   Giro en descubierto Banco xxxxx                         liability_current      - act=True  comps=[1]
+  [id=712 ] 2.1.2.01.030   Otras deudas documentadas                               liability_current      - act=True  comps=[1]
+  [id=713 ] 2.1.2.01.040   Prestamo Banco xxxxx                                    liability_current      - act=True  comps=[1]
+  [id=988 ] 2.1.2.01.041   VISA CORP. A PAGAR                                      liability_credit_card  - act=True  comps=[1]
+  [id=714 ] 2.1.2.01.050   Acreedores varios                                       liability_payable      R act=True  comps=[1]
+  [id=989 ] 2.1.2.01.051   Pagos a reintegrar                                      liability_current      R act=True  comps=[1]
+  [id=990 ] 2.1.2.01.052   Prevision de facturas a recibir                         liability_current      R act=True  comps=[1]
+  [id=991 ] 2.1.2.01.053   Provisiones varias                                      liability_current      - act=True  comps=[1]
+  [id=715 ] 2.1.3.01.010   Tasa Municipal a pagar                                  liability_payable      R act=True  comps=[1]
+  [id=716 ] 2.1.3.01.020   Plan Tasa Municipal a pagar                             liability_payable      R act=True  comps=[1]
+  [id=717 ] 2.1.3.02.010   IIBB a pagar                                            liability_payable      R act=True  comps=[1]
+  [id=836 ] 2.1.3.02.020   SICORE a pagar                                          liability_payable      R act=True  comps=[1]
+  [id=837 ] 2.1.3.02.030   Retención IIBB CABA aplicada                            liability_current      - act=True  comps=[1]
+  [id=838 ] 2.1.3.02.040   Percepción IIBB CABA aplicada                           liability_current      - act=True  comps=[1]
+  [id=839 ] 2.1.3.02.050   Retención IIBB ARBA aplicada                            liability_current      - act=True  comps=[1]
+  [id=840 ] 2.1.3.02.060   Percepción IIBB ARBA aplicada                           liability_current      - act=True  comps=[1]
+  [id=841 ] 2.1.3.02.070   Retención IIBB Catamarca aplicada                       liability_current      - act=True  comps=[1]
+  [id=842 ] 2.1.3.02.080   Percepción IIBB Catamarca aplicada                      liability_current      - act=True  comps=[1]
+  [id=843 ] 2.1.3.02.090   Retención IIBB Córdoba aplicada                         liability_current      - act=True  comps=[1]
+  [id=844 ] 2.1.3.02.100   Percepción IIBB Córdoba aplicada                        liability_current      - act=True  comps=[1]
+  [id=845 ] 2.1.3.02.110   Retención IIBB Corrientes aplicada                      liability_current      - act=True  comps=[1]
+  [id=846 ] 2.1.3.02.120   Percepción IIBB Corrientes aplicada                     liability_current      - act=True  comps=[1]
+  [id=847 ] 2.1.3.02.130   Retención IIBB Entre Río aplicada                       liability_current      - act=True  comps=[1]
+  [id=848 ] 2.1.3.02.140   Percepción IIBB Entre Río aplicada                      liability_current      - act=True  comps=[1]
+  [id=849 ] 2.1.3.02.150   Retención IIBB Jujuy aplicada                           liability_current      - act=True  comps=[1]
+  [id=850 ] 2.1.3.02.160   Percepción IIBB Jujuy aplicada                          liability_current      - act=True  comps=[1]
+  [id=851 ] 2.1.3.02.170   Retención IIBB Mendoza aplicada                         liability_current      - act=True  comps=[1]
+  [id=852 ] 2.1.3.02.180   Percepción IIBB Mendoza aplicada                        liability_current      - act=True  comps=[1]
+  [id=853 ] 2.1.3.02.190   Retención IIBB La Rioja aplicada                        liability_current      - act=True  comps=[1]
+  [id=854 ] 2.1.3.02.200   Percepción IIBB La Rioja aplicada                       liability_current      - act=True  comps=[1]
+  [id=855 ] 2.1.3.02.210   Retención IIBB Salta aplicada                           liability_current      - act=True  comps=[1]
+  [id=856 ] 2.1.3.02.220   Percepción IIBB Salta aplicada                          liability_current      - act=True  comps=[1]
+  [id=857 ] 2.1.3.02.230   Retención IIBB San Juan aplicada                        liability_current      - act=True  comps=[1]
+  [id=858 ] 2.1.3.02.240   Percepción IIBB San Juan aplicada                       liability_current      - act=True  comps=[1]
+  [id=859 ] 2.1.3.02.250   Retención IIBB San Luis aplicada                        liability_current      - act=True  comps=[1]
+  [id=860 ] 2.1.3.02.260   Percepción IIBB San Luis aplicada                       liability_current      - act=True  comps=[1]
+  [id=861 ] 2.1.3.02.270   Retención IIBB Santa Fe aplicada                        liability_current      - act=True  comps=[1]
+  [id=862 ] 2.1.3.02.280   Percepción IIBB Santa Fe aplicada                       liability_current      - act=True  comps=[1]
+  [id=863 ] 2.1.3.02.290   Retención IIBB Santiago del Estero aplicada             liability_current      - act=True  comps=[1]
+  [id=864 ] 2.1.3.02.300   Percepción IIBB Santiago del Estero aplicada            liability_current      - act=True  comps=[1]
+  [id=865 ] 2.1.3.02.310   Retención IIBB Tucumán aplicada                         liability_current      - act=True  comps=[1]
+  [id=866 ] 2.1.3.02.320   Percepción IIBB Tucumán aplicada                        liability_current      - act=True  comps=[1]
+  [id=867 ] 2.1.3.02.330   Retención IIBB Chaco aplicada                           liability_current      - act=True  comps=[1]
+  [id=868 ] 2.1.3.02.340   Percepción IIBB Chaco aplicada                          liability_current      - act=True  comps=[1]
+  [id=869 ] 2.1.3.02.350   Retención IIBB Chubut aplicada                          liability_current      - act=True  comps=[1]
+  [id=870 ] 2.1.3.02.360   Percepción IIBB Chubut aplicada                         liability_current      - act=True  comps=[1]
+  [id=871 ] 2.1.3.02.370   Retención IIBB Formosa aplicada                         liability_current      - act=True  comps=[1]
+  [id=872 ] 2.1.3.02.380   Percepción IIBB Formosa aplicada                        liability_current      - act=True  comps=[1]
+  [id=873 ] 2.1.3.02.390   Retención IIBB Misiones aplicada                        liability_current      - act=True  comps=[1]
+  [id=874 ] 2.1.3.02.400   Percepción IIBB Misiones aplicada                       liability_current      - act=True  comps=[1]
+  [id=875 ] 2.1.3.02.410   Retención IIBB Neuquén aplicada                         liability_current      - act=True  comps=[1]
+  [id=876 ] 2.1.3.02.420   Percepción IIBB Neuquén aplicada                        liability_current      - act=True  comps=[1]
+  [id=877 ] 2.1.3.02.430   Retención IIBB La Pampa aplicada                        liability_current      - act=True  comps=[1]
+  [id=878 ] 2.1.3.02.440   Percepción IIBB La Pampa aplicada                       liability_current      - act=True  comps=[1]
+  [id=879 ] 2.1.3.02.450   Retención IIBB Río Negro aplicada                       liability_current      - act=True  comps=[1]
+  [id=880 ] 2.1.3.02.460   Percepción IIBB Río Negro aplicada                      liability_current      - act=True  comps=[1]
+  [id=881 ] 2.1.3.02.470   Retención IIBB Santa Cruz aplicada                      liability_current      - act=True  comps=[1]
+  [id=882 ] 2.1.3.02.480   Percepción IIBB Santa Cruz aplicada                     liability_current      - act=True  comps=[1]
+  [id=883 ] 2.1.3.02.490   Retención IIBB Tierra del Fuego aplicada                liability_current      - act=True  comps=[1]
+  [id=884 ] 2.1.3.02.500   Percepción IIBB Tierra del Fuego aplicada               liability_current      - act=True  comps=[1]
+  [id=885 ] 2.1.3.02.510   Retención/Percepción IIBB a pagar                       liability_payable      R act=True  comps=[1]
+  [id=718 ] 2.1.3.02.520   Plan de IIBB a pagar                                    liability_payable      R act=True  comps=[1]
+  [id=900 ] 2.1.3.03.010   IVA débito fiscal                                       liability_current      - act=True  comps=[1]
+  [id=901 ] 2.1.3.03.020   IVA saldo a pagar                                       liability_payable      R act=True  comps=[1]
+  [id=886 ] 2.1.3.03.030   Retención IVA aplicada                                  liability_current      - act=True  comps=[1]
+  [id=887 ] 2.1.3.03.040   Percepción IVA aplicada                                 liability_current      - act=True  comps=[1]
+  [id=902 ] 2.1.3.03.050   Plan IVA a pagar                                        liability_current      - act=True  comps=[1]
+  [id=888 ] 2.1.3.04.010   Impuesto a las ganancias a pagar                        liability_payable      R act=True  comps=[1]
+  [id=889 ] 2.1.3.04.020   Retención ganancias aplicada                            liability_current      - act=True  comps=[1]
+  [id=890 ] 2.1.3.04.030   Percepción ganancias aplicada                           liability_current      - act=True  comps=[1]
+  [id=891 ] 2.1.3.04.040   Provisión Imp a las Ganancias                           liability_current      R act=True  comps=[1]
+  [id=892 ] 2.1.3.04.050   Anticipos Imp a las Ganancias a Pagar                   liability_current      R act=True  comps=[1]
+  [id=893 ] 2.1.3.04.060   Plan Ganancias a pagar                                  liability_non_current  - act=True  comps=[1]
+  [id=719 ] 2.1.4.01.010   Sueldos a pagar                                         liability_payable      R act=True  comps=[1]
+  [id=992 ] 2.1.4.01.011   SAC a pagar                                             liability_payable      R act=True  comps=[1]
+  [id=993 ] 2.1.4.01.012   Adelantos de sueldos a pagar                            liability_payable      R act=True  comps=[1]
+  [id=994 ] 2.1.4.01.013   Juicios a pagar                                         liability_payable      R act=True  comps=[1]
+  [id=720 ] 2.1.4.01.020   Leyes Sociales a pagar                                  liability_payable      R act=True  comps=[1]
+  [id=995 ] 2.1.4.01.021   Fondo de desempleo a depositar                          liability_payable      R act=True  comps=[1]
+  [id=996 ] 2.1.4.01.022   FAECYS a pagar                                          liability_payable      R act=True  comps=[1]
+  [id=997 ] 2.1.4.01.023   INACAP a pagar                                          liability_payable      R act=True  comps=[1]
+  [id=998 ] 2.1.4.01.024   IERIC a pagar                                           liability_payable      R act=True  comps=[1]
+  [id=999 ] 2.1.4.01.025   Retenciones SUSS a pagar                                liability_current      R act=True  comps=[1]
+  [id=721 ] 2.1.4.01.030   Seguro de Vida a Pagar                                  liability_payable      R act=True  comps=[1]
+  [id=722 ] 2.1.4.01.040   ART a Pagar                                             liability_payable      R act=True  comps=[1]
+  [id=723 ] 2.1.4.01.050   Sindicato a pagar                                       liability_payable      R act=True  comps=[1]
+  [id=1000] 2.1.4.01.051   SEC a pagar                                             liability_payable      R act=True  comps=[1]
+  [id=1001] 2.1.4.01.052   UECARA a pagar                                          liability_payable      R act=True  comps=[1]
+  [id=724 ] 2.1.4.01.060   Embargos a depositar                                    liability_payable      R act=True  comps=[1]
+  [id=725 ] 2.1.5.01.010   Cuenta particular PABLO MOVSOVICH                       liability_non_current  - act=True  comps=[1]
+  [id=1002] 2.1.5.01.011   Cuenta particular JOSE PALOPOLI                         liability_current      R act=True  comps=[1]
+  [id=1003] 2.1.5.01.012   Cuenta particular RUBEN LEVIN                           liability_current      R act=True  comps=[1]
+  [id=726 ] 2.2.1.01.010   Deudas Proveedores a largo plazo                        liability_non_current  - act=True  comps=[1]
+  [id=727 ] 2.2.2.01.010   Previsión SAC a Pagar                                   liability_current      - act=True  comps=[1]
+  [id=728 ] 2.2.2.01.020   Previsión para Despidos                                 liability_current      - act=True  comps=[1]
+  [id=729 ] 2.2.2.01.030   Prevision gastos                                        liability_current      - act=True  comps=[1]
+  [id=1004] 2.2.2.01.040   Moratoria nacional a pagar                              liability_non_current  - act=True  comps=[1]
+  [id=1005] 2.2.2.01.050   Moratoria provincial a pagar                            liability_non_current  - act=True  comps=[1]
+  [id=1006] 2.2.2.01.060   Moratoria municipal a pagar                             liability_non_current  - act=True  comps=[1]
+  [id=1007] 2.2.2.01.070   Planes de pago IERIC y UOCRA                            liability_non_current  - act=True  comps=[1]
+  [id=1008] 2.2.2.01.080   Planes de pago patentes                                 liability_non_current  - act=True  comps=[1]
+  [id=1009] 2.2.2.01.090   Intereses a devengar                                    liability_non_current  - act=True  comps=[1]
+  [id=1010] 2.2.2.01.100   Otras deudas                                            liability_non_current  - act=True  comps=[1]
+  [id=1011] 2.2.2.01.101   Dividendos a pagar                                      liability_current      - act=True  comps=[1]
+  [id=1012] 2.2.2.01.102   Honorarios a pagar                                      liability_current      - act=True  comps=[1]
+  [id=1013] 2.2.2.01.200   Otros impuestos                                         liability_current      - act=True  comps=[1]
+  [id=1014] 2.2.2.01.201   Impuestos diferidos                                     liability_non_current  - act=True  comps=[1]
+  [id=1015] 2.2.2.01.202   Impuestos diferidos bienes de uso                       liability_non_current  - act=True  comps=[1]
+  [id=1016] 2.2.2.01.203   Impuesto a los sellos                                   liability_current      - act=True  comps=[1]
+  [id=1017] 2.2.2.01.204   Impuesto acc y partic societarias                       liability_current      - act=True  comps=[1]
+  [id=730 ] 3.1.1.01.010   Capital suscripto                                       equity                 - act=True  comps=[1]
+  [id=731 ] 3.1.1.01.020   Ajustes de capital                                      equity                 - act=True  comps=[1]
+  [id=732 ] 3.1.1.01.030   Aportes no capitalizados                                equity                 - act=True  comps=[1]
+  [id=733 ] 3.2.1.01.010   Reserva legal                                           equity                 - act=True  comps=[1]
+  [id=734 ] 3.2.1.01.020   Reserva estatuitaria                                    equity                 - act=True  comps=[1]
+  [id=735 ] 3.2.1.01.030   Reservas futuras inversiones                            equity                 - act=True  comps=[1]
+  [id=736 ] 3.2.1.01.040   Reservas facultativas                                   equity                 - act=True  comps=[1]
+  [id=737 ] 3.3.1.01.010   Resultado del ejercicio                                 equity_unaffected      - act=True  comps=[1]
+  [id=738 ] 3.3.1.01.020   Resultados de ejercicios anteriores                     equity                 - act=True  comps=[1]
+  [id=739 ] 3.3.1.01.030   Ajuste resultados ejercicios anteriores                 equity                 - act=True  comps=[1]
+  [id=1018] 3.3.1.01.040   Resultados no asignados                                 equity                 - act=True  comps=[1]
+  [id=1019] 3.3.1.01.050   Revaluo tecnico                                         equity                 - act=True  comps=[1]
+  [id=740 ] 4.1.1.01.010   Venta de mercadería                                     income                 - act=True  comps=[1]
+  [id=1020] 4.1.1.01.011   Venta de hormigon elaborado                             income                 - act=True  comps=[1]
+  [id=741 ] 4.1.1.01.020   Venta de servicios                                      income                 - act=True  comps=[1]
+  [id=1021] 4.1.1.01.021   Construcciones                                          income                 - act=True  comps=[1]
+  [id=1022] 4.1.1.01.022   Servicios varios                                        income                 - act=True  comps=[1]
+  [id=742 ] 4.2.1.01.010   Intereses ganados                                       income_other           - act=True  comps=[1]
+  [id=1023] 4.2.1.01.011   Intereses comerciales                                   income_other           - act=True  comps=[1]
+  [id=1024] 4.2.1.01.012   Intereses bancarios                                     income_other           - act=True  comps=[1]
+  [id=1025] 4.2.1.01.013   Intereses financieros                                   income_other           - act=True  comps=[1]
+  [id=743 ] 4.2.1.01.020   Diferencias de cambio                                   income_other           - act=True  comps=[1]
+  [id=744 ] 4.2.1.01.030   Ajuste por redondeo                                     income_other           - act=True  comps=[1]
+  [id=1026] 4.2.1.01.040   Descuentos comerciales                                  income_other           - act=True  comps=[1]
+  [id=1027] 4.2.1.01.050   Resultados por tenencia                                 income_other           - act=True  comps=[1]
+  [id=1028] 4.2.1.01.060   Resultados inversion UT                                 income_other           - act=True  comps=[1]
+  [id=745 ] 4.3.1.01.010   Resultado venta bienes de uso                           income_other           - act=True  comps=[1]
+  [id=746 ] 4.3.1.01.020   Recupero de gastos                                      income_other           - act=True  comps=[1]
+  [id=1029] 4.3.1.01.021   Recupero IVA DECRETO 814/01                             income_other           - act=True  comps=[1]
+  [id=1030] 4.3.1.01.022   Comisiones, gastos y multas                             income_other           - act=True  comps=[1]
+  [id=1031] 4.3.1.01.023   Beneficios fiscales                                     income_other           - act=True  comps=[1]
+  [id=1032] 4.3.1.01.024   Recupero de herramientas                                income_other           - act=True  comps=[1]
+  [id=747 ] 4.3.1.01.030   Aportes no reeombolsables (subsidios)                   income_other           - act=True  comps=[1]
+  [id=748 ] 5.1.1.01.010   Costo de Mercadería Vendida                             expense                - act=True  comps=[1]
+  [id=749 ] 5.1.1.01.020   Descuentos Obtenidos                                    expense                - act=True  comps=[1]
+  [id=750 ] 5.1.1.01.030   Compra de mercadería                                    expense                - act=True  comps=[1]
+  [id=751 ] 5.1.2.01.010   Sueldos y SAC Producción                                expense                - act=True  comps=[1]
+  [id=752 ] 5.1.2.01.020   Cargas Sociales Producción                              expense                - act=True  comps=[1]
+  [id=753 ] 5.1.2.01.030   Gastos Varios Producción                                expense                - act=True  comps=[1]
+  [id=754 ] 5.1.2.01.040   Alquileres Producción                                   expense                - act=True  comps=[1]
+  [id=755 ] 5.1.2.01.050   Servicio Eléctrico Producción                           expense                - act=True  comps=[1]
+  [id=756 ] 5.1.2.01.060   Servicio de Agua Producción                             expense                - act=True  comps=[1]
+  [id=1033] 5.1.2.01.061   Agua chulengo                                           expense                - act=True  comps=[1]
+  [id=757 ] 5.1.2.01.070   Servicio de Gas Producción                              expense                - act=True  comps=[1]
+  [id=758 ] 5.1.2.01.080   Impuesto Inmobiliario Producción                        expense                - act=True  comps=[1]
+  [id=759 ] 5.1.2.01.090   Mantenimiento y Reparaciones Producción                 expense                - act=True  comps=[1]
+  [id=760 ] 5.1.2.01.100   Higiene y Seguridad                                     expense                - act=True  comps=[1]
+  [id=761 ] 5.1.2.01.110   Honorarios Producción                                   expense                - act=True  comps=[1]
+  [id=762 ] 5.1.2.01.120   Mantenimiento y limpieza                                expense                - act=True  comps=[1]
+  [id=763 ] 5.1.2.01.130   Seguros Producción                                      expense                - act=True  comps=[1]
+  [id=1034] 5.1.2.01.140   Diferencias de inventario                               expense                - act=True  comps=[1]
+  [id=1035] 5.1.2.01.150   ART                                                     expense                - act=True  comps=[1]
+  [id=1036] 5.1.2.01.160   Indemnizaciones                                         expense                - act=True  comps=[1]
+  [id=1037] 5.1.2.01.170   Seguro de Vida obligatorio                              expense                - act=True  comps=[1]
+  [id=1038] 5.1.2.01.180   Medicina Laboral                                        expense                - act=True  comps=[1]
+  [id=1039] 5.1.3.01.010   Consumo de Materiales                                   expense                - act=True  comps=[1]
+  [id=1040] 5.1.3.01.020   Consumo de Lubricantes                                  expense                - act=True  comps=[1]
+  [id=1041] 5.1.3.01.030   Consumo de Combustibles                                 expense                - act=True  comps=[1]
+  [id=1042] 5.1.3.01.040   Consumo de Herramientas menores                         expense                - act=True  comps=[1]
+  [id=1043] 5.1.3.01.050   Seguros de caucion                                      expense                - act=True  comps=[1]
+  [id=1044] 5.1.3.01.060   Subcontratos de obra                                    expense                - act=True  comps=[1]
+  [id=1045] 5.1.3.01.070   Fletes                                                  expense                - act=True  comps=[1]
+  [id=1046] 5.1.3.01.080   Ensayos de laboratorio                                  expense                - act=True  comps=[1]
+  [id=1047] 5.1.3.01.090   Encofrados                                              expense                - act=True  comps=[1]
+  [id=764 ] 5.2.1.01.010   Sueldos y SAC Comercial                                 expense                - act=True  comps=[1]
+  [id=765 ] 5.2.1.01.020   Cargas Sociales Comercial                               expense                - act=True  comps=[1]
+  [id=766 ] 5.2.1.01.030   Gastos Varios Comercial                                 expense                - act=True  comps=[1]
+  [id=767 ] 5.2.1.01.040   Alquileres Comercial                                    expense                - act=True  comps=[1]
+  [id=768 ] 5.2.1.01.050   Movilidad y viáticos                                    expense                - act=True  comps=[1]
+  [id=1048] 5.2.1.01.051   Gastos de representacion                                expense                - act=True  comps=[1]
+  [id=769 ] 5.2.1.01.060   Publicidad                                              expense                - act=True  comps=[1]
+  [id=770 ] 5.2.1.01.070   Comisiones Pagadas                                      expense                - act=True  comps=[1]
+  [id=771 ] 5.2.1.01.080   Servicio Eléctrico Comercial                            expense                - act=True  comps=[1]
+  [id=772 ] 5.2.1.01.090   Servicio de Agua Comercial                              expense                - act=True  comps=[1]
+  [id=773 ] 5.2.1.01.100   Servicio de Gas Comercial                               expense                - act=True  comps=[1]
+  [id=774 ] 5.2.1.01.110   Honorarios Comercial                                    expense                - act=True  comps=[1]
+  [id=775 ] 5.2.1.01.120   Patentes Comercial                                      expense                - act=True  comps=[1]
+  [id=776 ] 5.2.1.01.130   Seguros Comercial                                       expense                - act=True  comps=[1]
+  [id=1049] 5.2.1.01.140   Donaciones                                              expense                - act=True  comps=[1]
+  [id=777 ] 5.3.1.01.010   Sueldos y SAC Administrativos                           expense                - act=True  comps=[1]
+  [id=778 ] 5.3.1.01.020   Cargas Sociales Administrativos                         expense                - act=True  comps=[1]
+  [id=779 ] 5.3.1.01.030   Gastos varios Administrativos                           expense                - act=True  comps=[1]
+  [id=1050] 5.3.1.01.031   Refrigerios                                             expense                - act=True  comps=[1]
+  [id=780 ] 5.3.1.01.040   Alquileres Administrativos                              expense                - act=True  comps=[1]
+  [id=781 ] 5.3.1.01.050   Servicio Eléctrico Administrativos                      expense                - act=True  comps=[1]
+  [id=782 ] 5.3.1.01.060   Servicio de Agua Administrativos                        expense                - act=True  comps=[1]
+  [id=1051] 5.3.1.01.061   Agua en bidon                                           expense                - act=True  comps=[1]
+  [id=783 ] 5.3.1.01.070   Servicio de Gas Administrativos                         expense                - act=True  comps=[1]
+  [id=784 ] 5.3.1.01.080   Servicio de Internet                                    expense                - act=True  comps=[1]
+  [id=1052] 5.3.1.01.081   Telefonia                                               expense                - act=True  comps=[1]
+  [id=785 ] 5.3.1.01.090   Sistema y Software                                      expense                - act=True  comps=[1]
+  [id=1053] 5.3.1.01.091   Alarmas, monitoreo y GPS                                expense                - act=True  comps=[1]
+  [id=786 ] 5.3.1.01.100   Cadeteria, correo y encomiendas                         expense                - act=True  comps=[1]
+  [id=787 ] 5.3.1.01.110   Honorarios Administración                               expense                - act=True  comps=[1]
+  [id=1054] 5.3.1.01.111   Honorarios contables                                    expense                - act=True  comps=[1]
+  [id=1055] 5.3.1.01.112   Honorarios legales                                      expense                - act=True  comps=[1]
+  [id=1056] 5.3.1.01.113   Honorarios tecnicos                                     expense                - act=True  comps=[1]
+  [id=1057] 5.3.1.01.114   Honorarios higiene y seguridad                          expense                - act=True  comps=[1]
+  [id=1058] 5.3.1.01.115   Honorarios profesionales                                expense                - act=True  comps=[1]
+  [id=1059] 5.3.1.01.116   Honorarios de gerentes                                  expense                - act=True  comps=[1]
+  [id=788 ] 5.3.1.01.120   Librería e imprenta                                     expense                - act=True  comps=[1]
+  [id=789 ] 5.3.1.01.130   Seguros Administración                                  expense                - act=True  comps=[1]
+  [id=790 ] 5.3.1.01.140   Sellados y Certificaciones                              expense                - act=True  comps=[1]
+  [id=1060] 5.3.1.01.150   Prepagas y beneficios al personal                       expense                - act=True  comps=[1]
+  [id=791 ] 5.4.1.01.010   Tasa Municipal (TISSH)                                  expense                - act=True  comps=[1]
+  [id=792 ] 5.4.1.01.020   Other taxes                                             expense                - act=True  comps=[1]
+  [id=793 ] 5.4.1.01.030   Internal taxes                                          expense                - act=True  comps=[1]
+  [id=794 ] 5.4.2.01.010   IIBB CABA                                               expense                - act=True  comps=[1]
+  [id=795 ] 5.4.2.01.020   IIBB ARBA                                               expense                - act=True  comps=[1]
+  [id=796 ] 5.4.2.01.030   IIBB Catamarca                                          expense                - act=True  comps=[1]
+  [id=797 ] 5.4.2.01.040   IIBB Córdoba                                            expense                - act=True  comps=[1]
+  [id=798 ] 5.4.2.01.050   IIBB Corrientes                                         expense                - act=True  comps=[1]
+  [id=799 ] 5.4.2.01.060   IIBB Entre Ríos                                         expense                - act=True  comps=[1]
+  [id=800 ] 5.4.2.01.070   IIBB Jujuy                                              expense                - act=True  comps=[1]
+  [id=801 ] 5.4.2.01.080   IIBB Mendoza                                            expense                - act=True  comps=[1]
+  [id=802 ] 5.4.2.01.090   IIBB La Rioja                                           expense                - act=True  comps=[1]
+  [id=803 ] 5.4.2.01.100   IIBB Salta                                              expense                - act=True  comps=[1]
+  [id=804 ] 5.4.2.01.110   IIBB San Juan                                           expense                - act=True  comps=[1]
+  [id=805 ] 5.4.2.01.120   IIBB San Luis                                           expense                - act=True  comps=[1]
+  [id=806 ] 5.4.2.01.130   IIBB Santa Fe                                           expense                - act=True  comps=[1]
+  [id=807 ] 5.4.2.01.140   IIBB Santiago del Estero                                expense                - act=True  comps=[1]
+  [id=808 ] 5.4.2.01.150   IIBB Tucumán                                            expense                - act=True  comps=[1]
+  [id=809 ] 5.4.2.01.160   IIBB Chaco                                              expense                - act=True  comps=[1]
+  [id=810 ] 5.4.2.01.170   IIBB Chubut                                             expense                - act=True  comps=[1]
+  [id=811 ] 5.4.2.01.180   IIBB Formosa                                            expense                - act=True  comps=[1]
+  [id=812 ] 5.4.2.01.190   IIBB Misiones                                           expense                - act=True  comps=[1]
+  [id=813 ] 5.4.2.01.200   IIBB Neuquén                                            expense                - act=True  comps=[1]
+  [id=814 ] 5.4.2.01.210   IIBB La Pampa                                           expense                - act=True  comps=[1]
+  [id=815 ] 5.4.2.01.220   IIBB Río Negro                                          expense                - act=True  comps=[1]
+  [id=816 ] 5.4.2.01.230   IIBB Santa Cruz                                         expense                - act=True  comps=[1]
+  [id=817 ] 5.4.2.01.240   IIBB Tierra del Fuego                                   expense                - act=True  comps=[1]
+  [id=818 ] 5.4.3.01.010   Impuestos a los débitos y créditos bancarios            expense                - act=True  comps=[1]
+  [id=1061] 5.4.3.01.020   Multas y Recargos                                       expense                - act=True  comps=[1]
+  [id=1062] 5.4.4.01.010   Impuesto a los sellos                                   expense                - act=True  comps=[1]
+  [id=894 ] 5.5.1.01.010   Impuestos a las ganancias                               expense                - act=True  comps=[1]
+  [id=819 ] 5.6.1.01.020   Intereses por préstamos                                 expense                - act=True  comps=[1]
+  [id=820 ] 5.6.1.01.030   Intereses por descubierto                               expense                - act=True  comps=[1]
+  [id=821 ] 5.6.1.01.040   Intereses por venta de valores                          expense                - act=True  comps=[1]
+  [id=822 ] 5.6.1.01.050   Intereses fiscales                                      expense                - act=True  comps=[1]
+  [id=823 ] 5.6.1.01.060   Gastos Bancarios                                        expense                - act=True  comps=[1]
+  [id=824 ] 5.6.1.01.070   R.E.C.P.A.M.                                            expense                - act=True  comps=[1]
+  [id=1063] 5.6.1.01.110   Diferencia de cambio negativa                           expense                - act=True  comps=[1]
+  [id=825 ] 5.7.1.01.010   Amortización instalaciones                              expense_depreciation   - act=True  comps=[1]
+  [id=826 ] 5.7.1.01.020   Amortización maquinarias y equipos                      expense_depreciation   - act=True  comps=[1]
+  [id=827 ] 5.7.1.01.030   Amortización muebles y útiles                           expense_depreciation   - act=True  comps=[1]
+  [id=828 ] 5.7.1.01.040   Amortización rodados                                    expense_depreciation   - act=True  comps=[1]
+  [id=829 ] 5.7.1.01.050   Amortización Derechos de marca                          expense_depreciation   - act=True  comps=[1]
+  [id=1064] 5.7.1.01.060   Amortizacion mejoras bienes de uso                      expense_depreciation   - act=True  comps=[1]
+  [id=1065] 5.7.1.01.070   Amortizacion equipos de computacion                     expense_depreciation   - act=True  comps=[1]
+  [id=1066] 5.7.1.01.080   Amortizacion equipos moviles                            expense_depreciation   - act=True  comps=[1]
+  [id=1067] 5.7.1.01.090   Amortizacion ajuste por inflacion bienes de uso         expense_depreciation   - act=True  comps=[1]
+  [id=909 ] 6.0.0.00.002   Multiple payments                                       asset_cash             - act=True  comps=[1]
+  [id=830 ] 6.0.0.00.010   Contrapartida Auxiliar                                  asset_current          - act=True  comps=[1]
+  [id=905 ] 6.0.0.00.020   Tax Base Account                                        asset_current          R act=True  comps=[1]
+  [id=915 ] 6.0.00.00.01   Transferencia de liquidez                               asset_current          R act=True  comps=[1]
+  [id=831 ] 9.9.9.99.999   Cuenta predeterminada de IVA por pagar/por cobrar       liability_payable      R act=True  comps=[1]
+  [id=913 ] 999000000001   Ganancia por diferencia de efectivo                     income_other           - act=True  comps=[1]
+  [id=914 ] 999000000002   Pérdida por diferencia de efectivo                      expense                - act=True  comps=[1]
+  [id=912 ] 999997         Ganancia por descuento de efectivo                      income_other           - act=True  comps=[1]
+  [id=911 ] 999998         Pérdida por diferencia de efectivo                      expense                - act=True  comps=[1]
+
+====================================================================================================
+03B - IMPUESTOS (account.tax) DE BETON SRL
+====================================================================================================
+Total impuestos: 234
+  [id=519 ] Retención SUSS 1,20% - Ingeniería      use=none     type=percent  amt=1.2      act=True  grp=SUSS Withholdings  vat_afip=
+  [id=260 ] IIBB WTH CABA                          use=none     type=percent  amt=1.0      act=False grp=WTH IIBB CABA      vat_afip=
+  [id=261 ] IIBB WTH PBA                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB P. Buenos Aires vat_afip=
+  [id=262 ] IIBB WTH C                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Catamarca vat_afip=
+  [id=263 ] IIBB WTH CBA                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Córdoba   vat_afip=
+  [id=264 ] IIBB WTH CTS                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Corrientes vat_afip=
+  [id=265 ] IIBB WTH ER                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Entre Ríos vat_afip=
+  [id=266 ] IIBB WTH J                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Jujuy     vat_afip=
+  [id=267 ] IIBB WTH MZA                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Mendoza   vat_afip=
+  [id=268 ] IIBB WTH LR                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB La Rioja  vat_afip=
+  [id=269 ] IIBB WTH S                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=270 ] IIBB WTH SJ                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB San Juan  vat_afip=
+  [id=271 ] IIBB WTH SL                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB San Luis  vat_afip=
+  [id=272 ] IIBB WTH SF                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santa Fe  vat_afip=
+  [id=273 ] IIBB WTH SE                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santiago del Estero vat_afip=
+  [id=274 ] IIBB WTH T                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Tucumán   vat_afip=
+  [id=275 ] IIBB WTH CHO                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Chaco     vat_afip=
+  [id=276 ] IIBB WTH CHT                           use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Chubut    vat_afip=
+  [id=277 ] IIBB WTH F                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Formosa   vat_afip=
+  [id=278 ] IIBB WTH MS                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Misiones  vat_afip=
+  [id=279 ] IIBB WTH N                             use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Neuquén   vat_afip=
+  [id=280 ] IIBB WTH LP                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB La Pampa  vat_afip=
+  [id=281 ] IIBB WTH RN                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Río Negro vat_afip=
+  [id=282 ] IIBB WTH SC                            use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santa Cruz vat_afip=
+  [id=283 ] IIBB WTH TAIS                          use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Tierra del Fuego vat_afip=
+  [id=285 ] Profits WTH                            use=none     type=percent  amt=0.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=286 ] IIBB WTH CABA 0%                       use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB CABA      vat_afip=
+  [id=287 ] IIBB WTH PBA 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB P. Buenos Aires vat_afip=
+  [id=288 ] IIBB WTH C 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Catamarca vat_afip=
+  [id=289 ] IIBB WTH CBA 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Córdoba   vat_afip=
+  [id=290 ] IIBB WTH CTS 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Corrientes vat_afip=
+  [id=291 ] IIBB WTH ER 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Entre Ríos vat_afip=
+  [id=292 ] IIBB WTH J 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Jujuy     vat_afip=
+  [id=293 ] IIBB WTH MZA 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Mendoza   vat_afip=
+  [id=294 ] IIBB WTH LR 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB La Rioja  vat_afip=
+  [id=295 ] IIBB WTH S 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=296 ] IIBB WTH SJ 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB San Juan  vat_afip=
+  [id=297 ] IIBB WTH SL 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB San Luis  vat_afip=
+  [id=298 ] IIBB WTH SF 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Santa Fe  vat_afip=
+  [id=299 ] IIBB WTH SE 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Santiago del Estero vat_afip=
+  [id=300 ] IIBB WTH T 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Tucumán   vat_afip=
+  [id=301 ] IIBB WTH CHO 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Chaco     vat_afip=
+  [id=302 ] IIBB WTH CHT 0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Chubut    vat_afip=
+  [id=303 ] IIBB WTH F 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Formosa   vat_afip=
+  [id=304 ] IIBB WTH MS 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Misiones  vat_afip=
+  [id=305 ] IIBB WTH N 0%                          use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Neuquén   vat_afip=
+  [id=306 ] IIBB WTH LP 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB La Pampa  vat_afip=
+  [id=307 ] IIBB WTH RN 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Río Negro vat_afip=
+  [id=308 ] IIBB WTH SC 0%                         use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Santa Cruz vat_afip=
+  [id=309 ] IIBB WTH TAIS 0%                       use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Tierra del Fuego vat_afip=
+  [id=310 ] VAT WTH                                use=none     type=percent  amt=0.0      act=True  grp=VAT Withholding    vat_afip=
+  [id=311 ] Profits WTH regimen 19 inscripto       use=none     type=percent  amt=3.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=312 ] Profits WTH regimen 21 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=313 ] Profits WTH regimen 30 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=314 ] Profits WTH regimen 31 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=315 ] Profits WTH regimen 32 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=316 ] Profits WTH regimen 35 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=317 ] Profits WTH regimen 43 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=318 ] Profits WTH regimen 51 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=319 ] Profits WTH regimen 78 inscripto       use=none     type=percent  amt=2.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=320 ] Profits WTH regimen 86 inscripto       use=none     type=percent  amt=2.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=321 ] Profits WTH regimen 110 inscripto      use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=322 ] Profits WTH regimen 94 inscripto       use=none     type=percent  amt=2.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=323 ] Profits WTH regimen 25 inscripto       use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=324 ] Profits WTH regimen 116I inscripto     use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=325 ] Profits WTH regimen 116II inscripto    use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=326 ] Profits WTH regimen 119 inscripto      use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=327 ] Profits WTH regimen 124 inscripto      use=none     type=percent  amt=-1.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=328 ] Profits WTH regimen 95 inscripto       use=none     type=percent  amt=0.25     act=True  grp=Profit Withholdings vat_afip=
+  [id=329 ] Profits WTH regimen 53 inscripto       use=none     type=percent  amt=0.5      act=True  grp=Profit Withholdings vat_afip=
+  [id=330 ] Profits WTH regimen 55 inscripto       use=none     type=percent  amt=0.5      act=True  grp=Profit Withholdings vat_afip=
+  [id=331 ] Profits WTH regimen 60 inscripto       use=none     type=percent  amt=7.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=332 ] Profits WTH regimen 61 inscripto       use=none     type=percent  amt=13.0     act=True  grp=Profit Withholdings vat_afip=
+  [id=333 ] Profits WTH regimen 111 inscripto      use=none     type=percent  amt=0.5      act=True  grp=Profit Withholdings vat_afip=
+  [id=334 ] Profits WTH regimen 112 inscripto      use=none     type=percent  amt=3.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=335 ] Profits WTH regimen 113 inscripto      use=none     type=percent  amt=3.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=336 ] Profits WTH regimen 779 inscripto      use=none     type=percent  amt=2.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=337 ] Profits WTH regimen 780 inscripto      use=none     type=percent  amt=2.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=338 ] Profits WTH regimen 99 inscripto       use=none     type=percent  amt=6.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=339 ] Profits WTH regimen 965 inscripto      use=none     type=percent  amt=3.0      act=True  grp=Profit Withholdings vat_afip=
+  [id=340 ] VAT WTH                                use=none     type=percent  amt=0.0      act=True  grp=VAT Withholding    vat_afip=
+  [id=259 ] WTH SUSS                               use=none     type=percent  amt=0.0      act=True  grp=SUSS Withholdings  vat_afip=
+  [id=284 ] WTH SUSS                               use=none     type=percent  amt=0.0      act=True  grp=SUSS Withholdings  vat_afip=
+  [id=491 ] IIBB WTH C 1.0%                        use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Catamarca vat_afip=
+  [id=492 ] IIBB WTH CABA 1.0%                     use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB CABA      vat_afip=
+  [id=493 ] IIBB WTH CBA 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Córdoba   vat_afip=
+  [id=494 ] IIBB WTH CHO 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Chaco     vat_afip=
+  [id=495 ] IIBB WTH CHT 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Chubut    vat_afip=
+  [id=496 ] IIBB WTH CTS 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Corrientes vat_afip=
+  [id=497 ] IIBB WTH ER 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Entre Ríos vat_afip=
+  [id=498 ] IIBB WTH F 1.0%                        use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Formosa   vat_afip=
+  [id=499 ] IIBB WTH J 1.0%                        use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Jujuy     vat_afip=
+  [id=500 ] IIBB WTH LP 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB La Pampa  vat_afip=
+  [id=501 ] IIBB WTH LR 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB La Rioja  vat_afip=
+  [id=502 ] IIBB WTH MS 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Misiones  vat_afip=
+  [id=503 ] IIBB WTH MZA 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Mendoza   vat_afip=
+  [id=504 ] IIBB WTH N 1.0%                        use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Neuquén   vat_afip=
+  [id=505 ] IIBB WTH PBA 1.0%                      use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB P. Buenos Aires vat_afip=
+  [id=506 ] IIBB WTH RN 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Río Negro vat_afip=
+  [id=507 ] IIBB WTH S 1.0%                        use=none     type=percent  amt=0.0      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=508 ] IIBB WTH SC 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santa Cruz vat_afip=
+  [id=509 ] IIBB WTH SE 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santiago del Estero vat_afip=
+  [id=510 ] IIBB WTH SF 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Santa Fe  vat_afip=
+  [id=511 ] IIBB WTH SJ 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB San Juan  vat_afip=
+  [id=512 ] IIBB WTH SL 1.0%                       use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB San Luis  vat_afip=
+  [id=513 ] IIBB WTH T 1.0%                        use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Tucumán   vat_afip=
+  [id=514 ] IIBB WTH TAIS 1.0%                     use=none     type=percent  amt=1.0      act=True  grp=WTH IIBB Tierra del Fuego vat_afip=
+  [id=515 ] RET DGR SALTA - RG 3,6%                use=none     type=percent  amt=3.6      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=516 ] RET DGR SALTA - RG CON RIESGO 5,4%     use=none     type=percent  amt=5.4      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=517 ] RET DGR SALTA - CM 1,8%                use=none     type=percent  amt=1.8      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=518 ] RET DGR SALTA - CM CON RIESGO 2,7%     use=none     type=percent  amt=2.7      act=True  grp=WTH IIBB Salta     vat_afip=
+  [id=250 ] VAT 21%                                use=purchase type=percent  amt=21.0     act=True  grp=VAT 21%            vat_afip=
+  [id=240 ] 0% NA                                  use=purchase type=percent  amt=0.0      act=True  grp=VAT Not Applicable vat_afip=
+  [id=242 ] 0% NT                                  use=purchase type=percent  amt=0.0      act=True  grp=VAT Untaxed        vat_afip=
+  [id=244 ] 0% EXEMPT                              use=purchase type=percent  amt=0.0      act=True  grp=VAT Exempt         vat_afip=
+  [id=246 ] VAT 0%                                 use=purchase type=percent  amt=0.0      act=True  grp=VAT 0%             vat_afip=
+  [id=248 ] VAT 10.5%                              use=purchase type=percent  amt=10.5     act=True  grp=VAT 10.5%          vat_afip=
+  [id=210 ] Other taxes                            use=purchase type=fixed    amt=1.0      act=True  grp=Other Taxes        vat_afip=
+  [id=211 ] Internal taxes                         use=purchase type=fixed    amt=1.0      act=True  grp=Internal Taxes     vat_afip=
+  [id=252 ] VAT 27%                                use=purchase type=percent  amt=27.0     act=True  grp=VAT 27%            vat_afip=
+  [id=186 ] P. IIBB CABA                           use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB CABA     vat_afip=
+  [id=187 ] P. IIBB PBA                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB P. Buenos Aires vat_afip=
+  [id=188 ] P. IIBB C                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Catamarca vat_afip=
+  [id=189 ] P. IIBB CBA                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Córdoba  vat_afip=
+  [id=190 ] P. IIBB CTS                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Corrientes vat_afip=
+  [id=191 ] P. IIBB ER                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Entre Ríos vat_afip=
+  [id=192 ] P. IIBB J                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=193 ] P. IIBB MZA                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Mendoza  vat_afip=
+  [id=194 ] P. IIBB LR                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB La Rioja vat_afip=
+  [id=195 ] P. IIBB S                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=196 ] P. IIBB SJ                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB San Juan vat_afip=
+  [id=197 ] P. IIBB SL                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB San Luis vat_afip=
+  [id=198 ] P. IIBB SF                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Santa Fe vat_afip=
+  [id=199 ] P. IIBB SE                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Santiago del Estero vat_afip=
+  [id=200 ] P. IIBB T                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=201 ] P. IIBB CHO                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Chaco    vat_afip=
+  [id=202 ] P. IIBB CHT                            use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Chubut   vat_afip=
+  [id=203 ] P. IIBB F                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Formosa  vat_afip=
+  [id=204 ] P. IIBB MS                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Misiones vat_afip=
+  [id=205 ] P. IIBB N                              use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Neuquén  vat_afip=
+  [id=206 ] P. IIBB LP                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB La Pampa vat_afip=
+  [id=207 ] P. IIBB RN                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Río Negro vat_afip=
+  [id=208 ] P. IIBB SC                             use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Santa Cruz vat_afip=
+  [id=209 ] P. IIBB TAIS                           use=purchase type=fixed    amt=1.0      act=True  grp=Perc IIBB Tierra del Fuego vat_afip=
+  [id=214 ] Perc Profits                           use=purchase type=fixed    amt=1.0      act=True  grp=Profit Perceptions vat_afip=
+  [id=257 ] Perc VAT                               use=purchase type=fixed    amt=1.0      act=True  grp=VAT Perception     vat_afip=
+  [id=258 ] VAT 20%                                use=purchase type=percent  amt=20.0     act=True  grp=VAT Perception     vat_afip=
+  [id=254 ] VAT 2.5%                               use=purchase type=percent  amt=2.5      act=False grp=VAT 2.5%           vat_afip=
+  [id=256 ] VAT 5%                                 use=purchase type=percent  amt=5.0      act=False grp=VAT 5%             vat_afip=
+  [id=249 ] VAT 21%                                use=sale     type=percent  amt=21.0     act=True  grp=VAT 21%            vat_afip=
+  [id=365 ] 1.6% IIBB Jujuy                        use=sale     type=percent  amt=1.6      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=366 ] 1.25% IIBB Tucumán                     use=sale     type=percent  amt=1.25     act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=367 ] 0.6% IIBB Jujuy                        use=sale     type=percent  amt=0.6      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=368 ] 0.75% IIBB Tucumán                     use=sale     type=percent  amt=0.75     act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=369 ] 1.2% IIBB Jujuy                        use=sale     type=percent  amt=1.2      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=370 ] 0.38% IIBB Jujuy                       use=sale     type=percent  amt=0.38     act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=371 ] 0.38% IIBB Salta                       use=sale     type=percent  amt=0.38     act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=372 ] 0.38% IIBB Tucumán                     use=sale     type=percent  amt=0.38     act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=373 ] 0.75% IIBB Jujuy                       use=sale     type=percent  amt=0.75     act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=374 ] 1% IIBB Salta                          use=sale     type=percent  amt=1.0      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=375 ] 1% IIBB Jujuy                          use=sale     type=percent  amt=1.0      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=376 ] 1.25% IIBB Salta                       use=sale     type=percent  amt=1.25     act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=377 ] 1.25% IIBB Jujuy                       use=sale     type=percent  amt=1.25     act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=378 ] 1.5% IIBB Jujuy                        use=sale     type=percent  amt=1.5      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=379 ] 1.5% IIBB Tucumán                      use=sale     type=percent  amt=1.5      act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=380 ] 1.75% IIBB Jujuy                       use=sale     type=percent  amt=1.75     act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=381 ] 1.8% IIBB Jujuy                        use=sale     type=percent  amt=1.8      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=382 ] 1.8% IIBB Salta                        use=sale     type=percent  amt=1.8      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=383 ] 2% IIBB Salta                          use=sale     type=percent  amt=2.0      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=384 ] 2.5% IIBB Salta                        use=sale     type=percent  amt=2.5      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=385 ] 2.5% IIBB Jujuy                        use=sale     type=percent  amt=2.5      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=386 ] 3.5% IIBB Jujuy                        use=sale     type=percent  amt=3.5      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=387 ] 3.6% IIBB Salta                        use=sale     type=percent  amt=3.6      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=388 ] 5% IIBB Tucumán                        use=sale     type=percent  amt=5.0      act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=441 ] P. IIBB CABA (Venta)                   use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB CABA     vat_afip=
+  [id=442 ] P. IIBB PBA (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB P. Buenos Aires vat_afip=
+  [id=443 ] P. IIBB C (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Catamarca vat_afip=
+  [id=444 ] P. IIBB CBA (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Córdoba  vat_afip=
+  [id=445 ] P. IIBB CTS (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Corrientes vat_afip=
+  [id=446 ] P. IIBB ER (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Entre Ríos vat_afip=
+  [id=447 ] P. IIBB J (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Jujuy    vat_afip=
+  [id=448 ] P. IIBB MZA (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Mendoza  vat_afip=
+  [id=449 ] P. IIBB LR (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB La Rioja vat_afip=
+  [id=450 ] P. IIBB S (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Salta    vat_afip=
+  [id=451 ] P. IIBB SJ (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB San Juan vat_afip=
+  [id=452 ] P. IIBB SL (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB San Luis vat_afip=
+  [id=453 ] P. IIBB SF (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Santa Fe vat_afip=
+  [id=454 ] P. IIBB SE (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Santiago del Estero vat_afip=
+  [id=455 ] P. IIBB T (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Tucumán  vat_afip=
+  [id=456 ] P. IIBB CHO (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Chaco    vat_afip=
+  [id=457 ] P. IIBB CHT (Venta)                    use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Chubut   vat_afip=
+  [id=458 ] P. IIBB F (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Formosa  vat_afip=
+  [id=459 ] P. IIBB MS (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Misiones vat_afip=
+  [id=460 ] P. IIBB N (Venta)                      use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Neuquén  vat_afip=
+  [id=461 ] P. IIBB LP (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB La Pampa vat_afip=
+  [id=462 ] P. IIBB RN (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Río Negro vat_afip=
+  [id=463 ] P. IIBB SC (Venta)                     use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Santa Cruz vat_afip=
+  [id=464 ] P. IIBB TAIS (Venta)                   use=sale     type=fixed    amt=1.0      act=True  grp=Perc IIBB Tierra del Fuego vat_afip=
+  [id=465 ] Perc Profits (Venta)                   use=sale     type=fixed    amt=1.0      act=True  grp=Profit Perceptions vat_afip=
+  [id=466 ] Perc VAT (Venta)                       use=sale     type=fixed    amt=1.0      act=True  grp=VAT Perception     vat_afip=
+  [id=239 ] 0% NA                                  use=sale     type=percent  amt=0.0      act=True  grp=VAT Not Applicable vat_afip=
+  [id=241 ] 0% NT                                  use=sale     type=percent  amt=0.0      act=True  grp=VAT Untaxed        vat_afip=
+  [id=243 ] 0% EXEMPT                              use=sale     type=percent  amt=0.0      act=True  grp=VAT Exempt         vat_afip=
+  [id=245 ] VAT 0%                                 use=sale     type=percent  amt=0.0      act=True  grp=VAT 0%             vat_afip=
+  [id=247 ] VAT 10.5%                              use=sale     type=percent  amt=10.5     act=True  grp=VAT 10.5%          vat_afip=
+  [id=251 ] VAT 27%                                use=sale     type=percent  amt=27.0     act=True  grp=VAT 27%            vat_afip=
+  [id=212 ] Perc VAT 0%                            use=sale     type=percent  amt=0.0      act=False grp=VAT Perception     vat_afip=
+  [id=213 ] Perc Profits 0%                        use=sale     type=percent  amt=0.0      act=False grp=Profit Perceptions vat_afip=
+  [id=215 ] P. IIBB CABA 0%                        use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB CABA     vat_afip=
+  [id=216 ] P. IIBB PBA 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB P. Buenos Aires vat_afip=
+  [id=217 ] P. IIBB C 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Catamarca vat_afip=
+  [id=218 ] P. IIBB CBA 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Córdoba  vat_afip=
+  [id=219 ] P. IIBB CTS 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Corrientes vat_afip=
+  [id=220 ] P. IIBB ER 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Entre Ríos vat_afip=
+  [id=221 ] P. IIBB J 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Jujuy    vat_afip=
+  [id=222 ] P. IIBB MZA 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Mendoza  vat_afip=
+  [id=223 ] P. IIBB LR 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB La Rioja vat_afip=
+  [id=224 ] P. IIBB S 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Salta    vat_afip=
+  [id=225 ] P. IIBB SJ 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB San Juan vat_afip=
+  [id=226 ] P. IIBB SL 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB San Luis vat_afip=
+  [id=227 ] P. IIBB SF 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Santa Fe vat_afip=
+  [id=228 ] P. IIBB SE 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Santiago del Estero vat_afip=
+  [id=229 ] P. IIBB T 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Tucumán  vat_afip=
+  [id=230 ] P. IIBB CHO 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Chaco    vat_afip=
+  [id=231 ] P. IIBB CHT 0%                         use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Chubut   vat_afip=
+  [id=232 ] P. IIBB F 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Formosa  vat_afip=
+  [id=233 ] P. IIBB MS 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Misiones vat_afip=
+  [id=234 ] P. IIBB N 0%                           use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Neuquén  vat_afip=
+  [id=235 ] P. IIBB LP 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB La Pampa vat_afip=
+  [id=236 ] P. IIBB RN 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Río Negro vat_afip=
+  [id=237 ] P. IIBB SC 0%                          use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Santa Cruz vat_afip=
+  [id=238 ] P. IIBB TAIS 0%                        use=sale     type=percent  amt=0.0      act=False grp=Perc IIBB Tierra del Fuego vat_afip=
+  [id=253 ] VAT 2.5%                               use=sale     type=percent  amt=2.5      act=False grp=VAT 2.5%           vat_afip=
+  [id=255 ] VAT 5%                                 use=sale     type=percent  amt=5.0      act=False grp=VAT 5%             vat_afip=
+
+====================================================================================================
+03C - POSICIONES FISCALES (account.fiscal.position)
+====================================================================================================
+Total posiciones fiscales: 54
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          1 registros: IVA Responsable Inscripto(id=1)
+  l10n_ar_tax_ids                               []
+  l10n_ar_tax_type                              none
+  name                                          AR Domestic
+  tax_ids                                       17 registros: VAT 21%(id=249), VAT 21%(id=250), 0% NA(id=239), 0% NT(id=241), 0% NT(id=242), VAT 0%(id=245), VAT 0%(id=246), VAT 10.5%(id=247), VAT 10.5%(id=248), VAT 27%(id=251), VAT 27%(id=252), Perc VAT(id=257), VAT 20%(id=258), VAT 2.5%(id=253), VAT 2.5%(id=254), VAT 5%(id=255), VAT 5%(id=256)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          1 registros: Cliente del Exterior(id=9)
+  l10n_ar_tax_ids                               []
+  l10n_ar_tax_type                              none
+  name                                          Purchases / Sales abroad
+  tax_ids                                       2 registros: 0% NA(id=240), 0% EXEMPT(id=243)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          1 registros: IVA Liberado – Ley Nº 19.640(id=10)
+  l10n_ar_tax_ids                               []
+  l10n_ar_tax_type                              none
+  name                                          Purchases / Sales Free Trade Zone
+  tax_ids                                       2 registros: 0% EXEMPT(id=243), 0% EXEMPT(id=244)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          2 registros: IVA Sujeto Exento(id=4), Responsable Monotributo(id=6)
+  l10n_ar_tax_ids                               []
+  l10n_ar_tax_type                              none
+  name                                          Purchases VAT in the correspondent
+  tax_ids                                       1 registros: 0% NA(id=240)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,24(id=24)
+  l10n_ar_tax_type                              perception
+  name                                          1.6% IIBB Jujuy
+  tax_ids                                       1 registros: 1.6% IIBB Jujuy(id=365)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,25(id=25)
+  l10n_ar_tax_type                              perception
+  name                                          2.5% IIBB Tucuman
+  tax_ids                                       1 registros: 1.25% IIBB Tucumán(id=366)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,26(id=26)
+  l10n_ar_tax_type                              perception
+  name                                          0.60% IIBB Jujuy
+  tax_ids                                       1 registros: 0.6% IIBB Jujuy(id=367)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,27(id=27)
+  l10n_ar_tax_type                              perception
+  name                                          0.75% IIBB Tucuman
+  tax_ids                                       1 registros: 0.75% IIBB Tucumán(id=368)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,28(id=28)
+  l10n_ar_tax_type                              perception
+  name                                          0.38% IIBB Jujuy
+  tax_ids                                       1 registros: 0.38% IIBB Jujuy(id=370)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,29(id=29)
+  l10n_ar_tax_type                              perception
+  name                                          0.38% IIBB Salta
+  tax_ids                                       []
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,30(id=30)
+  l10n_ar_tax_type                              perception
+  name                                          0.38% IIBB Tucuman
+  tax_ids                                       1 registros: 0.38% IIBB Tucumán(id=372)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,31(id=31)
+  l10n_ar_tax_type                              perception
+  name                                          0.75% IIBB Jujuy
+  tax_ids                                       1 registros: 0.75% IIBB Jujuy(id=373)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,32(id=32)
+  l10n_ar_tax_type                              perception
+  name                                          1% IIBB Salta
+  tax_ids                                       1 registros: 1% IIBB Salta(id=374)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,33(id=33)
+  l10n_ar_tax_type                              perception
+  name                                          1% IIBB Jujuy
+  tax_ids                                       1 registros: 1% IIBB Jujuy(id=375)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,34(id=34)
+  l10n_ar_tax_type                              perception
+  name                                          1.25% IIBB Salta
+  tax_ids                                       1 registros: 1.25% IIBB Salta(id=376)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,35(id=35)
+  l10n_ar_tax_type                              perception
+  name                                          1.25% IIBB Jujuy
+  tax_ids                                       1 registros: 1.25% IIBB Jujuy(id=377)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,36(id=36)
+  l10n_ar_tax_type                              perception
+  name                                          1.5% IIBB Jujuy
+  tax_ids                                       1 registros: 1.5% IIBB Jujuy(id=378)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,37(id=37)
+  l10n_ar_tax_type                              perception
+  name                                          1.5% IIBB Tucuman
+  tax_ids                                       1 registros: 1.5% IIBB Tucumán(id=379)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,38(id=38)
+  l10n_ar_tax_type                              perception
+  name                                          1.75% IIBB Jujuy
+  tax_ids                                       1 registros: 1.75% IIBB Jujuy(id=380)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,39(id=39)
+  l10n_ar_tax_type                              perception
+  name                                          1.8% IIBB Jujuy
+  tax_ids                                       1 registros: 1.8% IIBB Jujuy(id=381)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,40(id=40)
+  l10n_ar_tax_type                              perception
+  name                                          1.80% IIBB Salta
+  tax_ids                                       1 registros: 1.8% IIBB Salta(id=382)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,41(id=41)
+  l10n_ar_tax_type                              perception
+  name                                          2% IIBB Salta
+  tax_ids                                       1 registros: 2% IIBB Salta(id=383)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,42(id=42)
+  l10n_ar_tax_type                              perception
+  name                                          2.5% IIBB Salta
+  tax_ids                                       1 registros: 2.5% IIBB Salta(id=384)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,43(id=43)
+  l10n_ar_tax_type                              perception
+  name                                          2.5% IIBB Jujuy
+  tax_ids                                       1 registros: 2.5% IIBB Jujuy(id=385)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,44(id=44)
+  l10n_ar_tax_type                              perception
+  name                                          3.5 % IIBB Jujuy
+  tax_ids                                       1 registros: 3.5% IIBB Jujuy(id=386)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,45(id=45)
+  l10n_ar_tax_type                              perception
+  name                                          3.60% IIBB Salta
+  tax_ids                                       1 registros: 3.6% IIBB Salta(id=387)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,46(id=46)
+  l10n_ar_tax_type                              perception
+  name                                          5% IIBB Tucuman
+  tax_ids                                       1 registros: 5% IIBB Tucumán(id=388)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          1 registros: Consumidor Final(id=5)
+  l10n_ar_tax_ids                               []
+  l10n_ar_tax_type                              none
+  name                                          Consumidor Final
+  tax_ids                                       []
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,80(id=80)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Catamarca
+  tax_ids                                       1 registros: IIBB WTH C(id=262)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,81(id=81)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB CABA (AGIP)
+  tax_ids                                       1 registros: IIBB WTH CABA(id=260)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,82(id=82)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Córdoba
+  tax_ids                                       1 registros: IIBB WTH CBA(id=263)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,83(id=83)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Chaco
+  tax_ids                                       1 registros: IIBB WTH CHO(id=275)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,84(id=84)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Chubut
+  tax_ids                                       1 registros: IIBB WTH CHT(id=276)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,85(id=85)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Corrientes
+  tax_ids                                       1 registros: IIBB WTH CTS(id=264)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,86(id=86)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Entre Ríos
+  tax_ids                                       1 registros: IIBB WTH ER(id=265)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,87(id=87)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Formosa
+  tax_ids                                       1 registros: IIBB WTH F(id=277)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,88(id=88)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Jujuy
+  tax_ids                                       1 registros: IIBB WTH J(id=266)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,89(id=89)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB La Pampa
+  tax_ids                                       1 registros: IIBB WTH LP(id=280)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,90(id=90)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB La Rioja
+  tax_ids                                       1 registros: IIBB WTH LR(id=268)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,91(id=91)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Misiones
+  tax_ids                                       1 registros: IIBB WTH MS(id=278)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,92(id=92)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Mendoza
+  tax_ids                                       1 registros: IIBB WTH MZA(id=267)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,93(id=93)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Neuquén
+  tax_ids                                       1 registros: IIBB WTH N(id=279)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,94(id=94)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Buenos Aires (ARBA)
+  tax_ids                                       1 registros: IIBB WTH PBA(id=261)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,95(id=95)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Río Negro
+  tax_ids                                       1 registros: IIBB WTH RN(id=281)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,96(id=96)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Salta
+  tax_ids                                       1 registros: IIBB WTH S(id=269)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,97(id=97)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Santa Cruz
+  tax_ids                                       1 registros: IIBB WTH SC(id=282)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,98(id=98)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Santiago del Estero
+  tax_ids                                       1 registros: IIBB WTH SE(id=273)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,99(id=99)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Santa Fe
+  tax_ids                                       1 registros: IIBB WTH SF(id=272)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,100(id=100)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB San Juan
+  tax_ids                                       1 registros: IIBB WTH SJ(id=270)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,101(id=101)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB San Luis
+  tax_ids                                       1 registros: IIBB WTH SL(id=271)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,102(id=102)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Tucumán
+  tax_ids                                       1 registros: IIBB WTH T(id=274)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,103(id=103)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IIBB Tierra del Fuego
+  tax_ids                                       1 registros: IIBB WTH TAIS(id=283)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    False
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               1 registros: account.fiscal.position.l10n_ar_tax,105(id=105)
+  l10n_ar_tax_type                              withholding
+  name                                          Retención IVA
+  tax_ids                                       1 registros: VAT WTH(id=310)
+  account_ids                                   []
+  active                                        True
+  auto_apply                                    True
+  company_id                                    BETON SRL (id=1)
+  l10n_ar_afip_responsibility_type_ids          []
+  l10n_ar_tax_ids                               4 registros: account.fiscal.position.l10n_ar_tax,106(id=106), account.fiscal.position.l10n_ar_tax,107(id=107), account.fiscal.position.l10n_ar_tax,111(id=111), account.fiscal.position.l10n_ar_tax,113(id=113)
+  l10n_ar_tax_type                              withholding
+  name                                          Retenciones Proveedores
+  tax_ids                                       6 registros: IIBB WTH CABA(id=260), IIBB WTH PBA(id=261), IIBB WTH J(id=266), IIBB WTH S(id=269), IIBB WTH T(id=274), VAT WTH(id=340)
+
+====================================================================================================
+03D - TÉRMINOS DE PAGO (account.payment.term)
+====================================================================================================
+  [id=27  ] comp=BETON SRL       active=True  name=30-60 ff
+  [id=1   ] comp=GLOBAL          active=True  name=Immediate Payment
+  [id=3   ] comp=GLOBAL          active=True  name=21 Days
+  [id=4   ] comp=GLOBAL          active=True  name=30 Days
+  [id=5   ] comp=GLOBAL          active=True  name=45 Days
+  [id=6   ] comp=GLOBAL          active=True  name=End of Following Month
+  [id=7   ] comp=GLOBAL          active=True  name=10 Days after End of Next Month
+  [id=8   ] comp=GLOBAL          active=True  name=30% Now, Balance 60 Days
+  [id=9   ] comp=GLOBAL          active=True  name=2/7 Net 30
+  [id=10  ] comp=GLOBAL          active=True  name=90 days, on the 10th
+  [id=28  ] comp=GLOBAL          active=True  name=30-60-90 FF
+  [id=29  ] comp=GLOBAL          active=True  name=7 FF
+  [id=30  ] comp=GLOBAL          active=True  name=0 - 30 FF
+  [id=31  ] comp=GLOBAL          active=True  name=20 FF
+  [id=32  ] comp=GLOBAL          active=True  name=30-60-90-120 FF
+  [id=33  ] comp=GLOBAL          active=True  name=15 Días
+  [id=34  ] comp=GLOBAL          active=True  name=30 Días
+  [id=35  ] comp=GLOBAL          active=True  name=45 Días
+  [id=36  ] comp=GLOBAL          active=True  name=60 Días
+  [id=37  ] comp=GLOBAL          active=True  name=90 Días
+
+====================================================================================================
+03E - TIPOS DE DOCUMENTO (l10n_latam.document.type) RELEVANTES
+====================================================================================================
+Total document types AR/global: 148 (activos=68)
+  [id=1   ] code=1     prefix=FA-A       internal=invoice         name=INVOICES A
+  [id=11  ] code=11    prefix=FA-C       internal=invoice         name=INVOICES C
+  [id=96  ] code=110   prefix=TC-X       internal=credit_note     name=CREDIT NOTE TICKET
+  [id=97  ] code=111   prefix=TF-C       internal=invoice         name=TICKET INVOICE C
+  [id=98  ] code=112   prefix=TN-A       internal=credit_note     name=CREDIT NOTE TICKET A
+  [id=99  ] code=113   prefix=TN-B       internal=credit_note     name=CREDIT NOTE TICKET B
+  [id=100 ] code=114   prefix=TN-C       internal=credit_note     name=CREDIT NOTE TICKET C
+  [id=101 ] code=115   prefix=TD-A       internal=debit_note      name=DEBIT NOTE TICKET A
+  [id=102 ] code=116   prefix=TD-B       internal=debit_note      name=DEBIT NOTE TICKET B
+  [id=103 ] code=117   prefix=TD-C       internal=debit_note      name=DEBIT NOTE TICKET C
+  [id=104 ] code=118   prefix=TF-M       internal=invoice         name=TICKET INVOICE M
+  [id=105 ] code=119   prefix=TC-M       internal=credit_note     name=CREDIT NOTE TICKET M
+  [id=12  ] code=12    prefix=ND-C       internal=debit_note      name=DEBIT NOTES C
+  [id=106 ] code=120   prefix=TD-M       internal=debit_note      name=DEBIT NOTE TICKET M
+  [id=13  ] code=13    prefix=NC-C       internal=credit_note     name=CREDIT NOTES C
+  [id=15  ] code=15    prefix=RE-C       internal=invoice         name=RECEIPT C
+  [id=79  ] code=17    prefix=LS-A       internal=invoice         name=LIQUIDATION OF CLASS A UTILITIES
+  [id=80  ] code=18    prefix=LS-B       internal=invoice         name=LIQUIDATION OF CLASS B UTILITIES
+  [id=17  ] code=19    prefix=FA-E       internal=invoice         name=EXPORT INVOICES
+  [id=2   ] code=2     prefix=ND-A       internal=debit_note      name=DEBIT MEMOS A
+  [id=18  ] code=20    prefix=ND-E       internal=debit_note      name=DEBIT NOTES FOR FOREIGN OPERATIONS
+  [id=109 ] code=201   prefix=FCE-A      internal=invoice         name=ELECTRONIC CREDIT INVOICE FOR SMBs (FCE) TO
+  [id=110 ] code=202   prefix=NDE-A      internal=debit_note      name=ELECTRONIC DEBIT NOTE SMMEs (FCE) A
+  [id=111 ] code=203   prefix=NCE-A      internal=credit_note     name=ELECTRONIC CREDIT NOTE SME SMEs (FCE) A
+  [id=112 ] code=206   prefix=FCE-B      internal=invoice         name=ELECTRONIC CREDIT INVOICE FOR SMBs (ECF) B
+  [id=113 ] code=207   prefix=NDE-B      internal=debit_note      name=ELECTRONIC DEBIT NOTE SME's (FCE) B
+  [id=114 ] code=208   prefix=NCE-B      internal=credit_note     name=ELECTRONIC CREDIT NOTICE FOR SMBs (FCE) B
+  [id=19  ] code=21    prefix=NC-E       internal=credit_note     name=CREDIT NOTES FOR FOREIGN OPERATIONS
+  [id=115 ] code=211   prefix=FCE-C      internal=invoice         name=ELECTRONIC CREDIT INVOICE FOR SMBs (FCE) C
+  [id=116 ] code=212   prefix=NDE-C      internal=debit_note      name=ELECTRONIC DEBIT NOTE SME's (FCE) C
+  [id=117 ] code=213   prefix=NCE-D      internal=credit_note     name=ELECTRONIC CREDIT NOTE SME's (FCE) C
+  [id=85  ] code=27    prefix=LU-A       internal=invoice         name=CLASS A SINGLE COMMERCIAL TAX SETTLEMENT
+  [id=86  ] code=28    prefix=LU-B       internal=invoice         name=CLASS B SINGLE COMMERCIAL TAX SETTLEMENT
+  [id=87  ] code=29    prefix=LU-C       internal=invoice         name=CLASS C SINGLE COMMERCIAL TAX SETTLEMENT
+  [id=3   ] code=3     prefix=NC-A       internal=credit_note     name=CREDIT NOTES A
+  [id=29  ] code=39    prefix=OC-A       internal=invoice         name=OTHER COMPROBANTES A QUE CUMPLEN CON LA R.G. Nº 1415
+  [id=4   ] code=4     prefix=RE-A       internal=invoice         name=RECEIPT A
+  [id=30  ] code=40    prefix=OC-B       internal=invoice         name=OTHER COMPROBANTES B QUE CUMPLAN CON LA R.G. Nº 1415
+  [id=31  ] code=41    prefix=OC-C       internal=invoice         name=OTHER COMPROBANTES C QUE CUMPLAN CON LA R.G. Nº 1415
+  [id=89  ] code=43    prefix=NCLU-B     internal=credit_note     name=CREDIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS B
+  [id=90  ] code=44    prefix=NCLU-C     internal=credit_note     name=CREDIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS C
+  [id=91  ] code=45    prefix=NDLU-A     internal=debit_note      name=DEBIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS A
+  [id=92  ] code=46    prefix=NDLU-B     internal=debit_note      name=DEBIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS B
+  [id=93  ] code=47    prefix=NDLU-C     internal=debit_note      name=DEBIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS C
+  [id=94  ] code=48    prefix=NCLU-A     internal=credit_note     name=CREDIT NOTE SINGLE COMMERCIAL TAX SETTLEMENT CLASS A
+  [id=95  ] code=49    prefix=BNR        internal=invoice         name=PROOFS OF PURCHASE OF NON-REGISTRABLE GOODS TO FINAL CONSUMERS
+  [id=33  ] code=51    prefix=FA-A       internal=invoice         name=INVOICE A WITH LEGEND 'OPERATION SUBJECT TO WITHHOLDING'
+  [id=34  ] code=52    prefix=ND-A       internal=debit_note      name=DEBIT NOTE TO WITH LEGEND 'OPERATION SUBJECT TO WITHHOLDING'
+  [id=35  ] code=53    prefix=NC-A       internal=credit_note     name=CREDIT NOTE TO WITH LEGEND 'OPERATION SUBJECT TO WITHHOLDING'
+  [id=36  ] code=54    prefix=RE-A       internal=invoice         name=RECEIPT WITH LEGEND 'OPERATION SUBJECT TO WITHHOLDING'
+  [id=6   ] code=6     prefix=FA-B       internal=invoice         name=INVOICES B
+  [id=44  ] code=63    prefix=LI-A       internal=invoice         name=LIQUIDATIONS A
+  [id=45  ] code=64    prefix=LI-B       internal=invoice         name=LIQUIDATIONS B
+  [id=47  ] code=66    prefix=DI         internal=invoice         name=IMPORT CLEARANCE
+  [id=7   ] code=7     prefix=ND-B       internal=debit_note      name=DEBIT MEMOS B
+  [id=8   ] code=8     prefix=NC-B       internal=credit_note     name=CREDIT NOTES B
+  [id=56  ] code=81    prefix=TF-A       internal=invoice         name=TICKET INVOICE A
+  [id=57  ] code=82    prefix=TF-B       internal=invoice         name=TICKET - INVOICE B
+  [id=58  ] code=83    prefix=TI-X       internal=invoice         name=TICKET
+  [id=9   ] code=9     prefix=RE-B       internal=invoice         name=RECEIPT B
+  [id=66  ] code=91    prefix=False      internal=False           name=MAILING R
+  [id=69  ] code=94    prefix=False      internal=False           name=ACCOUNTING ADJUSTMENTS THAT INCREASE TAX CREDITS
+  [id=78  ] code=94    prefix=RM-X       internal=False           name=MAILING X
+  [id=73  ] code=99    prefix=OC-X       internal=invoice         name=OTHER VOUCHERS THAT DO NOT COMPLY WITH OR ARE EXEMPT FROM G.R. NO. 1415 AND AMENDMENTS THERETO
+  [id=118 ] code=False prefix=FA-I       internal=invoice         name=INVOICES AND RECEIPTS FROM ABROAD
+  [id=119 ] code=False prefix=NC-I       internal=credit_note     name=FOREIGN CREDIT NOTES AND REIMBURSEMENTS
+  [id=147 ] code=False prefix=RE-X       internal=customer_payment name=RECIBOS X
+  [id=148 ] code=False prefix=OP-X       internal=supplier_payment name=ORDEN DE PAGO X
+
+====================================================================================================
+03F - SECUENCIAS DE BETON SRL (ir.sequence)
+====================================================================================================
+Total secuencias de BETON SRL: 215
+  [id=338 ] code=hr.expense.invoice             prefix=EXP/            next=1      pad=3  active=True  name=Expense invoice
+  [id=277 ] code=l10n_latam.checkbook           prefix=                next=66558979 pad=8  active=True  name=Banco Macro Cta Cte Pesos - 310009400395848 - Cheques Corrientes hasta 66559015
+  [id=278 ] code=l10n_latam.checkbook           prefix=                next=53392807 pad=8  active=True  name=Banco Macro Cta Cte Pesos - 310009400395848 - Cheques Diferidos hasta 53392850
+  [id=279 ] code=l10n_latam.checkbook           prefix=                next=11598451 pad=8  active=True  name=Banco Industrial Cta Cte Pesos 31-2081/1 - Cheques Corrientes hasta 11598500
+  [id=280 ] code=l10n_latam.checkbook           prefix=                next=12821951 pad=8  active=True  name=Banco Industrial Cta Cte Pesos 31-2081/1 - Cheques Corrientes hasta 12822000
+  [id=281 ] code=l10n_latam.checkbook           prefix=                next=12822001 pad=8  active=True  name=Banco Industrial Cta Cte Pesos 31-2081/1 - Cheques Corrientes hasta 12822050
+  [id=282 ] code=l10n_latam.checkbook           prefix=                next=15000051 pad=8  active=True  name=Banco Industrial Cta Cte Pesos 31-2081/1 - Cheques Diferidos hasta 15000100
+  [id=283 ] code=l10n_latam.checkbook           prefix=                next=15000140 pad=8  active=True  name=Banco Industrial Cta Cte Pesos 31-2081/1 - Cheques Diferidos hasta 15000150
+  [id=284 ] code=l10n_latam.checkbook           prefix=                next=1      pad=8  active=True  name=Banco Nación Cta Cte Pesos 30704530222206 - Cheques Diferidos hasta 25
+  [id=293 ] code=l10n_latam.checkbook           prefix=                next=1      pad=8  active=True  name=Banco Macro Cta Cte Pesos - 310009400395848 - Cheques Electrónicos
+  [id=237 ] code=mrp.unbuild                    prefix=UB/             next=1      pad=5  active=True  name=Unbuild
+  [id=286 ] code=stock.picking.remito           prefix=00004-          next=11113  pad=8  active=True  name=Secuencia Remito Pre-impreso
+  [id=12  ] code=stock.scrap                    prefix=SP/             next=1      pad=5  active=True  name=My Company Sequence scrap
+  [id=2   ] code=-                              prefix=GROUP/%(range_year)s/ next=1      pad=5  active=True  name=Group Payments Number Sequence
+  [id=4   ] code=-                              prefix=BT 1/IN/        next=1      pad=5  active=True  name=Secuencia de entrada BETON
+  [id=5   ] code=-                              prefix=BT 1/OUT/       next=1      pad=5  active=True  name=Secuencia de salida BETON
+  [id=6   ] code=-                              prefix=BT 1/PICK/      next=1      pad=5  active=True  name=Secuencia de recolección BETON
+  [id=7   ] code=-                              prefix=BT 1/PACK/      next=1      pad=5  active=True  name=Secuencia de embalaje BETON
+  [id=8   ] code=-                              prefix=BT 1/QC/        next=1      pad=5  active=True  name=Secuencia de control de calidad BETON
+  [id=9   ] code=-                              prefix=BT 1/STOR/      next=1      pad=5  active=True  name=Secuencia de almacenamiento BETON
+  [id=10  ] code=-                              prefix=BT 1/INT/       next=1      pad=5  active=True  name=Secuencia interna BETON
+  [id=11  ] code=-                              prefix=BT 1/XD/        next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio BETON
+  [id=19  ] code=-                              prefix=0001-           next=1      pad=8  active=True  name=Supplier Payments
+  [id=20  ] code=-                              prefix=0001-           next=1      pad=8  active=True  name=Customer Receipts
+  [id=21  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH CABA
+  [id=22  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH PBA
+  [id=23  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH C
+  [id=24  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH CBA
+  [id=25  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH CTS
+  [id=26  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH ER
+  [id=27  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH J
+  [id=28  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH MZA
+  [id=29  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH LR
+  [id=30  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH S
+  [id=31  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH SJ
+  [id=32  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH SL
+  [id=33  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH SF
+  [id=34  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH SE
+  [id=35  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH T
+  [id=36  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH CHO
+  [id=37  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH CHT
+  [id=38  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH F
+  [id=39  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH MS
+  [id=40  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH N
+  [id=41  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH LP
+  [id=42  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH RN
+  [id=43  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH SC
+  [id=44  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=IIBB WTH TAIS
+  [id=45  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=VAT WTH
+  [id=46  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Retención de Ganancias
+  [id=49  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB CABA
+  [id=50  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB PBA
+  [id=51  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB C
+  [id=52  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB CBA
+  [id=53  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB CTS
+  [id=54  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB ER
+  [id=55  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB J
+  [id=56  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB MZA
+  [id=57  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB LR
+  [id=58  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB S
+  [id=59  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB SJ
+  [id=60  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB SL
+  [id=61  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB SF
+  [id=62  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB SE
+  [id=63  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB T
+  [id=64  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB CHO
+  [id=65  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB CHT
+  [id=66  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB F
+  [id=67  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB MS
+  [id=68  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB N
+  [id=69  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB LP
+  [id=70  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB RN
+  [id=71  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB SC
+  [id=72  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IIBB TAIS
+  [id=73  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Ret IVA
+  [id=74  ] code=-                              prefix=%(year)s-       next=1      pad=8  active=True  name=Retención de Ganancias
+  [id=157 ] code=-                              prefix=PC/IN/          next=1      pad=5  active=True  name=Secuencia de entrada PAÑOL CENTRAL
+  [id=158 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Recepciones de BETON SRL
+  [id=159 ] code=-                              prefix=PC/OUT/         next=1      pad=5  active=True  name=Secuencia de salida PAÑOL CENTRAL
+  [id=160 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Órdenes de entrega de BETON SRL
+  [id=161 ] code=-                              prefix=PC/PICK/        next=1      pad=5  active=True  name=Secuencia de recolección PAÑOL CENTRAL
+  [id=162 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Recolectar de BETON SRL
+  [id=163 ] code=-                              prefix=PC/PACK/        next=1      pad=5  active=True  name=Secuencia de embalaje PAÑOL CENTRAL
+  [id=164 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Empaquetar de BETON SRL
+  [id=165 ] code=-                              prefix=PC/QC/          next=1      pad=5  active=True  name=Secuencia de control de calidad PAÑOL CENTRAL
+  [id=166 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Control de calidad de BETON SRL
+  [id=167 ] code=-                              prefix=PC/STOR/        next=1      pad=5  active=True  name=Secuencia de almacenamiento PAÑOL CENTRAL
+  [id=168 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Almacenamiento de BETON SRL
+  [id=169 ] code=-                              prefix=PC/INT/         next=1      pad=5  active=True  name=Secuencia interna PAÑOL CENTRAL
+  [id=170 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Traslados internos de BETON SRL
+  [id=171 ] code=-                              prefix=PC/XD/          next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio PAÑOL CENTRAL
+  [id=172 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia PAÑOL CENTRAL: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=173 ] code=-                              prefix=ALB/IN/         next=1      pad=5  active=True  name=Secuencia de entrada OBRA ALBERDI
+  [id=174 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Recepciones de BETON SRL
+  [id=175 ] code=-                              prefix=ALB/OUT/        next=1      pad=5  active=True  name=Secuencia de salida OBRA ALBERDI
+  [id=176 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Órdenes de entrega de BETON SRL
+  [id=177 ] code=-                              prefix=ALB/PICK/       next=1      pad=5  active=True  name=Secuencia de recolección OBRA ALBERDI
+  [id=178 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Recolectar de BETON SRL
+  [id=179 ] code=-                              prefix=ALB/PACK/       next=1      pad=5  active=True  name=Secuencia de embalaje OBRA ALBERDI
+  [id=180 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Empaquetar de BETON SRL
+  [id=181 ] code=-                              prefix=ALB/QC/         next=1      pad=5  active=True  name=Secuencia de control de calidad OBRA ALBERDI
+  [id=182 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Control de calidad de BETON SRL
+  [id=183 ] code=-                              prefix=ALB/STOR/       next=1      pad=5  active=True  name=Secuencia de almacenamiento OBRA ALBERDI
+  [id=184 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Almacenamiento de BETON SRL
+  [id=185 ] code=-                              prefix=ALB/INT/        next=1      pad=5  active=True  name=Secuencia interna OBRA ALBERDI
+  [id=186 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Traslados internos de BETON SRL
+  [id=187 ] code=-                              prefix=ALB/XD/         next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio OBRA ALBERDI
+  [id=188 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA ALBERDI: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=189 ] code=-                              prefix=EXC/IN/         next=1      pad=5  active=True  name=Secuencia de entrada OBRA EX COMBATIENTES
+  [id=190 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Recepciones de BETON SRL
+  [id=191 ] code=-                              prefix=EXC/OUT/        next=1      pad=5  active=True  name=Secuencia de salida OBRA EX COMBATIENTES
+  [id=192 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Órdenes de entrega de BETON SRL
+  [id=193 ] code=-                              prefix=EXC/PICK/       next=1      pad=5  active=True  name=Secuencia de recolección OBRA EX COMBATIENTES
+  [id=194 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Recolectar de BETON SRL
+  [id=195 ] code=-                              prefix=EXC/PACK/       next=1      pad=5  active=True  name=Secuencia de embalaje OBRA EX COMBATIENTES
+  [id=196 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Empaquetar de BETON SRL
+  [id=197 ] code=-                              prefix=EXC/QC/         next=1      pad=5  active=True  name=Secuencia de control de calidad OBRA EX COMBATIENTES
+  [id=198 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Control de calidad de BETON SRL
+  [id=199 ] code=-                              prefix=EXC/STOR/       next=1      pad=5  active=True  name=Secuencia de almacenamiento OBRA EX COMBATIENTES
+  [id=200 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Almacenamiento de BETON SRL
+  [id=201 ] code=-                              prefix=EXC/INT/        next=1      pad=5  active=True  name=Secuencia interna OBRA EX COMBATIENTES
+  [id=202 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Traslados internos de BETON SRL
+  [id=203 ] code=-                              prefix=EXC/XD/         next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio OBRA EX COMBATIENTES
+  [id=204 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA EX COMBATIENTES: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=205 ] code=-                              prefix=PRZ/IN/         next=1      pad=5  active=True  name=Secuencia de entrada OBRA PEREYRA ROZAS
+  [id=206 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Recepciones de BETON SRL
+  [id=207 ] code=-                              prefix=PRZ/OUT/        next=1      pad=5  active=True  name=Secuencia de salida OBRA PEREYRA ROZAS
+  [id=208 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Órdenes de entrega de BETON SRL
+  [id=209 ] code=-                              prefix=PRZ/PICK/       next=1      pad=5  active=True  name=Secuencia de recolección OBRA PEREYRA ROZAS
+  [id=210 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Recolectar de BETON SRL
+  [id=211 ] code=-                              prefix=PRZ/PACK/       next=1      pad=5  active=True  name=Secuencia de embalaje OBRA PEREYRA ROZAS
+  [id=212 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Empaquetar de BETON SRL
+  [id=213 ] code=-                              prefix=PRZ/QC/         next=1      pad=5  active=True  name=Secuencia de control de calidad OBRA PEREYRA ROZAS
+  [id=214 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Control de calidad de BETON SRL
+  [id=215 ] code=-                              prefix=PRZ/STOR/       next=1      pad=5  active=True  name=Secuencia de almacenamiento OBRA PEREYRA ROZAS
+  [id=216 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Almacenamiento de BETON SRL
+  [id=217 ] code=-                              prefix=PRZ/INT/        next=1      pad=5  active=True  name=Secuencia interna OBRA PEREYRA ROZAS
+  [id=218 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Traslados internos de BETON SRL
+  [id=219 ] code=-                              prefix=PRZ/XD/         next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio OBRA PEREYRA ROZAS
+  [id=220 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA PEREYRA ROZAS: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=221 ] code=-                              prefix=SOF/IN/         next=1      pad=5  active=True  name=Secuencia de entrada OBRA SOFIA
+  [id=222 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Recepciones de BETON SRL
+  [id=223 ] code=-                              prefix=SOF/OUT/        next=1      pad=5  active=True  name=Secuencia de salida OBRA SOFIA
+  [id=224 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Órdenes de entrega de BETON SRL
+  [id=225 ] code=-                              prefix=SOF/PICK/       next=1      pad=5  active=True  name=Secuencia de recolección OBRA SOFIA
+  [id=226 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Recolectar de BETON SRL
+  [id=227 ] code=-                              prefix=SOF/PACK/       next=1      pad=5  active=True  name=Secuencia de embalaje OBRA SOFIA
+  [id=228 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Empaquetar de BETON SRL
+  [id=229 ] code=-                              prefix=SOF/QC/         next=1      pad=5  active=True  name=Secuencia de control de calidad OBRA SOFIA
+  [id=230 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Control de calidad de BETON SRL
+  [id=231 ] code=-                              prefix=SOF/STOR/       next=1      pad=5  active=True  name=Secuencia de almacenamiento OBRA SOFIA
+  [id=232 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Almacenamiento de BETON SRL
+  [id=233 ] code=-                              prefix=SOF/INT/        next=1      pad=5  active=True  name=Secuencia interna OBRA SOFIA
+  [id=234 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Traslados internos de BETON SRL
+  [id=235 ] code=-                              prefix=SOF/XD/         next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio OBRA SOFIA
+  [id=236 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia OBRA SOFIA: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=238 ] code=-                              prefix=BT/PC/          next=1      pad=5  active=True  name=BETON Sequence picking before manufacturing
+  [id=239 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence BETON: Pick Components
+  [id=240 ] code=-                              prefix=BT/SFP/         next=1      pad=5  active=True  name=BETON Sequence stock after manufacturing
+  [id=241 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence BETON: Store Finished Product
+  [id=242 ] code=-                              prefix=BT/MO/          next=1      pad=5  active=True  name=BETON Sequence production
+  [id=243 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence BETON: Manufacturing
+  [id=244 ] code=-                              prefix=PC/PC/          next=1      pad=5  active=True  name=PAÑOL CENTRAL Sequence picking before manufacturing
+  [id=245 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence PAÑOL CENTRAL: Pick Components
+  [id=246 ] code=-                              prefix=PC/SFP/         next=1      pad=5  active=True  name=PAÑOL CENTRAL Sequence stock after manufacturing
+  [id=247 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence PAÑOL CENTRAL: Store Finished Product
+  [id=248 ] code=-                              prefix=PC/MO/          next=1      pad=5  active=True  name=PAÑOL CENTRAL Sequence production
+  [id=249 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence PAÑOL CENTRAL: Manufacturing
+  [id=250 ] code=-                              prefix=ALB/PC/         next=1      pad=5  active=True  name=OBRA ALBERDI Sequence picking before manufacturing
+  [id=251 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA ALBERDI: Pick Components
+  [id=252 ] code=-                              prefix=ALB/SFP/        next=1      pad=5  active=True  name=OBRA ALBERDI Sequence stock after manufacturing
+  [id=253 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA ALBERDI: Store Finished Product
+  [id=254 ] code=-                              prefix=ALB/MO/         next=1      pad=5  active=True  name=OBRA ALBERDI Sequence production
+  [id=255 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA ALBERDI: Manufacturing
+  [id=256 ] code=-                              prefix=EXC/PC/         next=1      pad=5  active=True  name=OBRA EX COMBATIENTES Sequence picking before manufacturing
+  [id=257 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA EX COMBATIENTES: Pick Components
+  [id=258 ] code=-                              prefix=EXC/SFP/        next=1      pad=5  active=True  name=OBRA EX COMBATIENTES Sequence stock after manufacturing
+  [id=259 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA EX COMBATIENTES: Store Finished Product
+  [id=260 ] code=-                              prefix=EXC/MO/         next=1      pad=5  active=True  name=OBRA EX COMBATIENTES Sequence production
+  [id=261 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA EX COMBATIENTES: Manufacturing
+  [id=262 ] code=-                              prefix=PRZ/PC/         next=1      pad=5  active=True  name=OBRA PEREYRA ROZAS Sequence picking before manufacturing
+  [id=263 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA PEREYRA ROZAS: Pick Components
+  [id=264 ] code=-                              prefix=PRZ/SFP/        next=1      pad=5  active=True  name=OBRA PEREYRA ROZAS Sequence stock after manufacturing
+  [id=265 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA PEREYRA ROZAS: Store Finished Product
+  [id=266 ] code=-                              prefix=PRZ/MO/         next=1      pad=5  active=True  name=OBRA PEREYRA ROZAS Sequence production
+  [id=267 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA PEREYRA ROZAS: Manufacturing
+  [id=268 ] code=-                              prefix=SOF/PC/         next=1      pad=5  active=True  name=OBRA SOFIA Sequence picking before manufacturing
+  [id=269 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA SOFIA: Pick Components
+  [id=270 ] code=-                              prefix=SOF/SFP/        next=1      pad=5  active=True  name=OBRA SOFIA Sequence stock after manufacturing
+  [id=271 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA SOFIA: Store Finished Product
+  [id=272 ] code=-                              prefix=SOF/MO/         next=1      pad=5  active=True  name=OBRA SOFIA Sequence production
+  [id=273 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=BETON SRL Sequence OBRA SOFIA: Manufacturing
+  [id=287 ] code=-                              prefix=00001-          next=7      pad=8  active=True  name=Secuencia BETON: Órdenes de entrega de BETON SRL
+  [id=294 ] code=-                              prefix=BETON/IN/       next=1      pad=5  active=True  name=Secuencia de entrada BETON SRL
+  [id=295 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Recepciones de BETON SRL
+  [id=296 ] code=-                              prefix=BETON/OUT/      next=1      pad=5  active=True  name=Secuencia de salida BETON SRL
+  [id=297 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Órdenes de entrega de BETON SRL
+  [id=298 ] code=-                              prefix=BETON/PICK/     next=1      pad=5  active=True  name=Secuencia de recolección BETON SRL
+  [id=299 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Recolectar de BETON SRL
+  [id=300 ] code=-                              prefix=BETON/PACK/     next=1      pad=5  active=True  name=Secuencia de embalaje BETON SRL
+  [id=301 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Empaquetar de BETON SRL
+  [id=302 ] code=-                              prefix=BETON/QC/       next=1      pad=5  active=True  name=Secuencia de control de calidad BETON SRL
+  [id=303 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Control de calidad de BETON SRL
+  [id=304 ] code=-                              prefix=BETON/STOR/     next=1      pad=5  active=True  name=Secuencia de almacenamiento BETON SRL
+  [id=305 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Almacenamiento de BETON SRL
+  [id=306 ] code=-                              prefix=BETON/INT/      next=1      pad=5  active=True  name=Secuencia interna BETON SRL
+  [id=307 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Traslados internos de BETON SRL
+  [id=308 ] code=-                              prefix=BETON/XD/       next=1      pad=5  active=True  name=Secuencia de almacenamiento intermedio BETON SRL
+  [id=309 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Sin almacenaje intermedio (cross dock) de BETON SRL
+  [id=310 ] code=-                              prefix=BETON/PC/       next=1      pad=5  active=True  name=Secuencia de recolección BETON SRL antes de la fabricación
+  [id=311 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Elegir componentes de BETON SRL
+  [id=312 ] code=-                              prefix=BETON/SFP/      next=1      pad=5  active=True  name=Secuencia de existencias BETON SRL después de la fabricación
+  [id=313 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Almacenar producto terminado de BETON SRL
+  [id=314 ] code=-                              prefix=BETON/MO/       next=1      pad=5  active=True  name=Secuencia de producción BETON SRL
+  [id=315 ] code=-                              prefix=00001-          next=1      pad=8  active=True  name=Secuencia BETON SRL: Manufactura de BETON SRL

@@ -1,0 +1,1019 @@
+2026-12-15 14:04:27,046 986 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:27,046 986 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:27,046 986 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:27,046 986 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:27,046 986 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+02 - TODOS LOS DIARIOS DE BETON SRL (id=1) (incluyendo archivados)
+====================================================================================================
+Total diarios encontrados: 30
+
+--- Journal [id=33] Bank | code=BNK1 | type=bank | active=True ------------------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.001 Banco (id=906)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=1 | detalle={'entry/posted': 1}
+  account.payment total=5
+  inbound_payment_method_line_ids (2):
+    - [id=49] name='Manual Payment' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=50] name='Batch Deposit' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (3):
+    - [id=51] name='Manual Payment' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=52] name='Own Checks' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=53] name='Return Third Party Checks' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=55] Tarjeta de Credito - Tarjeta Visa Pymenación | code=BNK6 | type=bank | active=True 
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.007 Caja central euros (id=927)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     True
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (2):
+    - [id=98] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=99] name='Depósito por lotes' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (3):
+    - [id=100] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=103] name='Cheques Propios' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=104] name='Cheques de terceros devueltos' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=39] Banco Macro Cta Cte Pesos - 310009400395848 | code=BNK2 | type=bank | active=True 
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.101 Banco Macro Cta Cte Pesos - 310009400395848 (id=918)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      3 registros: Currents Checks up to 66559015(id=1), Deferred Checks up to 53392850(id=2), Electronic Checks(id=9)
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     True
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=89 | detalle={'entry/posted': 89}
+  account.payment total=62
+  inbound_payment_method_line_ids (2):
+    - [id=54] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=55] name='Depósito por lotes' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (6):
+    - [id=56] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=57] name='Cheques Propios' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=58] name='Cheques de terceros devueltos' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=105] name='Pago manual' | method=Manual Payment (id=2) | account=False
+    - [id=106] name='Transferencia' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=112] name='Debito' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=40] Banco Macro Cta Cte Especial Dólares - 212709499823356 | code=BNK3 | type=bank | active=True 
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.102 Banco Macro Cta  Cte Especial Dólares - 212709499823356 (id=919)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (2):
+    - [id=59] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=60] name='Depósito por lotes' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (3):
+    - [id=61] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=62] name='Cheques Propios' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=63] name='Cheques de terceros devueltos' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=41] Banco Industrial Cta Cte Pesos 31-2081/1 | code=BNK4 | type=bank | active=True 
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.104 Banco Industrial Cta Cte Pesos 31-2081/1 (id=920)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      5 registros: Currents Checks up to 11598500(id=3), Currents Checks up to 12822000(id=4), Currents Checks up to 12822050(id=5), Deferred Checks up to 15000100(id=6), Deferred Checks up to 15000150(id=7)
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     True
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=2 | detalle={'entry/posted': 2}
+  account.payment total=1
+  inbound_payment_method_line_ids (2):
+    - [id=64] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=65] name='Depósito por lotes' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (3):
+    - [id=66] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=67] name='Cheques Propios' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=68] name='Cheques de terceros devueltos' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=42] Banco Nación Cta Cte Pesos 30704530222206 | code=BNK5 | type=bank | active=True 
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.02.105 Banco Nación Cta Cte Pesos 30704530222206 (id=921)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      1 registros: Deferred Checks up to 25(id=8)
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     True
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=5 | detalle={'entry/posted': 5}
+  account.payment total=4
+  inbound_payment_method_line_ids (2):
+    - [id=69] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=70] name='Depósito por lotes' | method=Batch Deposit (id=10) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (4):
+    - [id=71] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=72] name='Cheques Propios' | method=Own Checks (id=3) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=73] name='Cheques de terceros devueltos' | method=Return Third Party Checks (id=7) | account=1.1.1.02.004 Pagos pendientes (id=904)
+    - [id=113] name='Transferencia' | method=Manual Payment (id=2) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=47] CAJA CENTRAL | code=CSH5 | type=cash | active=True ----------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.101 Caja Central (id=922)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=17 | detalle={'entry/posted': 17}
+  account.payment total=18
+  inbound_payment_method_line_ids (1):
+    - [id=78] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.101 Caja Central (id=922)
+  outbound_payment_method_line_ids (1):
+    - [id=79] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.101 Caja Central (id=922)
+
+--- Journal [id=48] CAJA CHICA - PAÑOL | code=CSH6 | type=cash | active=True ----------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.104 Caja Chica - Pañol (id=928)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=2 | detalle={'entry/posted': 2}
+  account.payment total=2
+  inbound_payment_method_line_ids (1):
+    - [id=84] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.104 Caja Chica - Pañol (id=928)
+  outbound_payment_method_line_ids (1):
+    - [id=85] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.104 Caja Chica - Pañol (id=928)
+
+--- Journal [id=49] CAJA CHICA - PH | code=CSH7 | type=cash | active=True -------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.105 Caja chica - PH (id=930)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (1):
+    - [id=86] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.105 Caja chica - PH (id=930)
+  outbound_payment_method_line_ids (1):
+    - [id=87] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.105 Caja chica - PH (id=930)
+
+--- Journal [id=50] CAJA CHICA - OF. TECNICA | code=CSH8 | type=cash | active=True ----------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.106 Caja Chica - Of. Tecnica (id=931)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (1):
+    - [id=88] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.106 Caja Chica - Of. Tecnica (id=931)
+  outbound_payment_method_line_ids (1):
+    - [id=89] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.106 Caja Chica - Of. Tecnica (id=931)
+
+--- Journal [id=52] CAJA CHICA - OBRA | code=CSH9 | type=cash | active=True -----------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.107 Caja Chica - Obra (id=932)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (1):
+    - [id=90] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.107 Caja Chica - Obra (id=932)
+  outbound_payment_method_line_ids (1):
+    - [id=91] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.107 Caja Chica - Obra (id=932)
+
+--- Journal [id=43] CAJA DÓLARES | code=CSH4 | type=cash | active=True ----------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   USD (id=1)
+  default_account_id                            1.1.1.01.102 Caja Dólares (id=923)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (1):
+    - [id=76] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.102 Caja Dólares (id=923)
+  outbound_payment_method_line_ids (1):
+    - [id=77] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.102 Caja Dólares (id=923)
+
+--- Journal [id=53] CAJA EUROS | code=CSH10 | type=cash | active=True -----------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   EUR (id=126)
+  default_account_id                            1.1.1.01.103 Caja Euros (id=924)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (1):
+    - [id=94] name='Pago manual' | method=Manual Payment (id=1) | account=1.1.1.01.103 Caja Euros (id=924)
+  outbound_payment_method_line_ids (1):
+    - [id=95] name='Pago manual' | method=Manual Payment (id=2) | account=1.1.1.01.103 Caja Euros (id=924)
+
+--- Journal [id=35] Third Party Checks | code=CSH1 | type=cash | active=True ----------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.001 Third Party Checks (id=907)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=13 | detalle={'entry/posted': 13}
+  account.payment total=15
+  inbound_payment_method_line_ids (2):
+    - [id=21] name='New Third Party Checks' | method=New Third Party Checks (id=4) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=22] name='Existing Third Party Checks' | method=Existing Third Party Checks (id=5) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (1):
+    - [id=26] name='Existing Third Party Checks' | method=Existing Third Party Checks (id=6) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=36] Rejected Third Party Checks | code=CSH2 | type=cash | active=True -------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            1.1.1.01.002 Rejected Third Party Checks (id=908)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=0 | detalle={}
+  account.payment total=0
+  inbound_payment_method_line_ids (2):
+    - [id=23] name='New Third Party Checks' | method=New Third Party Checks (id=4) | account=1.1.1.02.003 Recibos pendientes (id=903)
+    - [id=24] name='Existing Third Party Checks' | method=Existing Third Party Checks (id=5) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (1):
+    - [id=27] name='Existing Third Party Checks' | method=Existing Third Party Checks (id=6) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=37] Multiple payments | code=CSH3 | type=cash | active=True -----------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            6.0.0.00.002 Multiple payments (id=909)
+  default_account_type                          asset_cash
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               999000000002 Pérdida por diferencia de efectivo (id=914)
+  payment_sequence                              False
+  profit_account_id                             999000000001 Ganancia por diferencia de efectivo (id=913)
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=1 | detalle={'entry/posted': 1}
+  account.payment total=1
+  inbound_payment_method_line_ids (1):
+    - [id=25] name='Payment multiple' | method=Payment multiple (id=9) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (1):
+    - [id=28] name='Payment multiple' | method=Payment multiple (id=8) | account=1.1.1.02.004 Pagos pendientes (id=904)
+
+--- Journal [id=56] TARJETA DE CRÉDITO VISA MACRO | code=VISAM | type=credit | active=True --------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   ARS (id=19)
+  default_account_id                            2.1.2.01.041 VISA CORP. A PAGAR (id=988)
+  default_account_type                          liability_credit_card
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           1.1.1.02.002 Cuenta transitoria (id=910)
+  account.move total=7 | detalle={'entry/posted': 7}
+  account.payment total=6
+  inbound_payment_method_line_ids (1):
+    - [id=110] name='Pago de resumen' | method=Manual Payment (id=1) | account=1.1.1.02.003 Recibos pendientes (id=903)
+  outbound_payment_method_line_ids (1):
+    - [id=111] name='Tarjeta Visa Macro' | method=Manual Payment (id=2) | account=2.1.2.01.041 VISA CORP. A PAGAR (id=988)
+
+--- Journal [id=30] Miscellaneous Operations | code=MISC | type=general | active=True -------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=2 | detalle={'entry/posted': 2}
+  account.payment total=0
+
+--- Journal [id=31] Exchange Difference | code=EXCH | type=general | active=True ------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=32] Cash Basis Taxes | code=CABA | type=general | active=True ---------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=34] Tax Returns | code=TAX | type=general | active=True ---------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=38] Inventory Valuation | code=STJ | type=general | active=True -------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=58] Salaries | code=SLR | type=general | active=True ------------------------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            False
+  default_account_type                          %
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=29] Purchases | code=BILL | type=purchase | active=True ---------------------------
+  use_docs=True | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            5.1.1.01.030 Compra de mercadería (id=750)
+  default_account_type                          expense%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   BETON SRL (id=1)
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=148 | detalle={'in_invoice/posted': 144, 'in_invoice/cancel': 1, 'in_refund/posted': 1, 'in_invoice/draft': 2}
+  account.payment total=0
+
+--- Journal [id=51] Comprobantes Compras | code=CMP | type=purchase | active=True -----------------
+  use_docs=False | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            5.1.1.01.030 Compra de mercadería (id=750)
+  default_account_type                          expense%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      False
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               True
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=5 | detalle={'in_invoice/draft': 2, 'in_invoice/posted': 3}
+  account.payment total=0
+
+--- Journal [id=28] Ventas Preimpreso | code=00001 | type=sale | active=True ----------------------
+  use_docs=True | afip_pos_number=1 | afip_pos_system=II_IM
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            4.1.1.01.010 Venta de mercadería (id=740)
+  default_account_type                          income%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       1
+  l10n_ar_afip_pos_partner_id                   BETON SRL (id=1)
+  l10n_ar_afip_pos_system                       II_IM
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                True
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=8 | detalle={'out_invoice/draft': 5, 'out_invoice/posted': 2, 'out_invoice/cancel': 1}
+  account.payment total=0
+
+--- Journal [id=45] 00007 - Ventas Preimpreso | code=00007 | type=sale | active=True --------------
+  use_docs=True | afip_pos_number=7 | afip_pos_system=II_IM
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            4.1.1.01.010 Venta de mercadería (id=740)
+  default_account_type                          income%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       7
+  l10n_ar_afip_pos_partner_id                   BETON SRL (id=1)
+  l10n_ar_afip_pos_system                       II_IM
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                True
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=44] 00008 - Preimpreso | code=00008 | type=sale | active=True ---------------------
+  use_docs=True | afip_pos_number=8 | afip_pos_system=II_IM
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            4.1.1.01.010 Venta de mercadería (id=740)
+  default_account_type                          income%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       8
+  l10n_ar_afip_pos_partner_id                   BETON SRL (id=1)
+  l10n_ar_afip_pos_system                       II_IM
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                True
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=46] 00009 - Ventas Preimpreso | code=00009 | type=sale | active=True --------------
+  use_docs=True | afip_pos_number=9 | afip_pos_system=II_IM
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            4.1.1.01.010 Venta de mercadería (id=740)
+  default_account_type                          income%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       9
+  l10n_ar_afip_pos_partner_id                   BETON SRL (id=1)
+  l10n_ar_afip_pos_system                       II_IM
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                True
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=0 | detalle={}
+  account.payment total=0
+
+--- Journal [id=54] Comprobantes de ventas | code=CMPV | type=sale | active=True ------------------
+  use_docs=True | afip_pos_number=0 | afip_pos_system=False
+  bank_account_id                               False
+  check_add_debit_button                        False
+  company_id                                    BETON SRL (id=1)
+  currency_id                                   False
+  default_account_id                            4.1.1.01.010 Venta de mercadería (id=740)
+  default_account_type                          income%
+  invoice_reference_model                       odoo
+  invoice_reference_type                        invoice
+  l10n_ar_afip_pos_number                       0
+  l10n_ar_afip_pos_partner_id                   False
+  l10n_ar_afip_pos_system                       False
+  l10n_ar_afip_ws                               False
+  l10n_ar_is_pos                                False
+  l10n_latam_checkbook_ids                      []
+  l10n_latam_company_use_documents              True
+  l10n_latam_use_checkbooks                     False
+  l10n_latam_use_documents                      True
+  loss_account_id                               False
+  payment_sequence                              False
+  profit_account_id                             False
+  refund_sequence                               False
+  restrict_mode_hash_table                      False
+  sequence_override_regex                       False
+  suspense_account_id                           False
+  account.move total=3 | detalle={'out_refund/posted': 1, 'out_invoice/cancel': 1, 'out_invoice/posted': 1}
+  account.payment total=0
+
+====================================================================================================
+02B - DIARIOS DE OTRAS COMPAÑÍAS / SIN COMPAÑÍA (referencia rápida)
+====================================================================================================
+
+====================================================================================================
+02C - REFERENCIAS A DIARIOS DE BETON SRL EN OTROS MODELOS
+====================================================================================================
+
+--- crm.team --------------------------------------------------------------------------------------
+  active                                        True
+  company_id                                    False
+  invoiced_target                               0.0
+  name                                          Sales
+  active                                        False
+  company_id                                    False
+  invoiced_target                               0.0
+  name                                          Point of Sale
+  active                                        False
+  company_id                                    False
+  invoiced_target                               0.0
+  name                                          Website
+
+--- ir.default apuntando a diarios o compañías ----------------------------------------------------
+  [id=1] comp=False field=res.partner.lang user=False json="en_US"
+  [id=2] comp=False field=account.analytic.plan.default_applicability user=False json="optional"
+  [id=3] comp=False field=res.partner.trust user=False json="normal"
+  [id=6] comp=False field=res.partner.followup_next_action_date user=False json=false
+  [id=9] comp=False field=res.partner.property_stock_supplier user=False json=1
+  [id=10] comp=False field=res.partner.property_stock_customer user=False json=2
+  [id=11] comp=BETON SRL field=product.template.property_stock_inventory user=False json=11
+  [id=12] comp=BETON SRL field=product.template.property_stock_production user=False json=12
+  [id=13] comp=False field=product.category.property_cost_method user=False json="standard"
+  [id=14] comp=False field=product.category.property_valuation user=False json="periodic"
+  [id=15] comp=BETON SRL field=product.category.property_valuation user=False json="periodic"
+  [id=16] comp=BETON SRL field=product.category.property_cost_method user=False json="standard"
+  [id=19] comp=False field=res.partner.reminder_date_before_receipt user=False json=1
+  [id=20] comp=BETON SRL field=res.partner.credit_limit user=False json=0.0
+  [id=33] comp=BETON SRL field=product.category.property_account_expense_categ_id user=False json=750
+  [id=34] comp=BETON SRL field=product.category.property_account_income_categ_id user=False json=740
+  [id=35] comp=BETON SRL field=product.category.property_stock_journal user=False json=38
+  [id=36] comp=BETON SRL field=product.category.property_stock_valuation_account_id user=False json=692
+  [id=37] comp=BETON SRL field=res.partner.property_account_receivable_id user=False json=608
+  [id=38] comp=BETON SRL field=res.partner.property_account_payable_id user=False json=705
+  [id=39] comp=False field=purchase.requisition.warehouse_id user=False json=1
+  [id=40] comp=BETON SRL field=res.partner.lang user=False json="es_AR"
+  [id=41] comp=False field=product.template.invoice_policy user=False json="delivery"

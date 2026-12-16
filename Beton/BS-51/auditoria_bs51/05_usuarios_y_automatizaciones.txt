@@ -1,0 +1,1062 @@
+2026-12-15 14:04:38,254 1006 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:38,254 1006 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:38,254 1006 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:38,254 1006 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:38,254 1006 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+05 - USUARIOS INTERNOS (res.users, share=False)
+====================================================================================================
+Total usuarios internos: 5 (campo de grupos: group_ids)
+
+--- [id=1] login=__system__ | name=OdooBot | active=False -----------------------------------------
+  company_id=BETON SRL (id=1) | company_ids=[(2, '99 - PRUEBA'), (1, 'BETON SRL')]
+  grupos clave (6 de 22 totales):
+    - Accounting: Bookkeeper (id=29)
+    - Accounting: Administrator (id=30)
+    - Inventory: Administrator (id=43)
+    - Manufacturing: Administrator (id=78)
+    - Purchase: Administrator (id=57)
+    - Sales: Administrator (id=24)
+
+--- [id=2] login=admin | name=Administrator | active=True -----------------------------------------
+  company_id=BETON SRL (id=1) | company_ids=[(2, '99 - PRUEBA'), (1, 'BETON SRL')]
+  grupos clave (6 de 18 totales):
+    - Accounting: Bookkeeper (id=29)
+    - Accounting: Administrator (id=30)
+    - Inventory: Administrator (id=43)
+    - Manufacturing: Administrator (id=78)
+    - Purchase: Administrator (id=57)
+    - Sales: Administrator (id=24)
+
+--- [id=5] login=COMPRAS | name=COMPRAS | active=True ---------------------------------------------
+  company_id=BETON SRL (id=1) | company_ids=[(1, 'BETON SRL')]
+  grupos clave (4 de 11 totales):
+    - Accounting: Administrator (id=30)
+    - Inventory: Administrator (id=43)
+    - Manufacturing: Administrator (id=78)
+    - Purchase: Administrator (id=57)
+
+--- [id=6] login=VENTAS | name=VENTAS | active=True -----------------------------------------------
+  company_id=BETON SRL (id=1) | company_ids=[(1, 'BETON SRL')]
+  grupos clave (3 de 7 totales):
+    - Inventory: User (id=42)
+    - Manufacturing: User (id=77)
+    - Sales: User: All Documents (id=23)
+
+--- [id=7] login=PAÑOL | name=PAÑOL | active=True -------------------------------------------------
+  company_id=BETON SRL (id=1) | company_ids=[(1, 'BETON SRL')]
+  grupos clave (2 de 5 totales):
+    - Inventory: User (id=42)
+    - Purchase: User (id=56)
+
+====================================================================================================
+05B - AUTOMATIZACIONES, ACCIONES DE SERVIDOR Y CRONS CUSTOM
+====================================================================================================
+
+--- base.automation -------------------------------------------------------------------------------
+  [id=1] active=True model=purchase.order trigger=on_state_set name=Reset approval entries for (Orden de compra)
+
+--- ir.actions.server (state=code) ----------------------------------------------------------------
+  [id=568] model=purchase.order name=Merge RFQs
+    code:  |             if records: |                 action = records.action_merge() |         
+  [id=401] model=sale.order name=Send an email
+    code:  |             if records: |                 action = records.with_context(hide_default_template=True).action_quotation_send() |         
+  [id=223] model=payment.provider name=
+    code:  | action = env['res.config.settings'].sudo().create({})._start_payment_onboarding() |         
+  [id=273] model=account.move name=(Un)Block Payment
+    code:  |                 records.action_toggle_block_payment() |             
+  [id=327] model=account.move name=(Un)Group lines by tax
+    code:  |                 if records: |                     records.action_group_ungroup_lines_by_tax() |             
+  [id=441] model=ai.agent.source name=AI Agent Sources: Process Sources
+    code: model._cron_process_sources()
+  [id=440] model=ai.embedding name=AI Embedding: Generate Embeddings
+    code: model._cron_generate_embedding()
+  [id=442] model=ir.model.fields name=AI Fields: Compute AI fields
+    code: model._cron_fill_ai_fields()
+  [id=437] model=ai.agent name=AI: Adjust Search
+    code:  |             ai['result'] = record._ai_tool_adjust_search(model_name, remove_facets, toggle_filters, toggle_groupbys, apply_searches, measures, mode, order, stacked, cumulated, custom_domain, switch_view_type) |         
+  [id=436] model=ai.agent name=AI: Compute Report Measures
+    code:  |             ai['result'] = record._ai_tool_compute_report_measures(action_id, model_name) |         
+  [id=431] model=ai.agent name=AI: Get Fields
+    code:  |             ai['result'] = record._ai_tool_get_fields(model_name, include_description) |         
+  [id=430] model=ai.agent name=AI: Get Menu Details
+    code:  |             ai['result'] = record._ai_tool_get_menu_details(menu_ids) |         
+  [id=435] model=ai.agent name=AI: Open Menu Graph
+    code:  |             ai['result'] = record._ai_tool_open_menu_graph( |                 menu_id, model_name, selected_filters, selected_groupbys, measure, |                 mode, order, search, stacked, cumulated, custom_domain) |         
+  [id=433] model=ai.agent name=AI: Open Menu Kanban
+    code:  |             ai['result'] = record._ai_tool_open_menu_kanban(menu_id, model_name, selected_filters, selected_groupbys, search, custom_domain) |         
+  [id=432] model=ai.agent name=AI: Open Menu List
+    code:  |             ai['result'] = record._ai_tool_open_menu_list(menu_id, model_name, selected_filters, selected_groupbys, search, custom_domain) |         
+  [id=434] model=ai.agent name=AI: Open Menu Pivot
+    code:  |             ai['result'] = record._ai_tool_open_menu_pivot(menu_id, model_name, selected_filters, row_groupbys, col_groupbys, measures, search, custom_domain) |         
+  [id=439] model=ai.agent name=AI: Read group
+    code:  |             ai['result'] = record._ai_tool_read_group(model_name, domain, groupby, aggregates, having, offset, limit, order) |         
+  [id=438] model=ai.agent name=AI: Search
+    code:  |             ai['result'] = record._ai_tool_search(model_name, domain, fields, offset, limit, order) |         
+  [id=415] model=res.partner name=Account Report Followup; Execute followup
+    code: model._cron_execute_followup()
+  [id=333] model=account.journal name=Account: Journal online Waiting Synchronization
+    code: model._cron_fetch_waiting_online_transactions()
+  [id=332] model=account.journal name=Account: Journal online sync
+    code: model._cron_fetch_online_transactions()
+  [id=335] model=account.online.link name=Account: Journal online sync cleanup unused connections
+    code: model._cron_delete_unused_connection()
+  [id=334] model=account.journal name=Account: Journal online sync reminder
+    code: model._cron_send_reminder_email()
+  [id=304] model=account.move name=Account: Post draft entries with auto_post enabled and accounting date up to today
+    code: model._autopost_draft_entries()
+  [id=546] model=stock.move name=Adjust Valuation
+    code:  | action = records.action_adjust_valuation() |         
+  [id=627] model=res.partner name=Aged Payable Report
+    code:  |                 if records: |                     action = records.open_mass_aged_payable() |             
+  [id=626] model=res.partner name=Aged Receivable Report
+    code:  |                 if records: |                     action = records.open_mass_aged_receivable() |             
+  [id=171] model=privacy.lookup.wizard.line name=Archive Selection
+    code:  | records.action_archive_all() |         
+  [id=783] model=base.automation name=Automation Rules: check and execute
+    code: model._cron_process_time_based_actions()
+  [id=613] model=account.move name=Background Post Invoices: cron
+    code: model._cron_background_post_invoices()
+  [id=629] model=account.payment name=Background Send Payment Receipts: cron
+    code: model._cron_background_send_payment_receipts()
+  [id=600] model=res.partner name=Base VAT: Sync updates from IAP VIES
+    code: model._cron_check_vies_iap()
+  [id=35] model=ir.autovacuum name=Base: Auto-vacuum internal data
+    code: model._run_vacuum_cleaner()
+  [id=36] model=res.users.deletion name=Base: Portal Users Deletion
+    code: model._gc_portal_users(batch_size=50)
+  [id=251] model=account.move.line name=Change Period
+    code: action = records.action_automatic_entry('change_period')
+  [id=582] model=account.asset name=Compute Depreciation
+    code:  | if records: |     action = records.filtered(lambda asset: asset.state == 'draft').compute_depreciation_board() |         
+  [id=861] model=product.template name=Compute Price from BoM
+    code:  |             if records: |                 records.action_bom_cost() |             
+  [id=862] model=product.product name=Compute Price from BoM
+    code:  |             if records: |                 records.action_bom_cost() |             
+  [id=13] model=res.config name=Config: Run Remaining Action Todo
+    code:  | config = model.next() or {} | if config.get('type') not in ('ir.actions.act_window_close',): |     action = config | 
+  [id=581] model=account.asset name=Confirm
+    code:  | if records: |     action = records.filtered(lambda asset: asset.state == 'draft').validate() |         
+  [id=289] model=account.move name=Confirm Entries
+    code: action = records.action_validate_moves_with_confirmation()
+  [id=570] model=purchase.order name=Confirm RFQ
+    code:  | if records: |     res = records.button_confirm() | if isinstance(res, dict): |     action = res |         
+  [id=702] model=project.task name=Convert to Task/Sub-Task
+    code:  |                 action = record.action_convert_to_subtask() |             
+  [id=694] model=project.project name=Convert to Template
+    code:  |                 action = record.action_toggle_project_template_mode() |             
+  [id=703] model=project.task name=Convert to Template
+    code:  |             action = record.action_convert_to_template() |         
+  [id=584] model=account.move.line name=Create Asset
+    code:  | if records: |     action = records.turn_as_asset() |         
+  [id=337] model=account.report name=Create Composite Report
+    code:  | if records: |     action = records.action_create_composite_report() |             
+  [id=355] model=account.report name=Create Menu Item
+    code:  | if records: |     action = records._create_menu_item_for_report() |             
+  [id=769] model=sale.order name=Create Project
+    code: action = records.action_create_project()
+  [id=668] model=hr.employee name=Create User
+    code:  |                 if records: |                     action = records.action_create_users_confirmation() |             
+  [id=669] model=hr.employee name=Create User
+    code:  | employees = env['hr.employee'].browse(env.context.get('selected_ids', [])) | if employees: |     action = employees.action_create_users() |             
+  [id=723] model=account.payment name=Create batch payment
+    code:  | if records: |     action = records.create_batch_payment() |             
+  [id=330] model=res.company name=Currency: rate update
+    code: model.run_update_currency()
+  [id=274] model=res.company name=Data Inalterability Check
+    code:  |                 action = env.company._action_check_hash_integrity() |             
+  [id=683] model=project.project.stage name=Delete
+    code: action = records.unlink_wizard(stage_view=True)
+  [id=687] model=project.task.type name=Delete
+    code: action = records.unlink_wizard(stage_view=True)
+  [id=758] model=hr.employee name=Delete
+    code: action = records.action_unlink_wizard()
+  [id=172] model=privacy.lookup.wizard.line name=Delete Selection
+    code:  | records.action_unlink_all() |         
+  [id=220] model=digest.digest name=Digest Emails
+    code: model._cron_send_digest_email()
+  [id=958] model=hr.expense name=Digitize document
+    code:  |                 if records: |                     action = records.action_send_batch_for_digitization() |             
+  [id=83] model=res.users name=Disable two-factor authentication
+    code:  |             action = records.action_totp_disable() |         
+  [id=139] model=discuss.channel.member name=Discuss: channel member unmute
+    code: model._cleanup_expired_mutes()
+  [id=82] model=res.partner name=Download (vCard)
+    code:  |             action = { |                 'type': 'ir.actions.act_url', |                 'url': '/web/partner/vcard?partner_ids=' + ','.join(map(str, records.ids)), |                 'target': 'download', |             } |         
+  [id=583] model=account.asset name=Download Asset Import Template
+    code:  | active_company = env.company | url = f'/web/binary/download_asset_template/{active_company.id}' | action = { |     'type': 'ir.actions.act_url', |     'url': url, |     'target': 'download', | } |     
+  [id=331] model=spreadsheet.dashboard name=Edit
+    code: action = records.action_edit_dashboard()
+  [id=959] model=hr.expense name=Expense OCR: Update All Status
+    code: model.check_all_status()
+  [id=960] model=hr.expense name=Expense OCR: Validate Expenses
+    code: model._cron_validate()
+  [id=87] model=web_tour.tour name=Export JS
+    code:  | if records: |     action = records.export_js_file() |         
+  [id=51] model=ir.demo_failure.wizard name=Failed to install demo data for some modules, demo disabled
+    code:  | failures = env['ir.demo_failure'].search([ |     ('wizard_id', '=', False), | ]) | record = model.create({ |     'failure_ids': [Command.set(failures.ids)], | }) | action = { |     'type': 'ir.actions.act_window', |     'res_id': record.id, |     
+  [id=892] model=fleet.vehicle.log.contract name=Fleet: Generate contracts costs based on costs frequency
+    code: model.run_scheduler()
+  [id=951] model=hr.version name=Generate Missing Work Entries
+    code: model._cron_generate_missing_work_entries()
+  [id=362] model=account.return.type name=Generate or refresh account return for every companies
+    code: model._cron_generate_or_refresh_all_returns()
+  [id=204] model=portal.wizard name=Grant portal access
+    code: action = model.action_open_wizard()
+  [id=675] model=hr.employee name=HR Employee: Notify Expiring Contract or Work Permit
+    code: model.notify_expiring_contract_work_permit()
+  [id=676] model=hr.employee name=HR Employee: Update Current Version
+    code: model._cron_update_current_version_id()
+  [id=937] model=hr.expense name=HR Expense: Send Submitted Expenses Mail
+    code: model._cron_send_submitted_expenses_mail()
+  [id=513] model=stock.picking.type name=Install Barcode
+    code:  |                 action = model.action_redirect_to_barcode_installation() |             
+  [id=482] model=stock.quant name=Inventory
+    code:  |             action = model.action_view_inventory() |         
+  [id=483] model=stock.quant name=Inventory
+    code:  |             action = model.with_context( |                 search_default_internal_loc=1, |                 always_show_loc=1, |             ).action_view_quants() |         
+  [id=161] model=res.users name=Invite to use two-factor authentication
+    code:  |             action = records.action_totp_invite() |         
+  [id=423] model=account.move name=Invoice OCR: Update All Status
+    code: model.check_all_status()
+  [id=424] model=account.move name=Invoice OCR: Validate Invoices
+    code: model._cron_validate()
+  [id=498] model=stock.picking name=Labels
+    code:  |             if records: |                 action = records.action_open_label_type() |             
+  [id=664] model=hr.employee name=Load Sample Data
+    code:  |                 action = model._load_demo_data() |             
+  [id=499] model=stock.picking name=Lock/Unlock
+    code:  |             if records: |                 records.action_toggle_is_locked()
+  [id=837] model=mrp.production name=Lock/Unlock
+    code:  |             if records: |                 records.action_toggle_is_locked()
+  [id=885] model=fleet.vehicle name=Mail to Driver
+    code: action = records.action_send_email()
+  [id=132] model=mail.mail name=Mail: Email Queue Manager
+    code: model.process_email_queue(batch_size=1000)
+  [id=135] model=fetchmail.server name=Mail: Fetchmail Service
+    code: model._fetch_mails()
+  [id=136] model=mail.scheduled.message name=Mail: Post scheduled messages
+    code: model._post_messages_cron()
+  [id=138] model=mail.push name=Mail: send web push notification
+    code: model._push_notification_to_endpoint()
+  [id=926] model=mrp.production name=Maintenance Request
+    code:  |             if records: |                 action = records.button_maintenance_req() |         
+  [id=399] model=sale.order name=Mark Quotation as Sent
+    code: action = records.action_quotation_sent()
+  [id=841] model=mrp.production name=Mark as Done
+    code:  |             if records: |                 res = records.filtered(lambda mo: mo.state in {'confirmed', 'to_close', 'progress'}).button_mark_done() |                 if res is not True: |                     action = res |             
+  [id=840] model=mrp.production name=Merge
+    code: action = records.action_merge()
+  [id=768] model=account.analytic.line name=Merge Timesheets
+    code: action = records.action_merge_timesheets()
+  [id=250] model=account.move.line name=Move to Account
+    code: action = records.action_automatic_entry('change_account')
+  [id=134] model=mail.notification name=Notification: Delete Notifications older than 6 Months
+    code: model._gc_notifications(max_age_days=180)
+  [id=137] model=mail.message.schedule name=Notification: Notify scheduled messages
+    code: model._send_notifications_cron()
+  [id=366] model=res.partner name=Open Customer Statements
+    code:  |             if records: |                 action = records.open_customer_statement() |         
+  [id=363] model=account.return name=Open Tax Return
+    code: action = model.action_open_tax_return_view()
+  [id=375] model=account.return name=Open Tax Return
+    code: action = model.action_open_tax_return_view(env.context.get('sub_action_domain'), env.context.get('sub_action_context'))
+  [id=162] model=res.users name=Open two-factor authentication configuration
+    code:  | user = env.user | action = user.action_open_my_account_settings() |         
+  [id=870] model=stock.picking.type name=Overview
+    code:  |             action = model.action_mrp_overview() |         
+  [id=625] model=res.partner name=Partner Ledger Report
+    code:  |                 if records: |                     action = records.open_mass_partner_ledger() |             
+  [id=819] model=mrp.workorder name=Pause
+    code: action = records.button_pending()
+  [id=272] model=account.move name=Pay
+    code:  | if records: |     action = records.action_force_register_payment() |             
+  [id=224] model=payment.transaction name=Payment: Post-process transactions
+    code: model._cron_post_process()
+  [id=839] model=mrp.production name=Plan based on Components Availability
+    code: action = records.action_plan_with_components_availability()
+  [id=242] model=account.payment name=Post Payments
+    code:  |                 records.action_post() |             
+  [id=180] model=product.product name=Pricelist Report
+    code:  | action = { |     'name': 'Pricelist Report', |     'type': 'ir.actions.client', |     'tag': 'generate_pricelist_report', |     'context': env.context, | } |         
+  [id=189] model=product.template name=Pricelist Report
+    code:  | action = { |     'name': 'Pricelist Report', |     'type': 'ir.actions.client', |     'tag': 'generate_pricelist_report', |     'context': env.context, | } |         
+  [id=179] model=product.product name=Print Labels
+    code:  |             if records: |                 action = records.action_open_label_layout() |         
+  [id=188] model=product.template name=Print Labels
+    code:  |             if records: |                 action = records.action_open_label_layout() |         
+  [id=836] model=mrp.production name=Print Labels
+    code:  |             if records: |                 action = records.action_open_label_type()
+  [id=733] model=hr.employee name=Print Resume
+    code:  | action = env['ir.actions.act_window']._for_xml_id('hr_skills.action_hr_employee_cv_wizard') |         
+  [id=167] model=res.partner name=Privacy Lookup
+    code:  | action = record.action_privacy_lookup() |         
+  [id=168] model=res.users name=Privacy Lookup
+    code:  | action = record.partner_id.action_privacy_lookup() |         
+  [id=417] model=res.partner name=Process Follow-ups
+    code:  |                 if records: |                     action = records.action_manually_process_automatic_followups() |             
+  [id=444] model=stock.rule name=Procurement: run scheduler
+    code:  | model.run_scheduler(True) |             
+  [id=206] model=product.fetch.image.wizard name=Product Images: Get product images from Barcode Lookup
+    code: model._cron_fetch_image()
+  [id=721] model=project.task.type name=Project Stage: Send rating
+    code: model._send_rating_all()
+  [id=133] model=publisher_warranty.contract name=Publisher: Update Notification
+    code: model.update_notification(None)
+  [id=558] model=purchase.order name=Purchase reminder
+    code: model._send_reminder_mail()
+  [id=487] model=stock.quant name=Relocate
+    code:  |             action = records.with_context(action_ref='stock.action_view_inventory_tree').action_stock_quant_relocate() |         
+  [id=520] model=product.product name=Replenish
+    code:  |                 for record in records: |                     if record.type == 'consu': |                         action = { |                             "name": "Low on stock? Let's replenish.", |                             "type": "ir.actions.
+  [id=521] model=product.template name=Replenish
+    code:  |                 for record in records: |                     if record.type != 'consu': |                         raise UserError(env._("Replenishment is only available for inventory-managed products.")) |                     elif not record.produ
+  [id=533] model=stock.warehouse.orderpoint name=Replenishment
+    code:  |             action = model.with_context( |                 search_default_filter_to_reorder=True, |                 search_default_filter_not_snoozed=True, |                 default_trigger='manual', |                 searchpanel_default_trigger='
+  [id=216] model=sms.sms name=Resend
+    code: action = records.resend_failed()
+  [id=797] model=purchase.order name=Reset approval entries for (Orden de compra)
+    code: records.env['studio.approval.entry']._delete_entries(records)
+  [id=325] model=account.bank.statement.line name=Reset to draft
+    code:  |                 if records: |                     action = records.action_button_draft() |             
+  [id=767] model=account.analytic.line name=Reset to draft
+    code: action = records.action_invalidate_timesheet()
+  [id=489] model=stock.move.line name=Revert Inventory Adjustment
+    code:  |             action = records.action_revert_inventory() |         
+  [id=275] model=account.move name=Review Entries
+    code: action = model.check_selected_moves()
+  [id=519] model=product.template name=Routes
+    code:  |                 action = model.action_open_routes_diagram() |             
+  [id=209] model=sms.sms name=SMS: SMS Queue Manager
+    code: model._process_queue()
+  [id=426] model=sale.pdf.form.field name=Sale Pdf Quote Builder: assign form fields to documents post upgrade
+    code: model._cron_post_upgrade_assign_missing_form_fields()
+  [id=387] model=sale.order name=Sales: Send pending emails
+    code: model._cron_send_pending_emails()
+  [id=500] model=stock.picking name=Scrap
+    code:  |             if records: |                 action = records.button_scrap()
+  [id=838] model=mrp.production name=Scrap
+    code:  |             if records: |                 action = records.button_scrap()
+  [id=425] model=account.move name=Send Bills for digitization
+    code:  |             if records: |                 action = records.action_send_batch_for_digitization() |         
+  [id=160] model=res.users name=Send Password Reset Instructions
+    code: records.action_reset_password()
+  [id=566] model=purchase.order name=Send Reminder
+    code:  |             if records: |                 action = records._send_reminder_mail(send_single=True) |         
+  [id=360] model=account.report name=Send account reports automatically
+    code: model._cron_account_report_send(job_count=20)
+  [id=305] model=account.move name=Send invoices automatically
+    code: model._cron_account_move_send()
+  [id=486] model=stock.quant name=Set to 0
+    code:  |             action = records.action_set_inventory_quantity_zero() |         
+  [id=485] model=stock.quant name=Set to quantity on hand
+    code:  |             action = records.action_set_inventory_quantity() |         
+  [id=231] model=account.move name=Share
+    code: action = records.action_share()
+  [id=400] model=sale.order name=Share
+    code: action = records.action_share()
+  [id=557] model=purchase.order name=Share
+    code: action = records.action_share()
+  [id=732] model=hr.department name=Skill History Report
+    code:  | action = env['ir.actions.act_window']._for_xml_id('hr_skills.action_hr_employee_skill_log_department') | action['domain'] = [('department_id', '=', record.id)] |         
+  [id=734] model=hr.employee name=Skills: Add an activity to employees with missing or expiring certifications
+    code: model._add_certification_activity_to_employees()
+  [id=218] model=snailmail.letter name=Snailmail: process letters queue
+    code: model._snailmail_cron()
+  [id=516] model=stock.picking name=Split
+    code: action = records.action_split_transfer()
+  [id=835] model=mrp.production name=Split
+    code: action = records.action_split()
+  [id=818] model=mrp.workorder name=Start
+    code: action = records.button_start(raise_on_invalid_state=True)
+  [id=324] model=account.bank.statement name=Statement
+    code:  | if records: |     action = records.action_generate_attachment() |             
+  [id=543] model=res.company name=Stock Account: Inventory Valuation Closing
+    code:  | model._cron_post_stock_valuation() |             
+  [id=271] model=account.move name=Switch into invoice/credit note
+    code:  | if records: |     action = records.action_switch_move_type() |             
+  [id=763] model=res.company name=Timesheet: Approvers Email Reminder
+    code: model._cron_timesheet_reminder()
+  [id=762] model=res.company name=Timesheet: Employees Email Reminder
+    code: model._cron_timesheet_reminder_employee()
+  [id=619] model=account.move name=Transfer Accounting Entries
+    code:  |             action = records.action_open_automatic_entry_wizard() |         
+  [id=313] model=account.bank.statement.line name=Try to reconcile automatically your statement lines
+    code: model._cron_try_auto_reconcile_statement_lines(batch_size=100)
+  [id=278] model=account.account name=Unmerge account
+    code:  | if records: |     action = records.action_unmerge() |             
+  [id=872] model=mrp.production name=Unplan orders
+    code: records.button_unplan()
+  [id=246] model=account.move.line name=Unreconcile
+    code: model.action_unreconcile_match_entries()
+  [id=497] model=stock.picking name=Unreserve
+    code:  |             if records: |                 records.do_unreserve() |             
+  [id=844] model=mrp.production name=Unreserve
+    code:  |             if records: |                 records.do_unreserve() |             
+  [id=159] model=res.users name=Users: Notify About Unregistered Users
+    code: model.send_unregistered_user_reminder(batch_size=100)
+  [id=496] model=stock.picking name=Validate
+    code:  |             if records: |                 res = records.button_validate() |                 if isinstance(res, dict): |                     action = res |             
+  [id=764] model=account.analytic.line name=Validate
+    code: action = records.action_validate_timesheet()
+  [id=760] model=stock.move name=Value Stock Moves
+    code:  | action = records.action_value_moves() |         
+  [id=761] model=stock.move.line name=Value Stock Moves
+    code:  | action = records.action_value_moves() |         
+  [id=866] model=mrp.workorder name=Work Orders Planning
+    code:  |             action = model.action_mrp_workorder_dependencies('workcenter') |         
+  [id=867] model=mrp.workorder name=Work Orders Planning
+    code:  |             action = model.action_mrp_workorder_dependencies('production') |         
+  [id=386] model=payment.transaction name=automatic invoicing: send ready invoice
+    code: model._cron_send_invoice()
+  [id=640] model=res.company.jurisdiction.padron name=l10n_ar_tax: Clean old padron files
+    code: model._cron_clean_old_padron_files()
+  [id=502] model=stock.picking name=stock.click_dashboard_graph
+    code: action = model.get_action_click_graph()
+  [id=503] model=stock.picking name=stock.method_action_picking_tree_incoming
+    code: action = model.get_action_picking_tree_incoming()
+  [id=505] model=stock.picking name=stock.method_action_picking_tree_internal
+    code: action = model.get_action_picking_tree_internal()
+  [id=504] model=stock.picking name=stock.method_action_picking_tree_outgoing
+    code: action = model.get_action_picking_tree_outgoing()
+  [id=955] model=hr.work.entry name=Set to Draft
+    code:  | records.action_set_to_draft() |         
+
+--- ir.cron activos/custom ------------------------------------------------------------------------
+  [id=22] active=False model=account.journal interval=5minutes name=Account: Journal online Waiting Synchronization
+  [id=21] active=False model=account.journal interval=12hours name=Account: Journal online sync
+  [id=23] active=False model=account.journal interval=1days name=Account: Journal online sync reminder
+  [id=17] active=False model=account.move interval=1days name=Account: Post draft entries with auto_post enabled and accounting date up to today
+  [id=40] active=False model=account.move interval=10minutes name=Background Post Invoices: cron
+  [id=20] active=False model=res.company interval=1days name=Currency: rate update
+  [id=30] active=False model=account.move interval=1days name=Invoice OCR: Update All Status
+  [id=31] active=False model=account.move interval=1days name=Invoice OCR: Validate Invoices
+  [id=18] active=False model=account.move interval=1days name=Send invoices automatically
+  [id=37] active=False model=res.company interval=1days name=Stock Account: Inventory Valuation Closing
+  [id=48] active=False model=res.company interval=1days name=Timesheet: Approvers Email Reminder
+  [id=47] active=False model=res.company interval=1days name=Timesheet: Employees Email Reminder
+
+====================================================================================================
+05C - REGLAS DE REGISTRO (ir.rule) PERSONALIZADAS O SOBRE MODELOS CLAVE
+====================================================================================================
+  [id=100 ] model=account.account      active=True  global=True  name=Account multi-company | dom=[('company_ids', 'parent_of', company_ids)]
+  [id=13  ] model=res.company          active=True  global=False name=company rule portal | dom=[('id','in', company_ids)]
+  [id=14  ] model=res.company          active=True  global=False name=company rule employee | dom=[('id','in', company_ids)]
+  [id=15  ] model=res.company          active=True  global=False name=company rule public | dom=[('id','in', company_ids)]
+  [id=16  ] model=res.company          active=True  global=False name=company rule erp manager | dom=[(1,'=',1)]
+  [id=2   ] model=res.partner          active=True  global=True  name=res.partner company | dom=['|', '|', ('partner_share', '=', False), ('company_id', 'parent_of', company_ids), ('company_id', '=', False)]
+  [id=3   ] model=res.partner          active=True  global=False name=res_partner: portal/public: read access on my commercial partner | dom=[('id', 'child_of', user.commercial_partner_id.id)]
+  [id=99  ] model=account.journal      active=True  global=True  name=Journal multi-company | dom=
+            [
+                '|',
+                ('company_id', 'in', company_ids),
+                '&',
+                ('company_id', 'parent_of', company_ids),
+                '|',
+                ('shared_to_branches', '=', 'all'),
+                '&',
+                ('shared_to_branches', '=', 'legal_entity'),
+                ('legal_entity_root_id', 'in', user.company_id.browse(company_ids).legal_entity_root_id.ids)
+            ]
+        
+  [id=96  ] model=account.move         active=True  global=True  name=Account Entry | dom=[('company_id', 'in', company_ids)]
+  [id=113 ] model=account.move         active=True  global=False name=All Journal Entries | dom=[(1, '=', 1)]
+  [id=115 ] model=account.move         active=True  global=False name=Portal Personal Account Invoices | dom=[('state', 'not in', ('cancel', 'draft')), ('move_type', 'in', ('out_invoice', 'out_refund', 'in_invoice', 'in_refund')), ('partner_id','child_of',[user.commercial_partner_id.id])]
+  [id=117 ] model=account.move         active=True  global=False name=Readonly Move | dom=[(1, '=', 1)]
+  [id=119 ] model=account.move         active=True  global=False name=Readonly Move | dom=[(1, '=', 1)]
+  [id=153 ] model=account.move         active=True  global=False name=Personal Invoices | dom=[('move_type', 'in', ('out_invoice', 'out_refund')), '|', ('invoice_user_id', '=', user.id), ('invoice_user_id', '=', False)]
+  [id=154 ] model=account.move         active=True  global=False name=All Invoices | dom=[('move_type', 'in', ('out_invoice', 'out_refund'))]
+  [id=205 ] model=account.move         active=True  global=False name=Purchase User Account Move | dom=[('move_type', 'in', ('in_invoice', 'in_refund', 'in_receipt'))]
+  [id=346 ] model=account.move         active=True  global=False name=Expense Team Approver Account Move | dom=[('expense_ids', '!=', False)]
+  [id=111 ] model=account.payment      active=True  global=True  name=Account payment company rule | dom=[('company_id', 'in', company_ids)]
+  [id=81  ] model=product.pricelist    active=True  global=True  name=product pricelist company rule | dom= ['|', ('company_id', 'parent_of', company_ids), ('company_id', '=', False)]
+  [id=79  ] model=product.template     active=True  global=True  name=Product multi-company | dom= ['|', ('company_id', 'parent_of', company_ids), ('company_id', '=', False)]
+  [id=201 ] model=purchase.order       active=True  global=True  name=Purchase Order multi-company | dom=[('company_id', 'in', company_ids)]
+  [id=203 ] model=purchase.order       active=True  global=False name=Portal Purchase Orders | dom=[('partner_id', 'child_of', [user.commercial_partner_id.id])]
+  [id=138 ] model=sale.order           active=True  global=True  name=Sales Order multi-company | dom=[('company_id', 'in', company_ids)]
+  [id=141 ] model=sale.order           active=True  global=False name=Portal Personal Quotations/Sales Orders | dom=[('partner_id','child_of',[user.commercial_partner_id.id])]
+  [id=143 ] model=sale.order           active=True  global=False name=Personal Orders | dom=['|',('user_id','=',user.id),('user_id','=',False)]
+  [id=144 ] model=sale.order           active=True  global=False name=All Orders | dom=[(1,'=',1)]
+
+====================================================================================================
+05D - OVERRIDES CUSTOM EN /src/user/ (MRO)
+====================================================================================================
+
+--- res.company.create ----------------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.l10n_ar_edi_ux.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.timesheet_grid.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.account_ux.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.l10n_latam_base.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.hr_timesheet.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.account_reports.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.web_studio.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.stock.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.account.models.company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.payment.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.partner_autocomplete.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.product.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.resource.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.web.models.models  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.base.models.res_company  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+
+--- res.company.write -----------------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.res_company  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_ar_payment_bundle/models/res_company.py)
+        def write(self, vals):
+            previous_use_payment_pro = {company.id: company.use_payment_pro for company in self}
+            res = super().write(vals)
+            if "use_payment_pro" in vals:
+                enabled_companies = self.filtered(lambda c: c.use_payment_pro and not previous_use_payment_pro.get(c.id))
+                enabled_companies._create_payment_bundle_journal_if_needed()
+            return res
+    
+  definido en: odoo.addons.l10n_ar_edi_ux.models.res_company  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19/l10n_ar_edi_ux/models/res_company.py)
+        def write(self, vals):
+            res = super().write(vals)
+            # TODO 20.0: drop.
+            if "country_id" in vals:
+                self._l10n_ar_clean_invoice_pdf_legend()
+            return res
+    
+  definido en: odoo.addons.timesheet_grid.models.res_company  (/home/odoo/src/enterprise/timesheet_grid/models/res_company.py)
+  definido en: odoo.addons.account_ux.models.res_company  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_ux/models/res_company.py)
+        def write(self, vals):
+            """Propagate a change made on the head of a legal entity to the rest of it.
+    
+            Core propagates from the root to every branch below it; here the value travels
+            only inside the legal entity, so the branches that are another entity keep
+            theirs. Only a head propagates, which is also what stops the recursion: the
+            companies written below are not heads, so their own ``write`` propagates nothing.
+            """
+            res = super().write(vals)
+            changed = sorted(set(vals) & set(self._get_legal_entity_delegated_field_names()))
+            if changed:
+                for company in self:
+                    if company.legal_entity_root_id != company:
+                        continue
+                    entity_branches = (company._get_legal_entity_companies() - company).sudo()
+                    if entity_branches:
+                        entity_branches.write(
+                            {
+                                fname: self._fields[fname].convert_to_write(company[fname], entity_branches)
+                                for fname in changed
+                            }
+                        )
+            return res
+    
+  definido en: odoo.addons.account_reports.models.res_company  (/home/odoo/src/enterprise/account_reports/models/res_company.py)
+  definido en: odoo.addons.account_accountant.models.res_company  (/home/odoo/src/enterprise/account_accountant/models/res_company.py)
+  definido en: odoo.addons.account.models.company  (/home/odoo/src/odoo/addons/account/models/company.py)
+  definido en: odoo.addons.product.models.res_company  (/home/odoo/src/odoo/addons/product/models/res_company.py)
+  definido en: odoo.addons.web.models.models  (/home/odoo/src/odoo/addons/web/models/models.py)
+  definido en: odoo.addons.base.models.res_company  (/home/odoo/src/odoo/odoo/addons/base/models/res_company.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.ai_fields.models.models  (/home/odoo/src/enterprise/ai_fields/models/models.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/models.py)
+
+--- account.journal.create ------------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_journal  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.l10n_latam_check.models.account_journal  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_journal.py)
+  definido en: odoo.addons.account.models.account_journal  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.mail.models.mail_alias_mixin_optional  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/decorators.py)
+
+--- account.journal.write -------------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_journal  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_ar_payment_bundle/models/account_journal.py)
+        def write(self, vals):
+            res = super().write(vals)
+            if "inbound_payment_method_line_ids" in vals or "outbound_payment_method_line_ids" in vals:
+                self.env.registry.clear_cache()
+            return res
+    
+  definido en: odoo.addons.l10n_ar.models.account_journal  (/home/odoo/src/odoo/addons/l10n_ar/models/account_journal.py)
+  definido en: odoo.addons.account_online_synchronization.models.account_journal  (/home/odoo/src/enterprise/account_online_synchronization/models/account_journal.py)
+  definido en: odoo.addons.account.models.account_journal  (/home/odoo/src/odoo/addons/account/models/account_journal.py)
+  definido en: odoo.addons.mail.models.mail_alias_mixin_optional  (/home/odoo/src/odoo/addons/mail/models/mail_alias_mixin_optional.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.mail_activity_mixin  (/home/odoo/src/odoo/addons/mail/models/mail_activity_mixin.py)
+  definido en: odoo.addons.ai_fields.models.models  (/home/odoo/src/enterprise/ai_fields/models/models.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/models.py)
+
+--- account.journal.unlink ------------------------------------------------------------------------
+  definido en: odoo.addons.account_online_synchronization.models.account_journal  (/home/odoo/src/enterprise/account_online_synchronization/models/account_journal.py)
+  definido en: odoo.addons.account.models.account_journal  (/home/odoo/src/odoo/addons/account/models/account_journal.py)
+  definido en: odoo.addons.mail.models.mail_alias_mixin_optional  (/home/odoo/src/odoo/addons/mail/models/mail_alias_mixin_optional.py)
+  definido en: odoo.addons.rating.models.mail_thread  (/home/odoo/src/odoo/addons/rating/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.models  (/home/odoo/src/odoo/addons/mail/models/models.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/models.py)
+
+--- account.move._post ----------------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_edi_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19/l10n_ar_edi_ux/models/account_move.py)
+        def _post(self, soft=True):
+            """Be able to validate electronic vendor bills that are type ARCA POS"""
+            purchase_ar_edi_invoices = self.filtered(
+                lambda x: x.journal_id.type == "purchase" and x.journal_id.l10n_ar_is_pos and x.journal_id.l10n_ar_afip_ws
+            )
+    
+            # Send invoices to ARCA and get the return info
+            validated = error_vendor_bill = self.env["account.move"]
+            for bill in purchase_ar_edi_invoices:
+                # If we are on testing environment and we don't have certificates we validate only locally.
+                # This is useful when duplicating the production database for training purpose or others
+                if bill._is_dummy_afip_validation():
+                    bill._dummy_afip_validation()
+                    super(AccountMove, bill)._post(soft=soft)
+                    validated += bill
+                    continue
+    
+                client, auth, transport = bill.company_id._l10n_ar_get_connection(
+                    bill.journal_id.l10n_ar_afip_ws
+                )._get_client(return_transport=True)
+                super(AccountMove, bill)._post(soft=soft)
+                return_info = bill._l10n_ar_do_afip_ws_request_cae(client, auth, transport)
+                if return_info:
+                    error_vendor_bill = bill
+                    break
+                validated += bill
+    
+                # If we get CAE from AFIP then we make commit because we need to save the information returned by AFIP
+                # in Odoo for consistency, this way if an error ocurrs later in another invoice we will have the ones
+                # correctly validated in AFIP in Odoo (CAE, Result, xml response/request).
+                if not self.env.context.get("l10n_ar_invoice_skip_commit"):
+                    # TODO ver de utilizar savepoints: https://github.com/OCA/odoo-community.org/blob/master/website/Contribution/CONTRIBUTING.rst#never-commit-the-transaction
+                    self.env.cr.commit()  # pragma pylint: disable=invalid-commit
+    
+            if error_vendor_bill:
+                msg = (
+                    _("We could not validate the vendor bill in AFIP")
+                    + (
+                        _(' "%s" %s. ') % (error_vendor_bill.partner_id.name, error_vendor_bill.display_name)
+                        if error_vendor_bill.exists()
+                        else _(". ")
+                    )
+                    + _("This is what we get:\n%s\n\nPlease make the required corrections and try again") % (return_info)
+                )
+                # if we've already validate any invoice, we've commit and we want to inform which invoices were validated
+                # which one were not and the detail of the error we get. This ins neccesary because is not usual to have a
+                # raise with changes commited on databases
+                if validated:
+                    unprocess = self - validated - error_vendor_bill
+                    msg = _(
+                        "Some vendor bills where validated in AFIP but as we have an error with one vendor bill the batch validation was stopped\n"
+                        "\n* These vendor bills were validated:\n   * %s\n"
+                        % ("\n   * ".join(validated.mapped("name")))
+                        + "\n* These vendor bills weren't validated:\n%s\n"
+                        % (
+                            "\n".join(
+                                [
+                                    '   * %s: "%s" amount %s'
+                                    % (item.display_name, item.partner_id.name, item.amount_total_signed)
+                                    for item in unprocess
+                                ]
+                            )
+                        )
+                        + "\n\n\n"
+                        + msg
+                    )
+                raise UserError(msg)
+    
+            return super(AccountMove, self - purchase_ar_edi_invoices)._post(soft=soft)
+    
+  definido en: odoo.addons.l10n_ar_account_reports.models.account_move  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19/l10n_ar_account_reports/models/account_move.py)
+        def _post(self, soft=True):
+            """Extendemos _post para recalcular montos en returns argentinos después del posteo."""
+            posted = super()._post(soft=soft)
+            # Recalcular montos a pagar cuando se postea un asiento de cierre argentino
+            # (principalmente para los returns que se entregan en borrador y el usuario postea manualmente pero igual
+            # lo hacemos para todos los posteos por si acaso).
+            for move in self.filtered(lambda x: x.closing_return_id and x.company_id.country_id.code == "AR"):
+                account_return = move.closing_return_id
+                payable_accounts, receivable_accounts = account_return._get_tax_closing_payable_and_receivable_accounts()
+                account_return.period_amount_to_pay = (
+                    account_return._evaluate_period_amount_to_pay_from_tax_closing_accounts(
+                        payable_accounts, receivable_accounts
+                    )
+                )
+                account_return.total_amount_to_pay = account_return._evaluate_total_amount_to_pay_from_tax_closing_accounts(
+                    payable_accounts, receivable_accounts
+                )
+            return posted
+    
+  definido en: odoo.addons.account_loans.models.account_move  (/home/odoo/src/enterprise/account_loans/models/account_move.py)
+  definido en: odoo.addons.l10n_ar_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-19/l10n_ar_ux/models/account_move.py)
+        def _post(self, soft=True):
+            # EXTEND account
+            """It fixes the rounding on invoice lines to ensure consistency with
+            the applied rate (currency is not company currency).This is only applied
+            on invoice move types."""
+            ar_invoices = self.filtered(
+                lambda x: (
+                    x.company_id.account_fiscal_country_id.code == "AR"
+                    and x.currency_id != x.company_currency_id
+                    and x.is_invoice()
+                )
+            )
+            ar_invoice_line_ids = ar_invoices.mapped("invoice_line_ids").ids
+    
+            for line in ar_invoices.mapped("line_ids").filtered(
+                lambda x: (
+                    (x.tax_line_id or x.id in ar_invoice_line_ids)
+                    and x.currency_rate
+                    and not x.currency_id.is_zero(abs(x.amount_currency) / x.currency_rate - abs(x.balance))
+                )
+            ):
+                balance = line.company_id.currency_id.round(line.amount_currency / line.currency_rate)
+                line.balance = balance
+            res = super()._post(soft=soft)
+            return res
+    
+  definido en: odoo.addons.l10n_ar_edi.models.account_move  (/home/odoo/src/enterprise/l10n_ar_edi/models/account_move.py)
+  definido en: odoo.addons.account_payment_pro.models.account_move  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/account_payment_pro/models/account_move.py)
+        def _post(self, soft=False):
+            res = super()._post(soft=soft)
+            self.pay_now()
+            return res
+    
+  definido en: odoo.addons.account_invoice_extract.models.account_invoice  (/home/odoo/src/enterprise/account_invoice_extract/models/account_invoice.py)
+  definido en: odoo.addons.account_asset.models.account_move  (/home/odoo/src/enterprise/account_asset/models/account_move.py)
+  definido en: odoo.addons.l10n_ar.models.account_move  (/home/odoo/src/odoo/addons/l10n_ar/models/account_move.py)
+  definido en: odoo.addons.account_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_ux/models/account_move.py)
+        def _post(self, soft=True):
+            # Refresh the currency rate if no invoice date is set and the currency is different from company currency
+            for move in self:
+                if not move.invoice_date and move.currency_id != move.company_id.currency_id:
+                    move.refresh_invoice_currency_rate()
+            return super()._post(soft=soft)
+    
+  definido en: odoo.addons.stock_account_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/stock_account_ux/models/account_move.py)
+        def _post(self, soft=True):
+            """On posting an invoice, ``stock_account._post`` revalues the incoming/dropship
+            moves (``stock.move._set_value``) against the invoiced price. The context flag makes
+            the ``stock.move._set_value`` override skip that revaluation on moves migrated from
+            v18, whose value is already booked. See task 70174.
+            """
+            return super(AccountMove, self.with_context(skip_migrated_stock_revaluation=True))._post(soft=soft)
+    
+  definido en: odoo.addons.sale.models.account_move  (/home/odoo/src/odoo/addons/sale/models/account_move.py)
+  definido en: odoo.addons.purchase_stock.models.account_invoice  (/home/odoo/src/odoo/addons/purchase_stock/models/account_invoice.py)
+  definido en: odoo.addons.l10n_latam_invoice_document.models.account_move  (/home/odoo/src/odoo/addons/l10n_latam_invoice_document/models/account_move.py)
+  definido en: odoo.addons.account_reports.models.account_move  (/home/odoo/src/enterprise/account_reports/models/account_move.py)
+  definido en: odoo.addons.stock_account.models.account_move  (/home/odoo/src/odoo/addons/stock_account/models/account_move.py)
+  definido en: odoo.addons.account_fleet.models.account_move  (/home/odoo/src/odoo/addons/account_fleet/models/account_move.py)
+  definido en: odoo.addons.account_background_post.models.account_move  (/home/odoo/src/user/Outsource-Argentina/account-invoicing/account_background_post/models/account_move.py)
+        def _post(self, soft=True):
+            """Difiere el posteo de documentos de venta (facturas y notas de crédito) a background,
+            para no bloquear el flujo sincrónico por validaciones externas lentas (ej. ARCA).
+    
+            Si el contexto trae `force_background_post`, saltea el `super()._post()` para facturas
+            de cliente y notas de crédito/débito de venta (`out_invoice`, `out_refund`); el resto
+            de los moves postea normalmente. El contexto puede traer una fecha en lugar de `True`
+            para diferir el posteo hasta ese momento."""
+            to_defer = self.env["account.move"]
+            force = self.env.context.get("force_background_post")
+            if force:
+                to_defer = self.filtered(lambda m: m.move_type in ("out_invoice", "out_refund"))
+                to_defer._schedule_background_post(False if force is True else fields.Datetime.to_datetime(force))
+            posted = super(AccountMove, self - to_defer)._post(soft=soft)
+            posted.filtered("background_post")._unschedule_background_post()
+            return posted
+    
+  definido en: odoo.addons.account_accountant.models.account_move  (/home/odoo/src/enterprise/account_accountant/models/account_move.py)
+  definido en: odoo.addons.account.models.account_move  (/home/odoo/src/odoo/addons/account/models/account_move.py)
+
+--- account.move._get_last_sequence ---------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_edi.models.account_move  (/home/odoo/src/enterprise/l10n_ar_edi/models/account_move.py)
+  definido en: odoo.addons.account.models.sequence_mixin  (/home/odoo/src/odoo/addons/account/models/sequence_mixin.py)
+
+--- account.move.action_post ----------------------------------------------------------------------
+  definido en: odoo.addons.sale_timesheet.models.account_move  (/home/odoo/src/odoo/addons/sale_timesheet/models/account_move.py)
+  definido en: odoo.addons.l10n_ar_edi_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19/l10n_ar_edi_ux/models/account_move.py)
+        def action_post(self):
+            for move in self.filtered(lambda x: x.journal_id.l10n_ar_is_pos and x.journal_id.l10n_ar_afip_ws):
+                # If the related document (e.g., the source invoice of an electronic
+                # credit/debit note) is still in draft state, it does not yet have a
+                # definitive number or date, causing the AFIP related-document payload
+                # generation to fail with a generic error. Validate this condition upfront
+                # and provide a clear message indicating that the related document must be
+                # posted first.
+                related_inv = move._found_related_invoice()
+                if related_inv and related_inv.state != "posted" and not self.env.context.get("invoice_gathering"):
+                    raise UserError(
+                        _(
+                            "Cannot electronically validate '%(move)s' because the related "
+                            "document '%(related)s' is still in draft state. Please post the "
+                            "related document before issuing the electronic credit/debit note.",
+                            move=move.display_name,
+                            related=related_inv.display_name,
+                        )
+                    )
+    
+            return super().action_post()
+    
+  definido en: odoo.addons.l10n_ar_account_reports.models.account_move  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-ee-19/l10n_ar_account_reports/models/account_move.py)
+        def action_post(self):
+            """Hacemos que algunos reportes argentinos queden en borrador.
+            Retornamos False para los asientos de cierre de returns argentinos cuando se llama desde el return,
+            evitando que se posteen automáticamente.
+            """
+            if self._context.get("post_from_tax_return"):
+                ar_closing_types = [
+                    self.env.ref("l10n_ar_account_reports.ar_sifere_iibb_return_type", raise_if_not_found=False),
+                    self.env.ref("l10n_ar_reports.ar_tax_return_type", raise_if_not_found=False),
+                ]
+                ar_closing_types = [t for t in ar_closing_types if t]  # Filtrar None
+                moves_to_skip = self.filtered(
+                    lambda m: m.company_id.country_id.code == "AR" and m.closing_return_id.type_id in ar_closing_types
+                )
+                if moves_to_skip == self:
+                    # Todos los moves son de cierre AR, no posteamos ninguno
+                    return False
+                # Postear solo los que no son de cierre AR
+                return super(AccountMove, self - moves_to_skip).action_post()
+            return super().action_post()
+    
+  definido en: odoo.addons.account_ux.models.account_move  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_ux/models/account_move.py)
+        def action_post(self):
+            """After validate invoice will sent an email to the partner if the related journal has mail_template_id set"""
+            # Use action_post to ensure the mail is sent only when the move is posted. The massive
+            # confirmation wizard does not go through here, it is handled on validate.account.move
+            # The posting resets background_post, so we take note of the deferred ones beforehand. We
+            # pass them on the context because other modules extend action_send_invoice_mail and
+            # changing its signature would break them
+            deferred = self.filtered("background_post")
+            res = super().action_post()
+            self.with_context(deferred_invoice_mail_ids=deferred.ids).action_send_invoice_mail()
+            return res
+    
+  definido en: odoo.addons.sale.models.account_move  (/home/odoo/src/odoo/addons/sale/models/account_move.py)
+  definido en: odoo.addons.account.models.account_move  (/home/odoo/src/odoo/addons/account/models/account_move.py)
+
+--- account.payment.action_post -------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_ar_payment_bundle/models/account_payment.py)
+        def action_post(self):
+            for rec in self:
+                if rec.link_payment_ids and rec.payment_method_code != "payment_bundle":
+                    rec.link_payment_ids.unlink()
+    
+                if rec.main_payment_id and not rec.main_payment_id.name:
+                    raise ValidationError(_("The main payment must have a name before a linked payment can be posted."))
+    
+            self._check_bundle_currency_consistency()
+    
+            res = super(AccountPayment, self).action_post()
+            for rec in self:
+                # Determine the starting suffix number based on the highest numeric
+                # suffix already present in linked payment names (e.g. "PAY00003 (2)").
+                existing_names = rec.link_payment_ids.mapped("name")
+                pattern = re.compile(r"\((\d+)\)\s*$")
+                suffix_nums = [int(m.group(1)) for n in existing_names if n for m in [pattern.search(n)] if m]
+                if suffix_nums:
+                    starting_suffix = max(suffix_nums)
+                else:
+                    # Si no hay sufijos numéricos, arrancamos a partir de la cantidad de nombres no vacíos.
+                    starting_suffix = len([n for n in existing_names if n])
+    
+                next_num = starting_suffix + 1
+                unnamed_payments = rec.link_payment_ids.filtered(lambda p: not p.name)
+                for payment in unnamed_payments:
+                    payment.name = f"{rec.name} ({next_num})"
+                    next_num += 1
+    
+            draft_linked = self.filtered(lambda x: x.state != "draft").link_payment_ids.filtered(
+                lambda x: x.state == "draft"
+            )
+            if draft_linked:
+                draft_linked.action_post()
+    
+            # Envío diferido del recibo del main: acá los vinculados ya imputaron, así el
+            # PDF sale con los comprobantes y no "A cuenta" (receiptbook lo saltea en el post).
+            self.filtered("is_main_payment")._send_receiptbook_mail()
+    
+            return res
+    
+  definido en: odoo.addons.l10n_ar_tax.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-19/l10n_ar_tax/models/account_payment.py)
+        def action_post(self):
+            self._l10n_ar_remove_zero_withholding_lines()
+            for rec in self:
+                commands = []
+                for line in rec.l10n_ar_withholding_line_ids:
+                    if not line.name or line.name == "/":
+                        if line.tax_id.l10n_ar_withholding_sequence_id:
+                            commands.append(
+                                Command.update(
+                                    line.id,
+                                    {
+                                        "name": line.tax_id.l10n_ar_withholding_sequence_id.next_by_id()
+                                        if line.amount
+                                        else "/"
+                                    },
+                                )
+                            )
+                        else:
+                            raise UserError(
+                                _("Please enter withholding number for tax %s or configure a sequence on that tax")
+                                % line.tax_id.name
+                            )
+                if commands:
+                    rec.l10n_ar_withholding_line_ids = commands
+    
+            return super().action_post()
+    
+  definido en: odoo.addons.account_payment_pro_receiptbook.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/account_payment_pro_receiptbook/models/account_payment.py)
+        def action_post(self):
+            # si no tengo nombre y tengo talonario de recibo, numeramos con el talonario
+            for rec in self.filtered(
+                lambda x: (
+                    x.receiptbook_id and (not x.name or x.name == "/" or (x.move_id and not x.move_id._get_last_sequence()))
+                )
+            ):
+                if not rec.receiptbook_id.active:
+                    raise ValidationError(
+                        _('Error! The receiptbook "%s" is archived. Please use a differente receipbook.')
+                        % rec.receiptbook_id.name
+                    )
+                if not rec.receiptbook_id.sequence_id:
+                    raise ValidationError(
+                        _("Error!. Please define sequence on the receiptbook related documents to this payment.")
+                    )
+    
+                if not rec.name or rec.name == "/":
+                    name = rec.receiptbook_id.with_context(ir_sequence_date=rec.date).sequence_id.next_by_id()
+                    prefix = rec.receiptbook_id.document_type_id.doc_code_prefix
+                    rec.name = ("%s %s" % (prefix, name)) if prefix else (name or "/")
+    
+            res = super().action_post()
+            # Reincorporamos el seteo del l10n_latam_document_type_id para el caso de usar talonario de recibo
+            # Ya que debido al fix en
+            # https://github.com/ingadhoc/account-payment/commit/8a6ff0564d3526ec8ead24c90a8e53267d038f6a
+            # se esta evitando el recomputo para impedir que este vuelva a False.
+            for rec in self.filtered(lambda x: x.receiptbook_id):
+                rec.move_id.l10n_latam_document_type_id = rec.receiptbook_id.document_type_id.id
+    
+            payments_to_send = self
+            # El bundle imputa sus pagos vinculados al final de su action_post, así que acá
+            # el recibo saldría "A cuenta". Diferimos el envío del main: lo dispara el bundle.
+            if "is_main_payment" in self._fields:
+                payments_to_send = payments_to_send.filtered(lambda x: not x.is_main_payment)
+            payments_to_send._send_receiptbook_mail()
+            return res
+    
+  definido en: odoo.addons.l10n_latam_check_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_latam_check_ux/models/account_payment.py)
+        def action_post(self):
+            # nosotros queremos bloquear tmb nros de cheques de terceros que sea unicos
+            # para esto chequeamos el campo computado de warnings que ya lo tiene incorporado
+            # NOTA: no mandamos todos los warnings de "self" juntos porque podría ser muy verbose (por ej. la
+            # leyenda de cheques duplicados en un mismo payment group apareceria varias veces si el cheque está repetido
+            # en el mismo payment group)
+            for rec in self:
+                if rec.l10n_latam_check_warning_msg:
+                    raise ValidationError("%s" % rec.l10n_latam_check_warning_msg)
+                # The chain of a check is the order in which its operations were confirmed, not the
+                # order in which they were created: a payment order left in draft for a few days and
+                # confirmed last belongs at the end of the chain, otherwise the check it hands over
+                # keeps showing as available in the portfolio.
+                # Recomputing it on every confirmation does not reorder anything, because action_draft
+                # only lets the last operation of the chain go back to draft.
+                rec.l10n_latam_move_check_ids_operation_date = rec._get_check_operation_date()
+    
+            # Detectar cheques de terceros existentes usados más de una vez dentro del mismo
+            # batch de confirmación (ej: bundle confirma dos pagos hijos en draft que tienen
+            # el mismo cheque, sin que ninguno lo haya bloqueado antes de postear).
+            seen = self.env["l10n_latam.check"]
+            for rec in self.filtered("l10n_latam_move_check_ids"):
+                repeated = rec.l10n_latam_move_check_ids & seen
+                if repeated:
+                    raise ValidationError(
+                        "The same check cannot be confirmed in two payments at the same time: %s"
+                        % ", ".join(repeated.mapped("display_name"))
+                    )
+                seen |= rec.l10n_latam_move_check_ids
+    
+            super().action_post()
+    
+  definido en: odoo.addons.account_payment_pro.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/account_payment_pro/models/account_payment.py)
+        def action_post(self):
+            res = super().action_post()
+            self._check_to_pay_lines_account()
+            self._reconcile_after_post()
+            return res
+    
+  definido en: odoo.addons.l10n_latam_checkbook.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-mod-l10n-latam-checkbook/l10n_latam_checkbook/models/account_payment.py)
+        def action_post(self):
+            super().action_post()
+            for rec in self.filtered("l10n_latam_checkbook_id"):
+                numbers = [
+                    int(name) for name in rec.l10n_latam_new_check_ids.mapped("name")
+                    if name and name.isdecimal()
+                ]
+                checkbook = rec.l10n_latam_checkbook_id
+                if numbers and max(numbers) + 1 > checkbook.next_number:
+                    checkbook.sequence_id.sudo().write({"number_next_actual": max(numbers) + 1})
+    
+  definido en: odoo.addons.account_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_ux/models/account_payment.py)
+        def action_post(self):
+            # Odoo genera el asiento del pago sólo como efecto colateral del write del state
+            # (account/models/account_payment.py::write). Si al pago le borraron el asiento a mano y su
+            # state ya no es draft/in_process, action_post no escribe nada y el asiento no se regenera
+            # nunca. Pasa con diarios que usan cuentas outstanding: al borrar el asiento el pago queda
+            # sin residual y _compute_state lo marca paid, entonces ninguno de los dos filtered() de
+            # action_post lo alcanza. Lo forzamos acá.
+            # Va ANTES del super() a propósito: lo que corre después trabaja sobre el asiento del pago
+            # —account_payment_pro._reconcile_after_post lo reconcilia contra la deuda—, así que
+            # regenerarlo al final deja el pago con asiento nuevo pero desconciliado de la factura que
+            # saldaba. Con cuenta de efectivo no se notaba porque ahí el asiento se regenera dentro del
+            # super(): el core fuerza state='paid' para asset_cash y ese write ya lo genera.
+            missing_move = self.filtered(
+                lambda pay: (
+                    not pay.move_id and pay.outstanding_account_id and pay.state not in ("draft", "canceled", "rejected")
+                )
+            )
+            if missing_move:
+                missing_move._generate_journal_entry()
+                for payment in missing_move:
+                    payment.move_id.date = payment.date
+                missing_move.move_id.filtered(lambda move: move.state == "draft").action_post()
+            super().action_post()
+            self.filtered(lambda pay: pay.outstanding_account_id.account_type == "liability_credit_card").state = "paid"
+    
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+  definido en: odoo.addons.account_payment.models.account_payment  (/home/odoo/src/odoo/addons/account_payment/models/account_payment.py)
+  definido en: odoo.addons.account_internal_transfer.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_internal_transfer/models/account_payment.py)
+        def action_post(self):
+            super().action_post()
+            self.filtered(
+                lambda pay: (pay.is_internal_transfer and not pay.paired_internal_transfer_payment_id)
+            )._create_paired_internal_transfer_payment()
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+
+--- account.payment._get_valid_payment_account_types ----------------------------------------------
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+
+--- sale.order.action_confirm ---------------------------------------------------------------------
+  definido en: odoo.addons.sale_project.models.sale_order  (/home/odoo/src/odoo/addons/sale_project/models/sale_order.py)
+  definido en: odoo.addons.sale_management.models.sale_order  (/home/odoo/src/odoo/addons/sale_management/models/sale_order.py)
+  definido en: odoo.addons.sale.models.sale_order  (/home/odoo/src/odoo/addons/sale/models/sale_order.py)
+
+--- sale.order._prepare_invoice -------------------------------------------------------------------
+  definido en: odoo.addons.sale_stock.models.sale_order  (/home/odoo/src/odoo/addons/sale_stock/models/sale_order.py)
+  definido en: odoo.addons.sale.models.sale_order  (/home/odoo/src/odoo/addons/sale/models/sale_order.py)
+
+====================================================================================================
+05E - GRUPOS DE SEGURIDAD RELEVANTES DISPONIBLES
+====================================================================================================
+  [id=22  ] Sales                     | User: Own Documents Only            | sales_team.group_sale_salesman
+  [id=23  ] Sales                     | User: All Documents                 | sales_team.group_sale_salesman_all_leads
+  [id=24  ] Sales                     | Administrator                       | sales_team.group_sale_manager
+  [id=26  ] Accounting                | Read-only                           | account.group_account_readonly
+  [id=27  ] Accounting                | Invoicing                           | account.group_account_invoice
+  [id=28  ] Accounting                | Invoicing & Banks                   | account.group_account_basic
+  [id=29  ] Accounting                | Bookkeeper                          | account.group_account_user
+  [id=30  ] Accounting                | Administrator                       | account.group_account_manager
+  [id=42  ] Inventory                 | User                                | stock.group_stock_user
+  [id=43  ] Inventory                 | Administrator                       | stock.group_stock_manager
+  [id=56  ] Purchase                  | User                                | purchase.group_purchase_user
+  [id=57  ] Purchase                  | Administrator                       | purchase.group_purchase_manager
+  [id=77  ] Manufacturing             | User                                | mrp.group_mrp_user
+  [id=78  ] Manufacturing             | Administrator                       | mrp.group_mrp_manager

@@ -1,0 +1,485 @@
+2026-12-15 14:04:23,238 980 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_exit: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:23,238 980 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_site_arrival: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:23,238 980 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_start: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:23,238 980 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_discharge_end: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+2026-12-15 14:04:23,238 980 WARNING outsource-argentina-beton-staging-43004732 odoo.fields: Field stock.picking.remito_time_plant_return: unknown parameter 'placeholder', if this is an actual parameter you may want to override the method _valid_field_parameter on the relevant model in order to allow it 
+
+====================================================================================================
+01 - TODAS LAS COMPAÑÍAS (res.company)
+====================================================================================================
+  [id=1] BETON SRL                      active=True  currency=ARS      country=AR           vat=30644116863     chart=ar_ri           resp_iva=IVA Responsable Inscripto (id=1)
+  [id=2] 99 - PRUEBA                    active=True  currency=ARS      country=AR           vat=False           chart=ar_ri           resp_iva=IVA Responsable Inscripto (id=1)
+
+====================================================================================================
+01B - DUMP COMPLETO DE COMPAÑÍA OBJETIVO: BETON SRL (id=1)
+====================================================================================================
+  account_cash_basis_base_account_id            False
+  account_default_pos_receivable_account_id     1.1.3.01.020 Créditos por ventas (PoS) (id=609)
+  account_discount_expense_allocation_id        False
+  account_discount_income_allocation_id         False
+  account_display_representative_field          False
+  account_enabled_tax_country_ids               1 registros: Argentina(id=10)
+  account_fiscal_country_group_codes            ['SA', 'LATAMID']
+  account_fiscal_country_id                     Argentina (id=10)
+  account_journal_early_pay_discount_gain_account_id 999997 Ganancia por descuento de efectivo (id=912)
+  account_journal_early_pay_discount_loss_account_id 999998 Pérdida por diferencia de efectivo (id=911)
+  account_journal_suspense_account_id           1.1.1.02.002 Cuenta transitoria (id=910)
+  account_last_return_cron_refresh              False
+  account_opening_date                          False
+  account_opening_journal_id                    False
+  account_opening_move_id                       False
+  account_price_include                         tax_excluded
+  account_production_wip_account_id             False
+  account_production_wip_overhead_account_id    False
+  account_purchase_receipt_fiscal_position_id   False
+  account_purchase_tax_id                       VAT 21% (id=250)
+  account_representative_id                     False
+  account_return_periodicity                    monthly
+  account_return_reminder_day                   7
+  account_revaluation_expense_provision_account_id False
+  account_revaluation_income_provision_account_id False
+  account_revaluation_journal_id                False
+  account_sale_tax_id                           VAT 21% (id=249)
+  account_stock_journal_id                      Inventory Valuation (id=38)
+  account_stock_valuation_id                    1.1.6.01.040 Mercaderia de reventa (id=692)
+  account_storno                                False
+  account_tax_return_journal_id                 Tax Returns (id=34)
+  account_tax_unit_ids                          []
+  account_use_credit_limit                      False
+  active                                        True
+  alias_domain_id                               outsource-argentina-beton.odoo.com (id=1)
+  all_child_ids                                 1 registros: 99 - PRUEBA(id=2)
+  anglo_saxon_accounting                        False
+  annual_inventory_day                          31
+  annual_inventory_month                        12
+  arba_cit                                      False
+  automatic_entry_default_journal_id            False
+  autopost_bills                                True
+  background_image                              <binario vacío>
+  bank_account_code_prefix                      1.1.1.02.
+  bank_ids                                      []
+  bank_journal_ids                              6 registros: Bank(id=33), Tarjeta de Credito - Tarjeta Visa Pymenación(id=55), Banco Macro Cta Cte Pesos - 310009400395848(id=39), Banco Macro Cta Cte Especial Dólares - 212709499823356(id=40), Banco Industrial Cta Cte Pesos 31-2081/1(id=41), Banco Nación Cta Cte Pesos 30704530222206(id=42)
+  batch_payment_sequence_id                     Group Payments Number Sequence (id=2)
+  block_intercompany_conciliation               False
+  bounce_email                                  bounce@outsource-argentina-beton.odoo.com
+  bounce_formatted                              "BETON SRL" <bounce@outsource-argentina-beton.odoo.com>
+  cash_account_code_prefix                      1.1.1.01.
+  catchall_email                                catchall@outsource-argentina-beton.odoo.com
+  catchall_formatted                            "BETON SRL" <catchall@outsource-argentina-beton.odoo.com>
+  chart_template                                ar_ri
+  child_ids                                     1 registros: 99 - PRUEBA(id=2)
+  city                                          SALTA
+  color                                         1
+  company_details                               <p>BETON SRL<br>
+AVDA. MONSEÑOR TAVELLA 1255<br>
+SALTA Salta 4400<br>
+Argentina</p>
+  company_expense_allowed_payment_method_line_ids 33 registros: Existing Third Party Checks (Third Party Checks)(id=26), Existing Third Party Checks (Rejected Third Party Checks)(id=27), Payment multiple (Multiple payments)(id=28), Manual Payment (Bank)(id=51), Own Checks (Bank)(id=52), Return Third Party Checks (Bank)(id=53), Pago manual (Banco Macro Cta Cte Pesos - 310009400395848)(id=56), Cheques Propios (Banco Macro Cta Cte Pesos - 310009400395848)(id=57), Cheques de terceros devueltos (Banco Macro Cta Cte Pesos - 310009400395848)(id=58), Pago manual (Banco Macro Cta Cte Especial Dólares - 212709499823356)(id=61), Cheques Propios (Banco Macro Cta Cte Especial Dólares - 212709499823356)(id=62), Cheques de terceros devueltos (Banco Macro Cta Cte Especial Dólares - 212709499823356)(id=63), Pago manual (Banco Industrial Cta Cte Pesos 31-2081/1)(id=66), Cheques Propios (Banco Industrial Cta Cte Pesos 31-2081/1)(id=67), Cheques de terceros devueltos (Banco Industrial Cta Cte Pesos 31-2081/1)(id=68), Pago manual (Banco Nación Cta Cte Pesos 30704530222206)(id=71), Cheques Propios (Banco Nación Cta Cte Pesos 30704530222206)(id=72), Cheques de terceros devueltos (Banco Nación Cta Cte Pesos 30704530222206)(id=73), Pago manual (CAJA DÓLARES)(id=77), Pago manual (CAJA CENTRAL)(id=79), Pago manual (CAJA CHICA - PAÑOL)(id=85), Pago manual (CAJA CHICA - PH)(id=87), Pago manual (CAJA CHICA - OF. TECNICA)(id=89), Pago manual (CAJA CHICA - OBRA)(id=91), Pago manual (CAJA EUROS)(id=95) ...
+  company_registry                              False
+  company_registry_placeholder                  False
+  company_vat_placeholder                       20055361682
+  contract_expiration_notice_period             7
+  cost_method                                   standard
+  country_code                                  AR
+  country_id                                    Argentina (id=10)
+  create_date                                   2026-09-30 20:03:02.987790
+  create_uid                                    False
+  currency_exchange_journal_id                  Exchange Difference (id=31)
+  currency_id                                   ARS (id=19)
+  currency_interval_unit                        manually
+  currency_next_execution_date                  False
+  currency_provider                             ecb
+  days_to_purchase                              0.0
+  default_cash_difference_expense_account_id    999000000002 Pérdida por diferencia de efectivo (id=914)
+  default_cash_difference_income_account_id     999000000001 Ganancia por diferencia de efectivo (id=913)
+  default_from_email                            notifications@outsource-argentina-beton.odoo.com
+  deferred_expense_account_id                   1.1.1.02.020 Caja chica pesos (id=605)
+  deferred_expense_amount_computation_method    month
+  deferred_expense_journal_id                   Miscellaneous Operations (id=30)
+  deferred_revenue_account_id                   2.1.1.01.020 Cheques diferidos a pagar (id=706)
+  deferred_revenue_amount_computation_method    month
+  deferred_revenue_journal_id                   Miscellaneous Operations (id=30)
+  display_account_storno                        False
+  display_invoice_amount_total_words            False
+  display_invoice_tax_company_currency          True
+  display_name                                  BETON SRL
+  domestic_fiscal_position_id                   AR Domestic (id=7)
+  downpayment_account_id                        False
+  email                                         False
+  email_formatted                               "BETON SRL" <catchall@outsource-argentina-beton.odoo.com>
+  email_primary_color                           #FFFFFF
+  email_secondary_color                         #ca0202
+  employee_properties_definition                []
+  expects_chart_of_accounts                     True
+  expense_account_id                            5.1.1.01.030 Compra de mercadería (id=750)
+  expense_accrual_account_id                    False
+  expense_currency_exchange_account_id          4.2.1.01.020 Diferencias de cambio (id=743)
+  expense_extract_show_ocr_option_selection     auto_send
+  expense_journal_id                            False
+  external_report_layout_id                     external_layout_striped (id=205)
+  extract_bank_statement_digitalization_mode    auto_send
+  extract_in_invoice_digitalization_mode        auto_send
+  extract_out_invoice_digitalization_mode       manual_send
+  extract_single_line_per_tax                   True
+  fiscal_position_ids                           54 registros: AR Domestic(id=7), Purchases / Sales abroad(id=8), Purchases / Sales Free Trade Zone(id=9), Purchases VAT in the correspondent(id=10), 1.6% IIBB Jujuy(id=34), 2.5% IIBB Tucuman(id=35), 0.60% IIBB Jujuy(id=36), 0.75% IIBB Tucuman(id=37), 0.38% IIBB Jujuy(id=38), 0.38% IIBB Salta(id=39), 0.38% IIBB Tucuman(id=40), 0.75% IIBB Jujuy(id=41), 1% IIBB Salta(id=42), 1% IIBB Jujuy(id=43), 1.25% IIBB Salta(id=44), 1.25% IIBB Jujuy(id=45), 1.5% IIBB Jujuy(id=46), 1.5% IIBB Tucuman(id=47), 1.75% IIBB Jujuy(id=48), 1.8% IIBB Jujuy(id=49), 1.80% IIBB Salta(id=50), 2% IIBB Salta(id=51), 2.5% IIBB Salta(id=52), 2.5% IIBB Jujuy(id=53), 3.5 % IIBB Jujuy(id=54) ...
+  fiscalyear_last_day                           31
+  fiscalyear_last_month                         12
+  fiscalyear_lock_date                          False
+  font                                          Lato
+  force_restrictive_audit_trail                 False
+  gain_account_id                               False
+  generate_deferred_expense_entries_method      on_validation
+  generate_deferred_revenue_entries_method      on_validation
+  gross_income_jurisdiction_ids                 []
+  hard_lock_date                                False
+  has_message                                   True
+  has_received_warning_stock_sms                False
+  horizon_days                                  365.0
+  hr_presence_control_attendance                False
+  hr_presence_control_email                     False
+  hr_presence_control_email_amount              0
+  hr_presence_control_ip                        False
+  hr_presence_control_ip_list                   False
+  hr_presence_control_login                     True
+  iap_enrich_auto_done                          True
+  id                                            1
+  income_account_id                             4.1.1.01.010 Venta de mercadería (id=740)
+  income_currency_exchange_account_id           4.2.1.01.020 Diferencias de cambio (id=743)
+  incoterm_id                                   False
+  internal_project_id                           Internal (id=1)
+  internal_transit_location_id                  Inter-warehouse transit (id=10)
+  inventory_period                              manual
+  inventory_valuation                           periodic
+  invoice_terms                                 <div class="terms_and_conditions" style="font-size: 11px; line-height: 1.4; color: #333333;">
+    <h4 style="font-size: 12px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; border-bottom: 1px solid #ccc; padding-bottom: 2px;">
+        Términos y Condiciones Comerciales - BETON S.R... &lt;truncado, 2134 chars&gt;
+  invoice_terms_html                            <div class="terms_and_conditions" style="font-size: 11px; line-height: 1.4; color: #333333;">
+    <h4 style="font-size: 12px; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; border-bottom: 1px solid #ccc; padding-bottom: 2px;">
+        Términos y Condiciones Comerciales - BETON S.R... &lt;truncado, 2134 chars&gt;
+  invoicing_switch_threshold                    False
+  is_company_details_empty                      False
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  l10n_ar_afip_start_date                       False
+  l10n_ar_afip_verification_type                not_available
+  l10n_ar_afip_ws_crt_id                        False
+  l10n_ar_afip_ws_environment                   testing
+  l10n_ar_afip_ws_key_id                        False
+  l10n_ar_arca_activity_id                      False
+  l10n_ar_company_requires_vat                  True
+  l10n_ar_computable_tax_credit                 wo_prorate
+  l10n_ar_connection_ids                        []
+  l10n_ar_fce_transmission_type                 False
+  l10n_ar_gross_income_number                   30644116863
+  l10n_ar_gross_income_type                     multilateral
+  l10n_ar_invoice_pdf_legend_ux                 False
+  l10n_ar_invoice_report_ars_amount             False
+  l10n_ar_payment_foreign_currency              No
+  l10n_ar_report_signature                      <binario vacío>
+  l10n_ar_report_signed_by                      False
+  l10n_ar_show_withholding_legend               False
+  l10n_ar_tax_base_account_id                   6.0.0.00.020 Tax Base Account (id=905)
+  layout_background                             Blank
+  layout_background_image                       <binario vacío>
+  legal_entity_root_id                          BETON SRL (id=1)
+  link_qr_code                                  False
+  logo                                          <binario 5600 bytes>
+  logo_web                                      <binario 5600 bytes>
+  loss_account_id                               False
+  message_attachment_count                      0
+  message_follower_ids                          []
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   4 registros: False(id=289), False(id=287), False(id=280), False(id=278)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           []
+  multi_vat_foreign_country_ids                 []
+  name                                          BETON SRL
+  nomenclature_id                               Default Nomenclature (id=1)
+  paperformat_id                                A4 (id=1)
+  parent_id                                     False
+  parent_ids                                    1 registros: BETON SRL(id=1)
+  parent_path                                   1/
+  partner_id                                    BETON SRL (id=1)
+  payment_receipt_full_ref                      False
+  phone                                         
+  po_double_validation                          one_step
+  po_double_validation_amount                   5000.0
+  po_lock                                       edit
+  portal_confirmation_pay                       False
+  portal_confirmation_sign                      True
+  predict_bill_product                          False
+  prepayment_percent                            1.0
+  price_difference_account_id                   False
+  primary_color                                 #e60000
+  project_time_mode_id                          Hours (id=4)
+  purchase_lock_date                            False
+  qr_code                                       False
+  quick_edit_mode                               False
+  quotation_validity_days                       30
+  rating_ids                                    []
+  reconcile_on_company_currency                 False
+  report_footer                                 <p>30644116863</p>
+  report_header                                 False
+  resource_calendar_id                          Standard 40 hours/week (id=1)
+  resource_calendar_ids                         1 registros: Standard 40 hours/week(id=1)
+  restrictive_audit_trail                       False
+  revenue_accrual_account_id                    False
+  root_id                                       BETON SRL (id=1)
+  sale_discount_product_id                      False
+  sale_lock_date                                False
+  sale_onboarding_payment_method                False
+  sale_order_template_id                        False
+  secondary_color                               #000000
+  security_lead                                 0.0
+  sequence                                      1
+  sign_invoice                                  False
+  signing_user                                  False
+  snailmail_color                               True
+  snailmail_cover                               True
+  snailmail_duplex                              False
+  state_id                                      Salta (AR) (id=569)
+  stock_confirmation_type                       sms
+  stock_mail_confirmation_template_id           Shipping: Send by Email (id=27)
+  stock_move_email_validation                   False
+  stock_sms_confirmation_template_id            Delivery: Send by SMS Text Message (id=1)
+  stock_text_confirmation                       True
+  street                                        AVDA. MONSEÑOR TAVELLA 1255
+  street2                                       False
+  tax_calculation_rounding_method               round_globally
+  tax_cash_basis_journal_id                     Cash Basis Taxes (id=32)
+  tax_exigibility                               False
+  tax_lock_date                                 False
+  terms_type                                    plain
+  timesheet_encode_uom_id                       Hours (id=4)
+  timesheet_mail_allow                          True
+  timesheet_mail_delay                          3
+  timesheet_mail_employee_allow                 True
+  timesheet_mail_employee_delay                 1
+  timesheet_mail_employee_interval              weeks
+  timesheet_mail_employee_nextdate              2026-12-07 15:46:40
+  timesheet_mail_interval                       weeks
+  timesheet_mail_nextdate                       2026-12-02 15:46:42
+  timesheet_show_leaderboard                    False
+  timesheet_show_rates                          False
+  totals_below_sections                         False
+  transfer_account_code_prefix                  6.0.00.00.
+  transfer_account_id                           6.0.00.00.01 Transferencia de liquidez (id=915)
+  tz                                            False
+  uninstalled_l10n_module_ids                   []
+  use_payment_pro                               True
+  use_receiptbook                               True
+  user_fiscalyear_lock_date                     0001-01-01
+  user_hard_lock_date                           0001-01-01
+  user_ids                                      7 registros: Administrator(id=2), COMPRAS(id=5), OdooBot(id=1), PAÑOL(id=7), Portal User Template(id=4), Public user(id=3), VENTAS(id=6)
+  user_purchase_lock_date                       0001-01-01
+  user_sale_lock_date                           0001-01-01
+  user_tax_lock_date                            0001-01-01
+  uses_default_logo                             False
+  vat                                           30644116863
+  vat_check_vies                                False
+  website                                       False
+  website_message_ids                           []
+  work_permit_expiration_notice_period          60
+  write_date                                    2026-12-15 12:42:07.776450
+  write_uid                                     Administrator (id=2)
+  zip                                           4400
+
+--- Partner de la compañía: BETON SRL (id=1) ------------------------------------------------------
+  city                                          SALTA
+  company_id                                    False
+  country_id                                    Argentina (id=10)
+  email                                         False
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  l10n_ar_formatted_vat                         30-64411686-3
+  l10n_ar_gross_income_number                   30644116863
+  l10n_ar_gross_income_type                     multilateral
+  l10n_ar_partner_perception_ids                []
+  l10n_ar_partner_tax_ids                       []
+  l10n_ar_vat                                   30644116863
+  l10n_latam_identification_type_id             CUIT (id=4)
+  name                                          BETON SRL
+  phone                                         
+  property_account_payable_id                   2.1.1.01.010 Proveedores (id=705)
+  property_account_position_id                  AR Domestic (id=7)
+  property_account_receivable_id                1.1.3.01.010 Créditos por ventas (id=608)
+  state_id                                      Salta (AR) (id=569)
+  street                                        AVDA. MONSEÑOR TAVELLA 1255
+  vat                                           30644116863
+  zip                                           4400
+
+====================================================================================================
+01C - MÓDULOS INSTALADOS NO-ODOO O CUSTOM (/src/user/ o author != Odoo S.A.)
+====================================================================================================
+Total instalados: 245 | No-Odoo: 38
+  account_accountant_ux                    v=19.0.1.16.0        author=ADHOC SA
+  account_analytic_ux                      v=19.0.1.0.0         author=ADHOC SA
+  account_background_post                  v=19.0.1.9.0         author=ADHOC SA
+  account_batch_payment_ux                 v=19.0.1.0.0         author=ADHOC SA
+  account_internal_transfer                v=19.0.1.5.0         author=ADHOC SA
+  account_payment_pro                      v=19.0.3.1.0         author=ADHOC SA
+  account_payment_pro_receiptbook          v=19.0.2.6.0         author=ADHOC SA
+  account_payment_ux                       v=19.0.1.1.0         author=ADHOC SA
+  account_ux                               v=19.0.1.29.0        author=ADHOC SA
+  accountant_internal_transfer             v=19.0.1.0.0         author=ADHOC SA
+  beton_planilla_facturacion               v=19.0.1.0.5         author=OutsourceArg
+  custom_remito                            v=19.0.1.0.0         author=OutsourceArg
+  fleet_maintenance_custom                 v=19.0.1.0.0         author=OutsourceArg/Cesar
+  html_editor                              v=19.0.1.0           author=odoo
+  l10n_ar                                  v=19.0.3.7           author=ADHOC SA
+  l10n_ar_account_reports                  v=19.0.1.21.0        author=ADHOC SA
+  l10n_ar_account_reports_backward_comp    v=19.0.1.0.0         author=ADHOC SA
+  l10n_ar_bank                             v=19.0.1.1.0         author=ADHOC SA
+  l10n_ar_edi                              v=19.0.1.1           author=ADHOC SA
+  l10n_ar_edi_payment_pro                  v=19.0.1.0.0         author=ADHOC SA
+  l10n_ar_edi_ux                           v=19.0.1.9.0         author=ADHOC SA
+  l10n_ar_payment_bundle                   v=19.0.1.13.0        author=ADHOC SA
+  l10n_ar_purchase                         v=19.0.1.2.0         author=ADHOC SA
+  l10n_ar_purchase_stock                   v=19.0.1.1.0         author=ADHOC SA
+  l10n_ar_reports                          v=19.0.1.0           author=ADHOC SA
+  l10n_ar_tax                              v=19.0.1.35.0        author=ADHOC SA,Odoo Community Association (OCA)
+  l10n_ar_tax_backward_compatibility       v=19.0.1.0.0         author=ADHOC SA
+  l10n_ar_ux                               v=19.0.1.13.0        author=ADHOC SA
+  l10n_ar_withholding                      v=19.0.1.0           author=ADHOC SA
+  l10n_latam_check                         v=19.0.1.0.0         author=ADHOC SA
+  l10n_latam_check_ux                      v=19.0.2.2.0         author=ADHOC SA
+  l10n_latam_checkbook                     v=19.0.1.0.0         author=Calyx Servicios S.A.
+  l10n_latam_invoice_document              v=19.0.1.1           author=ADHOC SA
+  purchase_order_analytic_default          v=19.0.1.0.0         author=Outsource
+  purchase_payment_terms_explicit          v=19.0.1.0.0         author=Desarrollo Interno
+  purchase_report_xlsx                     v=19.0.1.2.0         author=OutsourceArg
+  stock_account_ux                         v=19.0.1.4.0         author=ADHOC SA
+  studio_customization                     v=False              author=BETON SRL
+
+--- Módulos core/l10n relevantes instalados -------------------------------------------------------
+  account                                  v=19.0.1.4          
+  account_accountant                       v=19.0.1.1          
+  account_accountant_batch_payment         v=19.0.1.0          
+  account_accountant_fleet                 v=19.0.1.0          
+  account_accountant_ux                    v=19.0.1.16.0       
+  account_add_gln                          v=19.0.1.0          
+  account_analytic_ux                      v=19.0.1.0.0        
+  account_asset                            v=19.0.1.0          
+  account_asset_fleet                      v=19.0.1.0          
+  account_background_post                  v=19.0.1.9.0        
+  account_bank_statement_extract           v=19.0.1.0          
+  account_bank_statement_import            v=19.0.1.0          
+  account_bank_statement_import_camt       v=19.0.1.0          
+  account_bank_statement_import_csv        v=19.0.1.0          
+  account_bank_statement_import_ofx        v=19.0.1.0          
+  account_base_import                      v=19.0.1.0          
+  account_batch_payment                    v=19.0.1.0          
+  account_batch_payment_ux                 v=19.0.1.0.0        
+  account_debit_note                       v=19.0.1.0          
+  account_edi_ubl_cii                      v=19.0.1.0          
+  account_extract                          v=19.0.1.0          
+  account_fiscal_categories                v=19.0.1.0          
+  account_fiscal_categories_fleet          v=19.0.1.0          
+  account_fleet                            v=19.0.1.0          
+  account_followup                         v=19.0.1.1          
+  account_internal_transfer                v=19.0.1.5.0        
+  account_invoice_extract                  v=19.0.1.0          
+  account_invoice_extract_purchase         v=19.0.1.0          
+  account_loans                            v=19.0.1.0          
+  account_online_synchronization           v=19.0.1.0          
+  account_payment                          v=19.0.2.0          
+  account_payment_pro                      v=19.0.3.1.0        
+  account_payment_pro_receiptbook          v=19.0.2.6.0        
+  account_payment_ux                       v=19.0.1.1.0        
+  account_qr_code_sepa                     v=19.0.0.1          
+  account_reports                          v=19.0.1.0          
+  account_reports_cash_basis               v=19.0.1.0          
+  account_ux                               v=19.0.1.29.0       
+  accountant                               v=19.0.1.1          
+  accountant_fleet                         v=19.0.1.0          
+  accountant_hr_expense                    v=19.0.1.0          
+  accountant_internal_transfer             v=19.0.1.0.0        
+  base_automation                          v=19.0.1.0          
+  base_automation_hr                       v=19.0.1.0          
+  l10n_ar                                  v=19.0.3.7          
+  l10n_ar_account_reports                  v=19.0.1.21.0       
+  l10n_ar_account_reports_backward_comp    v=19.0.1.0.0        
+  l10n_ar_bank                             v=19.0.1.1.0        
+  l10n_ar_edi                              v=19.0.1.1          
+  l10n_ar_edi_payment_pro                  v=19.0.1.0.0        
+  l10n_ar_edi_ux                           v=19.0.1.9.0        
+  l10n_ar_payment_bundle                   v=19.0.1.13.0       
+  l10n_ar_purchase                         v=19.0.1.2.0        
+  l10n_ar_purchase_stock                   v=19.0.1.1.0        
+  l10n_ar_reports                          v=19.0.1.0          
+  l10n_ar_reports_simple                   v=19.0.1.0          
+  l10n_ar_stock                            v=19.0.1.0          
+  l10n_ar_tax                              v=19.0.1.35.0       
+  l10n_ar_tax_backward_compatibility       v=19.0.1.0.0        
+  l10n_ar_ux                               v=19.0.1.13.0       
+  l10n_ar_withholding                      v=19.0.1.0          
+  l10n_latam_base                          v=19.0.1.0          
+  l10n_latam_check                         v=19.0.1.0.0        
+  l10n_latam_check_ux                      v=19.0.2.2.0        
+  l10n_latam_checkbook                     v=19.0.1.0.0        
+  l10n_latam_invoice_document              v=19.0.1.1          
+  mrp                                      v=19.0.2.0          
+  mrp_account                              v=19.0.1.0          
+  mrp_account_enterprise                   v=19.0.1.0          
+  mrp_accountant                           v=19.0.1.0          
+  mrp_maintenance                          v=19.0.1.0          
+  mrp_workorder                            v=19.0.1.0          
+  mrp_workorder_hr_account                 v=19.0.1.0          
+  purchase                                 v=19.0.1.2          
+  purchase_accountant                      v=19.0.1.0          
+  purchase_edi_ubl_bis3                    v=19.0.1.0          
+  purchase_mrp                             v=19.0.1.0          
+  purchase_order_analytic_default          v=19.0.1.0.0        
+  purchase_payment_terms_explicit          v=19.0.1.0.0        
+  purchase_report_xlsx                     v=19.0.1.2.0        
+  purchase_requisition                     v=19.0.0.1          
+  purchase_requisition_sale                v=19.0.1.0          
+  purchase_requisition_stock               v=19.0.1.2          
+  purchase_stock                           v=19.0.1.2          
+  sale                                     v=19.0.1.2          
+  sale_account_accountant                  v=19.0.1.0          
+  sale_edi_ubl                             v=19.0.1.0          
+  sale_enterprise                          v=19.0.1.0          
+  sale_expense                             v=19.0.1.0          
+  sale_management                          v=19.0.1.0          
+  sale_mrp                                 v=19.0.1.0          
+  sale_pdf_quote_builder                   v=19.0.1.0          
+  sale_project                             v=19.0.1.0          
+  sale_project_stock                       v=19.0.1.0          
+  sale_project_stock_account               v=19.0.1.0          
+  sale_purchase                            v=19.0.1.0          
+  sale_purchase_project                    v=19.0.1.0          
+  sale_purchase_stock                      v=19.0.1.0          
+  sale_service                             v=19.0.1.0          
+  sale_sms                                 v=19.0.1.0          
+  sale_stock                               v=19.0.1.0          
+  sale_timesheet                           v=19.0.1.0          
+  sale_timesheet_enterprise                v=19.0.0.1          
+  sales_team                               v=19.0.1.1          
+  stock                                    v=19.0.1.1          
+  stock_account                            v=19.0.1.1          
+  stock_account_ux                         v=19.0.1.4.0        
+  stock_accountant                         v=19.0.1.0          
+  stock_barcode                            v=19.0.1.0          
+  stock_barcode_mrp                        v=19.0.1.0          
+  stock_enterprise                         v=19.0.1.0          
+  stock_maintenance                        v=19.0.1.0          
+  stock_sms                                v=19.0.1.0          
+  web_studio                               v=19.0.1.0          
+  web_studio_ai_fields                     v=19.0.0.1          
+
+====================================================================================================
+01D - PARÁMETROS DEL SISTEMA RELEVANTES (ir.config_parameter)
+====================================================================================================
+  account.product_name_similarity_threshold               = 0.9
+  account.use_invoice_terms                               = True
+  base_setup.show_effect                                  = True
+  product.volume_in_cubic_feet                            = 0
+  product.weight_in_lbs                                   = 0
+  sale.async_emails                                       = False
+  sale.default_confirmation_template                      = 23
+  sale.default_invoice_email_template                     = 9
+  sale.invoiced_timesheet                                 = all
+  stock.barcode_separator                                 = ,
