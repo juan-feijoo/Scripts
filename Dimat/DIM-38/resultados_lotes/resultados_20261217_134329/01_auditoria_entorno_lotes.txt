@@ -1,0 +1,19 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - AUDITORÍA DE ENTORNO LOTES / VENCIMIENTOS
+====================================================================================================
+Odoo release: 18.0+e
+DB name     : outsource-argentina-dimat-staging-43997495
+Compañía    : DROGUERIA DIMAT SA (id=1)
+Ubicación   : WH/Stock (id=8)
+
+--- Soporte de vencimientos (product_expiry) ------------------------------------------------------
+  Módulo product_expiry state : installed
+  stock.lot.expiration_date   : True
+  product.template.use_exp    : True
+  stock.lot.ref               : True
+
+--- Lotes y quants con lote existentes en Odoo ----------------------------------------------------
+  Total stock.lot             : 54
+  Quants con lote en WH/Stock : 54 (sum_qty=26851.00)

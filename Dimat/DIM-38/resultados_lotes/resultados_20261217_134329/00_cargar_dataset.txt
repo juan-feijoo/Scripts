@@ -1,0 +1,13 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+00 - DATASET DE STOCK POR PARTIDA / LOTE
+====================================================================================================
+Escrito dataset embebido en: /home/odoo/tmp/dim38_stock_lotes/lotes_stock.json
+Archivo origen    : Por partida (4).xlsx
+Total filas       : 1081
+SKUs únicos       : 846
+Positivos (>0)    : 1081
+Decimales (>0)    : 2
+Partida vacía / . : 2
+Sin vencimiento   : 17

@@ -1,0 +1,574 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - AUDITORÍA DE CRUCE ARCHIVO vs ODOO (DROGUERIA DIMAT SA)
+====================================================================================================
+Archivo fuente     : Saldos de Stock.xls
+Ubicación destino  : WH/Stock (id=8)
+Reglas activas     : SKIP_LOT_TRACKED=True | SKIP_DECIMALS=True | SKIP_ZERO=True | SKIP_NEGATIVES=True
+
+--- Resumen de clasificación (4513 filas) ---------------------------------------------------------
+  IMPORT_OK          : 133
+  SKIP_ZERO          : 1607
+  SKIP_NEGATIVE      : 36
+  SKIP_TRACKING      : 782
+  SKIP_DECIMAL       : 0
+  NOT_FOUND          : 124
+  ARCHIVED           : 1827
+  NOT_STORABLE       : 0
+  DUP_IN_ODOO        : 2
+  DUP_IN_FILE        : 2
+
+  Total unidades a cargar (IMPORT_OK): 16776.0000
+  Productos en ubicación destino NO presentes en archivo (quants de prueba intactos): 0
+
+--- Excluidos por Lote/Serie en Odoo (SKIP_TRACKING) (782 casos) ----------------------------------
+  fila=40   cod='02-00087'           saldo=4000.0     | AGUA DESTILADA P/IRRIG. X 500ML | id=6656 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=84   cod='02FK10CE'           saldo=6.0        | HCV X 30 DET | id=9121 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=85   cod='02FK17CE'           saldo=10.0       | HCV X 25 DET. | id=9120 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=87   cod='03-000010'          saldo=187.0      | OBTURADOR DE JERINGAS - x100u | id=9714 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=105  cod='05-00008'           saldo=2000.0     | TUBO 12X88 SIN ADITIVOS | id=10912 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=117  cod='05-00096'           saldo=2.0        | EMBUDO VIDRIO 7,5CM | id=8642 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=129  cod='06-00009'           saldo=9.0        | GRANULOS A GRANEL X KG | id=9004 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=130  cod='06FK35CE'           saldo=17.0       | Bioline HIV/Syphilis  DUO | id=7824 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=144  cod='08-00005'           saldo=22.0       | AGUJA 25/8 DESC. X100 | id=7455 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=145  cod='08-00006'           saldo=25.0       | AGUJA 16/5 DESC. X 100 | id=7437 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=152  cod='08-00085'           saldo=60.0       | AGUJA HIPODERM EST DESC 25/7 | id=7485 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=155  cod='08FK50'             saldo=4.0        | TB Ag MPT64 RAPID X 25 | id=10596 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=163  cod='10-311'             saldo=2.0        | Capilares LDX 35 ul - 50 unida | id=7958 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=170  cod='1001012'            saldo=1.0        | Alpha-fetoprotein (CLIA) 2x50 | id=7541 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=174  cod='1001020'            saldo=1.0        | Anti-Tg Calibrators 3x2 | id=7650 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=177  cod='1001025'            saldo=1.0        | Anti-TP Calibrators 2x2mL | id=7653 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=178  cod='1001026'            saldo=1.0        | Anti-TP Negative Ctrol 3x2 | id=7654 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=179  cod='1001028'            saldo=1.0        | Anti-TP Positive Ctrol 3x2 | id=7655 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=180  cod='1001030'            saldo=1.0        | Anti-TPO Calibrators 3x2 | id=7656 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=182  cod='1001035'            saldo=1.0        | CA15-3 Calibrators 3x2 | id=7901 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=183  cod='1001036'            saldo=1.0        | CA19-9 Calibrators 3x2 | id=7902 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=184  cod='1001040'            saldo=1.0        | Cancer Antig. 125 (CLIA) 2x50 | id=7945 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=186  cod='1001042'            saldo=1.0        | Cancer Antig. 15-3 (CLIA) 2x50 | id=7946 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=188  cod='1001048'            saldo=1.0        | Carcinoembryonic Antig. (CLIA) 2x50 | id=7963 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=189  cod='1001054'            saldo=1.0        | CEA Calibrators 3x2 | id=8044 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=192  cod='1001079'            saldo=1.0        | Ferritin (CLIA) 2x50 | id=8785 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=193  cod='1001081'            saldo=1.0        | Ferritin Calibrators 3x2 | id=8787 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=194  cod='1001082'            saldo=1.0        | Folate (CLIA) 1x50 | id=8833 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=195  cod='1001084'            saldo=1.0        | Folate Calibrators 3x2 | id=8834 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=198  cod='1001088'            saldo=1.0        | Free T3 Calibrators 3x2 | id=8878 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=199  cod='1001089'            saldo=2.0        | Free T4 Calibrators 3x2 | id=8879 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=200  cod='1001090'            saldo=12.0       | Free Thyroxine (CLIA) 2x50 | id=8881 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=201  cod='1001091'            saldo=1.0        | Free Thyroxine (CLIA) 2x100 | id=8880 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=204  cod='1001097'            saldo=3.0        | Immunoassay Multi Ctrol (L) 3x2 | id=9259 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=205  cod='1001099'            saldo=1.0        | Insulin (CLIA) 2x50 | id=9278 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=212  cod='1001127'            saldo=1.0        | PTH Calibrators 3x2 | id=10156 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=213  cod='1001130'            saldo=1.0        | Reproduc. Hormone Multi Ctrl (H) 6x | id=10197 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=214  cod='1001134'            saldo=1.0        | Reproduc. Hormone Multi Ctrl (L) 6x | id=10198 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=215  cod='1001136'            saldo=1.0        | Sample Diluent 6x8 | id=10253 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=216  cod='1001137'            saldo=1.0        | Sample Diluent 2x30 | id=10252 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=217  cod='1001138'            saldo=1.0        | Substrate Solution 4x115 | id=10479 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=218  cod='1001139'            saldo=2.0        | Substrate Solution 4x75 | id=10480 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=221  cod='1001142'            saldo=1.0        | Testosterone (CLIA) 2x50 | id=10690 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=222  cod='1001144'            saldo=1.0        | Testosterone Calibrators 3x2 | id=10691 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=227  cod='1001156'            saldo=1.0        | Thyroid-Stimul. Hormone (CLIA) 2x50 | id=10715 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=228  cod='1001157'            saldo=1.0        | Thyroid-Stimul. Hormone (CLIA) 2x10 | id=10714 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=229  cod='1001158'            saldo=2.0        | Total Prostate Specific Ag (CLIA) 2 | id=10817 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=231  cod='1001160'            saldo=1.0        | Total PSA Calib.3x2 | id=10819 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=232  cod='1001161'            saldo=1.0        | Total T3 Calib. 3x2 | id=10820 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=233  cod='1001162'            saldo=1.0        | Total T4 Calib. 3x2 | id=10821 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=240  cod='1001173'            saldo=1.0        | TSH Calib. 3x2 | id=10888 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=241  cod='1001175'            saldo=1.0        | Tumor Marker Multi Ctrol (H) 3x5 | id=11091 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=242  cod='1001179'            saldo=2.0        | Tumor Marker Multi Ctrol (L) 3x5 | id=11092 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=245  cod='1001185'            saldo=10.0       | Wash Buffer x10L | id=11215 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=246  cod='1001189'            saldo=1.0        | Free Prostate Specific Ag (CLIA) 2x | id=8876 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=247  cod='1001366'            saldo=2.0        | Toxoplasma gondii IgM (CLIA) 2x50 | id=10828 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=248  cod='1001368'            saldo=4.0        | Toxoplasma gondii IgG (CLIA) 2x50 | id=10827 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=249  cod='1001374'            saldo=2.0        | ToRCH IgG/IgM Negat. Ctrol | id=10812 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=250  cod='1001375'            saldo=2.0        | ToRCH IgG Posit. Ctrol | id=10811 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=251  cod='1001376'            saldo=2.0        | ToRCH IgM Posit. Ctrol | id=10813 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=252  cod='1001453'            saldo=1.0        | Tumor Marker Multi Control II (L) | id=11090 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=253  cod='1001455'            saldo=1.0        | Tumor Marker Multi Control II (H) | id=11089 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=255  cod='1008102'            saldo=17.0       | HDL CHOLEST. FAST (3x30ml-3x10ml) | id=9124 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=256  cod='1008103'            saldo=24.0       | LDL COLEST. MONOF. AA (2x30mL-2x10m | id=9425 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=257  cod='1008104'            saldo=5.0        | FERRITIN TURB. AA (1x30ml-1x10ml) | id=8788 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=258  cod='1008106'            saldo=3.0        | FR LATEX TURB. AA (1x30ml-1x10ml) | id=8864 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=259  cod='1008107'            saldo=7.0        | CREATININA CIN. AA LIQ. (4x36ml+4x9 | id=8405 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=260  cod='1008108'            saldo=16.0       | UREA UV Cinet. AA Liq. (4x36ml+4x9m | id=11115 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=261  cod='1008109'            saldo=4.0        | URICOSTAT ENZIMATICO AA 4X(36 | id=11136 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=262  cod='1008110'            saldo=14.0       | ALP 405 AA LIQ. (2x36ml+2x9ml) | id=7531 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=263  cod='1008111'            saldo=11.0       | GOT UV AA LIQ. (4x36ml+4x9ml) | id=8977 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=264  cod='1008112'            saldo=2.0        | GPT UV AA LIQ. (4x36ml+4x9ml) | id=8988 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=265  cod='1008113'            saldo=3.0        | G-TEST CINET. AA LIQ. (2x36ml+2x9ml | id=8898 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=266  cod='1008114'            saldo=5.0        | LDH-P UV AA LIQ. (2x36ml+2x9ml) | id=9419 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=267  cod='1008115'            saldo=17.0       | BILIRRUBINA TOTAL AA LIQ  (4x35ml+4 | id=7803 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=268  cod='1008116'            saldo=12.0       | BILIRRUBINA DIRECTA AA LIQ  (4x36+4 | id=7796 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=269  cod='1008117'            saldo=7.0        | LACTATE  - (1x35ml-1x7ml) | id=9391 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=270  cod='1008118'            saldo=3.0        | CK-MB NAC UV AA LIQ. (2x35ml+2x7ml+ | id=8271 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=271  cod='1008119'            saldo=11.0       | CK-NAC UV AA LIQ. (4x35ml+4x7ml) | id=8277 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=272  cod='1008120'            saldo=1.0        | CHOLINESTERASE (2x35ml+2x7ml) | id=8147 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=273  cod='1008122'            saldo=5.0        | FER-COLOR AA LIQ. (3x35ml+3x7ml) | id=8782 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=275  cod='1008124'            saldo=4.0        | MICROALBUMINA TURB. AA (2x35ml+2x7m | id=9585 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=276  cod='1008125'            saldo=1.0        | PCR TURB. AA (2x35ml+2x7ml) | id=9855 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=277  cod='1008126'            saldo=4.0        | HbA1c Turb. AA v.2 (2x35ml+2x7ml+2x | id=9102 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=279  cod='1008128'            saldo=2.0        | MAGNESIUM CPZ (3x36ml+3x6ml) | id=9497 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=281  cod='1008142'            saldo=17.0       | AMILASA 405 AA LIQ. (37ml) | id=7551 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=282  cod='1008145'            saldo=4.0        | MG-COLOR AA (37ml) | id=9575 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=283  cod='1008146'            saldo=1.0        | AMMONIA (20ml) | id=7563 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=284  cod='1008147'            saldo=5.0        | ASO latex Turb. AA (12mL+15mL) | id=7705 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=285  cod='1008149'            saldo=1.0        | CREATININA ENZ. AA LIQ. (20ml+10ml) | id=8412 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=286  cod='1008151'            saldo=1.0        | HOMOCYSTEINE (30ml+3ml) | id=9234 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=287  cod='1008156'            saldo=15.0       | ALBUMINA AA  (3x40ml) | id=7499 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=288  cod='1008157'            saldo=17.0       | COLESTAT ENZ. AA LIQ. (6x55ml) | id=8333 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=289  cod='1008158'            saldo=12.0       | GLICEMIA ENZ. AA LIQ. (6x55ml) | id=8953 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=290  cod='1008159'            saldo=16.0       | PROTEINAS TOTALES AA (3x40ml) | id=10136 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=291  cod='1008160'            saldo=11.0       | TG Color GPO/PAP AA LIQ. (6x55ml) | id=10699 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=292  cod='1008161'            saldo=6.0        | PROTI U/LCR (2x55ml) | id=10144 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=294  cod='1008163'            saldo=3.0        | FOSFATEMIA UV AA (55ml) | id=8852 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=299  cod='1009284'            saldo=1.0        | Lipasa AA Liq. (1x20mL+1x12mL) | id=9447 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=305  cod='1009602'            saldo=3.0        | ALP 405 AA LIQ. (8X20ml+2X20ml) | id=7532 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=306  cod='1009603'            saldo=4.0        | AMILASA 405 AA LIQ. (4X20ml) | id=7552 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=307  cod='1009604'            saldo=2.0        | Bilirrubina Directa AA líq (4x50mL+ | id=7797 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=308  cod='1009605'            saldo=10.0       | Bilirrubina Total AA líq (4x50mL+2x | id=7804 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=310  cod='1009608'            saldo=1.0        | CK-MB NAC UV AA líq. (2x50mL+1x20mL | id=8272 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=311  cod='1009609'            saldo=2.0        | CK-NAC UV AA líq.(4x50mL+2x20mL) | id=8278 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=313  cod='1009611'            saldo=1.0        | Creatinina cin líq AA (4x60mL+3x20  | id=8404 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=314  cod='1009613'            saldo=1.0        | Fer Color AA líq.(2x50mL+2x10mL) | id=8779 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=318  cod='1009617'            saldo=3.0        | Glicemia enz.AA líq (6x60mL) | id=8955 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=319  cod='1009619'            saldo=5.0        | GOT UV AA líq.(4x50mL+4x12,5mL) | id=8978 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=320  cod='1009620'            saldo=4.0        | GPT UV AA LIQ (4X50+4X12.5ML) | id=8987 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=323  cod='1009627'            saldo=1.0        | LDL COLEST. MON. AA  (2X60ml+2X20ml | id=9423 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=327  cod='1009632'            saldo=1.0        | TG Color GPO/PAP AA líq.(4x60mL) | id=10702 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=328  cod='1009634'            saldo=2.0        | Urea UV cin. AA líq.(4x60mL+1x60mL) | id=11112 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=329  cod='1009635'            saldo=4.0        | Uricostat enz. AA líq.(3x60mL+3x15m | id=11134 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=330  cod='1009641'            saldo=2.0        | ASO látex Turb. AA(1x12mL+1x15mL) | id=7706 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=331  cod='1009648'            saldo=4.0        | FR látex Turb. AA(1x30mL+1x10mL) | id=8865 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=333  cod='1009656'            saldo=1.0        | Microalbúmina Turb AA (1x50mL+1x10m | id=9583 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=335  cod='1009660'            saldo=7.0        | CMD Buffer Sol. 1x2 L | id=8311 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=337  cod='1009662'            saldo=2.0        | CMD Serum Stand. 2x100mL | id=8313 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=338  cod='1009663'            saldo=2.0        | CMD Urine Stand. 2x100mL | id=8315 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=339  cod='1009665'            saldo=2.0        | CMD Urine Qual. Ctrol. (2x100mL) | id=8314 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=341  cod='1009668'            saldo=1.0        | Lactate (A 20mL+B 4mL) | id=9393 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=343  cod='1009676'            saldo=3.0        | CMD 80 DETERG. (1X2L) | id=8309 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=344  cod='1009677'            saldo=1.0        | CRP HS Turb. AA- CMD(60mL+60mL) | id=8423 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=345  cod='1009693'            saldo=3.0        | AMMONIA (1X20ml) | id=7562 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=346  cod='1009702'            saldo=6.0        | HDL Col Mon. AA v.2 (2x60+2x20mL+Ca | id=9126 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=347  cod='1009711'            saldo=3.0        | D-Dimer Turbitest AA (100 Det) | id=8507 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=348  cod='1009902'            saldo=4.0        | CMD 600 Urine Diluent (125mL) | id=8308 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=349  cod='1009903'            saldo=4.0        | CMD 600 Cleaning Sol.(6x12mL) | id=8306 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=350  cod='1009904'            saldo=10.0       | CMD 600 REAGENT MODULE LT | id=8307 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=354  cod='1021001'            saldo=1.0        | AMILOKIT (25-40 det.) | id=7560 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=370  cod='10446445'           saldo=2.0        | THROMBOREL-S 10XF.10ML | id=10708 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=374  cod='1060091011'         saldo=6.0        | METANOL P/ANALI. EMSURE ACS | id=9568 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=376  cod='1073151'            saldo=22.0       | ASO LATEX - 50 det. | id=7703 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=377  cod='1073152'            saldo=5.0        | ASO LATEX DIRECTO MAXI -150 det. | id=7704 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=385  cod='10CPP'              saldo=8055.0     | TUBO CONICO 10ML 16X100 | id=10982 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=389  cod='1103152'            saldo=53.0       | ARTRITEST DIRECTO - 50 det. | id=7698 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=390  cod='1103153'            saldo=3.0        | ARTRITEST DIRECTO MAXI - 150 d | id=7699 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=391  cod='1103261'            saldo=1.0        | FR LATEX TURBITEST AA  - 40 ml | id=8866 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=392  cod='11051015P'          saldo=400.0      | MICROTUBO 12X50 EDTA 3K | id=9599 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=402  cod='11052608'           saldo=1500.0     | TUBO 13X75 C/CIT NA 3.2% | id=10922 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=419  cod='1116793'            saldo=1.0        | AFINON HBA1C15 CONTROL X 0.5ML | id=7406 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=420  cod='1116795'            saldo=4.0        | AFINION HBA1C15 TESTS | id=7404 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=426  cod='1120001'            saldo=3.0        | BILIRRUBINA - 200 det. | id=7793 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=427  cod='1120002'            saldo=1.0        | BILIRRUBINA STANDARD - 2 x 5 m | id=7800 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=428  cod='1120005'            saldo=3.0        | BILIRRUBINA TOTAL AA 200ml | id=7802 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=429  cod='1120006'            saldo=1.0        | BILIRRUBINA DIRECTA AA - 200 m | id=7795 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=430  cod='1120007'            saldo=46.0       | BILIRRUBINA DIRECTA AA LIQUIDA | id=7798 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=431  cod='1120008'            saldo=72.0       | BILIRRUBINA TOTAL AA LIQUIDA - | id=7805 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=453  cod='1152002'            saldo=1.0        | CA-COLOR AA - 200 ml (4 x 50 m | id=7897 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=454  cod='1152004'            saldo=35.0       | CA COLOR ARSENAZO III AA - 200 | id=7894 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=468  cod='11547'              saldo=2.0        | Albumina VBC c/stand. x 500mL | id=7503 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=514  cod='1220103'            saldo=9.0        | HDL COLESTEROL Rvo. Prec.P/100 det. | id=9133 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=515  cod='1220104'            saldo=7.0        | LDL COLESTEROL Rvo. Precip. | id=9426 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=517  cod='1220114'            saldo=12.0       | COLESTAT ENZ LIQ 400 ML | id=8328 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=518  cod='1220220'            saldo=8.0        | LDL COLEST. MONOF. AA - 80mL | id=9424 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=519  cod='1220222'            saldo=7.0        | COLESTAT ENZ LIQ 2X500mL | id=8327 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=521  cod='1220229'            saldo=19.0       | HDL CHOLEST. FAST 40ML S/CALIB. | id=9125 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=522  cod='1220231'            saldo=5.0        | HDL COL. AA PLUS C/CAL 80ML | id=9128 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=524  cod='1220233'            saldo=20.0       | HDL COLEST. AA FAST 80ML S/CAL | id=9129 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=525  cod='1220239'            saldo=18.0       | HDL COLEST. AA S/CAL 80ML | id=9130 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=547  cod='1260001'            saldo=1.0        | CREATININA  - 130-220 det. | id=8402 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=549  cod='1260362'            saldo=2.0        | CREATININA ENZ. AA LIQ 60ML | id=8411 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=552  cod='1271303'            saldo=5.0        | CK-NAC UV AA 3x20 ml-60 ml | id=8275 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=553  cod='1271351'            saldo=2.0        | CK-NAC UV UNIT. -50 ml | id=8279 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=554  cod='1271352'            saldo=2.0        | CK-MB NAC UV UNIT-19 det X 2,5 | id=8273 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=555  cod='1271353'            saldo=1.0        | CK-NAC UV AA 10 x 20ml | id=8274 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=556  cod='1271354'            saldo=4.0        | CK-MB DS UV UNIT. - 28 det. | id=8269 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=557  cod='1271360'            saldo=27.0       | CK-NAC UV AA LIQ- 120 ml | id=8276 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=558  cod='1271361'            saldo=27.0       | CK-MB NAC UV AA LIQ- 60 Ml | id=8270 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=559  cod='1271553'            saldo=9.0        | CK MB CTROL. 3 NIV- 3x3mL | id=8266 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=561  cod='1277050130'         saldo=18.0       | CUBRE OBJETOS 24X24  X 100U | id=8454 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=564  cod='1277053280'         saldo=170.0      | CUBRE OBJETOS SW-18X18   X100U | id=8470 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=566  cod='1277053295'         saldo=35.0       | CUBRE OBJETOS SW-24X50   X100U | id=8472 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=567  cod='1277053300'         saldo=18.0       | CUBRE OBJETOS SW-24X60   X100U | id=8473 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=568  cod='1277053325'         saldo=9.0        | CUBREOBJETOS 24X32 x 100 u. | id=8485 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=570  cod='1293096'            saldo=26.0       | CHAGATEST ELISA LISADO 96 DET | id=8124 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=572  cod='1293205'            saldo=29.0       | CHAGATEST HAI -96 det. x5 Tít. | id=8127 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=574  cod='1293257'            saldo=15.0       | CHAGATEST ELISA REC. 4ta GEN. | id=8126 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=584  cod='1323152'            saldo=3.0        | FECUNTEST DIRECTO  - 50 det. | id=8770 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=592  cod='1361402'            saldo=52.0       | ALP 405 AA LIQ. - 100 ml | id=7529 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=594  cod='1382321'            saldo=35.0       | FOSFATEMIA UV  AA -100 ml | id=8851 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=595  cod='13X100PP'           saldo=1800.0     | TUBO 13X100 PP | id=10917 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=596  cod='13X75PP'            saldo=8000.0     | TUBO 13X75 PP | id=10950 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=602  cod='1400050'            saldo=1.0        | FRUCTOSAMINA AA LIQ - 100 | id=8883 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=603  cod='1400053'            saldo=1.0        | FRUCTOSAMINA CTROL 2 NIV. | id=8886 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=604  cod='1400060'            saldo=36.0       | GLICEMIA ENZ. AA LIQ.1000ML | id=8954 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=606  cod='1400101'            saldo=2.0        | GLICEMIA ENZ. - 100 ml | id=8949 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=607  cod='1400106'            saldo=1.0        | GLICEMIA ENZ. AA - 250mL | id=8950 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=608  cod='1421402'            saldo=3.0        | GAMMA G-TEST CIN. AA- 60ml (3x20ml) | id=8902 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=610  cod='1421404'            saldo=13.0       | GAMMA G-TEST CIN. AA LIQ x 100ml | id=8900 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=611  cod='1443151'            saldo=2.0        | ALBUMINA BOVINA 30% - 10mL | id=7502 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=613  cod='1443153'            saldo=69.0       | ANTI-AB MONOC. - 10mL | id=7639 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=615  cod='1443155'            saldo=142.0      | ANTI-D (Rho) MONOC. | id=7641 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=616  cod='1443156'            saldo=56.0       | SUERO ANTI HUM. Pol. (Coombs)x 10ml | id=10482 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=618  cod='1453861'            saldo=4.0        | HBA1C V2 TURB. AA 60mL | id=9104 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=622  cod='1474511'            saldo=1.0        | WL 19 RINSE AA - 5 Litros | id=11223 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=623  cod='1474512'            saldo=8.0        | WL 19 LYSE AA - 500 ml | id=11220 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=624  cod='1474513'            saldo=7.0        | WL 19 E-Z CLEANSER AA 100ML | id=11218 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=626  cod='1474515'            saldo=12.0       | WL 19 RINSE AA - 20 Litros | id=11222 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=629  cod='1474521'            saldo=23.0       | WL PROBE CLEANSER 50ML | id=11237 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=630  cod='1474535'            saldo=13.0       | WL DILUENT  5 Litros | id=11235 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=631  cod='1474537'            saldo=27.0       | WL DILUENT 20 LTS | id=11234 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=632  cod='1474539'            saldo=8.0        | WL 19 LYSE  200 ml | id=11219 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=633  cod='1474540'            saldo=8.0        | WL LYSE  500 ml | id=11236 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=634  cod='1475000'            saldo=24.0       | WL-29 D DILUENT  -20 LT | id=11239 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=635  cod='1475001'            saldo=4.0        | WL-29 D DIFF LYSE 4X500ML | id=11238 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=636  cod='1475002'            saldo=11.0       | WL-29 D LH LYSE 4X100ML | id=11240 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=637  cod='1475003'            saldo=26.0       | WL 31 D DILUEN X 20 LT | id=11224 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=638  cod='1475004'            saldo=8.0        | WL 31 LEO I X 4 LT | id=11225 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=639  cod='1475006'            saldo=8.0        | WL 31 LEO II LYSE 4x 500ML | id=11226 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=640  cod='1475008'            saldo=7.0        | WL 31 LEO LH LYSE 4x 500ML | id=11227 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=641  cod='1483254'            saldo=1.0        | HBsAg ELISA - 96 det. | id=9107 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=642  cod='1483255'            saldo=1.0        | HEPATITIS B (Anti HBc) ELISA 96 DET | id=9164 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=648  cod='1492360'            saldo=15.0       | FER-COLOR AA LIQ.- 120 ml | id=8783 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=650  cod='14FK20'             saldo=40.0       | ROTA/ADENO X 20 DET | id=10226 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=659  cod='1503151'            saldo=52.0       | ANTIG. FEBRILES/BRUCELLA (Hudd | id=7664 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=661  cod='1513261'            saldo=4.0        | IgA TURBITEST AA  -65 ml | id=9247 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=662  cod='1513262'            saldo=1.0        | IgG TURBITEST AA  -65 ml | id=9251 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=663  cod='1513263'            saldo=1.0        | IgM TURBITEST AA  -65 ml | id=9252 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=664  cod='1513266'            saldo=5.0        | MICROALBUMINA TURB. AA -60 Ml | id=9584 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=666  cod='1521303'            saldo=1.0        | LDH-P UV AA -60 ml (3 x 20mL) | id=9418 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=667  cod='1521304'            saldo=17.0       | LDH-P UV AA LIQUIDA -100 ml | id=9421 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=671  cod='155C'               saldo=4.0        | HISOPO PLAST Y RAYON TUBO x100 u. | id=9194 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=672  cod='1580001'            saldo=1.0        | MG-COLOR AA - 100 ml (2 x 50 m | id=9574 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=673  cod='1593151'            saldo=66.0       | MONOSLIDE - 100 det. | id=9628 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=677  cod='160C'               saldo=7.0        | Hisopo aluminio y pta rayón, tubo x | id=9176 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=679  cod='1671096'            saldo=3.0        | HTLV I + II  ELISA RECOMB. | id=9240 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=681  cod='167KS01'            saldo=11220.0    | HISOPO PLAST+RAYON EST, IND | id=9196 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=683  cod='1683152'            saldo=88.0       | PCR LATEX DIRECTO - 50 det. | id=9852 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=684  cod='1683155'            saldo=14.0       | PCR LATEX DIRECTO MAXI - 150 d | id=9853 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=685  cod='1683263'            saldo=6.0        | CRP HS TURBIT. AA -MULTI (30ML+30ML | id=8424 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=686  cod='1683267'            saldo=4.0        | PCR TURBITEST 1X50 + 1X10 | id=9856 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=687  cod='1690001'            saldo=2.0        | PROTI 2  - (Biuret 500 ml +Alb | id=10141 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=689  cod='1690007'            saldo=31.0       | PROTI  U/LCR - 100 ml (100 det | id=10143 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=690  cod='1690008'            saldo=9.0        | ALBUMINA AA  - 720 ml (6 x 120 | id=7498 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=691  cod='1690009'            saldo=10.0       | PROTEINAS TOTALES  AA  - 720 m | id=10134 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=692  cod='1690011'            saldo=10.0       | WL CHECK CHAGAS - 25 det. | id=11228 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=697  cod='1691810'            saldo=1.0        | WL CHECK HBsAg 25 DET | id=11229 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=699  cod='1705001'            saldo=87.0       | SOLUPLASTIN (10 x 2 ml) - 100 | id=10379 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=700  cod='1705002'            saldo=58.0       | APTTest - 150 det. | id=7692 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=701  cod='1705003'            saldo=30.0       | SOLUPLASTIN (8 x 8 ml) 320 d | id=10381 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=702  cod='1705004'            saldo=26.0       | APTTest ELLAGICO - 150 det. | id=7693 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=703  cod='1705005'            saldo=7.0        | SOLUPLASTIN (10x 4 ml) 320 d | id=10380 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=704  cod='1705006'            saldo=3.0        | FIBRINOGENO - 100 det. | id=8793 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=706  cod='1705008'            saldo=10.0       | COR CLEANSER (6X30ML) | id=8391 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=707  cod='1705009'            saldo=2.0        | TIEMPO DE TROMBINA - 60 ó 90 d | id=10716 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=710  cod='1705027'            saldo=6.0        | PROTHROMBIN TIME PLUS 10X4 | id=10140 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=713  cod='170KS01.US'         saldo=6.0        | HISOPO ALUMINIO Y PTA. MIN X 100 | id=9177 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=717  cod='1723452'            saldo=5.0        | SIFILIS ELISA RECOMB. (v.4.0 96 DET | id=10304 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=719  cod='1743201'            saldo=24.0       | TOXOTEST HAI - 80 det. | id=10829 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=723  cod='1751002'            saldo=1.0        | TRANSAMINASAS GOT 200 - 200 de | id=10834 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=725  cod='1752360'            saldo=77.0       | GOT (AST) UV AA LIQ. | id=8973 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=727  cod='1761002'            saldo=1.0        | TRANSAMINASAS GPT 200 - 200 Dt | id=10835 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=729  cod='1762360'            saldo=64.0       | GPT (ALT) UV AA LIQ. | id=8983 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=731  cod='1780105'            saldo=1.0        | TG Color GPO/PAP AA (4x50ml) 200ml | id=10697 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=733  cod='1780111'            saldo=2.0        | TG Color GPO/PAP AA LIQ. 100ml | id=10700 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=734  cod='1780112'            saldo=25.0       | TG Color GPO/PAP AA LIQ. 400ml | id=10701 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=743  cod='18011'              saldo=1.0        | Multicalibrador - 5x5 ml | id=9648 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=752  cod='1810050'            saldo=7.0        | UREA COLOR 2 R - 500 det. | id=11108 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=753  cod='1810054'            saldo=17.0       | UREASA x 100 -7 ml (100 dt.) | id=11120 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=754  cod='1810055'            saldo=2.0        | UREASA x 500 -35 ml (500 dt.) | id=11121 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=755  cod='1810057'            saldo=26.0       | UREMIA RVOS 1 y 2 P/100 dt. - Rvos | id=11124 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=756  cod='1810058'            saldo=5.0        | UREMIA RVOS 1 y 2 P/500 dt. - Rvos | id=11125 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=757  cod='1810061'            saldo=2.0        | UREASA 6 x500 - 6 x 35ml (3000 dt.) | id=11119 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=759  cod='1810323'            saldo=6.0        | UREA UV Cinét. AA - 200 ml | id=11114 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=760  cod='1810324'            saldo=23.0       | UREA UV Cinét. AA LIQ. 500mL | id=11117 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=761  cod='1810328'            saldo=26.0       | UREA UV Cinét AA LIQ. 1000ML | id=11113 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=764  cod='1840105'            saldo=1.0        | URICOSTAT ENZ. AA - 200mL | id=11131 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=766  cod='1840107'            saldo=8.0        | URICOSTAT ENZ. AA LIQ. 250ML | id=11133 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=767  cod='1840110'            saldo=13.0       | URICOSTAT ENZ AA LIQ X 500ML | id=11129 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=768  cod='1853151'            saldo=316.0      | V.D.R.L. test - 250 det. | id=11141 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=769  cod='1853154'            saldo=5.0        | RPR SLIDE TEST - 250 det. | id=10229 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=771  cod='1863151'            saldo=4.0        | ANTIG. FEBRILES/SALMONELLA (Wi | id=7666 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=772  cod='1890552'            saldo=4.0        | ANTICOAG. G  -6 fr x 50mL | id=7661 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=773  cod='1895002'            saldo=1.0        | ANTICOAG. TP -6 fr x 50mL | id=7662 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=774  cod='1898552'            saldo=3.0        | ANTICOAG. W -6 fr x 50mL | id=7663 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=782  cod='1913261'            saldo=2.0        | Calibrador Prot. Nv. Alt. Turb. AA  | id=7929 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=784  cod='1913264'            saldo=3.0        | FR CALIBRADOR TURB. AA - 1x1 ML | id=8863 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=785  cod='1913266'            saldo=4.0        | MICROALBUMINA CALIB. TURB. 1X2 ML | id=9581 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=787  cod='1913268'            saldo=1.0        | Calibrador Prot. Nv. Alt. Turb. AA  | id=7930 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=788  cod='1918005'            saldo=23.0       | CALIBRADOR "A" Plus- 2 x 3 Ml | id=7924 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=791  cod='1920140'            saldo=135.0      | URINE STRIP - 10 Parám.- | id=11137 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=796  cod='193-000'            saldo=1.0        | ID NOW COVID-19  2.0 X24 DET | id=9243 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=797  cod='1933151'            saldo=7.0        | ANTIG. FEBRILES/CTRLES - 2x2 ML | id=7665 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=798  cod='1933261'            saldo=5.0        | CONTROL INMUN. N1 TURB. AA 1x1 ML | id=8381 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=799  cod='1933262'            saldo=3.0        | CONTROL INMUN. N2 TURB. AA 1x1 ML | id=8383 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=800  cod='1933264'            saldo=4.0        | CONTROL INMUN. N1 TURB. AA 2X2ML | id=8382 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=801  cod='1933265'            saldo=3.0        | CONTROL INMUN. N2 TURB. AA 2X2ML | id=8384 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=802  cod='1933266'            saldo=8.0        | MICROALBUMINA CTRL. 2 NIV. TURB. AA | id=9582 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=803  cod='1937001'            saldo=22.0       | Plasma Control Normal 6x1 ml | id=10006 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=804  cod='1937002'            saldo=20.0       | Plasma Control Patologic 6x1ml | id=10007 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=809  cod='1937262'            saldo=4.0        | PCR CONTROL N TURBITEST 1X2ML | id=9850 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=810  cod='1937553'            saldo=41.0       | STANDATROL S-E 2 NIV. | id=10457 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=813  cod='1958001'            saldo=1.0        | SOLUCION DESPROTEINIZANTE - 3 X 125 | id=10371 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=814  cod='1958003'            saldo=3.0        | SOLUCION LIMPIEZA SE 500mL | id=10376 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=816  cod='1979002'            saldo=7.0        | TW AA - 2 x 5 ml | id=11093 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=817  cod='1999551'            saldo=19.0       | NOION - 5 Lts. | id=9679 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=821  cod='1999701'            saldo=6.0        | REACTIVO HEMOLIZANTE 500ML | id=10172 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  fila=822  cod='1999702'            saldo=9.0        | HBA1C CTROL. TURB. AA -2 x 1ml | id=9096 tracking=lot uom=Units cur_qty=0.0 | tracking=lot (requiere lote/serie)
+  ... (482 más, ver CSV de auditoría)
+
+--- Excluidos por Decimales (SKIP_DECIMAL) (0 casos) ----------------------------------------------
+
+--- No encontrados con SALDO > 0 (CRÍTICO) (37 casos) ---------------------------------------------
+  fila=219  cod='1001140'            saldo=1.0        | SYSTEM DETECTION SOLUTION | - | 
+  fila=220  cod='1001141'            saldo=1.0        | System Wash Solution (4x20ml) | - | 
+  fila=653  cod='15-31'              saldo=3.0        | PINZA DISECCION METALICA X13CM | - | 
+  fila=964  cod='2000165908'         saldo=2.0        | FORMOL 40% (Est. con Met) p.a. x LT | - | 
+  fila=1002 cod='2000180903'         saldo=2.0        | AZUL BRILLANTE DE CRESILO (Solución | - | 
+  fila=1425 cod='4255102'            saldo=1.0        | PC SIN MONITOR EQ. MINDRAY (CLIA) U | - | 
+  fila=1429 cod='4280530'            saldo=1.0        | CMD 800i | - | 
+  fila=1516 cod='4900222'            saldo=1.0        | UPS 5000-6000A (CMD-CLIA) | - | 
+  fila=1517 cod='4999200'            saldo=1.0        | IMPRESORA | - | 
+  fila=1518 cod='4999980'            saldo=1.0        | MONITOR LCD TOUCHSCREEN | - | 
+  fila=1672 cod='7105-1'             saldo=75.0       | PORTAOBJETO FROSTED 7105-1 X 50 | - | 
+  fila=1906 cod='9266'               saldo=3.0        | CEFIDEROCOL X 50 d. | - | 
+  fila=1915 cod='9303059'            saldo=1.0        | TUBO POLIEST. 13X75mm X 500 un. | - | 
+  fila=1970 cod='A07095'             saldo=1.0        | LEVINE (EMB) AGAR 50ml x 6 | - | 
+  fila=2052 cod='AG30GEURO'          saldo=1.0        | AGUJA 30G X 1/2 13X3 X 100 u | - | 
+  fila=2626 cod='BUFFER PH10CI'      saldo=6.0        | BUFFER PH 1000 COD/COLOR AZUL | - | 
+  fila=3192 cod='FISIOX100 BRAUN'    saldo=17200.0    | FISIOLOGICA X100 ML SACHET | - | 
+  fila=3193 cod='FISIOX500BRAUN'     saldo=6600.0     | FISIOLOGICA X 500ML | - | 
+  fila=3259 cod='GL-123.252.01'      saldo=1.0        | PIPETA VOLUMETRICA 2 AFOROS x 1mL | - | 
+  fila=3260 cod='GL-123.252.02'      saldo=2.0        | PIPETA VOLUMETRICA 2 AFOROS X 2mL | - | 
+  fila=3261 cod='GL-123.252.02A'     saldo=2.0        | PIPETA VOLUMETRICA 2 AFOROS X 3mL | - | 
+  fila=3262 cod='GL-123.252.03'      saldo=5.0        | PIPETA VOLUMETRICA 2 AFOROS X5mL | - | 
+  fila=3313 cod='GUANTES N XL'       saldo=10.0       | GUANTE DE NITRILO XL x100u | - | 
+  fila=3460 cod='JER03EU'            saldo=500.0      | JERINGA DESC EST 3CC S/AG | - | 
+  fila=3461 cod='JER05EU'            saldo=3200.0     | JERINGA DESC EST 5CC. S/ AG | - | 
+  fila=3463 cod='JER20EU'            saldo=2500.0     | JERINGA DESC EST 20 CC S/AG | - | 
+  fila=3526 cod='KS-JL10'            saldo=40.0       | ANSA CALIBRADA 10UL ESTERIL X 20U | - | 
+  fila=3536 cod='KS050K2E/SST'       saldo=10.0       | TUBO CARESTAINER VACIO PET 13X100 C | - | 
+  fila=3605 cod='LOFRIC 40CH10'      saldo=1000.0     | LoFric Origo Nel 40cm CH10 | - | 
+  fila=3606 cod='LOFRIC OP30CH08'    saldo=4200.0     | LoFric Origo Paed 30cm CH08 P | - | 
+  fila=3607 cod='LOFRIC OP30CH12'    saldo=8400.0     | LoFric Origo Paed 30cm CH12 P | - | 
+  fila=3608 cod='LOFRIC OT40CH10'    saldo=1200.0     | LoFric Origo Tie 40cm CH10 | - | 
+  fila=3611 cod='LOFRICHKN20CH10'    saldo=1140.0     | LoFric H-K Nel 20cm CH10 | - | 
+  fila=4025 cod='RE-4624'            saldo=25.0       | OBTURADOR DE JERINGA EST. X 100 u | - | 
+  fila=4070 cod='ROLLO  50X30'       saldo=175.0      | ROLLO TERMICO 57MM X 30MTS | - | 
+  fila=4134 cod='SOL.RINGE.BRAUN'    saldo=4800.0     | SOL. RINGER C/LACTATO 500ML | - | 
+  fila=4313 cod='TIM_DIG_8905'       saldo=2.0        | TIMER DT-012 DIGITAL 100hs | - | 
+
+--- No encontrados con SALDO <= 0 (87 casos) ------------------------------------------------------
+  fila=13   cod='00067'              saldo=0.0        | AGUJA 40/7 X 100 | - | 
+  fila=15   cod='00082'              saldo=0.0        | COMPL. MYCOFAST REVOLUTION 2 X 25 | - | 
+  fila=20   cod='002581'             saldo=0.0        | GC II REST.MINI KIT 21 | - | 
+  fila=80   cod='021095'             saldo=0.0        | KLEPP EXACT SILICONA LIGHT BODY NOR | - | 
+  fila=81   cod='0217491'            saldo=0.0        | KLEPP AGUJAS DENTALES EST. CORTA X1 | - | 
+  fila=82   cod='0217492'            saldo=0.0        | KLEPP AGUJAS DENTALES EST. INTERME  | - | 
+  fila=93   cod='030003'             saldo=0.0        | YESO PIEDRA VERDE X 3KG | - | 
+  fila=121  cod='05-0030'            saldo=0.0        | TUBO 3.2%C/NA PARA 1ML | - | 
+  fila=125  cod='0555'               saldo=0.0        | VIDRIO RELOJ 6 CM | - | 
+  fila=127  cod='05869'              saldo=0.0        | TEST PACK BOWIE & DICK | - | 
+  fila=141  cod='07-00081'           saldo=0.0        | CIM COLISTIN 0.016-256 X 30 | - | 
+  fila=274  cod='1008123'            saldo=0.0        | UIBC/TIBC AA líq (A 1x35mL-B 1xmL - | - | 
+  fila=278  cod='1008127'            saldo=0.0        | TRF Turbitest AA (A 1x35mL-B 1x7mL) | - | 
+  fila=381  cod='10736398.'          saldo=0.0        | EPOC READER | - | 
+  fila=434  cod='1133060001'         saldo=0.0        | BACTIDENT COAGULASA PLASMA DE CONEJ | - | 
+  fila=436  cod='1148260001'         saldo=0.0        | CHLORINE TEST KIT, 025-15 X400 TEST | - | 
+  fila=437  cod='1149780001'         saldo=0.0        | TEST CLORO LIBRE C/REACT LIQ. DPD | - | 
+  fila=496  cod='1179270001'         saldo=0.0        | TEST ARSENICO 0.005-0.010-0.025-0.0 | - | 
+  fila=579  cod='13-000842'          saldo=0.0        | JERINGA DESC EST 1CC TUB S/AG | - | 
+  fila=776  cod='190/02'             saldo=0.0        | PIPETEADOR AZUL P/PIPETAS 0-2ML | - | 
+  fila=777  cod='190/10'             saldo=0.0        | PIPETEADOR VERDE P/PIPETAS 0-10ML | - | 
+  fila=778  cod='190/25'             saldo=0.0        | PIPETEADOR ROJO P/PIPETAS 0-25ML | - | 
+  fila=792  cod='1920141'            saldo=0.0        | Urine Strip (200 det) | - | 
+  fila=808  cod='1937005'            saldo=0.0        | COAGULATION CONTROL P 2X1ML | - | 
+  fila=840  cod='1999745.'           saldo=0.0        | SET DE FRASCOS CMD 20ML X20U | - | 
+  fila=1033 cod='2000938405'         saldo=0.0        | /POTASIO CARBONATO p.a. (A.C.S.) x  | - | 
+  fila=1049 cod='2000945608'         saldo=0.0        | ACIDO CLORHIDRICO Soluc. 10% V/V x  | - | 
+  fila=1117 cod='2000968106'         saldo=0.0        | ALUMINIO SULFATO 18-H2O p.a. x 250  | - | 
+  fila=1144 cod='2000978006'         saldo=0.0        | CALCIO CARBONATO PRECIPITADO p.a. x | - | 
+  fila=1156 cod='2000982608'         saldo=0.0        | /SODIO HIDROXIDO p.a.  (PERLAS) x 1 | - | 
+  ... (57 más, ver CSV de auditoría)
+
+--- Archivados / No almacenables / Duplicados (1831 casos) ----------------------------------------
+  fila=2    cod='LEVOTIROX 100'      saldo=0.0        | LEVOTIROXINA COMP 100MG X50 | id=6977 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6977]
+  fila=3    cod='LEVOTIROX 50'       saldo=0.0        | LEVOTIROXINA COMP 50MG X50 | id=6981 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6981]
+  fila=6    cod='SERTRALINA 50.'     saldo=0.0        | SERTRALINA COMP 50MG | - | Código repetido 2 veces en archivo
+  fila=7    cod='0002'               saldo=0.0        | ELECTRODO DE SODIO | id=8631 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8631]
+  fila=22   cod='0114-9026'          saldo=0.0        | BENZODIACEPINA STRIP X 25 DET | id=7785 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7785]
+  fila=24   cod='0114-9194'          saldo=0.0        | COVID+INFLUENZA COMBO A/B X20 | id=8400 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8400]
+  fila=28   cod='0140977099'         saldo=0.0        | PROBETA PLASTICA x 2000 ML | id=10108 tracking=none uom=Units cur_qty=None | Producto archivado id=[10108]
+  fila=32   cod='02-.00362'          saldo=0.0        | KETOROLAC AMP 30MG X 1ML | id=6944 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6944]
+  fila=35   cod='02-00012'           saldo=0.0        | DEXAMETASONA  AMP 8MG | id=6813 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6813]
+  fila=36   cod='02-00034'           saldo=0.0        | FENITOINA AMP 100MG | id=6871 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6871]
+  fila=38   cod='02-00079'           saldo=0.0        | OCITOCINA AMP 10UL | id=7050 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7050]
+  fila=41   cod='02-00092'           saldo=0.0        | DEXAMETASONA AMP 8MG X 2ML | id=6814 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6814]
+  fila=42   cod='02-00094'           saldo=0.0        | FUROSEMIDA 20MG X 2 ML | id=6887 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6887]
+  fila=43   cod='02-00107'           saldo=0.0        | ADENOSINA | id=6648 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6648]
+  fila=44   cod='02-00121'           saldo=0.0        | METOCLOPRAMIDA AMP 10MG X 2ML | id=7022 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7022]
+  fila=45   cod='02-00154'           saldo=0.0        | DICLOFENAC | id=6829 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6829]
+  fila=46   cod='02-00160'           saldo=0.0        | ACETILCIS. 600 MG X 10 TAB EF | id=6638 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6638]
+  fila=48   cod='02-00181'           saldo=0.0        | ATORVASTATINA 20MG COMP | id=6710 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6710]
+  fila=51   cod='02-00206'           saldo=0.0        | HIOSCINA AMP | id=6921 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6921]
+  fila=52   cod='02-00232'           saldo=0.0        | IPRATROPIO BROM. AEROSOL 20 MC | id=6938 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6938]
+  fila=53   cod='02-00248'           saldo=0.0        | BETAMETASONA GOTAS X15ML | id=6724 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6724]
+  fila=54   cod='02-00250'           saldo=0.0        | GLICERINA PURA | id=8958 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8958]
+  fila=55   cod='02-00258'           saldo=0.0        | HIOSCINA BUTIESCOPOLAMINA | id=6923 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6923]
+  fila=56   cod='02-00265'           saldo=0.0        | OCITOCINA AMP 5 UI C/FRIO | id=7051 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7051]
+  fila=57   cod='02-00307'           saldo=0.0        | OCITOCINA AMP 10UI C/FRIO | id=7049 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7049]
+  fila=58   cod='02-00323'           saldo=0.0        | QUETIAPINA COMP 25MG | id=7097 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7097]
+  fila=59   cod='02-00340'           saldo=0.0        | LABETALOL 5MG X 10 AMP | id=6950 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6950]
+  fila=60   cod='02-00343'           saldo=0.0        | LABETALOL COMP 200 mg | id=6952 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6952]
+  fila=61   cod='02-00369'           saldo=0.0        | CIPROFLOXACINA SACHET 200MG | id=6775 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6775]
+  fila=64   cod='02-00390'           saldo=0.0        | CIPROFLOXACINA SACHET 100MG | id=6773 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6773]
+  fila=65   cod='02-00396'           saldo=0.0        | LIDOCAINA F/A 1% S/E 20ML | id=6983 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6983]
+  fila=67   cod='02-00445'           saldo=0.0        | MICROSCOPIO BINOCULAR XSZ 107 | id=7222 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7222]
+  fila=68   cod='02-00450'           saldo=0.0        | CLINDAMICINA AMP 600MG | id=6784 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6784]
+  fila=70   cod='02-00470'           saldo=0.0        | HIDROGENO PEROXIDO 30% (100 Vo | id=9168 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9168]
+  fila=72   cod='02-00508'           saldo=0.0        | CLOBAZAM 10MG X 60 COMP KARDIU | id=6792 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6792]
+  fila=73   cod='02-00512'           saldo=0.0        | RISPERIDONA COMP 1MG | id=7106 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7106]
+  fila=74   cod='02-00527'           saldo=0.0        | AMITRIPTILINA COMP 25MG | id=6675 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6675]
+  fila=75   cod='02-00567'           saldo=0.0        | SOLUCION CLORURO DE SODIO 0,9% | id=7138 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7138]
+  fila=76   cod='02-00599'           saldo=0.0        | VANCOMICINA F/A 1000MG | id=7175 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7175]
+  fila=77   cod='02-00601'           saldo=0.0        | BUDESONIDA 100MG GOTAS | id=6736 tracking=lot uom=Units cur_qty=None | Producto archivado id=[6736]
+  fila=78   cod='02-00880'           saldo=0.0        | TUBO ENDOT. 8.0MM (32fr) C/BAL | id=11010 tracking=none uom=Units cur_qty=None | Producto archivado id=[11010]
+  fila=79   cod='0200780434'         saldo=0.0        | CAMPANITAS DURHAM x50 | id=7942 tracking=none uom=Units cur_qty=None | Producto archivado id=[7942]
+  fila=88   cod='03-00007'           saldo=0.0        | DESCARTADOR DE AGUJAS E-200 BA | id=8541 tracking=none uom=Units cur_qty=None | Producto archivado id=[8541]
+  fila=90   cod='03-00028'           saldo=0.0        | JERINGA 10ML | id=9294 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9294]
+  fila=92   cod='03-00102'           saldo=0.0        | GUIA P/ADM SOL MICRO T/V17P | id=9069 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9069]
+  fila=96   cod='04-00002'           saldo=0.0        | C | id=7881 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7881]
+  fila=97   cod='04-00005'           saldo=0.0        | C | id=7882 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7882]
+  fila=98   cod='04-00006'           saldo=0.0        | CATETER  INTRAV. Nº18 X 100 | id=8005 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8005]
+  fila=99   cod='04-00031'           saldo=0.0        | CATETER INTRAV. N°20 X 100 | id=8002 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8002]
+  fila=100  cod='04-00032'           saldo=0.0        | CATETER INTRAV. N°22 X 100 | id=8004 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8004]
+  fila=101  cod='04-00040'           saldo=0.0        | C | id=7883 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7883]
+  fila=102  cod='04-00158'           saldo=0.0        | CATETER INTRAV. N°20 X 100 | id=8003 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8003]
+  fila=104  cod='04FK20'             saldo=0.0        | H. PYLORI AG X 20 DET | id=9087 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9087]
+  fila=107  cod='05-00016'           saldo=0.0        | TUBOS KHAN | id=11082 tracking=lot uom=Units cur_qty=None | Producto archivado id=[11082]
+  fila=111  cod='05-00051'           saldo=0.0        | TUBO ENDOT N 9 36FR C/BALON | id=11009 tracking=none uom=Units cur_qty=None | Producto archivado id=[11009]
+  fila=112  cod='05-00058'           saldo=0.0        | TUBO NA-CITRA. 0.3ML 13X75 | id=11036 tracking=lot uom=Units cur_qty=None | Producto archivado id=[11036]
+  fila=113  cod='05-00065'           saldo=0.0        | DISPETTE MICRO GRAD | id=8607 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8607]
+  fila=114  cod='05-00071'           saldo=0.0        | TUBO 13X75 C/NA-CITRATO 3.8% 2 | id=10938 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10938]
+  fila=116  cod='05-00093'           saldo=0.0        | BURETA VIDRIO 50ML C/ROBINET | id=7874 tracking=none uom=Units cur_qty=None | Producto archivado id=[7874]
+  fila=118  cod='05-00097'           saldo=0.0        | EMBUDO VIDRIO 10CM | id=8641 tracking=none uom=Units cur_qty=None | Producto archivado id=[8641]
+  fila=119  cod='05-00104'           saldo=0.0        | TUBO ENDOT.5.0MM(20FR) C/BALON | id=11011 tracking=none uom=Units cur_qty=None | Producto archivado id=[11011]
+  fila=120  cod='05-00180'           saldo=0.0        | TUBO ENDOT 7.0MM (28FR) C/BALO | id=11004 tracking=none uom=Units cur_qty=None | Producto archivado id=[11004]
+  fila=123  cod='050251'             saldo=0.0        | TROMBOPLASTINA 10X10ML | id=10880 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10880]
+  fila=124  cod='050355'             saldo=0.0        | CLORURO DE CALCIO 0.025 10X10 | id=8296 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8296]
+  fila=126  cod='0556'               saldo=0.0        | VIDRIO RELOJ 8CM | id=11197 tracking=none uom=Units cur_qty=None | Producto archivado id=[11197]
+  fila=131  cod='07-00007'           saldo=0.0        | CEFOXITINA CART. X 50 | id=8076 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8076]
+  fila=132  cod='07-00011'           saldo=0.0        | ERITROMICINA CART. X 50 | id=8708 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8708]
+  fila=133  cod='07-00012'           saldo=0.0        | GENTAMICINA CART. X 50 | id=8942 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8942]
+  fila=134  cod='07-00013'           saldo=0.0        | GENTAMICINA 120UG X 50 | id=8941 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8941]
+  fila=135  cod='07-00015'           saldo=0.0        | MEROPENEM CART. X 50 | id=9563 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9563]
+  fila=136  cod='07-00019'           saldo=0.0        | T.M.S. CART. X 50 | id=10562 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10562]
+  fila=137  cod='07-00026'           saldo=0.0        | GENTAMICINA 120 UG | id=8938 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8938]
+  fila=138  cod='07-00035'           saldo=0.0        | AMICACINA CART .X 50 | id=7549 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7549]
+  fila=139  cod='07-00037'           saldo=0.0        | PIPER+TAZOB X 50 | id=9889 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9889]
+  fila=140  cod='07-00080'           saldo=0.0        | BOLSA DE GRANULOS 500GR | id=7842 tracking=none uom=Units cur_qty=None | Producto archivado id=[7842]
+  fila=143  cod='08-00001'           saldo=0.0        | AGUJA 25/8 DESC. X 100 | id=7449 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7449]
+  fila=149  cod='08-00041'           saldo=0.0        | DESCART. 4 LT DE AGUJ. | id=8530 tracking=none uom=Units cur_qty=None | Producto archivado id=[8530]
+  fila=150  cod='08-00043'           saldo=0.0        | DESCARTA 2L | id=8532 tracking=none uom=Units cur_qty=None | Producto archivado id=[8532]
+  fila=151  cod='08-00044'           saldo=0.0        | AGUJA 25/5 DESC. X 100 | id=7443 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7443]
+  fila=153  cod='08-00099'           saldo=0.0        | AGUJA EPIDURAL -tuohy- 16G 3 1 | id=7473 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7473]
+  fila=154  cod='08-00102'           saldo=0.0        | DESCARTADOR AGUJA 2 LITROS | id=8535 tracking=none uom=Units cur_qty=None | Producto archivado id=[8535]
+  fila=156  cod='09-00002'           saldo=0.0        | MICRAL TEST MICROALBUMINURIA | id=9580 tracking=lot uom=Units cur_qty=None | Producto archivado id=[9580]
+  fila=157  cod='1'                  saldo=0.0        | CK NAC LIQUID PLUS | id=8268 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8268]
+  fila=158  cod='10 GST'             saldo=0.0        | CAT. DRENAJE TORAX C/TROCAR 10 | id=7986 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7986]
+  fila=159  cod='10-00001'           saldo=0.0        | CASSETTES PLASTICOS CON TAPA . | id=7985 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7985]
+  fila=160  cod='10-00002'           saldo=0.0        | CASSETTES DE INCLUSION CON TAP | id=7979 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7979]
+  fila=161  cod='10-00003'           saldo=0.0        | ROTAVIRUS EN CASSETTE | id=10228 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10228]
+  fila=162  cod='10-00012'           saldo=0.0        | GEL BASE 1KG | id=8929 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8929]
+  fila=164  cod='10-990'             saldo=0.0        | Cassette Colesterol Total+HDL+ | id=7976 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7976]
+  fila=352  cod='10174'              saldo=0.0        | TUBO 13X75 3,5ml GEL+ACT. | id=10918 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10918]
+  fila=353  cod='101S-92D'           saldo=0.0        | BOLSA DOBLE 450ML/30ML EN DERI | id=7846 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7846]
+  fila=356  cod='1021403'            saldo=0.0        | AMILASA 405 CINET. AA - 30 | id=7555 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7555]
+  fila=362  cod='10311536'           saldo=0.0        | SERODIA TP-PA 5X20 | id=10281 tracking=lot uom=Units cur_qty=None | Producto archivado id=[10281]
+  fila=364  cod='104'                saldo=0.0        | GIEMSA X LT+ ESTAB. 60ML | id=8945 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8945]
+  fila=365  cod='10445979'           saldo=0.0        | D-DIMER Kit 150 test | id=8506 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8506]
+  fila=372  cod='105110'             saldo=0.0        | CALCIO COLOR PLUS ARS. III x 100ml | id=7917 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7917]
+  fila=379  cod='10736382'           saldo=0.0        | EPOC BGEM TEST CARDS CREA & CH | id=8677 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8677]
+  fila=380  cod='10736398'           saldo=0.0        | EPOC READER &POWER SUPPLY | - | IDs en Odoo: [7259, 7260]
+  fila=383  cod='1075535000'         saldo=0.0        | EXTRAN MA 02 NEUTRO | id=8765 tracking=lot uom=Units cur_qty=None | Producto archivado id=[8765]
+  fila=388  cod='11003'              saldo=0.0        | ACIDO VAINILLIN MANDELICO | id=7394 tracking=lot uom=Units cur_qty=None | Producto archivado id=[7394]
+  ... (1731 más, ver CSV de auditoría)
+
+--- Saldos Negativos en archivo (NO se importan) (36 casos) ---------------------------------------
+  fila=304  cod='1009601'            saldo=-1.0       | ALBUMINA AA  (6X60ml) | id=7500 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=309  cod='1009606'            saldo=-3.0       | CA-COLOR ARS. III AA (8X20ml) | id=7899 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=316  cod='1009615'            saldo=-1.0       | Fructosamina AA líq.(4x20mL) | id=8884 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=317  cod='1009616'            saldo=-1.0       | g-G-test cinét AA líq (5x20mL+2x12. | id=8897 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=325  cod='1009630'            saldo=-2.0       | PROTEINAS TOTALES AA (10X20ml) | id=10135 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=340  cod='1009666'            saldo=-1.0       | CMD 80 Detergent (6x2L) | id=8310 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1757 cod='9017'               saldo=-5.0       | CEFOTAXIMA 30UG X 50 D. | id=8065 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1766 cod='9030'               saldo=-2.0       | MINOCYCLINA 30 UG X 50 D. | id=9614 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1769 cod='9034'               saldo=-10.0      | NITROFURANTOINA 300UG X 50 D. | id=9674 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1780 cod='9047'               saldo=-1.0       | CLINDAMICINA 2UG X 50 D. | id=8292 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1799 cod='9087'               saldo=-7.0       | EDTA X 50 D. | id=8624 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1803 cod='9102'               saldo=-1.0       | LEVOFLOXACINA 5UG X 50 D. | id=9436 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1816 cod='9147'               saldo=-2.0       | TIGECICLINA 15UG X 50 D. | id=10719 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1837 cod='920321'             saldo=-1.0       | CIM MINOCICLINA  0.016-256X 10 | id=8225 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1874 cod='921441'             saldo=-2.0       | CIM TIGECICLINA 0.016-256 X10 | id=8234 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1898 cod='9253'               saldo=-3.0       | Imipenem 10ug + Relebactam 25ug X50 | id=11330 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=1914 cod='9280203'            saldo=-1.0       | RACK GREY | id=10164 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2252 cod='B0210305'           saldo=-1.0       | TRIPTEINA SOYA CALDO x 100g | id=10867 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2262 cod='B0210905'           saldo=-1.0       | CHRISTENSEN MEDIO X 100g | id=8150 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2268 cod='B0211206'           saldo=-1.0       | RECUENTO EN PLACA AGAR x 500g | id=10186 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2276 cod='B0211906'           saldo=-2.0       | CLDE MEDIO x 500 g | id=8287 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2295 cod='B0213706'           saldo=-1.0       | MUELLER-HINTON AGAR 500g | id=9641 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2301 cod='B0214006'           saldo=-2.0       | TIOGLICOLATO C/INDIC. x 500g | id=10734 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2315 cod='B0215005'           saldo=-1.0       | SABOURAUD GLUC. AGAR x 100g | id=10240 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2348 cod='B0219705'           saldo=-1.0       | BILIS ESCULINA C/AZIDA AGAR x 100g | id=7812 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2408 cod='B1081024'           saldo=-5.0       | IU AMBULATORIA x 25 D. | id=9290 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2420 cod='B1131027'           saldo=-4.0       | AMPICILINA +SULBAC. 10/10UG X 50 D. | id=7584 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2421 cod='B1131127'           saldo=-4.0       | AMPICILINA 10 µg x 50 D. | id=7588 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2434 cod='B1132627'           saldo=-6.0       | GENTAMICINA 10 µg x 50 D. | id=8934 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2436 cod='B1132927'           saldo=-14.0      | T.M.S. 25 µg x 50 D. | id=10558 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2440 cod='B1133427'           saldo=-4.0       | NOVOBIOCINA 5 µg x 50 D. | id=9684 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2477 cod='B1241424'           saldo=-1.0       | L.A.P. (LEUC. AMINO PEPTID.) x 25 D | id=9389 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2482 cod='B1445862'           saldo=-2.0       | DECOLORANTE P/GRAM x 500 ml | id=8511 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=2503 cod='B2311931'           saldo=-6.0       | CLDE MEDIO X 10 PL. | id=8285 tracking=none uom=Units cur_qty=14.0 | Saldo negativo en archivo
+  fila=2506 cod='B2315031'           saldo=-2.0       | SABOURAUD GLUC. AGAR x 10 PL. | id=10239 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+  fila=3783 cod='NV01-1'             saldo=-5.0       | BUFFER FOSFATO SALINO-POLOVOBI | id=7868 tracking=lot uom=Units cur_qty=0.0 | Saldo negativo en archivo
+
+--- Saldos 0 en archivo que tienen stock previo en Staging (0 casos) ------------------------------
+
+--- IMPORT_OK con alertas (reservas / lotes previos / espacios) (0 casos) -------------------------
+
+--- Muestra primeros 25 IMPORT_OK -----------------------------------------------------------------
+  fila=27   cod='0140546328'       -> prod_id=8640   cur=0.0      -> new=4.0      (EMBUDO PLASTICO 70MM)
+  fila=108  cod='05-00021'         -> prod_id=10130  cur=0.0      -> new=5.0      (PROPIPETAS DE GOMA)
+  fila=110  cod='05-00049'         -> prod_id=9974   cur=0.0      -> new=20.0     (PIPETA VIDRIO SEROL. 10ML 1/10)
+  fila=148  cod='08-00040'         -> prod_id=8533   cur=0.0      -> new=64.0     (DESCARTADOR 2 LT DE AGUJ.)
+  fila=357  cod='1021404'          -> prod_id=7553   cur=0.0      -> new=83.0     (AMILASA 405 AA LIQ. 30ml)
+  fila=501  cod='11FK46'           -> prod_id=8519   cur=59.0     -> new=10.0     (DENGUE DUO 25T)
+  fila=506  cod='12-54VS'          -> prod_id=9547   cur=0.0      -> new=1.0      (MECHERO TIPO TIRRYL C/VAL. SEG. Y TERMOC)
+  fila=548  cod='1260360'          -> prod_id=8407   cur=0.0      -> new=88.0     (CREATININA CINET. AA LIQUIDA)
+  fila=563  cod='1277053260'       -> prod_id=10041  cur=0.0      -> new=60.0     (PORTAOBJETO B/ESMERILADO X 50U)
+  fila=589  cod='136-247'          -> prod_id=8531   cur=0.0      -> new=6.0      (DESCART. AGUJAS Y CORTOP 4L)
+  fila=593  cod='1361403'          -> prod_id=7530   cur=0.0      -> new=54.0     (ALP 405 AA LIQ. - 200 ml)
+  fila=612  cod='1443152'          -> prod_id=7638   cur=0.0      -> new=121.0    (ANTI-A MONOC. - 10mL)
+  fila=614  cod='1443154'          -> prod_id=7640   cur=0.0      -> new=121.0    (ANTI-B MONOC.- 10mL)
+  fila=918  cod='2000160108'       -> prod_id=7283   cur=0.0      -> new=4.0      (ACETONA PURA x LT)
+  fila=1092 cod='2000963208'       -> prod_id=7285   cur=0.0      -> new=5.0      (ACIDO CLORHIDRICO p.a. (A.C.S.) 37% x LT)
+  fila=1191 cod='204'              -> prod_id=9532   cur=0.0      -> new=8.0      (MATRAZ DE VIDRIO C/TAPA 50ML)
+  fila=1234 cod='23-00003'         -> prod_id=8104   cur=0.0      -> new=47.0     (CEPILLOS LIMPIA TUBOS ENSAYO)
+  fila=1235 cod='23-00004'         -> prod_id=8102   cur=0.0      -> new=5.0      (CEPILLO LIMPIA TUBOS PROBETA)
+  fila=1258 cod='2410000'          -> prod_id=8437   cur=0.0      -> new=3.0      (CUBETAS COATRON SERIE X 500)
+  fila=1307 cod='3136'             -> prod_id=9971   cur=0.0      -> new=21.0     (PIPETA SEROLOGICA BORO3.3 10ML)
+  fila=1348 cod='3241062'          -> prod_id=9936   cur=0.0      -> new=10.0     (PIPETA GRADUADA P/SEDIM, 0-200:1MM)
+  fila=1382 cod='3815172100'       -> prod_id=8432   cur=0.0      -> new=4.0      (CUBETA REPUESTO KIT COLORA)
+  fila=1387 cod='3919'             -> prod_id=11153  cur=0.0      -> new=27.0     (VARILLA VIDRIO MACIZA 7MM X300)
+  fila=1408 cod='41FK11'           -> prod_id=8395   cur=0.0      -> new=2.0      (COVID-19 AG NASAL x 25)
+  fila=1411 cod='42-00001'         -> prod_id=10728  cur=0.0      -> new=1.0      (TIMER MECANICO 60 MINUTOS CUAD)
+
+CSV de auditoría completo guardado en: /home/odoo/tmp/dim38_stock_inicial/auditoria_cruce_20261216_183948.csv

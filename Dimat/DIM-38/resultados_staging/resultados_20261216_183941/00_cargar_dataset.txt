@@ -1,0 +1,13 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+00 - DATASET DE STOCK INICIAL
+====================================================================================================
+Escrito dataset embebido en: /home/odoo/tmp/dim38_stock_inicial/saldos_stock.json
+Archivo origen : Saldos de Stock.xls
+Total filas    : 4513
+Positivos (>0) : 973
+Ceros (==0)    : 3504
+Negativos (<0) : 36
+Decimales (>0) : 2
+Espacios inicio/fin: 5

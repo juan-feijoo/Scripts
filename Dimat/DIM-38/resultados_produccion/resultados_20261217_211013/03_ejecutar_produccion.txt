@@ -1,0 +1,74 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+03 - EJECUCIÓN PRODUCCIÓN (DROGUERIA DIMAT SA) | DB=outsource-argentina-dimat-produccion-38233760 | DRY_RUN=True
+====================================================================================================
+
+--- Fase 1-3: Preparación de catálogo (SIMULACIÓN DRY_RUN) ----------------------------------------
+  [CREATED] cod='1001140'          prod_id=11334  trk=lot  | SYSTEM DETECTION SOLUTION
+  [CREATED] cod='1001141'          prod_id=11335  trk=lot  | System Wash Solution (4x20ml)
+  [CREATED] cod='15-31'            prod_id=11336  trk=none | PINZA DISECCION METALICA X13CM
+  [UNARCHIVED] cod='2000151208'       prod_id=9471  
+  [UNARCHIVED] cod='2000163205'       prod_id=7297  
+  [UNARCHIVED] cod='2000164508'       prod_id=7312  
+  [UNARCHIVED] cod='2000165008'       prod_id=7289  
+  [CREATED] cod='2000165908'       prod_id=11337  trk=lot  | FORMOL 40% (Est. con Met) p.a. x LT
+  [UNARCHIVED] cod='2000166108'       prod_id=7309  
+  [UNARCHIVED] cod='2000167108'       prod_id=7288  
+  [CREATED] cod='2000180903'       prod_id=11338  trk=lot  | AZUL BRILLANTE DE CRESILO (Solución) x 2
+  [UNARCHIVED] cod='2000200208'       prod_id=10879 
+  [UNARCHIVED] cod='2000963308'       prod_id=7287  
+  [UNARCHIVED] cod='2000964108'       prod_id=7292  
+  [UNARCHIVED] cod='2000967908'       prod_id=7291  
+  [CREATED] cod='4255102'          prod_id=11339  trk=none | PC SIN MONITOR EQ. MINDRAY (CLIA) US
+  [CREATED] cod='4280530'          prod_id=11340  trk=none | CMD 800i
+  [CREATED] cod='4900222'          prod_id=11341  trk=none | UPS 5000-6000A (CMD-CLIA)
+  [CREATED] cod='4999200'          prod_id=11342  trk=none | IMPRESORA
+  [CREATED] cod='4999980'          prod_id=11343  trk=none | MONITOR LCD TOUCHSCREEN
+  [CREATED] cod='610179'           prod_id=11344  trk=lot  | SABOURAUD CAF AGAR+ACTI
+  [CREATED] cod='7105-1'           prod_id=11345  trk=none | PORTAOBJETO FROSTED 7105-1 X 50
+  [UNARCHIVED] cod='9165'             prod_id=7972  
+  [CREATED] cod='921381'           prod_id=11346  trk=lot  | CIM CEFTAZIDIMA 0.016-256 x10
+  [CREATED] cod='9266'             prod_id=11347  trk=lot  | CEFIDEROCOL X 50 d.
+  [CREATED] cod='9303059'          prod_id=11348  trk=none | TUBO POLIEST. 13X75mm X 500 un.
+  [UNARCHIVED] cod='9353002'          prod_id=10177 
+  [CREATED] cod='A07095'           prod_id=11349  trk=lot  | LEVINE (EMB) AGAR 50ml x 6
+  [CREATED] cod='AG30GEURO'        prod_id=11350  trk=lot  | AGUJA 30G X 1/2 13X3 X 100 u
+  [UNARCHIVED] cod='BOLSAS TERMOSEL'  prod_id=7854  
+  [CREATED] cod='BUFFER PH10CI'    prod_id=11351  trk=lot  | BUFFER PH 1000 COD/COLOR AZUL
+  [UNARCHIVED] cod='EVR1003'          prod_id=7978  
+  [UNARCHIVED] cod='EVR1072'          prod_id=10105 
+  [CREATED] cod='FISIOX100 BRAUN'  prod_id=11352  trk=lot  | FISIOLOGICA X100 ML SACHET
+  [CREATED] cod='FISIOX500BRAUN'   prod_id=11353  trk=lot  | FISIOLOGICA X 500ML
+  [CREATED] cod='GL-123.252.01'    prod_id=11354  trk=none | PIPETA VOLUMETRICA 2 AFOROS x 1mL
+  [CREATED] cod='GL-123.252.02'    prod_id=11355  trk=none | PIPETA VOLUMETRICA 2 AFOROS X 2mL
+  [CREATED] cod='GL-123.252.02A'   prod_id=11356  trk=none | PIPETA VOLUMETRICA 2 AFOROS X 3mL
+  [CREATED] cod='GL-123.252.03'    prod_id=11357  trk=none | PIPETA VOLUMETRICA 2 AFOROS X5mL
+  [UNARCHIVED] cod='GUANTES LAT S'    prod_id=9040  
+  [CREATED] cod='GUANTES N XL'     prod_id=11358  trk=lot  | GUANTE DE NITRILO XL x100u
+  [UNARCHIVED] cod='IHP-602'          prod_id=9725  
+  [UNARCHIVED] cod='PF 200'           prod_id=9919  
+  [UNARCHIVED] cod='PF 50'            prod_id=9902  
+  [UNARCHIVED] cod='PIP'              prod_id=9970  
+  [UNARCHIVED] cod='SONDA FOLEY 20'   prod_id=10393 
+  [UNARCHIVED] cod='TB 002'           prod_id=10955 
+  [UNARCHIVED] cod='TGN°1'            prod_id=10591 
+  [UNARCHIVED] cod='TGN°5'            prod_id=10592 
+  [UNARCHIVED] cod='TUBO ENDOT 6.5M'  prod_id=11003 
+
+--- Fase 4-5: Carga de stock inicial (1225 operaciones) -------------------------------------------
+
+--- Resumen final ---------------------------------------------------------------------------------
+  Productos creados           : 39
+  Productos desarchivados     : 25
+  Tracking pasado a none      : 48
+  Marcados almacenables       : 0
+  Lotes creados / reutilizados: 1043 / 0
+  Quants aplicados SIN LOTE   : 181
+  Quants aplicados CON LOTE   : 1043
+  Sin cambios                 : 0
+  Omitidos por floor -> 0     : 1
+  Errores                     : 0
+  Reporte CSV                 : /home/odoo/tmp/dim38_produccion/resultado_produccion_dryrun_20261217_211046.csv
+
+>>> DRY_RUN=True: ROLLBACK ejecutado. La base NO fue modificada.

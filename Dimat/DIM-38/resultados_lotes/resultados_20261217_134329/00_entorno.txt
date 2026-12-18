@@ -1,0 +1,7 @@
+Fecha: Thu Dec 17 01:43:29 PM UTC 2026
+Host: capp12
+DB: outsource-argentina-dimat-staging-43997495
+DRY_RUN: 1
+
+### odoo-bin --version
+Odoo Server 18.0

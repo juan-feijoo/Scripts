@@ -1,0 +1,107 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - AUDITORÍA DE ENTORNO ODOO
+====================================================================================================
+Odoo release: 18.0+e | info: (18, 0, 0, 'final', 0, 'e')
+DB name     : outsource-argentina-dimat-staging-43997495
+TASK_DIR    : /home/odoo/tmp/dim38_stock_inicial
+
+--- Compañías -------------------------------------------------------------------------------------
+  id=1   name='DROGUERIA DIMAT SA' currency=ARS
+
+Compañía seleccionada: DROGUERIA DIMAT SA (id=1)
+
+--- Almacenes (stock.warehouse) -------------------------------------------------------------------
+  id=1   code='WH'   name='DROGUERIA DIMAT SA'      lot_stock_id=8 (WH/Stock)
+
+--- Ubicaciones internas (stock.location usage=internal) ------------------------------------------
+  id=8    active=True  name='WH/Stock'                                    quants=59    sum_qty=26953.00
+  id=9    active=False name='WH/Input'                                    quants=0     sum_qty=0.00
+  id=10   active=False name='WH/Quality Control'                          quants=0     sum_qty=0.00
+  id=11   active=False name='WH/Output'                                   quants=0     sum_qty=0.00
+  id=12   active=False name='WH/Packing Zone'                             quants=0     sum_qty=0.00
+
+Ubicación destino auto-resuelta: WH/Stock (id=8)
+
+--- Categorías de producto (valuación / costeo) ---------------------------------------------------
+  id=1    'All'                                    valuation=manual_periodic    cost=standard
+  id=2    'All / Saleable'                         valuation=manual_periodic    cost=standard
+  id=3    'All / Expenses'                         valuation=manual_periodic    cost=standard
+  id=4    'Test rapido'                            valuation=manual_periodic    cost=standard
+  id=5    'Descartable Farmacia'                   valuation=manual_periodic    cost=standard
+  id=6    'Elisa'                                  valuation=manual_periodic    cost=standard
+  id=7    'Medicamento'                            valuation=manual_periodic    cost=standard
+  id=8    'Descartable Laboratorio'                valuation=manual_periodic    cost=standard
+  id=9    'Material plastico'                      valuation=manual_periodic    cost=standard
+  id=10   'Material vidrio'                        valuation=manual_periodic    cost=standard
+  id=11   'Varios'                                 valuation=manual_periodic    cost=standard
+  id=12   'Medio de Cultivo'                       valuation=manual_periodic    cost=standard
+  id=13   'Medio en Placa'                         valuation=manual_periodic    cost=standard
+  id=14   'Anatomia Patologica'                    valuation=manual_periodic    cost=standard
+  id=15   'Reactivos'                              valuation=manual_periodic    cost=standard
+  id=16   'Bacteriologia'                          valuation=manual_periodic    cost=standard
+  id=17   'Hemocultivos'                           valuation=manual_periodic    cost=standard
+  id=18   'Equipo'                                 valuation=manual_periodic    cost=standard
+  id=19   'Odonto'                                 valuation=manual_periodic    cost=standard
+  id=20   'Gases'                                  valuation=manual_periodic    cost=standard
+  id=21   'Material Vidrio'                        valuation=manual_periodic    cost=standard
+
+--- Resumen catálogo product.product --------------------------------------------------------------
+  Total (incl. archivados): 4699
+  Activos                 : 2864
+  Almacenables activos    : 2864
+  Tracking=lot activos    : 2578
+  Tracking=serial activos : 0
+  Activos sin default_code: 0
+
+--- Módulos instalados no Odoo S.A. ---------------------------------------------------------------
+  account_accountant_ux               v=18.0.1.10.0     author='ADHOC SA'
+  account_batch_payment_ux            v=18.0.1.1.0      author='ADHOC SA'
+  account_internal_transfer           v=18.0.1.7.0      author='ADHOC SA'
+  account_payment_pro                 v=18.0.1.15.0     author='ADHOC SA'
+  account_payment_pro_receiptbook     v=18.0.1.5.0      author='ADHOC SA'
+  account_payment_ux                  v=18.0.1.0.0      author='ADHOC SA'
+  account_tax_settlement              v=18.0.1.4.0      author='ADHOC SA'
+  account_ux                          v=18.0.1.29.0     author='ADHOC SA'
+  accountant_internal_transfer        v=18.0.1.0.0      author='ADHOC SA'
+  base_bg                             v=18.0.1.0.2      author='ADHOC SA'
+  dimat_fantasy_section               v=18.0.1.2.0      author='Dimat'
+  dimat_invoice_report                v=18.0.1.0.0      author='Outsource Argentina'
+  dimat_remito_preimpreso             v=18.0.1.8.1      author='DIMAT'
+  l10n_ar                             v=18.0.3.7        author='ADHOC SA'
+  l10n_ar_account_reports             v=18.0.1.6.0      author='ADHOC SA'
+  l10n_ar_account_tax_settlement      v=18.0.1.16.0     author='ADHOC SA'
+  l10n_ar_bank                        v=18.0.1.0.0      author='ADHOC SA'
+  l10n_ar_currency_update             v=18.0.1.0.0      author='ADHOC SA,Odoo Community Association (OCA)'
+  l10n_ar_edi                         v=18.0.1.1        author='ADHOC SA'
+  l10n_ar_edi_payment_pro             v=18.0.1.0.0      author='ADHOC SA'
+  l10n_ar_edi_ux                      v=18.0.1.2.0      author='ADHOC SA'
+  l10n_ar_padron_min_rate             v=18.0.1.1.1      author='Outsource Argentina'
+  l10n_ar_payment_bundle              v=18.0.1.8.0      author='ADHOC SA'
+  l10n_ar_purchase                    v=18.0.1.3.0      author='ADHOC SA'
+  l10n_ar_purchase_stock              v=18.0.1.0.0      author='ADHOC SA'
+  l10n_ar_reports                     v=18.0.1.0        author='ADHOC SA'
+  l10n_ar_sale                        v=18.0.1.9.0      author='ADHOC SA'
+  l10n_ar_tax                         v=18.0.1.41.0     author='ADHOC SA,Odoo Community Association (OCA)'
+  l10n_ar_txt_sire                    v=18.0.1.1.0      author='ADHOC SA'
+  l10n_ar_ux                          v=18.0.1.14.0     author='ADHOC SA'
+  l10n_ar_withholding                 v=18.0.1.0        author='ADHOC SA'
+  l10n_latam_check                    v=18.0.1.0.0      author='ADHOC SA'
+  l10n_latam_check_ux                 v=18.0.2.13.0     author='ADHOC SA'
+  l10n_latam_invoice_document         v=18.0.1.1        author='ADHOC SA'
+  partner_qualification               v=18.0.1.0.0      author='Dimat'
+  product_brand_sale_purchase         v=18.0.1.1.0      author='Outsource'
+  sale_ux                             v=18.0.1.24.0     author='ADHOC SA'
+  stock_return_revision               v=18.0.1.0.0      author='Outsource'
+  studio_customization                v=False           author='DROGUERIA DIMAT SA'
+  txt_reports                         v=18.0.1.0.3      author='OutsourceArg'
+
+--- Overrides sobre stock.quant (MRO custom) ------------------------------------------------------
+
+--- stock.quant.action_apply_inventory ------------------------------------------------------------
+  definido en: odoo.addons.stock.models.stock_quant  (/home/odoo/src/odoo/addons/stock/models/stock_quant.py)
+
+--- stock.quant._get_inventory_move_values --------------------------------------------------------
+  definido en: odoo.addons.stock_account.models.stock_quant  (/home/odoo/src/odoo/addons/stock_account/models/stock_quant.py)
+  definido en: odoo.addons.stock.models.stock_quant  (/home/odoo/src/odoo/addons/stock/models/stock_quant.py)

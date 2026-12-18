@@ -1,0 +1,36 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - AUDITORÍA DE ENTORNO PRODUCCIÓN
+====================================================================================================
+Odoo release: 18.0+e
+DB name     : outsource-argentina-dimat-produccion-38233760
+Compañía    : DROGUERIA DIMAT SA (id=1)
+Ubicación   : WH/Stock (id=8)
+
+--- Estado actual de stock en Odoo (verificando si está en 0) -------------------------------------
+  Total stock.quant (todos)    : 0
+  Quants en WH/Stock           : 0 (sum_qty=0.00)
+  Total stock.lot              : 0
+  Total stock.move.line (done) : 0
+
+--- Defaults resueltos para alta de productos -----------------------------------------------------
+  Categoría por defecto : 1 All
+  UdM por defecto       : 1 Units
+  IVA Ventas (1/2/3)    : {1: (424, 'VAT 21%'), 2: (422, 'VAT 10.5%'), 3: (391, 'P. IIBB BA 0%')}
+  IVA Compras (1/2/3)   : {1: (425, 'VAT 21%'), 2: (423, 'VAT 10.5%'), 3: (415, '0% NA')}
+  Campo product_brand_id: False
+  Campo use_expiration  : True
+  Campo lot.expiration  : True
+
+--- Top categorías usadas actualmente en product.template -----------------------------------------
+  All                                 : 295
+  Reactivos                           : 221
+  Bacteriologia                       : 128
+  Anatomia Patologica                 : 94
+  Medio de Cultivo                    : 70
+  Descartable Farmacia                : 56
+  Test rapido                         : 37
+  Descartable Laboratorio             : 27
+  Material Vidrio                     : 18
+  Medicamento                         : 14

@@ -1,0 +1,47 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+03 - IMPORTACIÓN DE STOCK POR LOTES (DROGUERIA DIMAT SA) | DRY_RUN=True
+====================================================================================================
+Archivo           : Por partida (4).xlsx
+Ubicación destino : WH/Stock (id=8)
+SET_LOT_REF       : True
+A procesar (OK)   : 966
+Omitidos por regla: {'SKIP_DOT_LOT': 1, 'SKIP_NO_TRACKING': 59, 'ARCHIVED': 24, 'SKIP_DECIMAL': 2, 'NOT_FOUND': 29}
+
+--- Ejecutando creación de lotes y ajustes (SIMULACIÓN DRY_RUN) -----------------------------------
+  [APPLIED] cod='B0212905'       lot='691'        (id=55) venc=2028-07-31 0.0 -> 1.0
+  [APPLIED] cod='LA10418'        lot='115310'     (id=56) venc=2049-12-31 0.0 -> 2.0
+  [APPLIED] cod='AGUJA 25/9'     lot='.780'       (id=57) venc=2027-01-30 0.0 -> 8.0
+  [APPLIED] cod='47-00099'       lot='.1117'      (id=58) venc=2026-12-31 0.0 -> 1.0
+  [APPLIED] cod='JERINGA 5CC SR' lot='.1989'      (id=59) venc=2027-03-31 0.0 -> 100.0
+  [APPLIED] cod='LA10418'        lot='.2179'      (id=60) venc=2049-12-31 0.0 -> 1.0
+  [APPLIED] cod='CUBRE 24X50'    lot='.2515'      (id=61) venc=2055-12-30 0.0 -> 4.0
+  [APPLIED] cod='B0221206'       lot='.2652'      (id=62) venc=2027-04-30 0.0 -> 2.0
+  [APPLIED] cod='AC10770'        lot='AC10745360' (id=63) venc=2049-01-01 0.0 -> 1.0
+  [APPLIED] cod='1060091011'     lot='1215809'    (id=64) venc=2027-04-30 0.0 -> 6.0
+  [APPLIED] cod='SP7201-50'      lot='012022'     (id=65) venc=2050-12-30 0.0 -> 5.0
+  [APPLIED] cod='SONDA T/K 27 B' lot='FY2203085'  (id=66) venc=2027-07-15 0.0 -> 10.0
+  [APPLIED] cod='AGUJA 40/8'     lot='.3264'      (id=67) venc=2027-08-01 0.0 -> 2.0
+  [APPLIED] cod='B0216805'       lot='.3696'      (id=68) venc=2027-06-30 0.0 -> 1.0
+  [APPLIED] cod='81912N'         lot='220044'     (id=69) venc=2027-11-30 0.0 -> 4.0
+  [APPLIED] cod='ANSA CALIBRADA.' lot='221115'     (id=70) venc=2027-11-15 0.0 -> 2360.0
+  [APPLIED] cod='JERINGA 5CC SR' lot='K500'       (id=71) venc=2028-04-30 0.0 -> 10000.0
+  [APPLIED] cod='08-00085'       lot='230314F'    (id=72) venc=2028-02-29 0.0 -> 10.0
+  [APPLIED] cod='GUANTESSUPM'    lot='.4593'      (id=73) venc=2028-10-31 0.0 -> 10.0
+  [APPLIED] cod='GUANTESSUPS'    lot='.4594'      (id=74) venc=2027-11-30 0.0 -> 30.0
+  [APPLIED] cod='2000160208'     lot='1672023'    (id=75) venc=2028-01-30 0.0 -> 2.0
+  [APPLIED] cod='GUANTESSUPM'    lot='4419'       (id=76) venc=2028-10-31 0.0 -> 20.0
+  [APPLIED] cod='8123428'        lot='803368'     (id=77) venc=2055-12-30 0.0 -> 3.0
+  [APPLIED] cod='JERINGA 10ML'   lot='K1580'      (id=78) venc=2028-11-30 0.0 -> 1500.0
+  [APPLIED] cod='34-00007'       lot='23271'      (id=79) venc=2028-08-01 0.0 -> 4.0
+
+--- Resumen final ---------------------------------------------------------------------------------
+  Lotes creados      : 961
+  Lotes reutilizados : 5
+  Quants aplicados   : 965
+  Sin cambios        : 1
+  Errores            : 0
+  Reporte CSV        : /home/odoo/tmp/dim38_stock_lotes/resultado_lotes_dryrun_20261217_134357.csv
+
+>>> DRY_RUN=True: ROLLBACK ejecutado. La base NO fue modificada.

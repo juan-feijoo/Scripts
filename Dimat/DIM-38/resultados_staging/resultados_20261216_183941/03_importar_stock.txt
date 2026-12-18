@@ -1,0 +1,46 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+03 - IMPORTACIÓN DE STOCK INICIAL (DROGUERIA DIMAT SA) | DRY_RUN=True
+====================================================================================================
+Archivo           : Saldos de Stock.xls
+Ubicación destino : WH/Stock (id=8)
+Fecha contable    : (default de Odoo)
+A procesar (OK)   : 133
+Omitidos por regla: {'ARCHIVED': 1827, 'SKIP_ZERO': 1607, 'DUP_IN_FILE': 2, 'NOT_FOUND': 124, 'SKIP_TRACKING': 782, 'SKIP_NEGATIVE': 36, 'DUP_IN_ODOO': 2}
+Quants no tocados : 0
+
+--- Ejecutando ajustes de inventario (SIMULACIÓN DRY_RUN) -----------------------------------------
+  [APPLIED] cod='0140546328'       prod_id=8640   0.0 -> 4.0
+  [APPLIED] cod='05-00021'         prod_id=10130  0.0 -> 5.0
+  [APPLIED] cod='05-00049'         prod_id=9974   0.0 -> 20.0
+  [APPLIED] cod='08-00040'         prod_id=8533   0.0 -> 64.0
+  [APPLIED] cod='1021404'          prod_id=7553   0.0 -> 83.0
+  [APPLIED] cod='11FK46'           prod_id=8519   59.0 -> 10.0
+  [APPLIED] cod='12-54VS'          prod_id=9547   0.0 -> 1.0
+  [APPLIED] cod='1260360'          prod_id=8407   0.0 -> 88.0
+  [APPLIED] cod='1277053260'       prod_id=10041  0.0 -> 60.0
+  [APPLIED] cod='136-247'          prod_id=8531   0.0 -> 6.0
+  [APPLIED] cod='1361403'          prod_id=7530   0.0 -> 54.0
+  [APPLIED] cod='1443152'          prod_id=7638   0.0 -> 121.0
+  [APPLIED] cod='1443154'          prod_id=7640   0.0 -> 121.0
+  [APPLIED] cod='2000160108'       prod_id=7283   0.0 -> 4.0
+  [APPLIED] cod='2000963208'       prod_id=7285   0.0 -> 5.0
+  [APPLIED] cod='204'              prod_id=9532   0.0 -> 8.0
+  [APPLIED] cod='23-00003'         prod_id=8104   0.0 -> 47.0
+  [APPLIED] cod='23-00004'         prod_id=8102   0.0 -> 5.0
+  [APPLIED] cod='2410000'          prod_id=8437   0.0 -> 3.0
+  [APPLIED] cod='3136'             prod_id=9971   0.0 -> 21.0
+  [APPLIED] cod='3241062'          prod_id=9936   0.0 -> 10.0
+  [APPLIED] cod='3815172100'       prod_id=8432   0.0 -> 4.0
+  [APPLIED] cod='3919'             prod_id=11153  0.0 -> 27.0
+  [APPLIED] cod='41FK11'           prod_id=8395   0.0 -> 2.0
+  [APPLIED] cod='42-00001'         prod_id=10728  0.0 -> 1.0
+
+--- Resumen final ---------------------------------------------------------------------------------
+  Aplicados  : 133
+  Sin cambios: 0
+  Errores    : 0
+  Reporte CSV: /home/odoo/tmp/dim38_stock_inicial/resultado_importacion_dryrun_20261216_183951.csv
+
+>>> DRY_RUN=True: ROLLBACK ejecutado. La base NO fue modificada.

@@ -1,0 +1,187 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - AUDITORÍA DE CRUCE POR PARTIDA vs ODOO (DROGUERIA DIMAT SA)
+====================================================================================================
+Archivo fuente   : Por partida (4).xlsx
+Ubicación        : WH/Stock (id=8)
+Reglas activas   : SKIP_NO_TRACKING=True | SKIP_DECIMALS=True | SKIP_DOT_LOT=True
+
+--- Resumen de clasificación (1081 filas) ---------------------------------------------------------
+  IMPORT_OK            : 966
+  SKIP_NO_TRACKING     : 59
+  SKIP_DECIMAL         : 2
+  SKIP_DOT_LOT         : 1
+  NOT_FOUND            : 29
+  ARCHIVED             : 24
+
+  Total unidades a cargar (IMPORT_OK): 201749.0000
+  SKUs únicos en IMPORT_OK           : 757
+
+--- Omitidos porque en Odoo tracking=none (van en Saldos sin lote) (59 casos) ---------------------
+  fila=3    cod='CUBRE 18X18'      part='.'            venc=-          qty=16.0     | id=8476 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=4    cod='CAMI'             part='21060903'     venc=2099-12-30 qty=200.0    | id=7936 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=6    cod='CAMPO 60X60'      part='21122002'     venc=2050-12-30 qty=5.0      | id=7943 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=8    cod='3815172100'       part='21001.'       venc=2088-12-30 qty=4.0      | id=8432 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=9    cod='BAJALENGUA AD N'  part='20190615'     venc=2088-12-30 qty=5.0      | id=7754 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=10   cod='CINTA PAPEL 24M'  part='.771'         venc=2088-12-30 qty=31.0     | id=8249 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=13   cod='BAJA LENGUA'      part='.1401'        venc=2088-12-30 qty=4.0      | id=7753 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=16   cod='TERMOMETRO DIGI'  part='.2483'        venc=2055-12-30 qty=5.0      | id=10652 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=20   cod='CINTA PAPEL 18M'  part='202203'       venc=2044-12-30 qty=24.0     | id=8247 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=24   cod='COLLAR CH'        part='15042022'     venc=2055-12-30 qty=1.0      | id=8355 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=25   cod='CUBRE CAMILLA E'  part='22120103'     venc=2055-12-12 qty=160.0    | id=8447 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=26   cod='CINTA PAPEL 18M'  part='.3263'        venc=-          qty=16.0     | id=8247 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=37   cod='64-00012'         part='C21122'       venc=2027-11-30 qty=2.0      | id=7756 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=60   cod='CUBRE CAMILLA E'  part='24011505'     venc=2055-12-01 qty=50.0     | id=8447 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=79   cod='EVR2023'          part='20240708'     venc=2029-07-07 qty=200.0    | id=11017 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=80   cod='HISOPO MADERA D'  part='062623'       venc=2028-05-31 qty=16.0     | id=9191 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=105  cod='CUBRE CAMILLA E'  part='25012801'     venc=-          qty=50.0     | id=8447 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=110  cod='EVR2012'          part='20241129'     venc=2029-11-28 qty=100.0    | id=10048 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=124  cod='63-00014'         part='25001'        venc=2025-05-07 qty=6.0      | id=10055 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=138  cod='EVR3025'          part='20250330'     venc=2030-03-29 qty=4.0      | id=7935 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=139  cod='EVR3026'          part='20250330'     venc=2030-03-29 qty=4.0      | id=8442 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=142  cod='ESPECULO DESC E'  part='9685'         venc=2028-07-01 qty=41.0     | id=8737 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=166  cod='EVR6005'          part='.7537'        venc=2099-12-31 qty=1.0      | id=10117 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=182  cod='EVR6063'          part='.7682'        venc=2099-12-31 qty=4.0      | id=9962 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=196  cod='EVR6103'          part='20250725'     venc=2099-12-31 qty=2.0      | id=7860 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=206  cod='2000963208'       part='9132025'      venc=2030-07-30 qty=5.0      | id=7285 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=251  cod='1443154'          part='2509659490'   venc=2027-09-30 qty=4.0      | id=7640 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=262  cod='CUBRE 18X18'      part='20250830'     venc=-          qty=3.0      | id=8476 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=288  cod='EVR3020'          part='20251115'     venc=2099-12-31 qty=3.0      | id=10129 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=306  cod='1443152'          part='2601670540'   venc=2027-12-30 qty=4.0      | id=7638 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=317  cod='RHEST00010'       part='25247010'     venc=2027-08-08 qty=8.0      | id=7615 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=349  cod='TFO-602'          part='0001228237'   venc=2028-03-04 qty=2.0      | id=8829 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=362  cod='VC-CLT3'          part='260326'       venc=2028-03-31 qty=17.0     | id=10919 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=375  cod='TFO-602'          part='0001232995'   venc=2028-03-18 qty=205.0    | id=8829 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=398  cod='2000160108'       part='2712026'      venc=2031-01-30 qty=4.0      | id=7283 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=418  cod='BOLSA DE BIOSEG'  part='HJD353540'    venc=-          qty=1000.0   | id=7841 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=422  cod='63-00001'         part='12020000'     venc=-          qty=50.0     | id=10054 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=447  cod='1021404'          part='2607694110'   venc=2028-01-30 qty=76.0     | id=7553 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=475  cod='VC-K2ED2.5'       part='260518'       venc=2028-05-31 qty=20.0     | id=10927 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=476  cod='VC-CLT3'          part='260518'       venc=2028-05-31 qty=209.0    | id=10919 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=534  cod='1443152'          part='2606689410'   venc=2028-06-30 qty=116.0    | id=7638 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=536  cod='1443154'          part='2607691950'   venc=2028-06-30 qty=116.0    | id=7640 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=581  cod='EVR1074'          part='20251230'     venc=2030-12-30 qty=1.0      | id=10109 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=584  cod='BOLSA DE BIOSEG'  part='.7968'        venc=-          qty=1500.0   | id=7841 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=587  cod='ESPECULO DESC M'  part='10159'        venc=2029-08-01 qty=53.0     | id=8739 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=647  cod='VC-K2ED2.5'       part='260527'       venc=2028-05-31 qty=86.0     | id=10927 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=648  cod='VC-CLT3'          part='260527'       venc=2028-05-31 qty=75.0     | id=10919 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=704  cod='ALGODON R y M'    part='251121'       venc=2030-11-30 qty=9.0      | id=7525 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=708  cod='1260360'          part='2608700350'   venc=2028-02-28 qty=79.0     | id=8407 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=757  cod='1361403'          part='2607693300'   venc=2028-01-30 qty=54.0     | id=7530 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=774  cod='VC-K2ED2.5'       part='260728'       venc=2028-07-31 qty=46.0     | id=10927 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=775  cod='VC-CLT3'          part='260728'       venc=2028-07-31 qty=55.0     | id=10919 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=860  cod='ESPECULO DESC E'  part='10127'        venc=2029-07-01 qty=100.0    | id=8737 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=863  cod='9004'             part='031225122'    venc=2028-03-11 qty=3.0      | id=7547 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=937  cod='9353056'          part='0010054898'   venc=-          qty=1.0      | id=9399 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=960  cod='B2313731'         part='1699'         venc=2027-02-19 qty=2.0      | id=9640 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=998  cod='41FK11'           part='41ADK001IB'   venc=2028-07-14 qty=2.0      | id=8395 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=1036 cod='11FK46'           part='11DDL003AA'   venc=2028-05-17 qty=6.0      | id=8519 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+  fila=1051 cod='RY-RS01-01'       part='202605200531' venc=2031-05-19 qty=30.0     | id=9180 trk=none | En Odoo tracking=none (va por Saldos sin lote)
+
+--- Excluidos por Decimales (SKIP_DECIMAL) (2 casos) ----------------------------------------------
+  fila=129  cod='81312'            part='25313'        venc=2027-04-30 qty=2.5      | id=9299 trk=lot | Cantidad fraccionaria (2.5), UdM=Units
+  fila=169  cod='70721'            part='25076'        venc=2027-01-31 qty=0.4      | id=9298 trk=lot | Cantidad fraccionaria (0.4), UdM=Units
+
+--- Excluidos por Partida "." o vacía (SKIP_DOT_LOT) (1 casos) ------------------------------------
+  fila=2    cod='64-00040'         part='.'            venc=-          qty=2.0      | id=8460 trk=lot | Partida vacía o "." en archivo
+
+--- Error Serie con qty != 1 (SERIAL_QTY_GT_1) (0 casos) ------------------------------------------
+
+--- No encontrados en Odoo (NOT_FOUND) (29 casos) -------------------------------------------------
+  fila=322  cod='JER03EU'          part='20251011'     venc=2030-10-01 qty=500.0    | - | 
+  fila=507  cod='AG30GEURO'        part='20260315'     venc=2031-03-15 qty=1.0      | - | 
+  fila=589  cod='JER05EU'          part='20260512'     venc=2031-05-01 qty=3200.0   | - | 
+  fila=590  cod='JER20EU'          part='20260512'     venc=2031-05-01 qty=2500.0   | - | 
+  fila=667  cod='1001140'          part='2025110111091226' venc=2026-12-09 qty=1.0      | - | 
+  fila=668  cod='1001141'          part='20260201110427' venc=2027-04-10 qty=1.0      | - | 
+  fila=680  cod='KS050K2E/SST'     part='260526'       venc=2028-05-31 qty=10.0     | - | 
+  fila=685  cod='FISIOX100 BRAUN'  part='2636279060'   venc=2028-09-30 qty=17200.0  | - | 
+  fila=776  cod='RE-4624'          part='02102026'     venc=2030-10-30 qty=6.0      | - | 
+  fila=784  cod='GUANTES N XL'     part='IN24013378'   venc=2029-09-01 qty=10.0     | - | 
+  fila=829  cod='2000165908'       part='5062026'      venc=2031-04-30 qty=2.0      | - | 
+  fila=862  cod='9266'             part='050426187'    venc=2027-05-04 qty=3.0      | - | 
+  fila=976  cod='BUFFER PH10CI'    part='82804'        venc=2028-09-30 qty=6.0      | - | 
+  fila=978  cod='2000180903'       part='11682026'     venc=2029-09-30 qty=2.0      | - | 
+  fila=980  cod='LOFRIC 40CH10'    part='684179'       venc=2028-08-30 qty=1000.0   | - | 
+  fila=981  cod='LOFRIC OT40CH10'  part='683730'       venc=2028-08-30 qty=1200.0   | - | 
+  fila=982  cod='LOFRIC OP30CH08'  part='682469'       venc=2028-06-30 qty=4200.0   | - | 
+  fila=983  cod='LOFRIC OP30CH12'  part='682476'       venc=2028-06-30 qty=8400.0   | - | 
+  fila=984  cod='LOFRICHKN20CH10'  part='680807'       venc=2029-11-30 qty=1140.0   | - | 
+  fila=1003 cod='FISIOX500BRAUN'   part='2640279060'   venc=2028-09-30 qty=1400.0   | - | 
+  fila=1004 cod='FISIOX500BRAUN'   part='2640379060'   venc=2028-09-30 qty=1000.0   | - | 
+  fila=1005 cod='FISIOX500BRAUN'   part='2639179060'   venc=2028-09-30 qty=1600.0   | - | 
+  fila=1006 cod='SOL.RINGE.BRAUN'  part='2640479060'   venc=2028-10-30 qty=2200.0   | - | 
+  fila=1013 cod='RE-4624'          part='19092026'     venc=2030-09-30 qty=19.0     | - | 
+  fila=1015 cod='KS-JL10'          part='2507220730'   venc=2030-07-31 qty=40.0     | - | 
+  fila=1019 cod='FISIOX500BRAUN'   part='2644679061'   venc=2028-10-30 qty=2600.0   | - | 
+  fila=1026 cod='SOL.RINGE.BRAUN'  part='2645379061'   venc=2028-11-30 qty=1440.0   | - | 
+  fila=1027 cod='SOL.RINGE.BRAUN'  part='2640579060'   venc=2028-10-30 qty=1160.0   | - | 
+  fila=1077 cod='A07095'           part='PLE19106'     venc=2028-10-30 qty=1.0      | - | 
+
+--- Archivados en Odoo (ARCHIVED) (24 casos) ------------------------------------------------------
+  fila=29   cod='2000963308'       part='9542022'      venc=2027-08-30 qty=1.0      | id=7287 trk=lot | Producto archivado id=[7287]
+  fila=30   cod='2000165008'       part='2932023'      venc=2028-03-30 qty=10.0     | id=7289 trk=lot | Producto archivado id=[7289]
+  fila=31   cod='GUANTES LAT S'    part='212012848LPZA' venc=2028-02-13 qty=20.0     | id=9040 trk=lot | Producto archivado id=[9040]
+  fila=33   cod='2000167108'       part='5572023'      venc=2028-05-30 qty=11.0     | id=7288 trk=lot | Producto archivado id=[7288]
+  fila=35   cod='2000166108'       part='7242022'      venc=2027-06-30 qty=1.0      | id=7309 trk=lot | Producto archivado id=[7309]
+  fila=39   cod='2000963308'       part='9102023'      venc=2028-07-30 qty=4.0      | id=7287 trk=lot | Producto archivado id=[7287]
+  fila=40   cod='SONDA FOLEY 20'   part='22E20'        venc=2027-04-30 qty=30.0     | id=10393 trk=lot | Producto archivado id=[10393]
+  fila=58   cod='EVR1003'          part='20230829'     venc=2028-08-28 qty=2000.0   | id=7978 trk=lot | Producto archivado id=[7978]
+  fila=76   cod='TUBO ENDOT 6.5M'  part='2405021195'   venc=2029-04-01 qty=5.0      | id=11003 trk=none | Producto archivado id=[11003]
+  fila=102  cod='TB 002'           part='17012025'     venc=-          qty=300.0    | id=10955 trk=lot | Producto archivado id=[10955]
+  fila=107  cod='2000200208'       part='9552024'      venc=2029-10-30 qty=1.0      | id=10879 trk=lot | Producto archivado id=[10879]
+  fila=132  cod='2000164508'       part='4702025'      venc=2030-04-30 qty=1.0      | id=7312 trk=lot | Producto archivado id=[7312]
+  fila=148  cod='2000163205'       part='14142023'     venc=2028-12-30 qty=1.0      | id=7297 trk=lot | Producto archivado id=[7297]
+  fila=149  cod='2000165008'       part='2122024'      venc=2029-01-30 qty=6.0      | id=7289 trk=lot | Producto archivado id=[7289]
+  fila=185  cod='2000964108'       part='12172024'     venc=2029-12-30 qty=3.0      | id=7292 trk=lot | Producto archivado id=[7292]
+  fila=408  cod='2000967908'       part='9362023'      venc=2028-08-30 qty=6.0      | id=7291 trk=lot | Producto archivado id=[7291]
+  fila=409  cod='2000151208'       part='4102026'      venc=2028-03-30 qty=19.0     | id=9471 trk=lot | Producto archivado id=[9471]
+  fila=410  cod='2000151208'       part='8812026'      venc=2028-07-30 qty=11.0     | id=9471 trk=lot | Producto archivado id=[9471]
+  fila=553  cod='PF 200'           part='406107'       venc=-          qty=1.0      | id=9919 trk=lot | Producto archivado id=[9919]
+  fila=554  cod='PF 200'           part='367121'       venc=-          qty=1.0      | id=9919 trk=lot | Producto archivado id=[9919]
+  fila=555  cod='PF 50'            part='453782'       venc=-          qty=1.0      | id=9902 trk=lot | Producto archivado id=[9902]
+  fila=556  cod='PF 50'            part='453781'       venc=-          qty=1.0      | id=9902 trk=lot | Producto archivado id=[9902]
+  fila=782  cod='IHP-602'          part='0001197233'   venc=2027-11-16 qty=3.0      | id=9725 trk=lot | Producto archivado id=[9725]
+  fila=967  cod='9165'             part='060826037'    venc=2029-06-07 qty=4.0      | id=7972 trk=lot | Producto archivado id=[7972]
+
+--- No almacenables / Duplicados (0 casos) --------------------------------------------------------
+
+--- IMPORT_OK con alertas / notas (8 casos) -------------------------------------------------------
+  fila=109  cod='PIPETAS 3ML'      part='MAY2025'      venc=-          qty=1550.0   | AVISO: use_expiration_date=True pero sin vencimiento en Excel
+  fila=123  cod='64-00040'         part='.6872'        venc=-          qty=2.0      | AVISO: use_expiration_date=True pero sin vencimiento en Excel
+  fila=140  cod='EVR1036'          part='20250330'     venc=2030-03-29 qty=16.0     | lote existente id=38
+  fila=141  cod='EVR1035'          part='20250330'     venc=2030-03-29 qty=14.0     | lote existente id=39
+  fila=218  cod='06-00009'         part='.7912'        venc=-          qty=8.0      | AVISO: use_expiration_date=True pero sin vencimiento en Excel
+  fila=419  cod='K-11R11'          part='54423D2603'   venc=2028-02-23 qty=1.0      | lote existente id=23
+  fila=1079 cod='B2325231'         part='2174'         venc=2027-02-16 qty=2.0      | lote existente id=29; reservado=1.0
+  fila=1080 cod='B0360860'         part='2544'         venc=2026-12-24 qty=1.0      | lote existente id=22
+
+--- Muestra primeros 25 IMPORT_OK -----------------------------------------------------------------
+  fila=5    cod='B0212905'         part='691'          venc=2028-07-31 cur=0.0    -> new=1.0     
+  fila=7    cod='LA10418'          part='115310'       venc=2049-12-31 cur=0.0    -> new=2.0     
+  fila=11   cod='AGUJA 25/9'       part='.780'         venc=2027-01-30 cur=0.0    -> new=8.0     
+  fila=12   cod='47-00099'         part='.1117'        venc=2026-12-31 cur=0.0    -> new=1.0     
+  fila=14   cod='JERINGA 5CC SR'   part='.1989'        venc=2027-03-31 cur=0.0    -> new=100.0   
+  fila=15   cod='LA10418'          part='.2179'        venc=2049-12-31 cur=0.0    -> new=1.0     
+  fila=17   cod='CUBRE 24X50'      part='.2515'        venc=2055-12-30 cur=0.0    -> new=4.0     
+  fila=18   cod='B0221206'         part='.2652'        venc=2027-04-30 cur=0.0    -> new=2.0     
+  fila=19   cod='AC10770'          part='AC10745360'   venc=2049-01-01 cur=0.0    -> new=1.0     
+  fila=21   cod='1060091011'       part='1215809'      venc=2027-04-30 cur=0.0    -> new=6.0     
+  fila=22   cod='SP7201-50'        part='012022'       venc=2050-12-30 cur=0.0    -> new=5.0     
+  fila=23   cod='SONDA T/K 27 B'   part='FY2203085'    venc=2027-07-15 cur=0.0    -> new=10.0    
+  fila=27   cod='AGUJA 40/8'       part='.3264'        venc=2027-08-01 cur=0.0    -> new=2.0     
+  fila=28   cod='B0216805'         part='.3696'        venc=2027-06-30 cur=0.0    -> new=1.0     
+  fila=32   cod='81912N'           part='220044'       venc=2027-11-30 cur=0.0    -> new=4.0     
+  fila=34   cod='ANSA CALIBRADA.'  part='221115'       venc=2027-11-15 cur=0.0    -> new=2360.0  
+  fila=36   cod='JERINGA 5CC SR'   part='K500'         venc=2028-04-30 cur=0.0    -> new=10000.0 
+  fila=38   cod='08-00085'         part='230314F'      venc=2028-02-29 cur=0.0    -> new=10.0    
+  fila=41   cod='GUANTESSUPM'      part='.4593'        venc=2028-10-31 cur=0.0    -> new=10.0    
+  fila=42   cod='GUANTESSUPS'      part='.4594'        venc=2027-11-30 cur=0.0    -> new=30.0    
+  fila=43   cod='2000160208'       part='1672023'      venc=2028-01-30 cur=0.0    -> new=2.0     
+  fila=44   cod='GUANTESSUPM'      part='4419'         venc=2028-10-31 cur=0.0    -> new=20.0    
+  fila=45   cod='8123428'          part='803368'       venc=2055-12-30 cur=0.0    -> new=3.0     
+  fila=46   cod='JERINGA 10ML'     part='K1580'        venc=2028-11-30 cur=0.0    -> new=1500.0  
+  fila=47   cod='34-00007'         part='23271'        venc=2028-08-01 cur=0.0    -> new=4.0     
+
+CSV completo guardado en: /home/odoo/tmp/dim38_stock_lotes/auditoria_lotes_20261217_134336.csv

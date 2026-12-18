@@ -1,0 +1,8 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+00 - DATASET FINAL PRODUCCIÓN (Stock/)
+====================================================================================================
+Escrito dataset embebido en: /home/odoo/tmp/dim38_produccion/prod_stock_dataset.json
+Fuentes         : {'saldos': 'Saldos de stock.xls', 'partidas': 'Saldos de Partidas.xls', 'articulos': 'Artículos.xlsx'}
+Stats origen    : {'saldos_pos': 964, 'partidas_pos': 1082, 'partidas_zero_ignored': 23875, 'partidas_neg_ignored': 5, 'unique_skus_pos': 1001, 'articulos_matched': 1001}
