@@ -1,0 +1,870 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - AUDITORÍA DE LOS 3 PAGOS MANUALES (DROGUERIA DIMAT SA)
+====================================================================================================
+
+--- Resumen global de account.payment por diario y estado -----------------------------------------
+  [id=60 ] BNK2   Bank                                -> {'paid': 1} (sum=246697.00)
+  [id=61 ] BNK3   Banco Galicia C.C N°975016330409    -> {'draft': 146} (sum=522900897.93)
+  [id=50 ] CSH2   Third Party Checks                  -> {'draft': 49, 'paid': 5} (sum=229215675.97)
+
+--- Búsqueda de los 3 pagos manuales --------------------------------------------------------------
+Pagos encontrados: 6 -> ['RE-X 0001-00000005', 'RE-X 0001-00000004', 'RE-X 0001-00000006', 'RE-X 0001-00000001', 'RE-X 0001-00000003', 'RE-X 0001-00000007']
+
+--- PAGO id=227 | name=RE-X 0001-00000005 | move=RE-X 0001-00000005 -------------------------------
+  amount                                        6705281.0
+  date                                          2026-12-16
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Third Party Checks (id=50)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           30707735259
+  l10n_ar_withholding_ids                       []
+  l10n_ar_withholding_line_ids                  []
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-17 21:51:29.257049
+  l10n_latam_new_check_ids                      1 registros: 11828946(id=225)
+  memo                                          Cheque Tercero NroInt 8462 | DOCTUS DIAGNOSTICO S.R.L.
+  move_id                                       RE-X 0001-00000005 (Cheque Tercero NroInt 8462 | DOCTUS [...]) (id=12)
+  name                                          RE-X 0001-00000005
+  outstanding_account_id                        1.1.1.02.003 Outstanding Receipts (id=1409)
+  partner_id                                    DOCTUS DIAGNOSTICO S.R.L. (id=1835)
+  partner_type                                  customer
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=12 name=RE-X 0001-00000005 state=posted date=2026-12-16 journal=CSH2
+    ml_id=2587   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=DOCTUS DIAGNOSTICO S.R.L.      deb=    6705281.00 cre=          0.00 res=    6705281.00 rec=False
+    ml_id=2588   acc=6.0.0.00.030   Puente Apertura Saldos Clientes/Provee type=asset_current      partner=DOCTUS DIAGNOSTICO S.R.L.      deb=          0.00 cre=    6705281.00 res=          0.00 rec=False
+
+  [Cheques l10n_latam.check vinculados]
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        6705281.0
+  bank_id                                       Banco De La Provincia De Buenos Aires - BAPROPAGOS (id=19)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-17 21:51:29.257049
+  create_uid                                    OdooBot (id=1)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-16
+  display_name                                  11828946
+  first_operation                               RE-X 0001-00000005 (id=227)
+  has_message                                   True
+  id                                            225
+  issue_state                                   False
+  issuer_vat                                    30707735259
+  memo                                          Cheque Tercero NroInt 8462 | DOCTUS DIAGNOSTICO S.R.L.
+  message_attachment_count                      0
+  message_follower_ids                          []
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=4644)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           []
+  my_activity_date_deadline                     False
+  name                                          11828946
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    DOCTUS DIAGNOSTICO S.R.L. (id=1835)
+  payment_date                                  2027-02-10
+  payment_id                                    RE-X 0001-00000005 (id=227)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:46:18.755531
+  write_uid                                     Administrator (id=2)
+
+  [Chatter del pago]
+  [2026-12-17 21:51:29] id=4645 tipo=notification autor=OdooBot subtype=Note
+      cuerpo: Payments created
+  [2026-12-18 12:45:54] id=5196 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: -17415.23 -> -17413.79
+  [2026-12-18 12:45:54] id=5197 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: -17413.79 -> False
+  [2026-12-18 12:45:59] id=5199 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:46:05] id=5200 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'En proceso'
+  [2026-12-18 12:46:18] id=5204 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'En proceso' -> 'Pagado'
+  [2026-12-18 12:46:20] id=5205 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:45:59] id=5198 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Asiento contable creado
+  [2026-12-18 12:46:05] id=5201 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:46:18] id=5202 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2587
+      tracking: account_id: '1.1.1.02.003 Ingresos pendientes' -> '1.1.1.01.002 Third Party Checks'
+  [2026-12-18 12:46:18] id=5203 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2588
+      tracking: account_id: '1.1.3.01.010 Créditos por ventas' -> '6.0.0.00.030 Puente Apertura Saldos Clientes/Proveedores'
+  [2026-12-18 12:46:20] id=5206 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+
+--- PAGO id=228 | name=RE-X 0001-00000004 | move=RE-X 0001-00000004 -------------------------------
+  amount                                        1889960.08
+  date                                          2026-12-16
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Third Party Checks (id=50)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           33694503859
+  l10n_ar_withholding_ids                       []
+  l10n_ar_withholding_line_ids                  []
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-17 21:51:29.257049
+  l10n_latam_new_check_ids                      1 registros: 7842(id=226)
+  memo                                          Cheque Tercero NroInt 8466 | ORGANIZACION MEDICA S.A.
+  move_id                                       RE-X 0001-00000004 (Cheque Tercero NroInt 8466 | ORGANIZACION [...]) (id=11)
+  name                                          RE-X 0001-00000004
+  outstanding_account_id                        1.1.1.02.003 Outstanding Receipts (id=1409)
+  partner_id                                    ORGANIZACION MEDICA S.A. (id=1598)
+  partner_type                                  customer
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=11 name=RE-X 0001-00000004 state=posted date=2026-12-16 journal=CSH2
+    ml_id=2585   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=ORGANIZACION MEDICA S.A.       deb=    1889960.08 cre=          0.00 res=    1889960.08 rec=False
+    ml_id=2586   acc=6.0.0.00.030   Puente Apertura Saldos Clientes/Provee type=asset_current      partner=ORGANIZACION MEDICA S.A.       deb=          0.00 cre=    1889960.08 res=          0.00 rec=False
+
+  [Cheques l10n_latam.check vinculados]
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        1889960.08
+  bank_id                                       Banco Supervielle S.A. - SUPERVIELLE (id=51)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-17 21:51:29.257049
+  create_uid                                    OdooBot (id=1)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-16
+  display_name                                  7842
+  first_operation                               RE-X 0001-00000004 (id=228)
+  has_message                                   True
+  id                                            226
+  issue_state                                   False
+  issuer_vat                                    33694503859
+  memo                                          Cheque Tercero NroInt 8466 | ORGANIZACION MEDICA S.A.
+  message_attachment_count                      0
+  message_follower_ids                          []
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=4646)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           []
+  my_activity_date_deadline                     False
+  name                                          7842
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    ORGANIZACION MEDICA S.A. (id=1598)
+  payment_date                                  2027-02-18
+  payment_id                                    RE-X 0001-00000004 (id=228)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:45:31.276116
+  write_uid                                     Administrator (id=2)
+
+  [Chatter del pago]
+  [2026-12-17 21:51:29] id=4647 tipo=notification autor=OdooBot subtype=Note
+      cuerpo: Payments created
+  [2026-12-18 12:44:12] id=5182 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: 994956.65 -> False
+  [2026-12-18 12:44:20] id=5184 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:44:49] id=5185 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'En proceso'
+  [2026-12-18 12:45:31] id=5193 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'En proceso' -> 'Pagado'
+  [2026-12-18 12:45:32] id=5194 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:44:20] id=5183 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Asiento contable creado
+  [2026-12-18 12:44:49] id=5186 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:45:31] id=5191 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2585
+      tracking: account_id: '1.1.1.02.003 Ingresos pendientes' -> '1.1.1.01.002 Third Party Checks'
+  [2026-12-18 12:45:31] id=5192 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2586
+      tracking: account_id: '1.1.3.01.010 Créditos por ventas' -> '6.0.0.00.030 Puente Apertura Saldos Clientes/Proveedores'
+  [2026-12-18 12:45:32] id=5195 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+
+--- PAGO id=229 | name=RE-X 0001-00000006 | move=RE-X 0001-00000006 -------------------------------
+  amount                                        992106.81
+  date                                          2026-12-16
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Third Party Checks (id=50)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           30663203408
+  l10n_ar_withholding_ids                       []
+  l10n_ar_withholding_line_ids                  []
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-17 21:51:29.257049
+  l10n_latam_new_check_ids                      1 registros: 201(id=227)
+  memo                                          Cheque Tercero NroInt 8472 | ASOC. MUTUAL FARBIO DE FARMACEUTICOS Y BIOQUIM.
+  move_id                                       RE-X 0001-00000006 (Cheque Tercero NroInt 8472 | ASOC. MUTUAL [...]) (id=13)
+  name                                          RE-X 0001-00000006
+  outstanding_account_id                        1.1.1.02.003 Outstanding Receipts (id=1409)
+  partner_id                                    ASOC. MUTUAL FARBIO DE FARMACEUTICOS Y BIOQUIM. (id=1850)
+  partner_type                                  customer
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=13 name=RE-X 0001-00000006 state=posted date=2026-12-16 journal=CSH2
+    ml_id=2589   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=ASOC. MUTUAL FARBIO DE FARMACE deb=     992106.81 cre=          0.00 res=     992106.81 rec=False
+    ml_id=2590   acc=6.0.0.00.030   Puente Apertura Saldos Clientes/Provee type=asset_current      partner=ASOC. MUTUAL FARBIO DE FARMACE deb=          0.00 cre=     992106.81 res=          0.00 rec=False
+
+  [Cheques l10n_latam.check vinculados]
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        992106.81
+  bank_id                                       Banco De La Nacion Argentina - BNA (id=17)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-17 21:51:29.257049
+  create_uid                                    OdooBot (id=1)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-16
+  display_name                                  201
+  first_operation                               RE-X 0001-00000006 (id=229)
+  has_message                                   True
+  id                                            227
+  issue_state                                   False
+  issuer_vat                                    30663203408
+  memo                                          Cheque Tercero NroInt 8472 | ASOC. MUTUAL FARBIO DE FARMACEUTICOS Y BIOQUIM.
+  message_attachment_count                      0
+  message_follower_ids                          []
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=4648)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           []
+  my_activity_date_deadline                     False
+  name                                          201
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    ASOC. MUTUAL FARBIO DE FARMACEUTICOS Y BIOQUIM. (id=1850)
+  payment_date                                  2026-12-29
+  payment_id                                    RE-X 0001-00000006 (id=229)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:47:07.353776
+  write_uid                                     Administrator (id=2)
+
+  [Chatter del pago]
+  [2026-12-17 21:51:29] id=4649 tipo=notification autor=OdooBot subtype=Note
+      cuerpo: Payments created
+  [2026-12-18 12:46:46] id=5207 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: -4952.81 -> False
+  [2026-12-18 12:46:48] id=5209 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:46:55] id=5210 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'En proceso'
+  [2026-12-18 12:47:07] id=5214 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'En proceso' -> 'Pagado'
+  [2026-12-18 12:47:08] id=5215 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:46:48] id=5208 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Asiento contable creado
+  [2026-12-18 12:46:55] id=5211 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:47:07] id=5212 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2589
+      tracking: account_id: '1.1.1.02.003 Ingresos pendientes' -> '1.1.1.01.002 Third Party Checks'
+  [2026-12-18 12:47:07] id=5213 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2590
+      tracking: account_id: '1.1.3.01.010 Créditos por ventas' -> '6.0.0.00.030 Puente Apertura Saldos Clientes/Proveedores'
+  [2026-12-18 12:47:08] id=5216 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+
+--- PAGO id=397 | name=RE-X 0001-00000001 | move=RE-X 0001-00000001 -------------------------------
+  amount                                        3097852.15
+  date                                          2026-12-18
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Third Party Checks (id=50)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           30662249013
+  l10n_ar_withholding_ids                       2 registros: RE-X 0001-00000001 Ret Ganancias(id=2572), RE-X 0001-00000001 Ret IIBB BA(id=2583)
+  l10n_ar_withholding_line_ids                  2 registros: 469(id=1), 598(id=2)
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-18 12:02:23.577567
+  l10n_latam_new_check_ids                      3 registros: 84426536(id=395), 84426537(id=396), 84426538(id=397)
+  memo                                          False
+  move_id                                       RE-X 0001-00000001 (id=8)
+  name                                          RE-X 0001-00000001
+  outstanding_account_id                        1.1.1.02.003 Outstanding Receipts (id=1409)
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  partner_type                                  customer
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=8 name=RE-X 0001-00000001 state=posted date=2026-12-18 journal=CSH2
+    ml_id=2569   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=SANATORIO JUNCAL S.A.          deb=    3097852.15 cre=          0.00 res=    3097852.15 rec=False
+    ml_id=2570   acc=1.1.3.01.010   Sales receivables                      type=asset_receivable   partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=    3157284.79 res=          0.00 rec=True
+    ml_id=2572   acc=1.1.4.05.030   Withholdings of Profits incurred       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=False
+    ml_id=2573   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=True
+    ml_id=2574   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=True
+    ml_id=2583   acc=1.1.4.02.050   IIBB Buenos Aires withholding tax incu type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=False
+    ml_id=2584   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=SANATORIO JUNCAL S.A.          deb=      59432.64 cre=          0.00 res=      59432.64 rec=False
+
+  [Cheques l10n_latam.check vinculados]
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        1030000.0
+  bank_id                                       Banco Santander Rio S.A. - SANTANDERRIO (id=50)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-18 12:15:42.956742
+  create_uid                                    Lorena (id=28)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-18
+  display_name                                  84426536
+  first_operation                               RE-X 0001-00000001 (id=397)
+  has_message                                   True
+  id                                            395
+  issue_state                                   False
+  issuer_vat                                    30662249013
+  memo                                          False
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Lorena(id=98)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=5056)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Lorena(id=3441)
+  my_activity_date_deadline                     False
+  name                                          84426536
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  payment_date                                  2026-12-22
+  payment_id                                    RE-X 0001-00000001 (id=397)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:51:04.535612
+  write_uid                                     Lorena (id=28)
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        1030000.0
+  bank_id                                       Banco Santander Rio S.A. - SANTANDERRIO (id=50)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-18 12:15:42.956742
+  create_uid                                    Lorena (id=28)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-18
+  display_name                                  84426537
+  first_operation                               RE-X 0001-00000001 (id=397)
+  has_message                                   True
+  id                                            396
+  issue_state                                   False
+  issuer_vat                                    30662249013
+  memo                                          False
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Lorena(id=99)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=5057)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Lorena(id=3441)
+  my_activity_date_deadline                     False
+  name                                          84426537
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  payment_date                                  2026-12-28
+  payment_id                                    RE-X 0001-00000001 (id=397)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:51:04.535612
+  write_uid                                     Lorena (id=28)
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        1037852.15
+  bank_id                                       Banco Santander Rio S.A. - SANTANDERRIO (id=50)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-18 12:15:42.956742
+  create_uid                                    Lorena (id=28)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-18
+  display_name                                  84426538
+  first_operation                               RE-X 0001-00000001 (id=397)
+  has_message                                   True
+  id                                            397
+  issue_state                                   False
+  issuer_vat                                    30662249013
+  memo                                          False
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Lorena(id=100)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=5058)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Lorena(id=3441)
+  my_activity_date_deadline                     False
+  name                                          84426538
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  payment_date                                  2026-12-29
+  payment_id                                    RE-X 0001-00000001 (id=397)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:51:04.535612
+  write_uid                                     Lorena (id=28)
+
+  [Chatter del pago]
+  [2026-12-18 12:02:21] id=5043 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Pagos creado
+  [2026-12-18 12:15:43] id=5059 tipo=notification autor=Lorena subtype=Note
+      tracking: amount_signed: False -> 3097852.15
+      tracking: payment_method_id: 'Pago manual' -> 'Nuevo cheque de Terceros Existente'
+      tracking: payment_total: False -> 3157284.79
+      tracking: to_pay_amount: 4610484.67 -> 3157284.79
+  [2026-12-18 12:16:22] id=5061 tipo=notification autor=Lorena subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:17:45] id=5063 tipo=comment autor=Lorena subtype=Discussions
+      cuerpo: Apreciable SANATORIO JUNCAL S.A.  
+        Gracias por tu pago.
+        Aquí está el recibo  RE-X 0001-00000001  por un total
+        de  $ 3.097.852,15  de DROGUERIA DIMAT SA.
+          
+        No dudes en contactarnos si tienes alguna pregunta.
+          
+        Saludos,
+              
+              -- Lorena
+  [2026-12-18 12:42:45] id=5149 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'En proceso'
+  [2026-12-18 12:42:45] id=5151 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: 3157284.79 -> False
+  [2026-12-18 12:42:55] id=5152 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:43:00] id=5154 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'Borrador'
+  [2026-12-18 12:43:00] id=5156 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'En proceso' -> 'Borrador'
+      tracking: to_pay_amount: False -> 3157284.79
+  [2026-12-18 12:43:01] id=5157 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:43:01] id=5158 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'En proceso'
+  [2026-12-18 12:43:11] id=5160 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'En proceso'
+  [2026-12-18 12:43:11] id=5162 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: 3157284.79 -> False
+  [2026-12-18 12:43:32] id=5168 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'En proceso' -> 'Pagado'
+  [2026-12-18 12:43:35] id=5172 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:16:22] id=5060 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Asiento contable creado
+  [2026-12-18 12:42:45] id=5150 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:42:55] id=5153 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+  [2026-12-18 12:43:00] id=5155 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:43:01] id=5159 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+  [2026-12-18 12:43:11] id=5161 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:43:32] id=5163 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2569
+      tracking: account_id: '1.1.1.02.003 Ingresos pendientes' -> '1.1.1.01.002 Third Party Checks'
+  [2026-12-18 12:43:32] id=5164 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2572
+      tracking: balance: 46650.12 -> False
+      tracking: name: '598' -> 'Ret Ganancias'
+  [2026-12-18 12:43:32] id=5165 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se borró el apunte contable  #2571
+      tracking: account_id: '1.1.4.02.050 Retención IIBB Buenos Aires sufrida' -> False
+      tracking: balance: 12782.52 -> False
+      tracking: name: '469' -> False
+  [2026-12-18 12:43:32] id=5166 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2583
+      tracking: account_id: False -> '1.1.4.02.050 Retención IIBB Buenos Aires sufrida'
+      tracking: name: False -> 'Ret IIBB BA'
+      tracking: tax_tag_ids: False -> 'Pagos a Cuenta IIBB'
+  [2026-12-18 12:43:32] id=5167 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2584
+      tracking: account_id: False -> '1.1.1.01.002 Third Party Checks'
+      tracking: balance: False -> 59432.64
+      tracking: name: False -> 'Balance automático de línea'
+  [2026-12-18 12:43:35] id=5170 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2584
+      tracking: balance: 59432.64 -> False
+  [2026-12-18 12:43:35] id=5171 tipo=notification autor=Administrator subtype=Note
+      cuerpo: Se actualizó el apunte contable  #2584
+      tracking: balance: False -> 59432.64
+  [2026-12-18 12:43:35] id=5173 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+
+--- PAGO id=401 | name=RE-X 0001-00000003 | move=RE-X 0001-00000003 -------------------------------
+  amount                                        1613463.85
+  date                                          2026-12-18
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Third Party Checks (id=50)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           30662249013
+  l10n_ar_withholding_ids                       2 registros: RE-X 0001-00000003 267(id=2579), RE-X 0001-00000003 400(id=2580)
+  l10n_ar_withholding_line_ids                  2 registros: 267(id=5), 400(id=6)
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-18 12:30:41.631757
+  l10n_latam_new_check_ids                      2 registros: 84426236(id=400), 84426237(id=401)
+  memo                                          False
+  move_id                                       RE-X 0001-00000003 (id=10)
+  name                                          RE-X 0001-00000003
+  outstanding_account_id                        1.1.1.01.002 Third Party Checks (id=1414)
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  partner_type                                  customer
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=10 name=RE-X 0001-00000003 state=posted date=2026-12-18 journal=CSH2
+    ml_id=2577   acc=1.1.1.01.002   Third Party Checks                     type=asset_cash         partner=SANATORIO JUNCAL S.A.          deb=    1613463.85 cre=          0.00 res=    1613463.85 rec=False
+    ml_id=2578   acc=1.1.3.01.010   Sales receivables                      type=asset_receivable   partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=    1646799.88 res=          0.00 rec=True
+    ml_id=2579   acc=1.1.4.02.050   IIBB Buenos Aires withholding tax incu type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=       6667.20 cre=          0.00 res=          0.00 rec=False
+    ml_id=2580   acc=1.1.4.05.030   Withholdings of Profits incurred       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=      26668.83 cre=          0.00 res=          0.00 rec=False
+    ml_id=2581   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=True
+    ml_id=2582   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=SANATORIO JUNCAL S.A.          deb=          0.00 cre=          0.00 res=          0.00 rec=True
+
+  [Cheques l10n_latam.check vinculados]
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        807000.0
+  bank_id                                       Banco Santander Rio S.A. - SANTANDERRIO (id=50)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-18 12:33:48.071551
+  create_uid                                    Lorena (id=28)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-18
+  display_name                                  84426236
+  first_operation                               RE-X 0001-00000003 (id=401)
+  has_message                                   True
+  id                                            400
+  issue_state                                   False
+  issuer_vat                                    30662249013
+  memo                                          False
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Lorena(id=120)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=5087)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Lorena(id=3441)
+  my_activity_date_deadline                     False
+  name                                          84426236
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  payment_date                                  2026-12-07
+  payment_id                                    RE-X 0001-00000003 (id=401)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:51:04.535612
+  write_uid                                     Lorena (id=28)
+  activity_calendar_event_id                    False
+  activity_date_deadline                        False
+  activity_exception_decoration                 False
+  activity_exception_icon                       False
+  activity_ids                                  []
+  activity_state                                False
+  activity_summary                              False
+  activity_type_icon                            False
+  activity_type_id                              False
+  activity_user_id                              False
+  amount                                        806463.85
+  bank_id                                       Banco Santander Rio S.A. - SANTANDERRIO (id=50)
+  check_add_debit_button                        False
+  company_id                                    DROGUERIA DIMAT SA (id=1)
+  create_date                                   2026-12-18 12:33:48.071551
+  create_uid                                    Lorena (id=28)
+  currency_id                                   ARS (id=19)
+  current_journal_id                            Third Party Checks (id=50)
+  date                                          2026-12-18
+  display_name                                  84426237
+  first_operation                               RE-X 0001-00000003 (id=401)
+  has_message                                   True
+  id                                            401
+  issue_state                                   False
+  issuer_vat                                    30662249013
+  memo                                          False
+  message_attachment_count                      0
+  message_follower_ids                          1 registros: Lorena(id=121)
+  message_has_error                             False
+  message_has_error_counter                     0
+  message_has_sms_error                         False
+  message_ids                                   1 registros: False(id=5088)
+  message_is_follower                           False
+  message_needaction                            False
+  message_needaction_counter                    0
+  message_partner_ids                           1 registros: Lorena(id=3441)
+  my_activity_date_deadline                     False
+  name                                          84426237
+  operation_ids                                 []
+  original_journal_id                           Third Party Checks (id=50)
+  outstanding_line_id                           False
+  partner_id                                    SANATORIO JUNCAL S.A. (id=1519)
+  payment_date                                  2026-12-08
+  payment_id                                    RE-X 0001-00000003 (id=401)
+  payment_method_code                           new_third_party_checks
+  payment_method_line_id                        New Third Party Checks (Third Party Checks) (id=54)
+  payment_state                                 paid
+  user_can_write                                True
+  website_message_ids                           []
+  write_date                                    2026-12-18 12:51:04.535612
+  write_uid                                     Lorena (id=28)
+
+  [Chatter del pago]
+  [2026-12-18 12:30:41] id=5085 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Pagos creado
+  [2026-12-18 12:33:48] id=5089 tipo=notification autor=Lorena subtype=Note
+      tracking: amount_signed: False -> 1613463.85
+      tracking: payment_method_id: 'Pago manual' -> 'Nuevo cheque de Terceros Existente'
+      tracking: payment_total: False -> 1646799.88
+      tracking: to_pay_amount: 1453199.88 -> 1646799.88
+  [2026-12-18 12:33:49] id=5091 tipo=notification autor=Lorena subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+  [2026-12-18 12:39:28] id=5117 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'Borrador'
+  [2026-12-18 12:39:28] id=5119 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Pagado' -> 'Borrador'
+      tracking: to_pay_amount: False -> 1646799.88
+  [2026-12-18 12:39:33] id=5120 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: 1646799.88 -> False
+  [2026-12-18 12:40:12] id=5121 tipo=notification autor=Administrator subtype=Note
+      tracking: to_pay_amount: False -> 1646799.88
+  [2026-12-18 12:40:25] id=5122 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+  [2026-12-18 12:40:25] id=5123 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+  [2026-12-18 12:40:34] id=5125 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'Pagado'
+  [2026-12-18 12:40:44] id=5127 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+  [2026-12-18 12:41:21] id=5133 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'posted' -> 'Borrador'
+  [2026-12-18 12:41:21] id=5135 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Pagado' -> 'Borrador'
+  [2026-12-18 12:41:24] id=5136 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+  [2026-12-18 12:41:24] id=5137 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:33:48] id=5090 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Asiento contable creado
+  [2026-12-18 12:39:28] id=5118 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:40:25] id=5124 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+  [2026-12-18 12:40:34] id=5126 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:40:44] id=5128 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+  [2026-12-18 12:41:21] id=5134 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Registrado' -> 'Borrador'
+  [2026-12-18 12:41:24] id=5138 tipo=notification autor=Administrator subtype=Note
+      tracking: state: 'Borrador' -> 'Registrado'
+
+--- PAGO id=402 | name=RE-X 0001-00000007 | move=RE-X 0001-00000007 -------------------------------
+  amount                                        246697.0
+  date                                          2026-12-18
+  destination_account_id                        1.1.3.01.010 Sales receivables (id=1115)
+  force_amount_company_currency                 0.0
+  is_internal_transfer                          False
+  journal_id                                    Bank (id=60)
+  l10n_ar_fiscal_position_id                    False
+  l10n_ar_partner_vat                           33559768869
+  l10n_ar_withholding_ids                       1 registros: RE-X 0001-00000007 (11)(id=2597)
+  l10n_ar_withholding_line_ids                  1 registros: 11(id=7)
+  l10n_latam_check_warning_msg                  False
+  l10n_latam_move_check_ids                     []
+  l10n_latam_move_check_ids_operation_date      2026-12-18 12:48:12.175071
+  l10n_latam_new_check_ids                      []
+  memo                                          11
+  move_id                                       RE-X 0001-00000007 (11) (id=15)
+  name                                          RE-X 0001-00000007
+  outstanding_account_id                        1.1.1.02.007 Banco (copia) (id=1582)
+  partner_id                                    FUND. FAVALORO PARA LA DOCENCIA E INVEST. MEDICA (id=1811)
+  partner_type                                  customer
+  payment_method_code                           manual
+  payment_method_line_id                        Pago manual (Bank) (id=69)
+  payment_type                                  inbound
+  receiptbook_id                                Customer Receipts (id=2)
+  state                                         paid
+
+  [Asiento contable] id=15 name=RE-X 0001-00000007 state=posted date=2026-12-18 journal=BNK2
+    ml_id=2595   acc=1.1.1.02.007   Banco (copia)                          type=asset_cash         partner=FUND. FAVALORO PARA LA DOCENCI deb=     246697.00 cre=          0.00 res=     246697.00 rec=False
+    ml_id=2596   acc=1.1.3.01.010   Sales receivables                      type=asset_receivable   partner=FUND. FAVALORO PARA LA DOCENCI deb=          0.00 cre=     251901.58 res=          0.00 rec=True
+    ml_id=2597   acc=1.1.4.02.050   IIBB Buenos Aires withholding tax incu type=asset_current      partner=FUND. FAVALORO PARA LA DOCENCI deb=       5204.58 cre=          0.00 res=          0.00 rec=False
+    ml_id=2598   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=FUND. FAVALORO PARA LA DOCENCI deb=          0.00 cre=          0.00 res=          0.00 rec=True
+    ml_id=2599   acc=6.0.0.00.020   Tax Base Account                       type=asset_current      partner=FUND. FAVALORO PARA LA DOCENCI deb=          0.00 cre=          0.00 res=          0.00 rec=True
+
+  [Chatter del pago]
+  [2026-12-18 12:48:12] id=5220 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Pagos creado
+  [2026-12-18 12:50:25] id=5223 tipo=notification autor=Lorena subtype=Note
+      tracking: amount_signed: False -> 246697.0
+      tracking: payment_total: False -> 251901.58
+      tracking: to_pay_amount: 14996533.5 -> 251901.58
+  [2026-12-18 12:51:04] id=5226 tipo=notification autor=Lorena subtype=Note
+      tracking: state: 'Borrador' -> 'Pagado'
+
+  [Chatter del asiento]
+  [2026-12-18 12:51:04] id=5225 tipo=notification autor=Lorena subtype=Note
+      cuerpo: Asiento contable creado

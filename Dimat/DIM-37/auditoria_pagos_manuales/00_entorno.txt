@@ -1,0 +1,15 @@
+Fecha: Fri Dec 18 12:54:34 PM UTC 2026
+Host: capp12
+DB: nombre_base
+
+### odoo-bin --version
+Odoo Server 18.0
+
+### src/user
+total 16
+drwxr-xr-x  3 odoo odoo   81 Dec 17 21:27 .
+drwxr-xr-x  6 odoo odoo   62 Sep 17 19:50 ..
+-rw-r--r--  1 odoo odoo  134 Dec 17 21:28 .git
+-rw-r--r--  1 odoo odoo 3014 Dec 17 21:27 .gitmodules
+drwxr-xr-x 17 odoo odoo 4096 Dec 17 21:27 Outsource-Argentina
+-rw-r--r--  1 odoo odoo    7 Dec 17 21:27 README.md

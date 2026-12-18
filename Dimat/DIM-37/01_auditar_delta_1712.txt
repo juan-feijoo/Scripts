@@ -1,0 +1,28 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - AUDITORÍA DELTA 15/12 -> 17/12 EN PRODUCCIÓN (DROGUERIA DIMAT SA)
+====================================================================================================
+
+--- PROVEEDORES DELTA (9 partners con cambios) ----------------------------------------------------
+  [MATCH NOMBRE] CARMEL   ALTAMIRANO ROSANA MABEL                  -> id=3068 ref=''
+  [MATCH NOMBRE] DISDEN   CALAMANTE HORACIO RAMON Y CALAMANTE NORB -> id=3384 ref=''
+  [MATCH NOMBRE] LABO00   LABORATORIOS BRITANIA S.A.               -> id=1535 ref='BRIT00'
+  Matcheados: 9 | Faltantes (a crear): 0 | Duplicados: 0
+
+--- CLIENTES DELTA (57 partners con cambios) ------------------------------------------------------
+  Matcheados: 55 | Faltantes (a crear): 2 | Duplicados: 0
+  [FALTA CREAR] COMTAN   COM.TAN S. A.                                 viejo=        0.00 nuevo=    83157.60 delta=    83157.60
+  [FALTA CREAR] LABO63   LABORATORIOS ROMI SA                          viejo=        0.00 nuevo=   345692.16 delta=   345692.16
+
+--- Verificación de colisiones: actividad en Odoo hoy sobre partners del delta --------------------
+  Líneas de MISC/0001-0002 ya conciliadas (parcial/total) en partners del delta: 0
+  Otros asientos reales en Odoo sobre partners del delta: 5
+    [move id=14] FA-A 00006-00017520 | 2026-12-18 | state=posted | partner=ERNESTO VAN ROSSUM Y CIA SRL | total=90198.49
+    [move id=115] BNR 00002-00000177 | 2026-12-18 | state=posted | partner=ALTAMIRANO ROSANA MABEL | total=420475.00
+    [move id=113] FA-A 00003-00083682 | 2026-12-17 | state=posted | partner=BIODIAGNOSTICO S A | total=660431.31
+    [move id=114] FA-A 00003-00083681 | 2026-12-17 | state=posted | partner=BIODIAGNOSTICO S A | total=1981293.93
+    [move id=117] FA-A 00011-00137057 | 2026-12-15 | state=posted | partner=MEDICA-TEC S.R.L. | total=100521.96
+  Pagos manuales en Odoo sobre partners del delta: 2
+    [pay id=405] False | 2026-12-18 | state=draft | partner=BIOCIEN SRL | amount=0.00
+    [pay id=406] False | 2026-12-18 | state=draft | partner=SISTEMA INTEGRADO DE SALUD PUB | amount=0.00

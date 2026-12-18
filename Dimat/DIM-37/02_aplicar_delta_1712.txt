@@ -1,0 +1,21 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - APLICAR DELTA SALDOS 17/12 (DROGUERIA DIMAT SA | DRY_RUN=True | DATE=2026-12-17 | MODE=ALL)
+====================================================================================================
+
+--- Procesando APERTURA-DELTA-CLIENTES-1712 (124 líneas, MODE=ALL) --------------------------------
+  Asiento delta creado y publicado: MISC/26-27/12/0003 (id=120) | líneas=125 | Déb=162279122.70 | Cré=162279122.70 | Neto partners=-55825274.45
+  OK validación delta por partner: 57/57 coinciden al centavo!
+
+--- Procesando APERTURA-DELTA-PROVEEDORES-1712 (20 líneas, MODE=ALL) ------------------------------
+  Asiento delta creado y publicado: MISC/26-27/12/0004 (id=121) | líneas=21 | Déb=39621013.70 | Cré=39621013.70 | Neto partners=15995387.16
+  OK validación delta por partner: 9/9 coinciden al centavo!
+
+--- Partners creados (2) --------------------------------------------------------------------------
+  customer | cod=COMTAN | name='COM.TAN S. A.' | id=3459
+  customer | cod=LABO63 | name='LABORATORIOS ROMI SA' | id=3460
+
+--- Control de persistencia (DRY_RUN=True) --------------------------------------------------------
+  [DRY_RUN=True] Se ejecutó env.cr.rollback(). Ningún dato fue guardado.
+  Para aplicar definitivamente: DRY_RUN=0

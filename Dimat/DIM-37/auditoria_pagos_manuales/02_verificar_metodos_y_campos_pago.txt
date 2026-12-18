@@ -1,0 +1,558 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - CONFIGURACIÓN DE CUENTAS Y MRO DE ACCOUNT.PAYMENT (DROGUERIA DIMAT SA)
+====================================================================================================
+
+--- Cuentas de métodos de pago en CSH2 y BNK3 -----------------------------------------------------
+  Diario [50] CSH2 - Third Party Checks | default_account=1.1.1.01.002 (Third Party Checks)
+    inbound  [id=54 ] New Third Party Checks         code=new_third_party_checks    payment_account=1.1.1.01.002 (Third Party Checks)
+    inbound  [id=55 ] Existing Third Party Checks    code=in_third_party_checks     payment_account=1.1.1.01.002 (Third Party Checks)
+    outbound [id=59 ] Existing Third Party Checks    code=out_third_party_checks    payment_account=1.1.1.01.002 (Third Party Checks)
+  Diario [61] BNK3 - Banco Galicia C.C N°975016330409 | default_account=1.1.1.02.008 (Banco Galicia C.C N°975016330409 (copia))
+    inbound  [id=74 ] Pago manual                    code=manual                    payment_account=1.1.1.02.008 (Banco Galicia C.C N°975016330409 (copia))
+    outbound [id=76 ] Pago manual                    code=manual                    payment_account=1.1.1.02.008 (Banco Galicia C.C N°975016330409 (copia))
+    outbound [id=77 ] Cheques Propios                code=own_checks                payment_account=1.1.1.02.008 (Banco Galicia C.C N°975016330409 (copia))
+
+--- Cuenta puente 6.0.0.00.030 y cuenta 1.1.1.01.002 ----------------------------------------------
+  6.0.0.00.030   -> id=1592 | Puente Apertura Saldos Clientes/Proveedores | type=asset_current | rec=False
+  1.1.1.01.002   -> id=1414 | Third Party Checks | type=asset_cash | rec=False
+  1.1.1.02.003   -> id=1409 | Outstanding Receipts | type=asset_current | rec=True
+  1.1.1.02.004   -> id=1410 | Outstanding Payments | type=asset_current | rec=True
+  1.1.1.02.008   -> id=1583 | Banco Galicia C.C N°975016330409 (copia) | type=asset_cash | rec=False
+  2.1.1.01.020   -> id=1212 | Deferred checks payable | type=liability_current | rec=True
+
+--- Campos clave de account.payment y MRO (overrides) ---------------------------------------------
+
+--- account.payment.action_post -------------------------------------------------------------------
+  definido en: odoo.api  (/home/odoo/src/enterprise/web_studio/models/studio_approval.py)
+                def method(self, *args, **kwargs):
+                    if self.env.su:
+                        # in a sudoed environment, approvals are skipped
+                        # otherwise we risk breaking some important flows
+                        # (e.g. ecommerce order confirmations, invoice posting because
+                        # online payment succeeeded, etc.)
+                        _logger.info("Skipping approval checks in a sudoed environment: method call %s ALLOWED on records %s", method_name, self)
+                        return method.studio_approval_rule_origin(self, *args, **kwargs)
+                    approved, rules, entries = [], [], []
+                    approved_records = self.env[self._name]
+                    for record in self:
+                        result = self.env['studio.approval.rule'].check_approval(model_name, record.id, method_name, None)
+                        approved.append(result['approved'])
+                        rules.append(result['rules'])
+                        entries.append(result['entries'])
+                        if result['approved']:
+                            approved_records |= record
+    
+                    if all(approved):
+                        return method.studio_approval_rule_origin(self, *args, **kwargs)
+                    else:
+                        unapproved_records = self - approved_records
+                        msg, log_args = "Approval checks failed: method call %s REJECTED on records %s", (method_name, unapproved_records)
+                        if approved_records:
+                            msg += " (some records were ALLOWED for the same call: %s)"
+                            log_args = (*log_args, approved_records)
+                        _logger.info(msg, *log_args)
+                        if len(approved_records) > 0:
+                            method.studio_approval_rule_origin(approved_records, *args, **kwargs)
+                        message = ''
+                        title = ''
+                        if len(self) > 1:
+                            title = _('Approvals missing')
+                            message = _('Some records were skipped because approvals were missing to\
+                                        proceed with your request: ')
+                            message += ', '.join(unapproved_records.mapped('display_name'))
+                        else:
+                            missing_approvals = self.env['studio.approval.rule'].get_missing_approvals(rules[0], entries[0])
+                            message += _('Some approvals are missing') if len(missing_approvals) > 1 else _('An approval is missing')
+    
+                        return  {
+                            'type': 'ir.actions.client',
+                            'tag': "display_notification",
+                            'params' : {
+                                'title': title,
+                                'message': message,
+                                'sticky': False,
+                                'type': 'warning',
+                                'next': {
+                                    'type': 'ir.actions.act_window_close',
+                                }
+                            }
+                        }
+    
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/l10n_ar_payment_bundle/models/account_payment.py)
+        def action_post(self):
+            for rec in self:
+                if rec.link_payment_ids and rec.payment_method_code != "payment_bundle":
+                    rec.link_payment_ids.unlink()
+    
+                if rec.main_payment_id and not rec.main_payment_id.name:
+                    raise ValidationError(_("The main payment must have a name before a linked payment can be posted."))
+    
+            res = super(AccountPayment, self).action_post()
+    
+            for rec in self:
+                start_number = len(rec.link_payment_ids.filtered(lambda x: x.name is not False))
+                for i, payment in enumerate(rec.link_payment_ids, start=start_number):
+                    if not payment.name:
+                        payment.name = f"{rec.name} ({i + 1})"
+    
+            draft_linked = self.filtered(lambda x: x.state != "draft").link_payment_ids.filtered(
+                lambda x: x.state == "draft"
+            )
+            if draft_linked:
+                draft_linked.action_post()
+    
+            # Envío diferido del recibo del main: acá los vinculados ya imputaron, así el
+            # PDF sale con los comprobantes y no "A cuenta" (receiptbook lo saltea en el post).
+            self.filtered("is_main_payment")._send_receiptbook_mail()
+    
+            return res
+    
+  definido en: odoo.addons.l10n_ar_tax.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina/l10n_ar_tax/models/account_payment.py)
+        def action_post(self):
+            for rec in self:
+                commands = []
+                for line in rec.l10n_ar_withholding_line_ids:
+                    if not line.name or line.name == "/":
+                        if line.tax_id.l10n_ar_withholding_sequence_id:
+                            commands.append(
+                                Command.update(
+                                    line.id,
+                                    {
+                                        "name": line.tax_id.l10n_ar_withholding_sequence_id.next_by_id()
+                                        if line.amount
+                                        else "/"
+                                    },
+                                )
+                            )
+                        else:
+                            raise UserError(
+                                _("Please enter withholding number for tax %s or configure a sequence on that tax")
+                                % line.tax_id.name
+                            )
+                    if commands:
+                        rec.l10n_ar_withholding_line_ids = commands
+    
+            return super().action_post()
+    
+  definido en: odoo.addons.l10n_latam_check_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/l10n_latam_check_ux/models/account_payment.py)
+        def action_post(self):
+            # nosotros queremos bloquear tmb nros de cheques de terceros que sea unicos
+            # para esto chequeamos el campo computado de warnings que ya lo tiene incorporado
+            # NOTA: no mandamos todos los warnings de "self" juntos porque podría ser muy verbose (por ej. la
+            # leyenda de cheques duplicados en un mismo payment group apareceria varias veces si el cheque está repetido
+            # en el mismo payment group)
+            for rec in self:
+                if rec.l10n_latam_check_warning_msg:
+                    raise ValidationError("%s" % rec.l10n_latam_check_warning_msg)
+                rec.l10n_latam_move_check_ids_operation_date = rec._get_check_operation_date()
+            super().action_post()
+    
+  definido en: odoo.addons.account_payment_pro_receiptbook.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/account_payment_pro_receiptbook/models/account_payment.py)
+        def action_post(self):
+            # si no tengo nombre y tengo talonario de recibo, numeramos con el talonario
+            for rec in self.filtered(
+                lambda x: (
+                    x.receiptbook_id and (not x.name or x.name == "/" or (x.move_id and not x.move_id._get_last_sequence()))
+                )
+            ):
+                if not rec.receiptbook_id.active:
+                    raise ValidationError(
+                        _('Error! The receiptbook "%s" is archived. Please use a differente receipbook.')
+                        % rec.receiptbook_id.name
+                    )
+                if not rec.receiptbook_id.sequence_id:
+                    raise ValidationError(
+                        _("Error!. Please define sequence on the receiptbook related documents to this payment.")
+                    )
+    
+                if not rec.name or rec.name == "/":
+                    name = rec.receiptbook_id.with_context(ir_sequence_date=rec.date).sequence_id.next_by_id()
+                    prefix = rec.receiptbook_id.document_type_id.doc_code_prefix
+                    rec.name = ("%s %s" % (prefix, name)) if prefix else (name or "/")
+    
+            res = super().action_post()
+            # Reincorporamos el seteo del l10n_latam_document_type_id para el caso de usar talonario de recibo
+            # Ya que debido al fix en
+            # https://github.com/ingadhoc/account-payment/commit/8a6ff0564d3526ec8ead24c90a8e53267d038f6a
+            # se esta evitando el recomputo para impedir que este vuelva a False.
+            for rec in self.filtered(lambda x: x.receiptbook_id):
+                rec.move_id.l10n_latam_document_type_id = rec.receiptbook_id.document_type_id.id
+    
+            payments_to_send = self
+            # El bundle imputa sus pagos vinculados al final de su action_post, así que acá
+            # el recibo saldría "A cuenta". Diferimos el envío del main: lo dispara el bundle.
+            if "is_main_payment" in self._fields:
+                payments_to_send = payments_to_send.filtered(lambda x: not x.is_main_payment)
+            payments_to_send._send_receiptbook_mail()
+            return res
+    
+  definido en: odoo.addons.account_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools/account_ux/models/account_payment.py)
+        def action_post(self):
+            # Odoo genera el asiento del pago sólo como efecto colateral del write del state
+            # (account/models/account_payment.py::write). Si al pago le borraron el asiento a mano y su
+            # state ya no es draft/in_process, action_post no escribe nada y el asiento no se regenera
+            # nunca. Pasa con diarios que usan cuentas outstanding: al borrar el asiento el pago queda
+            # sin residual y _compute_state lo marca paid, entonces ninguno de los dos filtered() de
+            # action_post lo alcanza. Lo forzamos acá.
+            # Va ANTES del super() a propósito: lo que corre después trabaja sobre el asiento del pago
+            # —account_payment_pro._reconcile_after_post lo reconcilia contra la deuda—, así que
+            # regenerarlo al final deja el pago con asiento nuevo pero desconciliado de la factura que
+            # saldaba. Con cuenta de efectivo no se notaba porque ahí el asiento se regenera dentro del
+            # super(): el core fuerza state='paid' para asset_cash y ese write ya lo genera.
+            missing_move = self.filtered(
+                lambda pay: (
+                    not pay.move_id and pay.outstanding_account_id and pay.state not in ("draft", "canceled", "rejected")
+                )
+            )
+            if missing_move:
+                missing_move._generate_journal_entry()
+                for payment in missing_move:
+                    payment.move_id.date = payment.date
+                missing_move.move_id.filtered(lambda move: move.state == "draft").action_post()
+            super().action_post()
+            self.filtered(lambda pay: pay.outstanding_account_id.account_type == "liability_credit_card").state = "paid"
+    
+  definido en: odoo.addons.account_payment_pro.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/account_payment_pro/models/account_payment.py)
+        def action_post(self):
+            res = super().action_post()
+            self._check_to_pay_lines_account()
+            self._reconcile_after_post()
+            return res
+    
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+        def action_post(self):
+            # unlink checks if payment method code is not for checks. We do it on post and not when changing payment
+            # method so that the user don't loose checks data in case of changing payment method and coming back again
+            # also, changing partner recompute payment method so all checks would be cleaned
+            for payment in self.filtered(lambda x: x.l10n_latam_new_check_ids and not x._is_latam_check_payment(check_subtype='new_check')):
+                payment.l10n_latam_new_check_ids.unlink()
+            if not self.env.context.get('l10n_ar_skip_remove_check'):
+                for payment in self.filtered(lambda x: x.l10n_latam_move_check_ids and not x._is_latam_check_payment(check_subtype='move_check')):
+                    payment.l10n_latam_move_check_ids = False
+            msgs = self._get_blocking_l10n_latam_warning_msg()
+            if msgs:
+                raise ValidationError('* %s' % '\n* '.join(msgs))
+            super().action_post()
+            self._l10n_latam_check_split_move()
+    
+  definido en: odoo.addons.account_payment_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/account_payment_ux/models/account_payment.py)
+        def action_post(self):
+            """Odoo a partir de 16, cuando se valida un pago con token, si la transaccion no queda en done cancela el pago
+            por ahora nosotros revertimos este cambio para el caso de tu cuota"""
+            return super(AccountPayment, self.with_context(from_action_post=True)).action_post()
+    
+  definido en: odoo.addons.account_payment.models.account_payment  (/home/odoo/src/odoo/addons/account_payment/models/account_payment.py)
+        def action_post(self):
+            # Post the payments "normally" if no transactions are needed.
+            # If not, let the provider update the state.
+    
+            payments_need_tx = self.filtered(
+                lambda p: p.payment_token_id and not p.payment_transaction_id
+            )
+            # creating the transaction require to access data on payment providers, not always accessible to users
+            # able to create payments
+            transactions = payments_need_tx.sudo()._create_payment_transaction()
+    
+            res = super(AccountPayment, self - payments_need_tx).action_post()
+    
+            for tx in transactions:  # Process the transactions with a payment by token
+                tx._send_payment_request()
+    
+            # Post payments for issued transactions
+            transactions._post_process()
+            payments_tx_done = payments_need_tx.filtered(
+                lambda p: p.payment_transaction_id.state == 'done'
+            )
+            super(AccountPayment, payments_tx_done).action_post()
+            payments_tx_not_done = payments_need_tx.filtered(
+                lambda p: p.payment_transaction_id.state not in ('done', 'pending', 'authorized')
+            )
+            payments_tx_not_done.action_cancel()
+    
+            return res
+    
+  definido en: odoo.addons.account_internal_transfer.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools/account_internal_transfer/models/account_payment.py)
+        def action_post(self):
+            super().action_post()
+            self.filtered(
+                lambda pay: (pay.is_internal_transfer and not pay.paired_internal_transfer_payment_id)
+            )._create_paired_internal_transfer_payment()
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        def action_post(self):
+            ''' draft -> posted '''
+            # Do not allow posting if the account is required but not trusted
+            for payment in self:
+                if (
+                    payment.require_partner_bank_account
+                    and not payment.partner_bank_id.allow_out_payment
+                    and payment.payment_type == 'outbound'
+                ):
+                    raise UserError(_(
+                        "To record payments with %(method_name)s, the recipient bank account must be manually validated. "
+                        "You should go on the partner bank account of %(partner)s in order to validate it.",
+                        method_name=payment.payment_method_line_id.name,
+                        partner=payment.partner_id.display_name,
+                    ))
+            self.filtered(lambda pay: pay.outstanding_account_id.account_type == 'asset_cash').state = 'paid'
+            # Avoid going back one state when clicking on the confirm action in the payment list view and having paid expenses selected
+            # We need to set values to each payment to avoid recomputation later
+            self.filtered(lambda pay: pay.state in {False, 'draft', 'in_process'}).state = 'in_process'
+    
+
+--- account.payment.action_draft ------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/l10n_ar_payment_bundle/models/account_payment.py)
+        def action_draft(self):
+            active_links = self.link_payment_ids.filtered(lambda p: p.state != "canceled")
+            res = super(AccountPayment, self + active_links).action_draft()
+            if self.main_payment_id:
+                return {
+                    "type": "ir.actions.act_window",
+                    "res_model": "account.payment",
+                    "view_mode": "form",
+                    "res_id": self.id,
+                    "context": self.env.context,
+                }
+            return res
+    
+  definido en: odoo.addons.l10n_ar_tax.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina/l10n_ar_tax/models/account_payment.py)
+        def action_draft(self):
+            # The supplier payment receipt PDF is cached (attachment_use on
+            # account.report_payment_receipt). Resetting to draft means the payment
+            # may be edited (amounts, withholdings, reconciliation) and reposted
+            # under the same name, which would otherwise serve the stale cached PDF.
+            # Drop the cached receipt so it is regenerated on the next render.
+            self._unlink_cached_payment_receipt()
+            self._unlink_cached_withholding_certificates()
+            return super().action_draft()
+    
+  definido en: odoo.addons.l10n_latam_check_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/l10n_latam_check_ux/models/account_payment.py)
+        def action_draft(self):
+            for rec in self:
+                for check in rec.mapped("l10n_latam_move_check_ids") + rec.mapped("l10n_latam_new_check_ids"):
+                    last_operation = check._get_last_operation()
+                    if rec != last_operation:
+                        raise ValidationError(
+                            "You cannot reset this operation to draft because it is not the last operation for the checks."
+                        )
+    
+            super().action_draft()
+    
+  definido en: odoo.addons.account_payment_pro.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/account_payment_pro/models/account_payment.py)
+        def action_draft(self):
+            # Seteamos posted_before en true para que nos permita pasar a borrador el pago y poder realizar cambio sobre el mismo
+            # Nos salteamos la siguente validacion
+            # https://github.com/odoo/odoo/blob/b6b90636938ae961c339807ea893cabdede9f549/addons/account/models/account_move.py#L2474
+            if self.company_id.use_payment_pro:
+                self.move_id.posted_before = False
+            super().action_draft()
+    
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+        def action_draft(self):
+            self._get_reconciled_checks_error()
+            super().action_draft()
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        def action_draft(self):
+            self.state = 'draft'
+            self.move_id.button_draft()
+    
+
+--- account.payment._compute_destination_account_id -----------------------------------------------
+  definido en: odoo.addons.account_payment_pro.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment/account_payment_pro/models/account_payment.py)
+        @api.depends("to_pay_move_line_ids")
+        def _compute_destination_account_id(self):
+            """
+            If we are paying a payment gorup with paylines, we use account
+            of lines that are going to be paid
+            """
+            for rec in self:
+                to_pay_account = rec.to_pay_move_line_ids.mapped("account_id")
+                if to_pay_account:
+                    # tomamos la primer si hay mas de una, luego en el post si la deuda se intenta conciliar odoo
+                    # devuelve error. No lo protegemos acá por estas razones:
+                    # 1. el boton add all no se podria usar porque ya hace un write y el usuario deberia elegir a mano los apuntes
+                    # 2. le vamos a dar error al usuario en algunos casos sin que sea necesario ya que luego, si el importe es menor
+                    # no llega a intentar conciliarse con est epago
+                    rec.destination_account_id = to_pay_account[0]
+                else:
+                    super(AccountPayment, rec)._compute_destination_account_id()
+    
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+        @api.depends('l10n_latam_move_check_ids')
+        def _compute_destination_account_id(self):
+            # EXTENDS 'account'
+            super()._compute_destination_account_id()
+            for payment in self:
+                if payment.l10n_latam_move_check_ids and (not payment.partner_id or payment.partner_id == payment.company_id.partner_id):
+                    payment.destination_account_id = payment.company_id.transfer_account_id.id
+    
+  definido en: odoo.addons.account_internal_transfer.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools/account_internal_transfer/models/account_payment.py)
+        @api.depends("is_internal_transfer", "destination_journal_id")
+        def _compute_destination_account_id(self):
+            super()._compute_destination_account_id()
+            for pay in self:
+                if pay.is_internal_transfer:
+                    pay.destination_account_id = pay.destination_journal_id.company_id.transfer_account_id
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        @api.depends('journal_id', 'partner_id', 'partner_type')
+        def _compute_destination_account_id(self):
+            self.destination_account_id = False
+            for pay in self:
+                if pay.partner_type == 'customer':
+                    # Receive money from invoice or send money to refund it.
+                    if pay.partner_id:
+                        pay.destination_account_id = pay.partner_id.with_company(pay.company_id).property_account_receivable_id
+                    else:
+                        pay.destination_account_id = self.env['account.account'].with_company(pay.company_id).search([
+                            *self.env['account.account']._check_company_domain(pay.company_id),
+                            ('account_type', '=', 'asset_receivable'),
+                            ('deprecated', '=', False),
+                        ], limit=1)
+                elif pay.partner_type == 'supplier':
+                    # Send money to pay a bill or receive money to refund it.
+                    if pay.partner_id:
+                        pay.destination_account_id = pay.partner_id.with_company(pay.company_id).property_account_payable_id
+                    else:
+                        pay.destination_account_id = self.env['account.account'].with_company(pay.company_id).search([
+                            *self.env['account.account']._check_company_domain(pay.company_id),
+                            ('account_type', '=', 'liability_payable'),
+                            ('deprecated', '=', False),
+                        ], limit=1)
+    
+
+--- account.payment._compute_outstanding_account_id -----------------------------------------------
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        @api.depends('payment_method_line_id')
+        def _compute_outstanding_account_id(self):
+            for pay in self:
+                pay.outstanding_account_id = pay.payment_method_line_id.payment_account_id
+    
+
+--- account.payment._prepare_move_line_default_vals -----------------------------------------------
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+        def _prepare_move_line_default_vals(self, write_off_line_vals=None, force_balance=None):
+            """ Add check name and operation on liquidity line """
+            res = super()._prepare_move_line_default_vals(write_off_line_vals=write_off_line_vals, force_balance=force_balance)
+    
+            # if only one check we don't create the split line, we add same data on liquidity line
+            if self.payment_method_code == 'own_checks' and self.payment_type == 'outbound' and len(self.l10n_latam_new_check_ids) == 1:
+                res[0].update({
+                    'name': _(
+                        'Check %(check_number)s - %(suffix)s',
+                        check_number=self.l10n_latam_new_check_ids.name,
+                        suffix=''.join([item[1] for item in self._get_aml_default_display_name_list()])),
+                    'date_maturity': self.l10n_latam_new_check_ids.payment_date,
+                })
+            # we dont check the payment method code because when deposited on bank/cash journals pay method is manual but we still change the label
+            # we dont want this names on the own checks because it doesn't add value, already each split/check line will have it name
+            elif (self.l10n_latam_new_check_ids or self.l10n_latam_move_check_ids) and self.payment_method_code != 'own_checks':
+                check_name = [check_name for check_name in (self.l10n_latam_new_check_ids | self.l10n_latam_move_check_ids).mapped('name') if check_name]
+                document_name = (
+                    _('Checks %s received') if self.payment_type == 'inbound' else _('Checks %s delivered')) % (
+                    ', '.join(check_name)
+                )
+                res[0].update({
+                    'name': document_name + ' - ' + ''.join([item[1] for item in self._get_aml_default_display_name_list()]),
+                })
+            return res
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        def _prepare_move_line_default_vals(self, write_off_line_vals=None, force_balance=None):
+            ''' Prepare the dictionary to create the default account.move.lines for the current payment.
+            :param write_off_line_vals: Optional list of dictionaries to create a write-off account.move.line easily containing:
+                * amount:       The amount to be added to the counterpart amount.
+                * name:         The label to set on the line.
+                * account_id:   The account on which create the write-off.
+            :param force_balance: Optional balance.
+            :return: A list of python dictionary to be passed to the account.move.line's 'create' method.
+            '''
+            self.ensure_one()
+    
+            line_vals_per_type = self._prepare_move_lines_per_type(write_off_line_vals=write_off_line_vals, force_balance=force_balance)
+            line_vals = []
+            for sub_line_vals in line_vals_per_type.values():
+                line_vals += sub_line_vals
+            return line_vals
+    
+
+--- account.payment._synchronize_to_moves ---------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_withholding.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina/l10n_ar_tax/__init__.py)
+        def _synchronize_to_moves(self, changed_fields):
+            # Neutralize l10n_ar_withholding's _synchronize_to_moves override, which manually unlinks
+            # the withholding lines on every sync ("synchronization mechanism is not implemented yet").
+            # Since l10n_ar_tax now keeps withholding lines as display_type='product', the standard
+            # sync handles them correctly, so we skip that manual-unlink override and call super directly.
+            return super(AccountPayment, self)._synchronize_to_moves(changed_fields)
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
+        def _synchronize_to_moves(self, changed_fields):
+            '''
+                Update the account.move regarding the modified account.payment.
+                :param changed_fields: A list containing all modified fields on account.payment.
+            '''
+            if not any(field_name in changed_fields for field_name in self._get_trigger_fields_to_synchronize()):
+                return
+    
+            for pay in self:
+                if pay.move_id.state == 'posted':
+                    continue
+                liquidity_lines, counterpart_lines, writeoff_lines = pay._seek_for_lines()
+    
+                if 'amount' in changed_fields and len(liquidity_lines) > 1:
+                    raise UserError(_("You cannot change the amount of a payment with multiple liquidity lines."))
+    
+                # Make sure to preserve the write-off amount.
+                # This allows to create a new payment with custom 'line_ids'.
+                write_off_line_vals = []
+                if liquidity_lines and counterpart_lines and writeoff_lines:
+                    write_off_line_vals.append({
+                        'name': writeoff_lines[0].name,
+                        'account_id': writeoff_lines[0].account_id.id,
+                        'partner_id': writeoff_lines[0].partner_id.id,
+                        'currency_id': writeoff_lines[0].currency_id.id,
+                        'amount_currency': sum(writeoff_lines.mapped('amount_currency')),
+                        'balance': sum(writeoff_lines.mapped('balance')),
+                    })
+                line_vals_per_type = pay._prepare_move_lines_per_type(write_off_line_vals=write_off_line_vals)
+                line_ids_commands = []
+    
+                liquidity_lines_vals = line_vals_per_type.get('liquidity_lines', [])
+                for liquidity_line, newline_val in zip_longest(liquidity_lines, liquidity_lines_vals):
+                    if liquidity_line and newline_val:
+                        line_ids_commands.append(Command.update(liquidity_line.id, newline_val))
+                    elif not liquidity_line and newline_val:
+                        line_ids_commands.append(Command.create(newline_val))
+                    elif liquidity_line and not newline_val:
+                        line_ids_commands.append(Command.delete(liquidity_line.id))
+    
+                counterpart_lines_vals = line_vals_per_type.get('counterpart_lines', [])
+                line_ids_commands.append(
+                    Command.update(counterpart_lines.id, counterpart_lines_vals[0])
+                    if counterpart_lines
+                    else Command.create(counterpart_lines_vals[0])
+                )
+    
+                for line in writeoff_lines:
+                    line_ids_commands.append((2, line.id))
+                for extra_line_vals in line_vals_per_type.get('write_off_lines', []) + line_vals_per_type.get('withholding_lines', []):
+                    line_ids_commands.append((0, 0, extra_line_vals))
+                # Update the existing journal items.
+                # If dealing with multiple write-off lines, they are dropped and a new one is generated.
+                to_write = {
+                    'date': pay.date,
+                    'partner_id': pay.partner_id.id,
+                    'currency_id': pay.currency_id.id,
+                    'partner_bank_id': pay.partner_bank_id.id,
+                    'line_ids': line_ids_commands,
+                }
+                if 'journal_id' in changed_fields:
+                    to_write.update({
+                        'name': '/',  # Set the name to '/' to allow it to be changed
+                        'journal_id': pay.journal_id.id
+                    })
+                pay.move_id.with_context(skip_invoice_sync=True).write(to_write)
+    

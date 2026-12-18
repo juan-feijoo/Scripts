@@ -8,7 +8,7 @@ from collections import defaultdict
 
 company = get_company()
 DRY_RUN = os.environ.get('DRY_RUN', '1').strip().lower() not in ('0', 'false', 'no')
-OPENING_DATE = os.environ.get('OPENING_DATE', '2026-12-15').strip()
+OPENING_DATE = os.environ.get('OPENING_DATE', '2026-12-16').strip()
 JOURNAL_CODE = os.environ.get('JOURNAL_CODE', 'MISC').strip()
 BRIDGE_ACC_CODE = os.environ.get('BRIDGE_ACC_CODE', '6.0.0.00.030').strip()
 BRIDGE_ACC_NAME = os.environ.get('BRIDGE_ACC_NAME', 'Puente Apertura Saldos Clientes/Proveedores').strip()
