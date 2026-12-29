@@ -1,0 +1,205 @@
+2026-12-29 19:17:51,697 119 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 19:17:51,698 119 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+
+====================================================================================================
+01 - ENTORNO Y COMPAÑÍAS
+====================================================================================================
+Odoo release: 19.0+e (19, 0, 0, 'final', 0, 'e')
+DB: outsource-argentina-beton-produccion-38993232
+
+--- Compañía: 99 (id=2) ---------------------------------------------------------------------------
+  account_fiscal_country_id                     Argentina (id=10)
+  chart_template                                ar_ri
+  country_id                                    Argentina (id=10)
+  currency_id                                   ARS (id=19)
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  l10n_ar_afip_start_date                       False
+  l10n_ar_afip_verification_type                not_available
+  l10n_ar_afip_ws_crt_id                        False
+  l10n_ar_afip_ws_environment                   production
+  l10n_ar_afip_ws_key_id                        False
+  l10n_ar_arca_activity_id                      False
+  l10n_ar_company_requires_vat                  True
+  l10n_ar_computable_tax_credit                 wo_prorate
+  l10n_ar_connection_ids                        []
+  l10n_ar_fce_transmission_type                 False
+  l10n_ar_gross_income_number                   False
+  l10n_ar_gross_income_type                     False
+  l10n_ar_invoice_pdf_legend_ux                 False
+  l10n_ar_invoice_report_ars_amount             False
+  l10n_ar_payment_foreign_currency              No
+  l10n_ar_report_signature                      <binario vacío>
+  l10n_ar_report_signed_by                      False
+  l10n_ar_show_withholding_legend               False
+  l10n_ar_tax_base_account_id                   6.0.0.00.020 Tax Base Account (id=905)
+  name                                          99
+  state_id                                      False
+  vat                                           False
+
+--- Compañía: BETON SRL (id=1) --------------------------------------------------------------------
+  account_fiscal_country_id                     Argentina (id=10)
+  chart_template                                ar_ri
+  country_id                                    Argentina (id=10)
+  currency_id                                   ARS (id=19)
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  l10n_ar_afip_start_date                       False
+  l10n_ar_afip_verification_type                not_available
+  l10n_ar_afip_ws_crt_id                        False
+  l10n_ar_afip_ws_environment                   production
+  l10n_ar_afip_ws_key_id                        False
+  l10n_ar_arca_activity_id                      False
+  l10n_ar_company_requires_vat                  True
+  l10n_ar_computable_tax_credit                 wo_prorate
+  l10n_ar_connection_ids                        []
+  l10n_ar_fce_transmission_type                 False
+  l10n_ar_gross_income_number                   30644116863
+  l10n_ar_gross_income_type                     multilateral
+  l10n_ar_invoice_pdf_legend_ux                 False
+  l10n_ar_invoice_report_ars_amount             False
+  l10n_ar_payment_foreign_currency              No
+  l10n_ar_report_signature                      <binario vacío>
+  l10n_ar_report_signed_by                      False
+  l10n_ar_show_withholding_legend               False
+  l10n_ar_tax_base_account_id                   6.0.0.00.020 Tax Base Account (id=905)
+  name                                          BETON SRL
+  state_id                                      Salta (AR) (id=569)
+  vat                                           30644116863
+
+====================================================================================================
+01B - MÓDULOS INSTALADOS (l10n_ar / withholding / padron / adhoc / custom)
+====================================================================================================
+  l10n_ar                                       | 19.0.3.7        | ADHOC SA
+  l10n_ar_account_reports                       | 19.0.1.21.0     | ADHOC SA
+  l10n_ar_account_reports_backward_comp         | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_bank                                  | 19.0.1.1.0      | ADHOC SA
+  l10n_ar_edi                                   | 19.0.1.1        | ADHOC SA
+  l10n_ar_edi_payment_pro                       | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_edi_ux                                | 19.0.1.9.0      | ADHOC SA
+  l10n_ar_payment_bundle                        | 19.0.1.13.0     | ADHOC SA
+  l10n_ar_purchase                              | 19.0.1.2.0      | ADHOC SA
+  l10n_ar_purchase_stock                        | 19.0.1.1.0      | ADHOC SA
+  l10n_ar_reports                               | 19.0.1.0        | ADHOC SA
+  l10n_ar_reports_simple                        | 19.0.1.0        | Odoo S.A.
+  l10n_ar_stock                                 | 19.0.1.0        | Odoo S.A.
+  l10n_ar_tax                                   | 19.0.1.35.0     | ADHOC SA,Odoo Community Association (OCA)
+  l10n_ar_tax_backward_compatibility            | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_ux                                    | 19.0.1.13.0     | ADHOC SA
+  l10n_ar_withholding                           | 19.0.1.0        | ADHOC SA
+
+--- Otros módulos instalados NO Odoo S.A. ---------------------------------------------------------
+  account_accountant_ux                         | 19.0.1.16.0     | ADHOC SA
+  account_analytic_ux                           | 19.0.1.0.0      | ADHOC SA
+  account_background_post                       | 19.0.1.9.0      | ADHOC SA
+  account_balance_import                        | 19.0.1.9.0      | ADHOC SA
+  account_balance_import_checks                 | 19.0.1.3.0      | ADHOC SA
+  account_batch_payment_ux                      | 19.0.1.0.0      | ADHOC SA
+  account_internal_transfer                     | 19.0.1.5.0      | ADHOC SA
+  account_journal_book_report                   | 19.0.1.1.0      | ADHOC SA
+  account_payment_pro                           | 19.0.3.1.0      | ADHOC SA
+  account_payment_pro_receiptbook               | 19.0.2.6.0      | ADHOC SA
+  account_payment_ux                            | 19.0.1.1.0      | ADHOC SA
+  account_ux                                    | 19.0.1.29.0     | ADHOC SA
+  accountant_internal_transfer                  | 19.0.1.0.0      | ADHOC SA
+  base_bg                                       | 19.0.1.2.0      | ADHOC SA
+  beton_planilla_facturacion                    | 19.0.1.0.8      | OutsourceArg
+  fleet_maintenance_custom                      | 19.0.1.0.0      | OutsourceArg/Cesar
+  html_editor                                   | 19.0.1.0        | odoo
+  l10n_ar                                       | 19.0.3.7        | ADHOC SA
+  l10n_ar_account_reports                       | 19.0.1.21.0     | ADHOC SA
+  l10n_ar_account_reports_backward_comp         | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_bank                                  | 19.0.1.1.0      | ADHOC SA
+  l10n_ar_edi                                   | 19.0.1.1        | ADHOC SA
+  l10n_ar_edi_payment_pro                       | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_edi_ux                                | 19.0.1.9.0      | ADHOC SA
+  l10n_ar_payment_bundle                        | 19.0.1.13.0     | ADHOC SA
+  l10n_ar_purchase                              | 19.0.1.2.0      | ADHOC SA
+  l10n_ar_purchase_stock                        | 19.0.1.1.0      | ADHOC SA
+  l10n_ar_reports                               | 19.0.1.0        | ADHOC SA
+  l10n_ar_tax                                   | 19.0.1.35.0     | ADHOC SA,Odoo Community Association (OCA)
+  l10n_ar_tax_backward_compatibility            | 19.0.1.0.0      | ADHOC SA
+  l10n_ar_ux                                    | 19.0.1.13.0     | ADHOC SA
+  l10n_ar_withholding                           | 19.0.1.0        | ADHOC SA
+  l10n_latam_check                              | 19.0.1.0.0      | ADHOC SA
+  l10n_latam_check_ux                           | 19.0.2.2.0      | ADHOC SA
+  l10n_latam_checkbook                          | 19.0.1.0.0      | Calyx Servicios S.A.
+  l10n_latam_invoice_document                   | 19.0.1.1        | ADHOC SA
+  purchase_order_analytic_default               | 19.0.1.0.0      | Outsource
+  purchase_report_xlsx                          | 19.0.1.1.0      | OutsourceArg
+  report_aeroo                                  | 19.0.1.1.0      | Alistek
+  stock_account_ux                              | 19.0.1.4.0      | ADHOC SA
+  studio_customization                          | 19.0.1.0        | BETON SRL
+
+--- Módulos NO instalados pero disponibles (padron/jujuy/salta/withholding/l10n_ar) ---------------
+  l10n_account_withholding_tax                  | uninstalled  | Withholding Tax on Payment
+  l10n_account_withholding_tax_pos              | uninstalled  | Withholding Tax on Payment - PoS
+  l10n_sa_withholding_tax                       | uninstalled  | Saudi Arabia - Withholding Tax

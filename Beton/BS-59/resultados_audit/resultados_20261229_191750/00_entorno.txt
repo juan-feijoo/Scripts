@@ -1,0 +1,15 @@
+Fecha: Tue Dec 29 07:17:50 PM UTC 2026
+Host: ampp332
+DB: outsource-argentina-beton-produccion-38993232
+
+### odoo-bin --version
+Odoo Server 19.0
+
+### src/user
+total 16
+drwxr-xr-x  3 odoo odoo   81 Dec 29 18:51 .
+drwxr-xr-x  6 odoo odoo   62 Sep 30 20:03 ..
+-rw-r--r--  1 odoo odoo  134 Dec 29 18:52 .git
+-rw-r--r--  1 odoo odoo 2477 Dec 29 18:51 .gitmodules
+drwxr-xr-x 14 odoo odoo 4096 Dec 29 18:51 Outsource-Argentina
+-rw-r--r--  1 odoo odoo    7 Dec 29 18:51 README.md

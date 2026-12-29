@@ -1,0 +1,101 @@
+2026-12-29 19:17:57,403 131 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 19:17:57,403 131 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+2026-12-29 19:17:58,738 131 ERROR outsource-argentina-beton-produccion-38993232 odoo.sql_db: bad query: b'SELECT tax_src_id, COUNT(*) FROM account_fiscal_position_tax WHERE tax_src_id IS NOT NULL GROUP BY tax_src_id'
+ERROR: relation "account_fiscal_position_tax" does not exist
+LINE 1: SELECT tax_src_id, COUNT(*) FROM account_fiscal_position_tax...
+                                         ^
+ 
+
+====================================================================================================
+03 - USO ACTUAL DE IMPUESTOS Y RETENCIONES (SOLO LECTURA)
+====================================================================================================
+Traceback (most recent call last):
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 148, in shell
+    self.console(local_vars)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 82, in console
+    exec(sys.stdin.read(), local_vars)
+  File "<string>", line 1, in <module>
+  File "<string>", line 49, in <module>
+  File "<string>", line 12, in sql_counts
+  File "/home/odoo/src/odoo/odoo/sql_db.py", line 440, in execute
+    self._obj.execute(query, params)
+psycopg2.errors.UndefinedTable: relation "account_fiscal_position_tax" does not exist
+LINE 1: SELECT tax_src_id, COUNT(*) FROM account_fiscal_position_tax...
+                                         ^
+

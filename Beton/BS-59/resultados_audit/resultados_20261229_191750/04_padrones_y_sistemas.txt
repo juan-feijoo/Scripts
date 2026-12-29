@@ -1,0 +1,333 @@
+2026-12-29 19:18:00,293 137 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 19:18:00,294 137 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+
+====================================================================================================
+04 - MODELOS RELACIONADOS CON PADRONES / RETENCIONES / ESCALAS / JUJUY / SALTA
+====================================================================================================
+  l10n_ar.earnings.scale                             | regs=2        | l10n_ar.earnings.scale
+  l10n_ar.earnings.scale.line                        | regs=16       | l10n_ar.earnings.scale.line
+  l10n_ar.payment.register.withholding               | regs=0        | Payment register withholding lines
+  l10n_ar.payment.withholding                        | regs=0        | Payment withholding lines
+  res.company.jurisdiction.padron                    | regs=0        | res.company.jurisdiction.padron
+  res.partner.update.from.padron.field               | regs=0        | res.partner.update.from.padron.field
+  res.partner.update.from.padron.info                | regs=0        | res.partner.update.from.padron.info
+  res.partner.update.from.padron.wizard              | regs=0        | res.partner.update.from.padron.wizard
+
+====================================================================================================
+04B - ESCALAS / TABLAS DE GANANCIAS (si existen)
+====================================================================================================
+
+--- l10n_ar.earnings.scale.line (16 registros) ----------------------------------------------------
+  id=1 | l10n_ar.earnings.scale.line,1
+  id=2 | l10n_ar.earnings.scale.line,2
+  id=3 | l10n_ar.earnings.scale.line,3
+  id=4 | l10n_ar.earnings.scale.line,4
+  id=5 | l10n_ar.earnings.scale.line,5
+  id=6 | l10n_ar.earnings.scale.line,6
+  id=9 | l10n_ar.earnings.scale.line,9
+  id=7 | l10n_ar.earnings.scale.line,7
+  id=10 | l10n_ar.earnings.scale.line,10
+  id=11 | l10n_ar.earnings.scale.line,11
+  id=12 | l10n_ar.earnings.scale.line,12
+  id=13 | l10n_ar.earnings.scale.line,13
+  id=14 | l10n_ar.earnings.scale.line,14
+  id=15 | l10n_ar.earnings.scale.line,15
+  id=16 | l10n_ar.earnings.scale.line,16
+  id=8 | l10n_ar.earnings.scale.line,8
+
+====================================================================================================
+04C - CRONS RELACIONADOS (activos e inactivos)
+====================================================================================================
+  [ACT] id=42   | model=res.company.jurisdiction.padron | l10n_ar_tax: Clean old padron files
+
+====================================================================================================
+04D - AUTOMATIZACIONES Y ACCIONES DE SERVIDOR SOBRE account.tax / account.payment / res.partner
+====================================================================================================
+
+====================================================================================================
+04E - OVERRIDES DE CÓDIGO CUSTOM SOBRE RETENCIONES
+====================================================================================================
+
+--- account.tax.write -----------------------------------------------------------------------------
+  definido en: odoo.addons.account.models.account_tax  (/home/odoo/src/odoo/addons/account/models/account_tax.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.ai_fields.models.models  (/home/odoo/src/enterprise/ai_fields/models/models.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/models.py)
+
+--- account.tax.unlink ----------------------------------------------------------------------------
+  definido en: odoo.addons.rating.models.mail_thread  (/home/odoo/src/odoo/addons/rating/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.models  (/home/odoo/src/odoo/addons/mail/models/models.py)
+  definido en: odoo.orm.models  (/home/odoo/src/odoo/odoo/orm/models.py)
+
+--- account.tax.compute_all -----------------------------------------------------------------------
+  definido en: odoo.addons.account.models.account_tax  (/home/odoo/src/odoo/addons/account/models/account_tax.py)
+
+--- account.payment.action_post -------------------------------------------------------------------
+  definido en: odoo.addons.l10n_ar_payment_bundle.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_ar_payment_bundle/models/account_payment.py)
+        def action_post(self):
+            for rec in self:
+                if rec.link_payment_ids and rec.payment_method_code != "payment_bundle":
+                    rec.link_payment_ids.unlink()
+    
+                if rec.main_payment_id and not rec.main_payment_id.name:
+                    raise ValidationError(_("The main payment must have a name before a linked payment can be posted."))
+    
+            self._check_bundle_currency_consistency()
+    
+            res = super(AccountPayment, self).action_post()
+            for rec in self:
+                # Determine the starting suffix number based on the highest numeric
+                # suffix already present in linked payment names (e.g. "PAY00003 (2)").
+                existing_names = rec.link_payment_ids.mapped("name")
+                pattern = re.compile(r"\((\d+)\)\s*$")
+                suffix_nums = [int(m.group(1)) for n in existing_names if n for m in [pattern.search(n)] if m]
+                if suffix_nums:
+                    starting_suffix = max(suffix_nums)
+                else:
+                    # Si no hay sufijos numéricos, arrancamos a partir de la cantidad de nombres no vacíos.
+                    starting_suffix = len([n for n in existing_names if n])
+    
+                next_num = starting_suffix + 1
+                unnamed_payments = rec.link_payment_ids.filtered(lambda p: not p.name)
+                for payment in unnamed_payments:
+                    payment.name = f"{rec.name} ({next_num})"
+                    next_num += 1
+    
+            draft_linked = self.filtered(lambda x: x.state != "draft").link_payment_ids.filtered(
+                lambda x: x.state == "draft"
+            )
+            if draft_linked:
+                draft_linked.action_post()
+    
+            # Envío diferido del recibo del main: acá los vinculados ya imputaron, así el
+            # PDF sale con los comprobantes y no "A cuenta" (receiptbook lo saltea en el post).
+            self.filtered("is_main_payment")._send_receiptbook_mail()
+    
+            return res
+    
+  definido en: odoo.addons.l10n_ar_tax.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-argentina-19/l10n_ar_tax/models/account_payment.py)
+        def action_post(self):
+            self._l10n_ar_remove_zero_withholding_lines()
+            for rec in self:
+                commands = []
+                for line in rec.l10n_ar_withholding_line_ids:
+                    if not line.name or line.name == "/":
+                        if line.tax_id.l10n_ar_withholding_sequence_id:
+                            commands.append(
+                                Command.update(
+                                    line.id,
+                                    {
+                                        "name": line.tax_id.l10n_ar_withholding_sequence_id.next_by_id()
+                                        if line.amount
+                                        else "/"
+                                    },
+                                )
+                            )
+                        else:
+                            raise UserError(
+                                _("Please enter withholding number for tax %s or configure a sequence on that tax")
+                                % line.tax_id.name
+                            )
+                if commands:
+                    rec.l10n_ar_withholding_line_ids = commands
+    
+            return super().action_post()
+    
+  definido en: odoo.addons.account_payment_pro_receiptbook.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/account_payment_pro_receiptbook/models/account_payment.py)
+        def action_post(self):
+            # si no tengo nombre y tengo talonario de recibo, numeramos con el talonario
+            for rec in self.filtered(
+                lambda x: (
+                    x.receiptbook_id and (not x.name or x.name == "/" or (x.move_id and not x.move_id._get_last_sequence()))
+                )
+            ):
+                if not rec.receiptbook_id.active:
+                    raise ValidationError(
+                        _('Error! The receiptbook "%s" is archived. Please use a differente receipbook.')
+                        % rec.receiptbook_id.name
+                    )
+                if not rec.receiptbook_id.sequence_id:
+                    raise ValidationError(
+                        _("Error!. Please define sequence on the receiptbook related documents to this payment.")
+                    )
+    
+                if not rec.name or rec.name == "/":
+                    name = rec.receiptbook_id.with_context(ir_sequence_date=rec.date).sequence_id.next_by_id()
+                    prefix = rec.receiptbook_id.document_type_id.doc_code_prefix
+                    rec.name = ("%s %s" % (prefix, name)) if prefix else (name or "/")
+    
+            res = super().action_post()
+            # Reincorporamos el seteo del l10n_latam_document_type_id para el caso de usar talonario de recibo
+            # Ya que debido al fix en
+            # https://github.com/ingadhoc/account-payment/commit/8a6ff0564d3526ec8ead24c90a8e53267d038f6a
+            # se esta evitando el recomputo para impedir que este vuelva a False.
+            for rec in self.filtered(lambda x: x.receiptbook_id):
+                rec.move_id.l10n_latam_document_type_id = rec.receiptbook_id.document_type_id.id
+    
+            payments_to_send = self
+            # El bundle imputa sus pagos vinculados al final de su action_post, así que acá
+            # el recibo saldría "A cuenta". Diferimos el envío del main: lo dispara el bundle.
+            if "is_main_payment" in self._fields:
+                payments_to_send = payments_to_send.filtered(lambda x: not x.is_main_payment)
+            payments_to_send._send_receiptbook_mail()
+            return res
+    
+  definido en: odoo.addons.l10n_latam_check_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/l10n_latam_check_ux/models/account_payment.py)
+        def action_post(self):
+            # nosotros queremos bloquear tmb nros de cheques de terceros que sea unicos
+            # para esto chequeamos el campo computado de warnings que ya lo tiene incorporado
+            # NOTA: no mandamos todos los warnings de "self" juntos porque podría ser muy verbose (por ej. la
+            # leyenda de cheques duplicados en un mismo payment group apareceria varias veces si el cheque está repetido
+            # en el mismo payment group)
+            for rec in self:
+                if rec.l10n_latam_check_warning_msg:
+                    raise ValidationError("%s" % rec.l10n_latam_check_warning_msg)
+                # The chain of a check is the order in which its operations were confirmed, not the
+                # order in which they were created: a payment order left in draft for a few days and
+                # confirmed last belongs at the end of the chain, otherwise the check it hands over
+                # keeps showing as available in the portfolio.
+                # Recomputing it on every confirmation does not reorder anything, because action_draft
+                # only lets the last operation of the chain go back to draft.
+                rec.l10n_latam_move_check_ids_operation_date = rec._get_check_operation_date()
+    
+            # Detectar cheques de terceros existentes usados más de una vez dentro del mismo
+            # batch de confirmación (ej: bundle confirma dos pagos hijos en draft que tienen
+            # el mismo cheque, sin que ninguno lo haya bloqueado antes de postear).
+            seen = self.env["l10n_latam.check"]
+            for rec in self.filtered("l10n_latam_move_check_ids"):
+                repeated = rec.l10n_latam_move_check_ids & seen
+                if repeated:
+                    raise ValidationError(
+                        "The same check cannot be confirmed in two payments at the same time: %s"
+                        % ", ".join(repeated.mapped("display_name"))
+                    )
+                seen |= rec.l10n_latam_move_check_ids
+    
+            super().action_post()
+    
+  definido en: odoo.addons.account_payment_pro.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-payment-19/account_payment_pro/models/account_payment.py)
+        def action_post(self):
+            res = super().action_post()
+            self._check_to_pay_lines_account()
+            self._reconcile_after_post()
+            return res
+    
+  definido en: odoo.addons.l10n_latam_checkbook.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/odoo-mod-l10n-latam-checkbook/l10n_latam_checkbook/models/account_payment.py)
+        def action_post(self):
+            super().action_post()
+            for rec in self.filtered("l10n_latam_checkbook_id"):
+                numbers = [
+                    int(name) for name in rec.l10n_latam_new_check_ids.mapped("name")
+                    if name and name.isdecimal()
+                ]
+                checkbook = rec.l10n_latam_checkbook_id
+                if numbers and max(numbers) + 1 > checkbook.next_number:
+                    checkbook.sequence_id.sudo().write({"number_next_actual": max(numbers) + 1})
+    
+  definido en: odoo.addons.account_ux.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_ux/models/account_payment.py)
+        def action_post(self):
+            # Odoo genera el asiento del pago sólo como efecto colateral del write del state
+            # (account/models/account_payment.py::write). Si al pago le borraron el asiento a mano y su
+            # state ya no es draft/in_process, action_post no escribe nada y el asiento no se regenera
+            # nunca. Pasa con diarios que usan cuentas outstanding: al borrar el asiento el pago queda
+            # sin residual y _compute_state lo marca paid, entonces ninguno de los dos filtered() de
+            # action_post lo alcanza. Lo forzamos acá.
+            # Va ANTES del super() a propósito: lo que corre después trabaja sobre el asiento del pago
+            # —account_payment_pro._reconcile_after_post lo reconcilia contra la deuda—, así que
+            # regenerarlo al final deja el pago con asiento nuevo pero desconciliado de la factura que
+            # saldaba. Con cuenta de efectivo no se notaba porque ahí el asiento se regenera dentro del
+            # super(): el core fuerza state='paid' para asset_cash y ese write ya lo genera.
+            missing_move = self.filtered(
+                lambda pay: (
+                    not pay.move_id and pay.outstanding_account_id and pay.state not in ("draft", "canceled", "rejected")
+                )
+            )
+            if missing_move:
+                missing_move._generate_journal_entry()
+                for payment in missing_move:
+                    payment.move_id.date = payment.date
+                missing_move.move_id.filtered(lambda move: move.state == "draft").action_post()
+            super().action_post()
+            self.filtered(lambda pay: pay.outstanding_account_id.account_type == "liability_credit_card").state = "paid"
+    
+  definido en: odoo.addons.l10n_latam_check.models.account_payment  (/home/odoo/src/odoo/addons/l10n_latam_check/models/account_payment.py)
+  definido en: odoo.addons.account_payment.models.account_payment  (/home/odoo/src/odoo/addons/account_payment/models/account_payment.py)
+  definido en: odoo.addons.account_internal_transfer.models.account_payment  (/home/odoo/src/user/Outsource-Argentina/account-financial-tools-19/account_internal_transfer/models/account_payment.py)
+        def action_post(self):
+            super().action_post()
+            self.filtered(
+                lambda pay: (pay.is_internal_transfer and not pay.paired_internal_transfer_payment_id)
+            )._create_paired_internal_transfer_payment()
+    
+  definido en: odoo.addons.account.models.account_payment  (/home/odoo/src/odoo/addons/account/models/account_payment.py)
