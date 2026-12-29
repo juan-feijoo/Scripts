@@ -1,0 +1,1804 @@
+Warn: Can't find .pfb for face 'Courier'
+Compañías en la base: [(1, 'DROGUERIA DIMAT SA', '30711432031')]
+
+====================================================================================================
+04 - PLAN DE CUENTAS Y CONTACTOS EN ODOO (DROGUERIA DIMAT SA)
+====================================================================================================
+
+--- Cuentas contables de la compañía: 481 ---------------------------------------------------------
+ACC_HDR	id	code	name	account_type	reconcile
+ACC_ROW	1413	1.1.1.01.001	Cash	asset_cash	False
+ACC_ROW	1414	1.1.1.01.002	Third Party Checks	asset_cash	False
+ACC_ROW	1415	1.1.1.01.003	Rejected Third Party Checks	asset_cash	False
+ACC_ROW	1425	1.1.1.01.01	Caja Administracion	asset_cash	False
+ACC_ROW	1426	1.1.1.01.04	Valores a depositar	asset_cash	False
+ACC_ROW	1412	1.1.1.02.001	Bank	asset_cash	False
+ACC_ROW	1417	1.1.1.02.002	Bank Suspense Account	asset_current	False
+ACC_ROW	1409	1.1.1.02.003	Outstanding Receipts	asset_current	True
+ACC_ROW	1410	1.1.1.02.004	Outstanding Payments	asset_current	True
+ACC_ROW	1423	1.1.1.02.005	Outstanding Receipts	asset_current	True
+ACC_ROW	1424	1.1.1.02.006	Outstanding Payments	asset_current	True
+ACC_ROW	1582	1.1.1.02.007	Banco (copia)	asset_cash	False
+ACC_ROW	1583	1.1.1.02.008	Banco Galicia C.C N°975016330409 (copia)	asset_cash	False
+ACC_ROW	1584	1.1.1.02.009	Banco Galicia C.C N°001071690406 (copia)	asset_cash	False
+ACC_ROW	1427	1.1.1.02.01	Banco Galicia Cta.Cte	asset_cash	False
+ACC_ROW	1111	1.1.1.02.010	Third Party Checks	asset_cash	False
+ACC_ROW	1585	1.1.1.02.011	Banco Macro C.C N°494909588770505 (copia)	asset_cash	False
+ACC_ROW	1586	1.1.1.02.012	Banco Macro C.C N°494909588770505 (copia)	asset_cash	False
+ACC_ROW	1587	1.1.1.02.013	Banco Macro C.C N°394903929687100 (copia)	asset_cash	False
+ACC_ROW	1588	1.1.1.02.014	Banco Macro C.C U$S N°294909588770491 (copia)	asset_cash	False
+ACC_ROW	1589	1.1.1.02.015	Banco Credicoop C.C N°1910540066568 (copia)	asset_cash	False
+ACC_ROW	1590	1.1.1.02.016	Banco BBVA C.C N°1960065573 (copia)	asset_cash	False
+ACC_ROW	1428	1.1.1.02.02	Banco Crediccop	asset_cash	False
+ACC_ROW	1112	1.1.1.02.020	Rejected Third Party Checks	asset_current	False
+ACC_ROW	1429	1.1.1.02.03	Banco de la Nación Argentina	asset_cash	False
+ACC_ROW	1430	1.1.1.02.04	Banco Santander	asset_cash	False
+ACC_ROW	1431	1.1.1.02.05	Banco Ciudad	asset_cash	False
+ACC_ROW	1432	1.1.1.02.06	Banco Macro	asset_cash	False
+ACC_ROW	1433	1.1.1.02.07	Banco de la Provincia de Buenos Aires	asset_cash	False
+ACC_ROW	1434	1.1.1.02.08	Banco BBVA	asset_cash	False
+ACC_ROW	1435	1.1.1.02.09	Billetera Virtual	asset_cash	False
+ACC_ROW	1436	1.1.1.03.01	Dolares	asset_cash	False
+ACC_ROW	1437	1.1.2.00.001	Plazo Fijo	asset_cash	False
+ACC_ROW	1113	1.1.2.01.010	Mutual fund	asset_current	False
+ACC_ROW	1114	1.1.2.01.020	Fixed term	asset_current	False
+ACC_ROW	1438	1.1.3.01.00	Deudores por Ventas	asset_receivable	True
+ACC_ROW	1115	1.1.3.01.010	Sales receivables	asset_receivable	True
+ACC_ROW	1116	1.1.3.01.020	Sales receivables (PoS)	asset_receivable	True
+ACC_ROW	1439	1.1.3.02.00	Deudores en Gestion Judicial	asset_receivable	True
+ACC_ROW	1440	1.1.3.03.00	Compensación	asset_receivable	True
+ACC_ROW	1441	1.1.4.01.01	GCIAS- Retenciones a Favor	asset_current	False
+ACC_ROW	1117	1.1.4.01.010	Ret/Perception Municipal Tax	asset_current	False
+ACC_ROW	1442	1.1.4.01.02	GCIAS- Anticipos	asset_current	False
+ACC_ROW	1118	1.1.4.01.020	Balance in favor Municipal Tax	asset_current	False
+ACC_ROW	1443	1.1.4.01.03	Ganancia Minima Presunta - Anticipos	asset_current	False
+ACC_ROW	1444	1.1.4.01.04	IVA - Créditos Fiscales	asset_current	False
+ACC_ROW	1445	1.1.4.01.05	IVA - Retenciones a Favor	asset_current	False
+ACC_ROW	1446	1.1.4.01.06	IVA - Percepciones a Favor	asset_current	False
+ACC_ROW	1447	1.1.4.01.07	IVA - Saldo DDJJ Tecnico	asset_current	False
+ACC_ROW	1448	1.1.4.01.08	IVA - Saldo DDJJ Libre Disponiblidad	asset_current	False
+ACC_ROW	1449	1.1.4.01.09	IIBB - Retenciones a Favor	asset_current	False
+ACC_ROW	1450	1.1.4.01.10	IIBB - Percepciones a Favor	asset_current	False
+ACC_ROW	1451	1.1.4.01.11	IIBB - Saldo a Favor	asset_current	False
+ACC_ROW	1452	1.1.4.01.12	SUSS Retenciones a Favor	asset_current	False
+ACC_ROW	1453	1.1.4.01.13	Anticipo de Impuestos	asset_current	False
+ACC_ROW	1454	1.1.4.01.14	Otros Creditos	asset_current	False
+ACC_ROW	1455	1.1.4.01.15	Impuesto Ley 25413	asset_current	False
+ACC_ROW	1456	1.1.4.01.16	SIRCREB	asset_current	False
+ACC_ROW	1457	1.1.4.01.17	IG Saldo a Favor	asset_current	False
+ACC_ROW	1458	1.1.4.01.19	Percepción Rio Negro	asset_current	False
+ACC_ROW	1459	1.1.4.01.20	Percepción Santa Fe	asset_current	False
+ACC_ROW	1460	1.1.4.01.21	Retencion tasa municipal Est. Echeverria.	asset_current	False
+ACC_ROW	1461	1.1.4.02.01	Adelantos al Personal	asset_current	False
+ACC_ROW	1119	1.1.4.02.010	Balance in favor IIBB CABA	asset_current	False
+ACC_ROW	1462	1.1.4.02.02	Prestamos al Personal	asset_current	False
+ACC_ROW	1120	1.1.4.02.020	IIBB CABA withholding incurred	asset_current	False
+ACC_ROW	1121	1.1.4.02.030	Perception of IIBB CABA incurred	asset_current	False
+ACC_ROW	1122	1.1.4.02.040	Balance in favor IIBB Buenos Aires	asset_current	False
+ACC_ROW	1123	1.1.4.02.050	IIBB Buenos Aires withholding tax incurred	asset_current	False
+ACC_ROW	1124	1.1.4.02.060	Perception IIBB Buenos Aires incurred	asset_current	False
+ACC_ROW	1125	1.1.4.02.070	Balance in favor IIBB Catamarca	asset_current	False
+ACC_ROW	1126	1.1.4.02.080	IIBB withholding Catamarca incurred	asset_current	False
+ACC_ROW	1127	1.1.4.02.090	Perception IIBB Catamarca incurred	asset_current	False
+ACC_ROW	1128	1.1.4.02.100	Balance in favor IIBB Córdoba	asset_current	False
+ACC_ROW	1129	1.1.4.02.110	IIBB Córdoba withholding tax incurred	asset_current	False
+ACC_ROW	1130	1.1.4.02.120	Perception IIBB Córdoba incurred	asset_current	False
+ACC_ROW	1131	1.1.4.02.130	Balance in favor IIBB Corrientes	asset_current	False
+ACC_ROW	1132	1.1.4.02.140	IIBB Corrientes withholding incurred	asset_current	False
+ACC_ROW	1133	1.1.4.02.150	Perception IIBB Corrientes incurred	asset_current	False
+ACC_ROW	1134	1.1.4.02.160	Balance in favor IIBB Entre Ríos	asset_current	False
+ACC_ROW	1135	1.1.4.02.170	IIBB withholding Entre Ríos incurred	asset_current	False
+ACC_ROW	1136	1.1.4.02.180	Perception IIBB Entre Ríos incurred	asset_current	False
+ACC_ROW	1137	1.1.4.02.190	Balance in favor IIBB Jujuy	asset_current	False
+ACC_ROW	1138	1.1.4.02.200	IIBB Jujuy withholding incurred	asset_current	False
+ACC_ROW	1139	1.1.4.02.210	Perception IIBB Jujuy incurred	asset_current	False
+ACC_ROW	1140	1.1.4.02.220	Balance in favor IIBB Mendoza	asset_current	False
+ACC_ROW	1141	1.1.4.02.230	IIBB Mendoza withholding incurred	asset_current	False
+ACC_ROW	1142	1.1.4.02.240	Perception IIBB Mendoza incurred	asset_current	False
+ACC_ROW	1143	1.1.4.02.250	Balance in favor IIBB La Rioja	asset_current	False
+ACC_ROW	1144	1.1.4.02.260	IIBB withholding La Rioja incurred	asset_current	False
+ACC_ROW	1145	1.1.4.02.270	Perception IIBB La Rioja incurred	asset_current	False
+ACC_ROW	1146	1.1.4.02.280	Balance in favor IIBB Salta	asset_current	False
+ACC_ROW	1147	1.1.4.02.290	IIBB withholding IIBB Salta incurred	asset_current	False
+ACC_ROW	1148	1.1.4.02.300	Perception IIBB Salta incurred	asset_current	False
+ACC_ROW	1149	1.1.4.02.310	Balance in favor IIBB San Juan	asset_current	False
+ACC_ROW	1150	1.1.4.02.320	IIBB withholding San Juan incurred	asset_current	False
+ACC_ROW	1151	1.1.4.02.330	Perception IIBB San Juan incurred	asset_current	False
+ACC_ROW	1152	1.1.4.02.340	Balance in favor IIBB San Luis	asset_current	False
+ACC_ROW	1153	1.1.4.02.350	IIBB withholding San Luis incurred	asset_current	False
+ACC_ROW	1154	1.1.4.02.360	Perception IIBB San Luis incurred	asset_current	False
+ACC_ROW	1155	1.1.4.02.370	Balance in favor IIBB Santa Fe	asset_current	False
+ACC_ROW	1156	1.1.4.02.380	Withholding IIBB Santa Fe incurred	asset_current	False
+ACC_ROW	1157	1.1.4.02.390	Perception IIBB Santa Fe incurred	asset_current	False
+ACC_ROW	1158	1.1.4.02.400	Balance in favor IIBB Santiago del Estero	asset_current	False
+ACC_ROW	1159	1.1.4.02.410	IIBB Santiago del Estero withholding incurred	asset_current	False
+ACC_ROW	1160	1.1.4.02.420	Perception IIBB Santiago del Estero incurred	asset_current	False
+ACC_ROW	1161	1.1.4.02.430	Balance in favor IIBB Tucumán	asset_current	False
+ACC_ROW	1162	1.1.4.02.440	IIBB withholding Tucumán incurred	asset_current	False
+ACC_ROW	1163	1.1.4.02.450	Perception IIBB Tucumán incurred	asset_current	False
+ACC_ROW	1164	1.1.4.02.460	Balance in favor IIBB Chaco	asset_current	False
+ACC_ROW	1165	1.1.4.02.470	IIBB Chaco withholding incurred	asset_current	False
+ACC_ROW	1166	1.1.4.02.480	Perception IIBB Chaco incurred	asset_current	False
+ACC_ROW	1167	1.1.4.02.490	Balance in favor IIBB Chubut	asset_current	False
+ACC_ROW	1168	1.1.4.02.500	IIBB Chubut withholding incurred	asset_current	False
+ACC_ROW	1169	1.1.4.02.510	Perception IIBB Chubut incurred	asset_current	False
+ACC_ROW	1170	1.1.4.02.520	Balance in favor IIBB Formosa	asset_current	False
+ACC_ROW	1171	1.1.4.02.530	IIBB Formosa withholding incurred	asset_current	False
+ACC_ROW	1172	1.1.4.02.540	Perception IIBB Formosa incurred	asset_current	False
+ACC_ROW	1173	1.1.4.02.550	Balance in favor IIBB Misiones	asset_current	False
+ACC_ROW	1174	1.1.4.02.560	IIBB Misiones withholding incurred	asset_current	False
+ACC_ROW	1175	1.1.4.02.570	Perception of IIBB Misiones incurred	asset_current	False
+ACC_ROW	1176	1.1.4.02.580	Balance in favor IIBB Neuquén	asset_current	False
+ACC_ROW	1177	1.1.4.02.590	IIBB withholding Neuquén incurred	asset_current	False
+ACC_ROW	1178	1.1.4.02.600	Perception IIBB Neuquén incurred	asset_current	False
+ACC_ROW	1179	1.1.4.02.610	Balance in favor IIBB La Pampa	asset_current	False
+ACC_ROW	1180	1.1.4.02.620	IIBB withholding La Pampa incurred	asset_current	False
+ACC_ROW	1181	1.1.4.02.630	Perception of IIBB La Pampa incurred	asset_current	False
+ACC_ROW	1182	1.1.4.02.640	Balance in favor IIBB Río Negro	asset_current	False
+ACC_ROW	1183	1.1.4.02.650	IIBB withholding Rio Negro incurred	asset_current	False
+ACC_ROW	1184	1.1.4.02.660	Perception of IIBB Río Negro incurred	asset_current	False
+ACC_ROW	1185	1.1.4.02.670	Balance in favor IIBB Santa Cruz	asset_current	False
+ACC_ROW	1186	1.1.4.02.680	IIBB withholding Santa Cruz incurred	asset_current	False
+ACC_ROW	1187	1.1.4.02.690	Perception IIBB Santa Cruz incurred	asset_current	False
+ACC_ROW	1188	1.1.4.02.700	Balance in favor IIBB Tierra del Fuego	asset_current	False
+ACC_ROW	1189	1.1.4.02.710	IIBB withholding Tierra del Fuego incurred	asset_current	False
+ACC_ROW	1190	1.1.4.02.720	Perception IIBB Tierra del Fuego incurred	asset_current	False
+ACC_ROW	1191	1.1.4.02.730	SIRCREB	asset_current	False
+ACC_ROW	1463	1.1.4.03.01	Accionistas	asset_current	False
+ACC_ROW	1192	1.1.4.03.010	Balance in favor SUSS	asset_current	False
+ACC_ROW	1464	1.1.4.03.02	Honorarios Directores	asset_current	False
+ACC_ROW	1193	1.1.4.03.020	SUSS Withholding incurred	asset_current	False
+ACC_ROW	1465	1.1.4.03.04	Cta Cte Directores	asset_current	False
+ACC_ROW	1401	1.1.4.04.010	VAT tax credit	asset_current	False
+ACC_ROW	1402	1.1.4.04.020	Perception VAT incurred	asset_current	False
+ACC_ROW	1403	1.1.4.04.030	VAT withholding incurred	asset_current	False
+ACC_ROW	1404	1.1.4.04.040	VAT Technical balance	asset_receivable	True
+ACC_ROW	1405	1.1.4.04.050	VAT Unrestricted balance	asset_current	False
+ACC_ROW	1338	1.1.4.05.010	Earnings advance	asset_current	False
+ACC_ROW	1339	1.1.4.05.020	Perceptions of Earnings incurred	asset_current	False
+ACC_ROW	1340	1.1.4.05.030	Withholdings of Profits incurred	asset_current	False
+ACC_ROW	1341	1.1.4.05.040	Profit balance	asset_current	False
+ACC_ROW	1194	1.1.4.05.050	Tax on Computable Debits	asset_current	False
+ACC_ROW	1466	1.1.5.01.00	Mercaderías	asset_current	False
+ACC_ROW	1195	1.1.5.01.010	Sundry Accounts Receivable	asset_receivable	True
+ACC_ROW	1467	1.1.6.01.00	Rodados	asset_current	False
+ACC_ROW	1468	1.1.6.01.01	Inversiones	asset_current	False
+ACC_ROW	1196	1.1.6.01.010	Raw Materials	asset_current	False
+ACC_ROW	1469	1.1.6.01.02	Inmuebles	asset_current	False
+ACC_ROW	1197	1.1.6.01.020	Products in process	asset_current	False
+ACC_ROW	1470	1.1.6.01.03	Mejoras Inmueble	asset_current	False
+ACC_ROW	1198	1.1.6.01.030	Finished products	asset_current	False
+ACC_ROW	1471	1.1.6.01.04	Equipos de computacion	asset_current	False
+ACC_ROW	1199	1.1.6.01.040	Resale merchandise	asset_current	False
+ACC_ROW	1472	1.1.6.01.05	Muebles y Utiles	asset_current	False
+ACC_ROW	1200	1.1.6.01.050	Advances to Suppliers	asset_current	False
+ACC_ROW	1473	1.1.6.02.05	AMORTIZACION ACUMULADA MUEBLES Y UTILES	asset_current	False
+ACC_ROW	1474	1.1.6.02.06	Amortización Acumulada equipos de computaciónn	asset_current	False
+ACC_ROW	1475	1.2.0.40.101	Adelanto Inmuebles	asset_current	False
+ACC_ROW	1476	1.2.0.40.11	Obras en curso	asset_current	False
+ACC_ROW	1201	1.2.1.01.010	Facilities	asset_fixed	False
+ACC_ROW	1202	1.2.1.01.020	Accumulated depreciation of facilities	asset_fixed	False
+ACC_ROW	1203	1.2.1.02.010	Machinery and equipment	asset_fixed	False
+ACC_ROW	1204	1.2.1.02.020	Accumulated depreciation of machinery and equipment	asset_fixed	False
+ACC_ROW	1205	1.2.1.03.010	Furniture and fixtures	asset_fixed	False
+ACC_ROW	1206	1.2.1.03.020	Accumulated depreciation furniture and fixtures	asset_fixed	False
+ACC_ROW	1207	1.2.1.04.010	Vehicules	asset_fixed	False
+ACC_ROW	1208	1.2.1.04.020	Accumulated depreciation on wheeled vehicles	asset_fixed	False
+ACC_ROW	1209	1.2.2.01.010	Trademark rights	asset_fixed	False
+ACC_ROW	1210	1.2.2.01.020	Accumulated amortization Trademark rights	asset_fixed	False
+ACC_ROW	1477	2.1.1.01.00	Proveedores	liability_current	False
+ACC_ROW	1478	2.1.1.01.01	Acreedores Varios	liability_current	False
+ACC_ROW	1211	2.1.1.01.010	Suppliers	liability_payable	True
+ACC_ROW	1479	2.1.1.01.02	Obligaciones a Pagar	liability_current	False
+ACC_ROW	1212	2.1.1.01.020	Deferred checks payable	liability_current	True
+ACC_ROW	1213	2.1.1.01.030	Rejected Checks	liability_current	False
+ACC_ROW	1214	2.1.1.01.040	Customer advances	liability_current	False
+ACC_ROW	1215	2.1.1.01.050	Rent to be paid	liability_payable	True
+ACC_ROW	1480	2.1.2.01.01	Banco Galicia Cheque Dif.	liability_current	False
+ACC_ROW	1216	2.1.2.01.010	Interest payable	liability_current	False
+ACC_ROW	1481	2.1.2.01.02	Préstamo Galicia	liability_current	False
+ACC_ROW	1217	2.1.2.01.020	Overdraft Bank xxxxx	liability_current	False
+ACC_ROW	1482	2.1.2.01.03	Prestamo Banco Credicoop	liability_current	False
+ACC_ROW	1218	2.1.2.01.030	Other documented debts	liability_current	False
+ACC_ROW	1483	2.1.2.01.04	PRESTAMO BBVA	liability_current	False
+ACC_ROW	1219	2.1.2.01.040	Loan Bank xxxxx	liability_non_current	False
+ACC_ROW	1484	2.1.2.01.05	LEASING BBVA	liability_current	False
+ACC_ROW	1220	2.1.2.01.050	Other accounts payable	liability_payable	True
+ACC_ROW	1485	2.1.2.02.01	Tarjeta de credito corporativas	liability_current	False
+ACC_ROW	1486	2.1.2.03.01	Préstamo Santander	liability_current	False
+ACC_ROW	1487	2.1.2.03.02	Deudas Bancarias	liability_current	False
+ACC_ROW	1488	2.1.3.01.01	GCIAS - Saldo DDJJ a Pagar	liability_current	False
+ACC_ROW	1221	2.1.3.01.010	Municipal tax payable	liability_payable	True
+ACC_ROW	1489	2.1.3.01.02	GCIAS - SICORE a Depositar	liability_current	False
+ACC_ROW	1222	2.1.3.01.020	Plan Municipal Tax to be paid	liability_payable	True
+ACC_ROW	1490	2.1.3.02.01	GM Presunta - Saldo DDJJ a Pagar	liability_current	False
+ACC_ROW	1223	2.1.3.02.010	IIBB a pagar	liability_payable	True
+ACC_ROW	1342	2.1.3.02.020	SICORE to be paid	liability_payable	True
+ACC_ROW	1343	2.1.3.02.030	IIBB CABA withholding applied	liability_current	False
+ACC_ROW	1344	2.1.3.02.040	Perception of IIBB CABA applied	liability_current	False
+ACC_ROW	1345	2.1.3.02.050	IIBB ARBA withholding applied	liability_current	False
+ACC_ROW	1346	2.1.3.02.060	Perception IIBB ARBA applied	liability_current	False
+ACC_ROW	1347	2.1.3.02.070	IIBB withholding Catamarca applied	liability_current	False
+ACC_ROW	1348	2.1.3.02.080	Perception IIBB Catamarca applied	liability_current	False
+ACC_ROW	1349	2.1.3.02.090	IIBB Córdoba withholding applied	liability_current	False
+ACC_ROW	1350	2.1.3.02.100	Perception IIBB Córdoba applied	liability_current	False
+ACC_ROW	1351	2.1.3.02.110	IIBB Corrientes withholding applied	liability_current	False
+ACC_ROW	1352	2.1.3.02.120	Perception of IIBB Corrientes applied	liability_current	False
+ACC_ROW	1353	2.1.3.02.130	IIBB withholding Entre Río applied	liability_current	False
+ACC_ROW	1354	2.1.3.02.140	Perception of IIBB Entre Río applied	liability_current	False
+ACC_ROW	1355	2.1.3.02.150	IIBB Jujuy withholding applied	liability_current	False
+ACC_ROW	1356	2.1.3.02.160	Perception IIBB Jujuy applied	liability_current	False
+ACC_ROW	1357	2.1.3.02.170	IIBB Mendoza withholding applied	liability_current	False
+ACC_ROW	1358	2.1.3.02.180	Perception IIBB Mendoza applied	liability_current	False
+ACC_ROW	1359	2.1.3.02.190	IIBB withholding La Rioja applied	liability_current	False
+ACC_ROW	1360	2.1.3.02.200	Perception IIBB La Rioja applied	liability_current	False
+ACC_ROW	1361	2.1.3.02.210	IIBB withholding IIBB Salta applied	liability_current	False
+ACC_ROW	1362	2.1.3.02.220	Perception IIBB Salta applied	liability_current	False
+ACC_ROW	1363	2.1.3.02.230	IIBB withholding San Juan applied	liability_current	False
+ACC_ROW	1364	2.1.3.02.240	Perception IIBB San Juan applied	liability_current	False
+ACC_ROW	1365	2.1.3.02.250	IIBB withholding San Luis applied	liability_current	False
+ACC_ROW	1366	2.1.3.02.260	Perception IIBB San Luis applied	liability_current	False
+ACC_ROW	1367	2.1.3.02.270	Withholding IIBB Santa Fe applied	liability_current	False
+ACC_ROW	1368	2.1.3.02.280	Perception IIBB Santa Fe applied	liability_current	False
+ACC_ROW	1369	2.1.3.02.290	IIBB Santiago del Estero withholding applied	liability_current	False
+ACC_ROW	1370	2.1.3.02.300	Perception IIBB Santiago del Estero applied	liability_current	False
+ACC_ROW	1371	2.1.3.02.310	IIBB withholding Tucumán applied	liability_current	False
+ACC_ROW	1372	2.1.3.02.320	Perception IIBB Tucumán applied	liability_current	False
+ACC_ROW	1373	2.1.3.02.330	IIBB Chaco withholding applied	liability_current	False
+ACC_ROW	1374	2.1.3.02.340	Perception IIBB Chaco applied	liability_current	False
+ACC_ROW	1375	2.1.3.02.350	IIBB Chubut withholding applied	liability_current	False
+ACC_ROW	1376	2.1.3.02.360	Perception IIBB Chubut applied	liability_current	False
+ACC_ROW	1377	2.1.3.02.370	IIBB Formosa withholding applied	liability_current	False
+ACC_ROW	1378	2.1.3.02.380	Perception IIBB Formosa applied	liability_current	False
+ACC_ROW	1379	2.1.3.02.390	IIBB Misiones withholding applied	liability_current	False
+ACC_ROW	1380	2.1.3.02.400	Perception IIBB Misiones applied	liability_current	False
+ACC_ROW	1381	2.1.3.02.410	IIBB withholding Neuquén applied	liability_current	False
+ACC_ROW	1382	2.1.3.02.420	Perception IIBB Neuquén applied	liability_current	False
+ACC_ROW	1383	2.1.3.02.430	IIBB withholding La Pampa applied	liability_current	False
+ACC_ROW	1384	2.1.3.02.440	Perception of IIBB La Pampa applied	liability_current	False
+ACC_ROW	1385	2.1.3.02.450	IIBB withholding Rio Negro applied	liability_current	False
+ACC_ROW	1386	2.1.3.02.460	Perception IIBB Río Negro applied	liability_current	False
+ACC_ROW	1387	2.1.3.02.470	IIBB withholding Santa Cruz applied	liability_current	False
+ACC_ROW	1388	2.1.3.02.480	Perception IIBB Santa Cruz applied	liability_current	False
+ACC_ROW	1389	2.1.3.02.490	IIBB withholding Tierra del Fuego applied	liability_current	False
+ACC_ROW	1390	2.1.3.02.500	Perception IIBB Tierra del Fuego applied	liability_current	False
+ACC_ROW	1391	2.1.3.02.510	Withholding/Perception IIBB to be paid	liability_payable	True
+ACC_ROW	1224	2.1.3.02.520	IIBB plan to be paid	liability_payable	True
+ACC_ROW	1491	2.1.3.03.01	IVA - Saldo DDJJ a Pagar	liability_current	False
+ACC_ROW	1406	2.1.3.03.010	VAT tax debit	liability_current	False
+ACC_ROW	1492	2.1.3.03.02	IVA - Retenciones a Depositar	liability_current	False
+ACC_ROW	1407	2.1.3.03.020	VAT balance payable	liability_payable	True
+ACC_ROW	1493	2.1.3.03.03	IVA - Debito Fiscal	liability_current	False
+ACC_ROW	1392	2.1.3.03.030	VAT withholding applied	liability_current	False
+ACC_ROW	1393	2.1.3.03.040	Perception VAT applied	liability_current	False
+ACC_ROW	1408	2.1.3.03.050	VAT plan to be paid	liability_current	False
+ACC_ROW	1494	2.1.3.04.01	IIBB - Saldo DDJJ a PAgar	liability_current	False
+ACC_ROW	1394	2.1.3.04.010	Income tax payable	liability_payable	True
+ACC_ROW	1495	2.1.3.04.02	IIBB - Retenciones a Depositar	liability_current	False
+ACC_ROW	1395	2.1.3.04.020	Withholding applied to earnings	liability_current	False
+ACC_ROW	1496	2.1.3.04.03	IIBB - Percepciones a Depositar	liability_current	False
+ACC_ROW	1396	2.1.3.04.030	Perception applied earnings	liability_current	False
+ACC_ROW	1497	2.1.3.04.04	Planes Facilidades de Pagos AFIP	liability_current	False
+ACC_ROW	1397	2.1.3.04.040	Provision for income tax	liability_current	True
+ACC_ROW	1398	2.1.3.04.050	Income Tax Advances Payable	liability_current	True
+ACC_ROW	1399	2.1.3.04.060	Plan Earnings to be paid	liability_non_current	False
+ACC_ROW	1498	2.1.4.01.00	Sueldos a pagar	liability_current	False
+ACC_ROW	1225	2.1.4.01.010	Salaries to be paid	liability_payable	True
+ACC_ROW	1226	2.1.4.01.020	Social Laws to be paid	liability_payable	True
+ACC_ROW	1227	2.1.4.01.030	Life Insurance to be Paid	liability_payable	True
+ACC_ROW	1228	2.1.4.01.040	ART to be Paid	liability_payable	True
+ACC_ROW	1229	2.1.4.01.050	Union to be paid	liability_payable	True
+ACC_ROW	1230	2.1.4.01.060	Liens to be deposited	liability_payable	True
+ACC_ROW	1499	2.1.4.02.00	SUSS a Pagar	liability_current	False
+ACC_ROW	1500	2.1.4.04.00	Sindicato a pagar	liability_current	False
+ACC_ROW	1501	2.1.4.05.00	ART A PAGAR	liability_current	False
+ACC_ROW	1502	2.1.5.01.00	Honorarios Directores a pagar	liability_current	False
+ACC_ROW	1231	2.1.5.01.010	Private account partner x	liability_non_current	False
+ACC_ROW	1503	2.1.5.04.00	Cta Cte Directores a Pagar	liability_current	False
+ACC_ROW	1232	2.2.1.01.010	Long-term debt Suppliers	liability_non_current	False
+ACC_ROW	1233	2.2.2.01.010	Projected SAC Payable	liability_current	False
+ACC_ROW	1234	2.2.2.01.020	Provision for Layoffs	liability_current	False
+ACC_ROW	1235	2.2.2.01.030	Forecast expenses	liability_current	False
+ACC_ROW	1236	3.1.1.01.010	Subscribed capital	equity	False
+ACC_ROW	1237	3.1.1.01.020	Capital adjustments	equity	False
+ACC_ROW	1238	3.1.1.01.030	Uncapitalized contributions	equity	False
+ACC_ROW	1504	3.2.0.01.00	Reseva Legal	equity	False
+ACC_ROW	1239	3.2.1.01.010	Legal reserve	equity	False
+ACC_ROW	1240	3.2.1.01.020	Statutory reserve	equity	False
+ACC_ROW	1241	3.2.1.01.030	Future investment reserves	equity	False
+ACC_ROW	1242	3.2.1.01.040	Optional reserves	equity	False
+ACC_ROW	1505	3.3.0.01.00	Capital	equity	False
+ACC_ROW	1506	3.3.0.01.01	Ajuste de Capital	equity	False
+ACC_ROW	1507	3.3.0.02.00	Resultados No Asignados	equity	False
+ACC_ROW	1508	3.3.0.02.01	Res. de Ejercicios Anteriores	equity	False
+ACC_ROW	1509	3.3.0.02.02	Resultado del Ejercicio	equity	False
+ACC_ROW	1510	3.3.0.02.03	Resultado Acumulados	equity	False
+ACC_ROW	1243	3.3.1.01.010	Income for the year	equity_unaffected	False
+ACC_ROW	1244	3.3.1.01.020	Results of prior years	equity	False
+ACC_ROW	1245	3.3.1.01.030	Adjustment of prior years' results	equity	False
+ACC_ROW	1511	4.1.1.01.00	Ventas de Mercaderías	income	False
+ACC_ROW	1246	4.1.1.01.010	Sale of merchandise	income	False
+ACC_ROW	1247	4.1.1.01.020	Sale of services	income	False
+ACC_ROW	1512	4.1.1.02.00	Venta de Rodados	income	False
+ACC_ROW	1513	4.1.1.03.00	Indemnizaciones	income_other	False
+ACC_ROW	1514	4.1.2.01.00	Intereses Ganados Plazo Fijo	income_other	False
+ACC_ROW	1515	4.1.2.02.00	Redondeo	income_other	False
+ACC_ROW	1516	4.2.1.00.01	Compras	income_other	False
+ACC_ROW	1517	4.2.1.00.02	Costo de Mercaderias	income_other	False
+ACC_ROW	1518	4.2.1.00.03	Descuentos Obtenidos	income_other	False
+ACC_ROW	1248	4.2.1.01.010	Interest earned	income_other	False
+ACC_ROW	1249	4.2.1.01.020	Exchange differences	income_other	False
+ACC_ROW	1250	4.2.1.01.030	Rounding adjustment	income_other	False
+ACC_ROW	1519	4.2.2.00.01	Gastos de Combustible	income_other	False
+ACC_ROW	1520	4.2.2.00.02	descuentos otorgados	income_other	False
+ACC_ROW	1521	4.2.2.00.03	Amortizaciones	income_other	False
+ACC_ROW	1522	4.2.2.00.04	Gastos de seguros	income_other	False
+ACC_ROW	1523	4.2.2.00.05	Gastos de despacho de mercaderia	income_other	False
+ACC_ROW	1524	4.2.2.00.06	Gastos de estacionamiento	income_other	False
+ACC_ROW	1525	4.2.2.00.07	Ingresos Brutos	income_other	False
+ACC_ROW	1526	4.2.2.00.08	Fletes	income_other	False
+ACC_ROW	1527	4.2.2.00.09	Peaje	income_other	False
+ACC_ROW	1528	4.2.2.00.10	Gastos mantenimiento rodado	income_other	False
+ACC_ROW	1529	4.2.2.00.11	Gastos rodados	income_other	False
+ACC_ROW	1530	4.2.2.00.12	LEASING	income_other	False
+ACC_ROW	1531	4.2.2.01.20	GS. Capacitación del Personal	income_other	False
+ACC_ROW	1532	4.2.3.10.00	Honorarios	income_other	False
+ACC_ROW	1533	4.2.3.10.01	COLEGIO FARMACEUTICOS	income_other	False
+ACC_ROW	1534	4.2.3.10.02	Honorarios Directores	income_other	False
+ACC_ROW	1535	4.2.3.10.03	Gastos Vs. a Rendir	income_other	False
+ACC_ROW	1536	4.2.3.11.00	Gastos Generales	income_other	False
+ACC_ROW	1537	4.2.3.12.00	Alquileres	income_other	False
+ACC_ROW	1538	4.2.3.13.00	Gastos Bancarios	income_other	False
+ACC_ROW	1539	4.2.3.14.00	Multa	income_other	False
+ACC_ROW	1540	4.2.3.15.00	Moratoria DGI	income_other	False
+ACC_ROW	1541	4.2.3.16.00	Servicios	income_other	False
+ACC_ROW	1542	4.2.3.17.00	Intereses	income_other	False
+ACC_ROW	1543	4.2.3.18.00	Gastos de Libreria	income_other	False
+ACC_ROW	1544	4.2.3.19.00	Gastos mantenimiento oficina	income_other	False
+ACC_ROW	1545	4.2.3.20.00	Sueldos	income_other	False
+ACC_ROW	1546	4.2.3.21.00	Cargas Sociales	income_other	False
+ACC_ROW	1547	4.2.3.22.00	ART	income_other	False
+ACC_ROW	1548	4.2.3.23.00	Gastos de telefonia movil	income_other	False
+ACC_ROW	1549	4.2.3.24.00	Gastos de telefonia e internet	income_other	False
+ACC_ROW	1550	4.2.3.25.00	Impuestos Tasas y Contribuciones	income_other	False
+ACC_ROW	1551	4.2.3.26.00	Sindicato	income_other	False
+ACC_ROW	1552	4.2.3.26.000	Viaticos	income_other	False
+ACC_ROW	1553	4.2.3.27.00	Impuesto Ley	income_other	False
+ACC_ROW	1554	4.2.3.28.00	Servicios Oficina	income_other	False
+ACC_ROW	1555	4.2.3.29.00	Servicio de Vigilancia	income_other	False
+ACC_ROW	1556	4.2.3.30.00	Sellos	income_other	False
+ACC_ROW	1557	4.2.3.30.03	GS.LIMPIEZA DE EDIFICIO	income_other	False
+ACC_ROW	1558	4.2.3.31.00	Comisiones Tarjeta de Credito	income_other	False
+ACC_ROW	1559	4.2.3.32.00	Tarjetas Socios	income_other	False
+ACC_ROW	1560	4.2.3.33.00	Gastos y Servicios Personales Socios	income_other	False
+ACC_ROW	1561	4.2.3.34.00	Retiros extraordinarios Socios	income_other	False
+ACC_ROW	1562	4.2.3.35.00	Consolidacion de Cuentas	income_other	False
+ACC_ROW	1563	4.2.3.37.00	Otros Impuestos	income_other	False
+ACC_ROW	1564	4.2.3.38.00	INTERESES IMPOSITIVOS	income_other	False
+ACC_ROW	1565	4.2.3.39.00	A.B.L.	income_other	False
+ACC_ROW	1566	4.2.3.40.00	COMISIONES	income_other	False
+ACC_ROW	1567	4.2.3.42.00	Seguridad e Higiene	income_other	False
+ACC_ROW	1568	4.2.3.43.00	OSDE	income_other	False
+ACC_ROW	1569	4.2.3.44.00	SERVICIOS PROFESIONALES	income_other	False
+ACC_ROW	1570	4.2.3.45.00	AYSA	income_other	False
+ACC_ROW	1571	4.2.3.46.00	Metrogas	income_other	False
+ACC_ROW	1572	4.2.3.47.00	Autonomos	income_other	False
+ACC_ROW	1573	4.2.3.48.00	BS. PERSONALES, ACCIONES o PARTICIPACIONES	income_other	False
+ACC_ROW	1574	4.2.3.49.00	Impuesto a las Ganancias	income_other	False
+ACC_ROW	1575	4.2.3.50.0	Combustible y lubricante	income_other	False
+ACC_ROW	1576	4.2.3.51.00	Donaciones	income_other	False
+ACC_ROW	1577	4.2.3.52.00	Publicidad y propaganda	income_other	False
+ACC_ROW	1578	4.2.3.53.00	Cargos Billeteras Virtuales	income_other	False
+ACC_ROW	1579	4.2.3.54.00	Gs. Representacion a Rendir	income_other	False
+ACC_ROW	1580	4.2.4.00.01	Diferencia de Cambio	income_other	False
+ACC_ROW	1581	4.2.4.00.02	RECPAM	income_other	False
+ACC_ROW	1251	4.3.1.01.010	Profit/(loss) on sale of property, plant and equipment	income_other	False
+ACC_ROW	1252	4.3.1.01.020	Cost recovery	income_other	False
+ACC_ROW	1253	4.3.1.01.030	Non-reimbursable contributions (subsidies)	income_other	False
+ACC_ROW	1254	5.1.1.01.010	Cost of Goods Sold	expense	False
+ACC_ROW	1255	5.1.1.01.020	Discounts Obtained	expense	False
+ACC_ROW	1256	5.1.1.01.030	Purchase of merchandise	expense	False
+ACC_ROW	1257	5.1.2.01.010	Salaries and SAC Production	expense	False
+ACC_ROW	1258	5.1.2.01.020	Social Charges Production	expense	False
+ACC_ROW	1259	5.1.2.01.030	Miscellaneous Production	expense	False
+ACC_ROW	1260	5.1.2.01.040	Rentals Production	expense	False
+ACC_ROW	1261	5.1.2.01.050	Electrical Service Production	expense	False
+ACC_ROW	1262	5.1.2.01.060	Water Service Production	expense	False
+ACC_ROW	1263	5.1.2.01.070	Gas Service Production	expense	False
+ACC_ROW	1264	5.1.2.01.080	Real Estate Tax Production	expense	False
+ACC_ROW	1265	5.1.2.01.090	Maintenance and Repairs Production	expense	False
+ACC_ROW	1266	5.1.2.01.100	Hygiene and Safety	expense	False
+ACC_ROW	1267	5.1.2.01.110	Production Fees	expense	False
+ACC_ROW	1268	5.1.2.01.120	Maintenance and cleaning	expense	False
+ACC_ROW	1269	5.1.2.01.130	Insurance Production	expense	False
+ACC_ROW	1270	5.2.1.01.010	Salaries and SAC Commercial	expense	False
+ACC_ROW	1271	5.2.1.01.020	Commercial Social Charges	expense	False
+ACC_ROW	1272	5.2.1.01.030	Miscellaneous Commercial	expense	False
+ACC_ROW	1273	5.2.1.01.040	Commercial Rentals	expense	False
+ACC_ROW	1274	5.2.1.01.050	Mobility and per diems	expense	False
+ACC_ROW	1275	5.2.1.01.060	Advertising	expense	False
+ACC_ROW	1276	5.2.1.01.070	Commissions Paid	expense	False
+ACC_ROW	1277	5.2.1.01.080	Commercial Electric Service	expense	False
+ACC_ROW	1278	5.2.1.01.090	Commercial Water Service	expense	False
+ACC_ROW	1279	5.2.1.01.100	Commercial Gas Service	expense	False
+ACC_ROW	1280	5.2.1.01.110	Commercial Fees	expense	False
+ACC_ROW	1281	5.2.1.01.120	Patents Commercial	expense	False
+ACC_ROW	1282	5.2.1.01.130	Commercial Insurance	expense	False
+ACC_ROW	1283	5.3.1.01.010	Administrative Salaries and SAC	expense	False
+ACC_ROW	1284	5.3.1.01.020	Administrative Social Charges	expense	False
+ACC_ROW	1285	5.3.1.01.030	Miscellaneous Administrative Expenses	expense	False
+ACC_ROW	1286	5.3.1.01.040	Administrative Rents	expense	False
+ACC_ROW	1287	5.3.1.01.050	Electrical Service Administrative	expense	False
+ACC_ROW	1288	5.3.1.01.060	Water Service Administrative	expense	False
+ACC_ROW	1289	5.3.1.01.070	Administrative Gas Service	expense	False
+ACC_ROW	1290	5.3.1.01.080	Internet Service	expense	False
+ACC_ROW	1291	5.3.1.01.090	System and Software	expense	False
+ACC_ROW	1292	5.3.1.01.100	Cadastre and postage	expense	False
+ACC_ROW	1293	5.3.1.01.110	Administration Fees	expense	False
+ACC_ROW	1294	5.3.1.01.120	Bookstore items	expense	False
+ACC_ROW	1295	5.3.1.01.130	Insurance Administration	expense	False
+ACC_ROW	1296	5.3.1.01.140	Seals and Certifications	expense	False
+ACC_ROW	1297	5.4.1.01.010	Municipal Tax	expense	False
+ACC_ROW	1298	5.4.1.01.020	Other taxes	expense	False
+ACC_ROW	1299	5.4.1.01.030	Internal taxes	expense	False
+ACC_ROW	1300	5.4.2.01.010	IIBB CABA	expense	False
+ACC_ROW	1301	5.4.2.01.020	IIBB ARBA	expense	False
+ACC_ROW	1302	5.4.2.01.030	IIBB Catamarca	expense	False
+ACC_ROW	1303	5.4.2.01.040	IIBB Córdoba	expense	False
+ACC_ROW	1304	5.4.2.01.050	IIBB Corrientes	expense	False
+ACC_ROW	1305	5.4.2.01.060	IIBB Entre Ríos	expense	False
+ACC_ROW	1306	5.4.2.01.070	IIBB Jujuy	expense	False
+ACC_ROW	1307	5.4.2.01.080	IIBB Mendoza	expense	False
+ACC_ROW	1308	5.4.2.01.090	IIBB La Rioja	expense	False
+ACC_ROW	1309	5.4.2.01.100	IIBB Salta	expense	False
+ACC_ROW	1310	5.4.2.01.110	IIBB San Juan	expense	False
+ACC_ROW	1311	5.4.2.01.120	IIBB San Luis	expense	False
+ACC_ROW	1312	5.4.2.01.130	IIBB Santa Fe	expense	False
+ACC_ROW	1313	5.4.2.01.140	IIBB Santiago del Estero	expense	False
+ACC_ROW	1314	5.4.2.01.150	IIBB Tucumán	expense	False
+ACC_ROW	1315	5.4.2.01.160	IIBB Chaco	expense	False
+ACC_ROW	1316	5.4.2.01.170	IIBB Chubut	expense	False
+ACC_ROW	1317	5.4.2.01.180	IIBB Formosa	expense	False
+ACC_ROW	1318	5.4.2.01.190	IIBB Misiones	expense	False
+ACC_ROW	1319	5.4.2.01.200	IIBB Neuquén	expense	False
+ACC_ROW	1320	5.4.2.01.210	IIBB La Pampa	expense	False
+ACC_ROW	1321	5.4.2.01.220	IIBB Río Negro	expense	False
+ACC_ROW	1322	5.4.2.01.230	IIBB Santa Cruz	expense	False
+ACC_ROW	1323	5.4.2.01.240	IIBB Tierra del Fuego	expense	False
+ACC_ROW	1324	5.4.3.01.010	Taxes on bank debits and credits	expense	False
+ACC_ROW	1400	5.5.1.01.010	Income Taxes	expense	False
+ACC_ROW	1325	5.6.1.01.020	Interest on loans	expense	False
+ACC_ROW	1326	5.6.1.01.030	Overdraft interest	expense	False
+ACC_ROW	1327	5.6.1.01.040	Interest on sale of securities	expense	False
+ACC_ROW	1328	5.6.1.01.050	Tax interest	expense	False
+ACC_ROW	1329	5.6.1.01.060	Bank charges	expense	False
+ACC_ROW	1330	5.6.1.01.070	R.E.C.P.A.M.	expense	False
+ACC_ROW	1331	5.7.1.01.010	Amortization of facilities	expense_depreciation	False
+ACC_ROW	1332	5.7.1.01.020	Depreciation of machinery and equipment	expense_depreciation	False
+ACC_ROW	1333	5.7.1.01.030	Depreciation of furniture and fixtures	expense_depreciation	False
+ACC_ROW	1334	5.7.1.01.040	Amortization of rolling stock	expense_depreciation	False
+ACC_ROW	1335	5.7.1.01.050	Amortization of trademark rights	expense_depreciation	False
+ACC_ROW	1416	6.0.0.00.002	Multiple payments	asset_cash	False
+ACC_ROW	1336	6.0.0.00.010	Auxiliary Counterpart	asset_current	False
+ACC_ROW	1411	6.0.0.00.020	Tax Base Account	asset_current	True
+ACC_ROW	1592	6.0.0.00.030	Puente Apertura Saldos Clientes/Proveedores	asset_current	False
+ACC_ROW	1422	6.0.00.00.01	Liquidity Transfer	asset_current	True
+ACC_ROW	1337	9.9.9.99.999	Default VAT Payable/Receivable Account	liability_payable	True
+ACC_ROW	1420	999000000001	Cash Difference Gain	income_other	False
+ACC_ROW	1421	999000000002	Cash Difference Loss	expense	False
+ACC_ROW	1419	999997	Cash Discount Gain	income_other	False
+ACC_ROW	1418	999998	Cash Discount Loss	expense	False
+
+--- Diarios contables: 35 -------------------------------------------------------------------------
+JRN_ROW	60	BNK2	bank	Bank
+JRN_ROW	61	BNK3	bank	Banco Galicia C.C N°975016330409
+JRN_ROW	62	BNK4	bank	Bank
+JRN_ROW	63	BNK5	bank	Bank
+JRN_ROW	64	BNK6	bank	Bank
+JRN_ROW	65	BNK7	bank	Banco Macro C.C N°294909588770491
+JRN_ROW	66	BNK8	bank	Banco Macro C.C U$S N°1910540066568
+JRN_ROW	67	BNK9	bank	Banco Macro C.C U$S N°1910540066568
+JRN_ROW	68	BNK10	bank	Banco Macro C.C U$S N°1910540066568
+JRN_ROW	49	CSH1	cash	Cash
+JRN_ROW	50	CSH2	cash	Third Party Checks
+JRN_ROW	51	CSH3	cash	Rejected Third Party Checks
+JRN_ROW	52	CSH4	cash	Multiple payments
+JRN_ROW	75	BNK11	cash	Billetera Virtual
+JRN_ROW	76	CSH5	cash	Retencion tasa municipal Est. Echeverria.
+JRN_ROW	77	CSH6	cash	Redondeo
+JRN_ROW	78	CSH7	cash	Gastos Generales
+JRN_ROW	79	CSH8	cash	4.2.4.00.01 Diferencia de Cambio
+JRN_ROW	80	CSH9	cash	Descuentos otorgados
+JRN_ROW	45	MISC	general	Miscellaneous Operations
+JRN_ROW	46	EXCH	general	Exchange Difference
+JRN_ROW	47	CABA	general	Cash Basis Taxes
+JRN_ROW	53	STJ	general	Inventory Valuation
+JRN_ROW	54	IIBB	general	Liquidación de IIBB
+JRN_ROW	55	IVA	general	Liquidación de IVA
+JRN_ROW	56	GAN	general	Liquidación de Ganancias
+JRN_ROW	57	SICOR	general	Liquidación SICORE Aplicado
+JRN_ROW	58	IB_AP	general	Liquidación IIBB Aplicado
+JRN_ROW	44	BILL	purchase	Vendor Bills
+JRN_ROW	74	IVAC	purchase	IVA COMPRAS
+JRN_ROW	43	0001	sale	Ventas Preimpreso
+JRN_ROW	59	00005	sale	00005 - Facturación Electrónica Odoo
+JRN_ROW	69	00003	sale	01 -Ventas preimpreso
+JRN_ROW	70	00021	sale	01 -Ventas preimpreso
+JRN_ROW	72	00022	sale	00022 - Facturación Electronica Odoo
+
+--- Contactos comerciales (parent_id=False): 1270 -------------------------------------------------
+PARTNER_HDR	id	active	vat	id_type	afip_resp	ref	name
+PARTNER_ROW	1	True	30711432031	CUIT	IVA Responsable Inscripto		DROGUERIA DIMAT SA
+PARTNER_ROW	2	False		VAT			OdooBot
+PARTNER_ROW	3	True		VAT			Administrator
+PARTNER_ROW	4	False		VAT			Public user
+PARTNER_ROW	5	False		VAT			Default User Template
+PARTNER_ROW	6	False		VAT			Portal User Template
+PARTNER_ROW	7	True		Sigd	Consumidor Final		Consumidor Final Anónimo
+PARTNER_ROW	8	True		VAT			IIBB a pagar
+PARTNER_ROW	9	True	33693450239	CUIT	IVA No Alcanzado		AFIP
+PARTNER_ROW	1494	True	33585694709	CUIT	IVA Responsable Inscripto	INDE00	CLINICA INDEPENDENCIA S.A.
+PARTNER_ROW	1495	True	30546068656	CUIT	IVA Responsable Inscripto	MONT00	CLINICA PRIVADA MONTE GRANDE S.A.
+PARTNER_ROW	1496	True	30663787213	CUIT	IVA Responsable Inscripto	LUMA00	DROGUERIA LUMA S.A.
+PARTNER_ROW	1497	True	30523179760	CUIT	IVA Sujeto Exento	AMTA00	ASOC.MUTUAL TRANSPORTE AUTOMOTOR
+PARTNER_ROW	1498	True	33546095989	CUIT	IVA Responsable Inscripto	CRUZ00	CRUZ BLANCA DEL SUR LANUS S.R.L.
+PARTNER_ROW	1499	True	33707253059	CUIT	IVA Responsable Inscripto	IMAG00	IMAGMED S.A.
+PARTNER_ROW	1500	True	30593544172	CUIT	IVA Responsable Inscripto	ESTR00	CLINICA ESTRADA S.A.
+PARTNER_ROW	1501	True	30707186131	CUIT	IVA Responsable Inscripto	LABN00	LAB-NET BIOQ.ACREDITADA S.R.L.
+PARTNER_ROW	1502	True	30623099985	CUIT	IVA Responsable Inscripto	FIGU00	SANATORIO PRIVADO FIGUEROA PAREDES S.A.
+PARTNER_ROW	1503	True	30691582961	CUIT	IVA Responsable Inscripto	MARI00	SANATORIO PRIVADO MARIANO ACOSTA S.A.
+PARTNER_ROW	1504	True	30707584706	CUIT	IVA Responsable Inscripto	SICO00	SICOMED S.A.
+PARTNER_ROW	1505	True	30710759177	CUIT	IVA Responsable Inscripto	LEBB00	LEBBYAC S.R.L.
+PARTNER_ROW	1506	True	30571958941	CUIT	IVA Responsable Inscripto	MODE00	SANATORIO MODELO QUILMES S.A.
+PARTNER_ROW	1507	True	30648122981	CUIT	IVA Responsable Inscripto	MASC00	MASCHIO, OBISPO Y TORRENO S.H.
+PARTNER_ROW	1508	True	33545977309	CUIT	IVA Responsable Inscripto	ESPA00	ASOC.ESPAÑOLA DE SOCORROS MUTUOS Y BENEFICENCIA
+PARTNER_ROW	1509	True	27048751879	CUIT	IVA Responsable Inscripto	MIGL00	MIGLIORA GRACIELA ALICIA
+PARTNER_ROW	1510	True	30664615424	CUIT	IVA Sujeto Exento	MARZ00	ENTE DESCENTRALIZADO HOSP.A.MARZETTI
+PARTNER_ROW	1511	True	27140936982	CUIT	IVA Responsable Inscripto	VAZQ00	VAZQUEZ MARTHA
+PARTNER_ROW	1513	True	30546125501	CUIT	IVA Responsable Inscripto	HOSP00	FUNDACION MEDICA DE MAR DEL PLATA
+PARTNER_ROW	1514	True	30708744480	CUIT	IVA Responsable Inscripto	IARA00	I.A.R.A.I. S.A.
+PARTNER_ROW	1516	True	30708556374	CUIT	IVA Responsable Inscripto	SCAG00	LABORATORIO SCAGLIA S.H.
+PARTNER_ROW	1517	True	30999056489	CUIT	IVA Responsable Inscripto	GRAL00	MUNICIPALIDAD DE GRAL.BELGRANO
+PARTNER_ROW	1519	True	30662249013	CUIT	IVA Responsable Inscripto	JUNC00	SANATORIO JUNCAL S.A.
+PARTNER_ROW	1521	True	30685092170	CUIT	IVA Sujeto Exento	SAN 00	MUNICIPALIDAD DE SAN VICENTE
+PARTNER_ROW	1522	True	30577301545	CUIT	IVA Responsable Inscripto	FREN00	LABORATORIO FRENCH S.A.
+PARTNER_ROW	1525	True	30682843876	CUIT	IVA Responsable Inscripto	CENI00	CENI S.A.
+PARTNER_ROW	1526	True	30600774332	CUIT	IVA Responsable Inscripto	2DEA00	CLINICA PRIVADA 2 DE ABRIL S A
+PARTNER_ROW	1527	True	30708953896	CUIT	IVA Responsable Inscripto	EURO00	EURO SWISS S.A.
+PARTNER_ROW	1528	True	33713690509	CUIT	IVA Responsable Inscripto	PERU00	PERUZZO MARIA CECILIA Y BOGA CECILIA S.H.
+PARTNER_ROW	1529	True	30626629942	CUIT	IVA Sujeto Exento	PAST00	INSTRUMENTAL PASTEUR S.R.L.
+PARTNER_ROW	1530	True	30627393713	CUIT	IVA Sujeto Exento	ISET00	DIRECC. GRAL. DE CULT. Y EDUC. DE LA PROV DE BS AS
+PARTNER_ROW	1531	True	30709911666	CUIT	IVA Responsable Inscripto	DIVI00	DIVISION BIOQUIMICA
+PARTNER_ROW	1532	True	30580337577	CUIT	IVA Sujeto Exento	SIST00	SISTEMAS ANALITICOS S.A.
+PARTNER_ROW	1533	True	30522228210	CUIT	IVA Responsable Inscripto	WIEN00	WIENER LABORATORIOS S.A.I.C.
+PARTNER_ROW	1534	True	30999001862	CUIT	IVA Sujeto Exento	ECHE00	MUNICIPALIDAD DE ESTEBAN ECHEVERRIA
+PARTNER_ROW	1535	True	33645293989	CUIT	IVA Responsable Inscripto	BRIT00	LABORATORIOS BRITANIA S.A.
+PARTNER_ROW	1536	True	30710208456	CUIT	IVA Responsable Inscripto	GRUP00	GRUPO PEDIATRICO S.A.
+PARTNER_ROW	1537	True	30711686076	CUIT	IVA Responsable Inscripto	KALI00	KALIUM TECHNOLOGIES S.R.L.
+PARTNER_ROW	1538	True	30696703058	CUIT	IVA Responsable Inscripto	BIOA00	BIOARTIS S.R.L.
+PARTNER_ROW	1539	True	30710138474	CUIT	IVA Responsable Inscripto	DNM 00	DNM FARMA S.A.
+PARTNER_ROW	1540	True	30999003466	CUIT	IVA Sujeto Exento	MUNI00	MUNICIPALIDAD DE ROJAS
+PARTNER_ROW	1541	True	30526008835	CUIT	IVA Sujeto Exento	CASA00	CASA OTTO HESS S.A.
+PARTNER_ROW	1542	True	30559807970	CUIT	IVA Sujeto Exento	IRAO00	IRAOLA Y CIA S.A.
+PARTNER_ROW	1543	True	27135772351	CUIT	IVA Responsable Inscripto	FERN00	FERNANDEZ LILIAN ESTHER
+PARTNER_ROW	1544	True	30633669011	CUIT	IVA Responsable Inscripto	MAKI00	MAKINTHAL QUIMICA S.R.L.
+PARTNER_ROW	1545	True	20214688000	CUIT	IVA Responsable Inscripto	DIAP00	EIRAS DIEGO FERNANDO
+PARTNER_ROW	1546	True	30709566810	CUIT	IVA Responsable Inscripto	DIES00	DIESTRO
+PARTNER_ROW	1547	True	30709477621	CUIT	IVA Responsable Inscripto	SALU00	SALUD LABORAL QUILMES SRL
+PARTNER_ROW	1549	True	20172214984	CUIT	IVA Responsable Inscripto	ZURZ00	ZURZOLO JORGE ANTONIO
+PARTNER_ROW	1551	True	30521088377	CUIT	IVA Sujeto Exento	APUB00	ASOC.DEL PERSONAL DE LA UNIV. DE BUENOS AIRES
+PARTNER_ROW	1552	True	33709250529	CUIT	IVA Responsable Inscripto	VETE00	KAWELL S.A.
+PARTNER_ROW	1553	True	30624950468	CUIT	IVA Responsable Inscripto	MEDI00	MEDICA-TEC S.R.L.
+PARTNER_ROW	1554	True	30711424861	CUIT	IVA Sujeto Exento	UNDA00	UNIVERSIDAD NACIONAL DE AVELLANEDA
+PARTNER_ROW	1555	True	30708454970	CUIT	IVA Responsable Inscripto	PRUN00	PRUNUS S.R.L.
+PARTNER_ROW	1557	True	27161475446	CUIT	IVA Responsable Inscripto	DELA00	DE LA CANAL ADRIANA SANDRA
+PARTNER_ROW	1558	True	30713380608	CUIT	IVA Responsable Inscripto	DESI00	DESIVET S.R.L.
+PARTNER_ROW	1559	True	30504395088	CUIT	IVA Responsable Inscripto	PRES00	PRESVAC S.R.L.
+PARTNER_ROW	1560	True	30715057596	CUIT	IVA Responsable Inscripto	DIST00	DISTRIBUCION MEDICINAL S.R.L.
+PARTNER_ROW	1562	True	30661278591	CUIT	IVA Responsable Inscripto	INSU00	INSUMOS COGHLAND S.R.L.
+PARTNER_ROW	1563	True	30546660385	CUIT	IVA Sujeto Exento	CONI00	CONSEJO NAC.DE INV.CIET. Y TEC. CONICET
+PARTNER_ROW	1564	True	33693501739	CUIT	IVA Responsable Inscripto	NIPR00	NIPRO MEDICAL CORPORATION
+PARTNER_ROW	1565	True	30639760347	CUIT	IVA Sujeto Exento	OSPA00	O.S.P.A.C.A.
+PARTNER_ROW	1566	True	30650964132	CUIT	IVA Responsable Inscripto	PRO 00	PRO MED INTERNACIONAL S.A.
+PARTNER_ROW	1567	True	30599659702	CUIT	IVA Sujeto Exento	OSPE00	O.S. DEL PERS.DE EDIF.RENTA Y HORIZ. DE CABA Y GBA
+PARTNER_ROW	1568	True	20172191771	CUIT	IVA Responsable Inscripto	ROSS00	ROSSI GUILLERMO
+PARTNER_ROW	1569	True	30707433996	CUIT	IVA Responsable Inscripto	GERE00	GERENCIAMIENTO HOSPITALARIO S.A.
+PARTNER_ROW	1570	True	30618530694	CUIT	IVA Responsable Inscripto	TELE00	TELECO S.A.
+PARTNER_ROW	1571	True	30694044502	CUIT	IVA Sujeto Exento	SANJ00	CASA HOSPITAL SAN JUAN DE DIOS
+PARTNER_ROW	1572	True	30714945978	CUIT	IVA Responsable Inscripto	SANJ01	PRESTACIONES MEDICAS SAN JUAN BAUTISTA S.A.
+PARTNER_ROW	1573	True	30545959948	CUIT	IVA Sujeto Exento	AMEB00	A.M.E.B.P.B.A
+PARTNER_ROW	1574	True	30712424601	CUIT	IVA Responsable Inscripto	MEDA00	INSTITUTO MEDAM S.R.L.
+PARTNER_ROW	1575	True	30709754404	CUIT	IVA Responsable Inscripto	UOMS01	ANIVA S.A.
+PARTNER_ROW	1576	True	30516888241	CUIT	IVA Responsable Inscripto	TERN00	TERNIUM ARGENTINA S.A.
+PARTNER_ROW	1577	True	30592665472	CUIT	IVA Responsable Inscripto	TECP00	TECPETROL S.A.
+PARTNER_ROW	1578	True	30707960066	CUIT	IVA Responsable Inscripto	WELL00	WELL BEING SA
+PARTNER_ROW	1579	True	30547339416	CUIT	IVA Sujeto Exento	OSPR00	OSPRERA
+PARTNER_ROW	1580	True	30628291485	CUIT	IVA Responsable Inscripto	OSTE00	OSTEON S.A.
+PARTNER_ROW	1581	True	33647305879	CUIT	IVA Responsable Inscripto	CEML00	CEMLA S.A.
+PARTNER_ROW	1582	True	27230624300	CUIT	IVA Responsable Inscripto	FLUC00	FLUCK MARIANA ALEJANDRA
+PARTNER_ROW	1583	True	30707046828	CUIT	IVA Responsable Inscripto	VINZ00	VINZALAB SA
+PARTNER_ROW	1584	True	33715356819	CUIT	IVA Responsable Inscripto	ITRI00	I TRIALS S.A.
+PARTNER_ROW	1585	True	30715148419	CUIT	IVA Responsable Inscripto	FNMA00	FN-MAQUIVIAL-ING Y ARQ-UTE
+PARTNER_ROW	1586	True	30546050919	CUIT	IVA Responsable Inscripto	DUPU00	INST. DUPUYTREN DE TRAUMAT. Y ORTOP. S.A.
+PARTNER_ROW	1587	True	30568888851	CUIT	IVA Responsable Inscripto	NUES00	HOSP.PRIV.NUESTRA SRA.DE LA MERCED SA
+PARTNER_ROW	1588	True	30709677809	CUIT	IVA Responsable Inscripto	BA-M00	BA-MALT S.A.
+PARTNER_ROW	1589	True	30709064971	CUIT	IVA Responsable Inscripto	SIPR00	SIPROTEC SA
+PARTNER_ROW	1590	True	30614732233	CUIT	IVA Responsable Inscripto	EMEC00	EMECA S.A.
+PARTNER_ROW	1591	True	20176638878	CUIT	IVA Responsable Inscripto	CAPE00	CAPELLINO CARLOS ERNESTO
+PARTNER_ROW	1592	True	30546028182	CUIT	IVA Responsable Inscripto	OBST00	INSTITUTO MEDICO DE OBSTETRICIA S.A.
+PARTNER_ROW	1593	True	20312718953	CUIT	IVA Responsable Inscripto	ZANA00	ZANANDREA JUAN MANUEL
+PARTNER_ROW	1594	True	30683748400	CUIT	IVA Responsable Inscripto	MATE00	MATERNOS S.R.L.
+PARTNER_ROW	1595	True	23314725654	CUIT	IVA Responsable Inscripto	PERA00	PERALTA VALERIA DEL CARMEN
+PARTNER_ROW	1596	True	30584736816	CUIT	IVA Sujeto Exento	OBRA00	OBRA SOCIAL DEL PERSONAL GRAFICO
+PARTNER_ROW	1597	True	30710896549	CUIT	IVA Responsable Inscripto	MAS 00	DIT IFET S.A.
+PARTNER_ROW	1598	True	33694503859	CUIT	IVA Responsable Inscripto	OMSA00	ORGANIZACION MEDICA S.A.
+PARTNER_ROW	1599	True	30685800655	CUIT	IVA Responsable Inscripto	SUPR00	SUPRAMED S.A.
+PARTNER_ROW	1600	True	30677163131	CUIT	IVA Responsable Inscripto	SIPE00	SIPEM S.R.L.
+PARTNER_ROW	1601	True	30554841763	CUIT	IVA Responsable Inscripto	LOS 00	CLINICA MODELO LOS CEDROS S.A.
+PARTNER_ROW	1602	True	20226551582	CUIT	IVA Responsable Inscripto	ERIC00	PITCHON ERIC VERNON
+PARTNER_ROW	1603	True	30709466492	CUIT	IVA Responsable Inscripto	ALTO00	ALTOS DE LAVALLE S.A.
+PARTNER_ROW	1604	True	30698430156	CUIT	IVA Responsable Inscripto	SELF00	SELFOX S.A.
+PARTNER_ROW	1605	True	30601746464	CUIT	IVA Responsable Inscripto	LOSC01	CLINICA LOS CEDROS DE TAPIALES S.A
+PARTNER_ROW	1607	True	30661466819	CUIT	IVA Sujeto Exento	MALB01	ADM NAC DE LABORAT E INST. SALUD ANLIS DR C G MALBRAN
+PARTNER_ROW	1608	True	33686451939	CUIT	IVA Responsable Inscripto	PROV01	SOMED S.A.
+PARTNER_ROW	1609	True	30545850547	CUIT	IVA Responsable Inscripto	ASOC01	ASOC.MEDICA DE LOMAS DE ZAMORA
+PARTNER_ROW	1610	True	30710940807	CUIT	IVA Responsable Inscripto	SIST01	DROGUERIA SISTMEDICAL S.R.L.
+PARTNER_ROW	1611	True	30714165255	CUIT	IVA Responsable Inscripto	CENT01	CENTRO VETERINARIO DE DERIVACIONES SRL
+PARTNER_ROW	1612	True	33661763189	CUIT	IVA Sujeto Exento	FUND01	ASOC.AMIGOS DE LA FUND.FAVALORO Y FUND.UNIV.RENE
+PARTNER_ROW	1614	True	30589150372	CUIT	IVA Responsable Inscripto	INST01	INSTITUTO MEDICO CONSTITUYENTES
+PARTNER_ROW	1615	True	33999000709	CUIT	IVA Sujeto Exento	MUNI01	MUNICIPALIDAD DE SAN ISIDRO
+PARTNER_ROW	1616	True	30642137251	CUIT	IVA Sujeto Exento	UNIV01	UNIV.NAC.DE QUILMES
+PARTNER_ROW	1617	True	20182359263	CUIT	IVA Responsable Inscripto	GARC01	GARCIA OMAR GUSTAVO
+PARTNER_ROW	1618	True	30707758267	CUIT	IVA Responsable Inscripto	MEDI01	MEDICINA CATAN SOCIEDAD ANONIMA
+PARTNER_ROW	1620	True	30711717656	CUIT	IVA Responsable Inscripto	PRES01	PRESTACIONES DE EXCELENCIA S.A.
+PARTNER_ROW	1621	True	30674950892	CUIT	IVA Responsable Inscripto	GRUP01	GRUPO GAMMA S.A.
+PARTNER_ROW	1622	True	33707214789	CUIT	IVA Responsable Inscripto	LOGI01	LOGIMED S.A.
+PARTNER_ROW	1623	True	30708020245	CUIT	IVA Responsable Inscripto	DACA01	DACARI SALUD S.A.
+PARTNER_ROW	1624	True	30699660376	CUIT	IVA Responsable Inscripto	MARP01	MARPAMA S.A.
+PARTNER_ROW	1625	True	30550815997	CUIT	IVA Responsable Inscripto	SIDE01	SIDERCA SAIC
+PARTNER_ROW	1627	True	30709648906	CUIT	IVA Responsable Inscripto	DIME01	CENTRO MEDICO ESPORA S.A.
+PARTNER_ROW	1628	True	30547981029	CUIT	IVA Responsable Inscripto	TECH01	TECHINT COMP. TEC. INT. S.A.C.I.
+PARTNER_ROW	1629	True	30711142823	CUIT	IVA Responsable Inscripto	IMAG01	IMAGENES PILAR S.A.
+PARTNER_ROW	1630	True	30716663600	CUIT	IVA Responsable Inscripto	INSA01	DROGUERIA INSA SAS
+PARTNER_ROW	1631	True	23166883989	CUIT	IVA Responsable Inscripto	BARR01	BARRERA GUSTAVO DANIEL - ASTEQ
+PARTNER_ROW	1632	True	30641670460	CUIT	IVA Sujeto Exento	LACO01	MUNICIPALIDAD DE LA COSTA
+PARTNER_ROW	1633	True	30999001315	CUIT	IVA Sujeto Exento	MUNI02	MUNICIPALIDAD DE AVELLANEDA
+PARTNER_ROW	1634	True	30715481193	CUIT	IVA Responsable Inscripto	LABO02	LABORATORIOS DRAS.SGARBI Y RISSO SOCIEDAD SIMPLE
+PARTNER_ROW	1635	True	30715729551	CUIT	IVA Responsable Inscripto	MEDI02	MEDICAL DIEF SRL
+PARTNER_ROW	1636	True	30644239043	CUIT	IVA Responsable Inscripto	TECP02	UTE Y PF TEC PETROL S.A. Y OTRAS AREAS EL TORDILLO
+PARTNER_ROW	1637	True	30692647803	CUIT	IVA Responsable Inscripto	ASOC05	ASOC.COOP.ENTE DESC.HOSP.DR.A.MARZETTI
+PARTNER_ROW	1638	True	33607308409	CUIT	IVA Responsable Inscripto	CLIN05	CLINICA PRIVADA PROVINCIAL SOCIEDAD ANONIMA
+PARTNER_ROW	1639	True	30624196208	CUIT	IVA Responsable Inscripto	CLIN06	CLINICA PRIVADA DR. J. J. VACCARINI SRL
+PARTNER_ROW	1640	True	20169997439	CUIT	IVA Responsable Inscripto	CLIN09	JESUS SALGUEIRO SAN MARTIN
+PARTNER_ROW	1641	True	30587088025	CUIT	IVA Responsable Inscripto	CLIN10	CLINICA IMA S.A.
+PARTNER_ROW	1642	True	30546173646	CUIT	IVA Responsable Inscripto	CLIN11	CLINICA BOEDO SOCIEDAD DE RESPONSABILIDAD LIMITADA
+PARTNER_ROW	1643	True	30714384429	CUIT	IVA Responsable Inscripto	CLIN12	CLINICA DIM RIVADAVIA S.A.
+PARTNER_ROW	1644	True	30546159937	CUIT	IVA Responsable Inscripto	CLIN14	CLINICA CRUZ CELESTE S.A.C.Y.M.
+PARTNER_ROW	1645	True	33633229819	CUIT	IVA Responsable Inscripto	CLIN16	CLINICA PRIVADA SAN MARCOS S.A.
+PARTNER_ROW	1646	True	30546207842	CUIT	IVA Responsable Inscripto	CLIN17	CLINICA SAN JORGE S.ANONIMA COMERCIAL Y FINANCIERA
+PARTNER_ROW	1647	True	30587169823	CUIT	IVA Responsable Inscripto	CLIN18	CLINICA PRIVADA DEL NIÑO Y LA FAMILIA S.R.L.
+PARTNER_ROW	1648	True	30676296448	CUIT	IVA Sujeto Exento	FUND04	FUNDACION MUNDO SANO
+PARTNER_ROW	1649	True	20161915603	CUIT	IVA Responsable Inscripto	GARC03	GARCIA ROLANDO DANIEL
+PARTNER_ROW	1650	True	30545876090	CUIT	IVA Sujeto Exento	HOSP13	SOCIEDAD ESPAÑOLA DE BENEFICENCIA HOSPITAL ESPAÑOL
+PARTNER_ROW	1651	True	30710847351	CUIT	IVA Sujeto Exento	HOSP14	HOSP.DE ALTA COMP.EN RED EL CRUCE
+PARTNER_ROW	1657	True	30545849212	CUIT	IVA Responsable Inscripto	INST03	INSTITUTOS MEDICOS S.A.
+PARTNER_ROW	1658	True	30645242943	CUIT	IVA Responsable Inscripto	LABO07	LABORATORIO ACLIMU S.R.L.
+PARTNER_ROW	1659	True	30999002230	CUIT	IVA Responsable Inscripto	MUNI03	MUNICIPALIDAD DE CORONEL SUAREZ
+PARTNER_ROW	1660	True	33999063999	CUIT	IVA Sujeto Exento	MUNI06	MUNICIPALIDAD DE TRENQUE LAUQUEN
+PARTNER_ROW	1661	True	30999034132	CUIT	IVA Sujeto Exento	MUNI08	MUNICIPALIDAD DE OLAVARRIA
+PARTNER_ROW	1662	True	30708318430	CUIT	IVA Responsable Inscripto	SANA04	INSTITUTO DE MATERNIDAD Y CIRUGIA S A
+PARTNER_ROW	1663	True	27114218095	CUIT	IVA Responsable Inscripto	SANA05	LABORATORIO SANATORIO ARGENTINO
+PARTNER_ROW	1664	True	30707959068	CUIT	IVA Responsable Inscripto	SANA06	ADMINISTRACION SALUD S.A.
+PARTNER_ROW	1665	True	30595535936	CUIT	IVA Responsable Inscripto	SANA07	SANATORIO DE LA TRINIDAD QUILMES S.A.
+PARTNER_ROW	1666	True	30708021829	CUIT	IVA Responsable Inscripto	SANA08	SANATORIO 24 DE SEPTIEMBRE S.A.
+PARTNER_ROW	1667	True	30715543407	CUIT	IVA Responsable Inscripto	SANA09	SANAT. MODELO DE LA SAGRADA FAMILIA RAMOS MEJIA SA
+PARTNER_ROW	1668	True	30708990244	CUIT	IVA Responsable Inscripto	SANA12	RED ARGENTINA DE SALUD S.A.
+PARTNER_ROW	1669	True	30522428163	CUIT	IVA Responsable Inscripto	SANA16	GALENO ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	1670	True	30714354805	CUIT	IVA Responsable Inscripto	CLIN04	CLINICA PRIVADA CIUDAD S.A.
+PARTNER_ROW	1671	True	30714521817	CUIT	IVA Responsable Inscripto	CLIN15	OLAZABAL 319 S.A.
+PARTNER_ROW	1672	True	30708049928	CUIT	IVA Responsable Inscripto	FUND10	FUND.INST.QUIRURGICO DEL CALLAO
+PARTNER_ROW	1673	True	30642511439	CUIT	IVA Responsable Inscripto	FUND12	FUNDACION CIENTIFICA DEL SUR
+PARTNER_ROW	1674	True	30642349119	CUIT	IVA Responsable Inscripto	INST06	INSTITUTO BIOQUIMICO PRIVADO S.A.
+PARTNER_ROW	1675	True	30714959499	CUIT	IVA Responsable Inscripto	LABO03	LABORTEKNIC S.R.L.
+PARTNER_ROW	1676	True	30999056314	CUIT	IVA Sujeto Exento	MUNI12	MUNICIPALIDAD DE ROQUE PEREZ
+PARTNER_ROW	1677	True	30649555571	CUIT	IVA Sujeto Exento	MUNI13	MUNICIPALIDAD DE SAN ANTONIO DE ARECO
+PARTNER_ROW	1678	True	30999003601	CUIT	IVA Sujeto Exento	MUN14	MUNICIPALIDAD DE AZUL
+PARTNER_ROW	1679	True	30999108047	CUIT	IVA Sujeto Exento	MUNI15	MUNICIPALIDAD DE CAÑUELAS
+PARTNER_ROW	1681	True	30589121518	CUIT	IVA Responsable Inscripto	CLIN22	CLINICA DEL NIÑO DE QUILMES S.A.
+PARTNER_ROW	1682	True	30667036042	CUIT	IVA Sujeto Exento	HOSP25	HOSPITAL JOSE MARIA GOMENDIO ENTE MUNICIPAL DESCENTRALIZADO
+PARTNER_ROW	1683	True	27171006177	CUIT	IVA Responsable Inscripto	LABO08	DE LA TORRE MARIA KARINA
+PARTNER_ROW	1684	True	23351322179	CUIT	IVA Responsable Inscripto	RAMI01	RAMIREZ ROBERTO NICOLAS
+PARTNER_ROW	1685	True	30707959106	CUIT	IVA Responsable Inscripto	BASA	BUENOS AIRES SERVICIOS DE SALUD BASA S.A. UTE
+PARTNER_ROW	1686	True	30710354991	CUIT	IVA Responsable Inscripto	CENT08	CENTRO MOREAU SRL
+PARTNER_ROW	1687	True	30999001242	CUIT	IVA Sujeto Exento	MUNI16	MUNICIPALIDAD PARTIDO 3 DE FEBRERO
+PARTNER_ROW	1688	True	20232087421	CUIT	IVA Responsable Inscripto	LABO09	RIOS MIGUEL ANTONIO
+PARTNER_ROW	1689	True	20253147416	CUIL	IVA Responsable Inscripto	DAMIAN	DAMIANO FRANCISCO VICENTE
+PARTNER_ROW	1690	True	33545679359	CUIT	IVA Sujeto Exento	MUNI17	MUNICIPALIDAD DE SAN PEDRO
+PARTNER_ROW	1691	True	30717010864	CUIT	IVA Responsable Inscripto	ADVENI	ADVENIR SALUD SAS
+PARTNER_ROW	1692	True	30717331040	CUIT	IVA Responsable Inscripto	SERV1	SERVICIOS DE MEDICINA PARA EMPRESAS GYA S. R. L.
+PARTNER_ROW	1693	True	30711278059	CUIT	IVA Responsable Inscripto	BESTME	BEST MEDICAL GROUP S.A.
+PARTNER_ROW	1694	True	27107701309	CUIT	IVA Responsable Inscripto	BEATRI	CUEVAS BEATRIZ DEL VALLE
+PARTNER_ROW	1695	True	30999163145	CUIT	IVA Sujeto Exento	MUNI18	MUNICIPALIDAD DE CHIVILCOY
+PARTNER_ROW	1696	True	30708625341	CUIT	IVA Responsable Inscripto	HISAN	HISAN SA
+PARTNER_ROW	1697	True	33709136149	CUIT	IVA Responsable Inscripto	ASISTE	ASISTENCIA SANITARIA INTEGRAL S.A.
+PARTNER_ROW	1698	True	30708335416	CUIT	IVA Responsable Inscripto	DROG01	DROGUERIA AVANTFAR S.A.
+PARTNER_ROW	1699	True	30576585426	CUIT	IVA Responsable Inscripto	LABO10	LABORATORIO MORENO SA
+PARTNER_ROW	1700	True	30630465199	CUIT	IVA Responsable Inscripto	ARGUS	ARGUS DIAGNOSTICO MEDICO S A
+PARTNER_ROW	1701	True	33710000579	CUIT	IVA Responsable Inscripto	ASARFA	ASAR FARMA SOCIEDAD ANONIMA
+PARTNER_ROW	1702	True	30708193972	CUIT	IVA Responsable Inscripto	PREV01	PREVENCION MEDICA INTEGRAL SA
+PARTNER_ROW	1703	True	27237394602	CUIT	IVA Responsable Inscripto	BURGOS	BURGOS CLAUDIA ELIZABETH
+PARTNER_ROW	1704	True	30716847094	CUIT	IVA Responsable Inscripto	HBCMED	HBC MEDICAL S.R.L.
+PARTNER_ROW	1705	True	30711879729	CUIT	IVA Responsable Inscripto	BRISA	BRISA SERVICIOS Y GESTION SOCIEDAD ANONIMA
+PARTNER_ROW	1706	True	30716163748	CUIT	IVA Responsable Inscripto	MASTER	MASTER FAR S.R.L.
+PARTNER_ROW	1707	True	30710373775	CUIT	IVA Responsable Inscripto	MICROT	MICROTELCO SOLUTION S.A.
+PARTNER_ROW	1708	True	33545854509	CUIT	IVA Responsable Inscripto	HOSP26	HOSPITAL ITALIANO DE LA PLATA ASOCIACIONDE SOCORROS MUTUOS Y
+PARTNER_ROW	1709	True	30505779858	CUIT	IVA Responsable Inscripto	CIAIND	CIA INDUSTRIAL CERVECERA S A
+PARTNER_ROW	1710	True	30707945253	CUIT	IVA Responsable Inscripto	DAGOST	D'AGOSTINO BRUNO SRL
+PARTNER_ROW	1711	True	30644541467	CUIT	IVA Responsable Inscripto	COMPLE	COMPLEJOS ASISTENCIALES SA
+PARTNER_ROW	1712	True	30682434720	CUIT	IVA Responsable Inscripto	GENERA	GENERACION MEDITERRANEA S.A.
+PARTNER_ROW	1713	True	30715353039	CUIT	IVA Responsable Inscripto	GERONT	GERONTOLOGIA ADROGUE S.R.L.
+PARTNER_ROW	1714	True	30716835886	CUIT	IVA Responsable Inscripto	AÑACUA	CONSORCIO AÑA CUA ART
+PARTNER_ROW	1715	True	27107377781	CUIT	IVA Responsable Inscripto	COSTAL	COSTA LILIANA INES
+PARTNER_ROW	1716	True	30502414719	CUIT	IVA Responsable Inscripto	PRYSMI	PRYSMIAN ENERGIA CABLES Y SISTEMAS DE ARGENTINA SOCIEDAD ANO
+PARTNER_ROW	1717	True	30999004691	CUIT	IVA Sujeto Exento	MUNI19	MUNICIPALIDAD DE ARRECIFES
+PARTNER_ROW	1718	True	30703115566	CUIT	IVA Responsable Inscripto	FORUM	FORUM TECHNOLOGIES SRL
+PARTNER_ROW	1719	True	30707000348	CUIT	IVA Responsable Inscripto	SANA17	SANATORIO ARGENTINO DEL PLATA S.A.
+PARTNER_ROW	1720	True	30500525327	CUIT	IVA Responsable Inscripto	TOPPER	TOPPER ARGENTINA S.A.
+PARTNER_ROW	1721	True	30716776782	CUIT	IVA Responsable Inscripto	AMBULA	AMBULANCIAS 4X4
+PARTNER_ROW	1722	True	30714649635	CUIT	IVA Responsable Inscripto	FORMAR	FORMAR SALUD SOCIEDAD ANONIMA
+PARTNER_ROW	1723	True	30519389297	CUIT	IVA Responsable Inscripto	SANA18	SANATORIO MODELO DE CASEROS S A
+PARTNER_ROW	1724	True	30999083338	CUIT	IVA Sujeto Exento	MUNI20	MUNICIPALIDAD DE LINCOLN
+PARTNER_ROW	1726	True	30697997071	CUIT	IVA Responsable Inscripto	NATION	NATIONAL SHIPPING S.A.
+PARTNER_ROW	1727	True	30714502529	CUIT	IVA Responsable Inscripto	DIST01	DISTRIBUIDORA LELOIR S.A.
+PARTNER_ROW	1728	True	30652381894	CUIT	IVA Sujeto Exento	MUNI21	MUNICIPALIDAD DE MARCOS PAZ
+PARTNER_ROW	1729	True	30711027463	CUIT	IVA Responsable Inscripto	ESTAND	ESTANDAR CO SRL
+PARTNER_ROW	1730	True	30999083265	CUIT	IVA Responsable Inscripto	MUNI22	MUNICIPALIDAD DE CHACABUCO
+PARTNER_ROW	1731	True	27049322971	CUIT	IVA Responsable Inscripto	FERNAD	FERNANDEZ NILDA IRIS
+PARTNER_ROW	1733	True	30999061601	CUIT	IVA Sujeto Exento	MUNI23	MUNICIPALIDAD DE BARADERO
+PARTNER_ROW	1734	True	30686777894	CUIT	IVA Sujeto Exento	FUND16	FUNDACION NUESTRA SEÑORA DEL ROSARIO DE SAN NICOLAS
+PARTNER_ROW	1735	True	30506726804	CUIT	IVA Responsable Inscripto	RAIZ00	RAIZEN ARGENTINA S.A.U.
+PARTNER_ROW	1736	True	30707227032	CUIT	IVA Responsable Inscripto	DARS00	DAR SALUD SA
+PARTNER_ROW	1737	True	30679198595	CUIT	IVA Sujeto Exento	ESCU00	ASOCIACION COOPERADORA "LA COLMENA ESCOLAR" ESCUELA NRO 7 DI
+PARTNER_ROW	1738	True	30712239162	CUIT	IVA Responsable Inscripto	SALU01	SALUS ADSUM S R L
+PARTNER_ROW	1739	True	27249196784	CUIT	IVA Responsable Inscripto	GONZ00	GONZALEZ MARIA DEL CARMEN
+PARTNER_ROW	1740	True	30716634139	CUIT	IVA Responsable Inscripto	TECH02	TECHINT COMPAÑIA TECNICA INTERNACIONAL SACEI SACDE SOCIEDAD
+PARTNER_ROW	1741	True	30598739540	CUIT	IVA Responsable Inscripto	ICBA	INSTITUTO CARDIOVASCULAR DE BUENOS AIRES SOCIEDAD ANONIMA
+PARTNER_ROW	1742	True	30572236907	CUIT	IVA Responsable Inscripto	SABERN	SANATORIO BERNAL SOCIEDAD DE RESPONSABILIDAD LIMITADA
+PARTNER_ROW	1743	True	20306442989	CUIT	IVA Responsable Inscripto	CFA	ALEGRE ALIAS CARLOS FEDERICO
+PARTNER_ROW	1744	True	30546690519	CUIT	IVA Sujeto Exento	DGS00	CONTADURIA GENERAL DEL EJERCITO
+PARTNER_ROW	1745	True	30516186670	CUIT	IVA Responsable Inscripto	DEHE00	DEHEZA SOCIEDAD ANONIMA INDUSTRIAL COMERCIAL FINANCIERA INMO
+PARTNER_ROW	1746	True	30639277115	CUIT	IVA Responsable Inscripto	BIOD00	BIODIAGNOSTICO S A
+PARTNER_ROW	1747	True	30646918622	CUIT	IVA Responsable Inscripto	FUND17	FUNDACION SANIDAD NAVAL ARGENTINA
+PARTNER_ROW	1748	True	30714307742	CUIT	IVA Responsable Inscripto	AGRO00	AGROMIL S.A.
+PARTNER_ROW	1749	True	30710222890	CUIT	IVA Responsable Inscripto	DIAG00	DIAGNOSTICO INTEGRAL BIOQUIMICO S A
+PARTNER_ROW	1750	True	20150675066	CUIT	IVA Responsable Inscripto	AZCURR	AZCURRA JULIO JAVIER
+PARTNER_ROW	1751	True	30546695014	CUIT	IVA Sujeto Exento	NAVA02	ESTADO MAYOR GENERAL DE LA ARMADA
+PARTNER_ROW	1752	True	30658473561	CUIT	IVA Responsable Inscripto	TECP03	YPF SA Y OTRAS UTE AGUARAGUE
+PARTNER_ROW	1753	True	30639010569	CUIT	IVA Sujeto Exento	MUNI24	MUNICIPALIDAD DE VIEDMA
+PARTNER_ROW	1754	True	33708203799	CUIT	IVA Responsable Inscripto	PREV02	PREVEMED SA
+PARTNER_ROW	1755	True	30715665731	CUIT	IVA Responsable Inscripto	FUND18	FUNDACION VIDAS SADIV
+PARTNER_ROW	1756	True	30618754495	CUIT	IVA Sujeto Exento	INST07	INST ARG DE RIÑON Y TRANSPLANTE SA
+PARTNER_ROW	1757	True	30541395101	CUIT	IVA Sujeto Exento	FUND19	FUNDACION UNIVERSIDAD DE MORON
+PARTNER_ROW	1758	True	30659955055	CUIT	IVA Responsable Inscripto	EMSA	EMSA SA
+PARTNER_ROW	1759	True	30999005205	CUIT	IVA Sujeto Exento	MUNI25	MUNICIPALIDAD DE GENERAL ALVEAR
+PARTNER_ROW	1760	True	30999270111	CUIT	IVA Sujeto Exento	OBRA01	OBRA SOCIAL DE LA CIUDAD DE BUENOS AIRES
+PARTNER_ROW	1761	True	27226025990	CUIT	IVA Responsable Inscripto	MARI05	GUILLENEA MARIELA INES
+PARTNER_ROW	1762	True	30714020133	CUIT	IVA Responsable Inscripto	PRIN00	PRINT MED S.A.
+PARTNER_ROW	1763	True	30546694263	CUIT	IVA Sujeto Exento	GEND02	GENDARMERIA NACIONAL
+PARTNER_ROW	1764	True	30667589874	CUIT	IVA Sujeto Exento	HOSP29	ENTE DESC. HOSP. S E UNZUE
+PARTNER_ROW	1765	True	30695455220	CUIT	IVA Responsable Inscripto	CENT09	CENTRO DE MEZCLAS INTRAVENOSAS SA
+PARTNER_ROW	1766	True	30714309400	CUIT	IVA Responsable Inscripto	SANT00	SANTA CRUZ O & G SRL
+PARTNER_ROW	1767	True	30545956280	CUIT	IVA Sujeto Exento	ESPA02	ASOC. ESP. DE SOC. MUTUOS DE COM. RIVADAVIA
+PARTNER_ROW	1768	True	33663141819	CUIT	IVA Responsable Inscripto	BIOA01	BIO ANALYTICAL SRL
+PARTNER_ROW	1769	True	23109360279	CUIT	Responsable Monotributo	YACH00	YACHELINI PEDRO CONSTANTINO
+PARTNER_ROW	1770	True	34999257560	CUIT	IVA Sujeto Exento	MUNI26	MUNICIPALIDAD DE LA MATANZA
+PARTNER_ROW	1771	True	20204312304	CUIT	IVA Responsable Inscripto	BUELA	BUELA SERGIO JUAN
+PARTNER_ROW	1772	True	30546192543	CUIT	IVA Responsable Inscripto	CLIN23	CLINICA FLORES S A
+PARTNER_ROW	1773	True	30710958439	CUIT	IVA Responsable Inscripto	ARGENO	ARGENOMICS S.A.
+PARTNER_ROW	1774	True	33519001999	CUIT	IVA Responsable Inscripto	NITRAS	NITRASOIL ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	1775	True	30581050301	CUIT	IVA Responsable Inscripto	LABO11	LABORATORIO DE MEDICINA SA
+PARTNER_ROW	1776	True	30546128403	CUIT	IVA Responsable Inscripto	CEMIC	CENTRO DE EDUCACION MEDICA E INVESTIGACIONES CLINICAS "NORBE
+PARTNER_ROW	1777	True	30663170364	CUIT	IVA Sujeto Exento	INNOVA	FUNDACION PARA LA INNOVACION Y TRANSFERENCIA DE TECNOLOGIA I
+PARTNER_ROW	1778	True	30676326207	CUIT	IVA Responsable Inscripto	LABO12	LABORATORIO DOMECQ Y LAFAGE SA
+PARTNER_ROW	1779	True	30665551063	CUIT	IVA Responsable Inscripto	CLIN24	CLINICA CENTRO MEDICO PRIVADO S R L
+PARTNER_ROW	1780	True	30709524204	CUIT	IVA Responsable Inscripto	INST08	INSTITUTO DE INVESTIGACIONES CLINICAS MAR DEL PLATA S.R.L.
+PARTNER_ROW	1781	True	30717140415	CUIT	IVA Responsable Inscripto	SYNERG	SYNERGY CLONING SRL
+PARTNER_ROW	1782	True	30630264010	CUIT	IVA Responsable Inscripto	LABO13	LAB. BIOMEDICO DR RAPELA S A
+PARTNER_ROW	1783	True	30520183295	CUIT	IVA Sujeto Exento	UNIV02	ASOC. CIVIL UNIVERSIDAD ARG. JOHN F. KENNEDY
+PARTNER_ROW	1784	True	30695504051	CUIT	IVA Sujeto Exento	SANA19	SANAT. NTRA. SEÑORA DEL PILAR S A
+PARTNER_ROW	1785	True	30589663256	CUIT	IVA Sujeto Exento	FUND20	FUNDACION HOSPITALARIA
+PARTNER_ROW	1787	True	30716078473	CUIT	IVA Responsable Inscripto	DROG02	DROGUERIA RIBERA DEL PARANA S.A.
+PARTNER_ROW	1788	True	30663434191	CUIT	IVA Responsable Inscripto	SANA20	SILVER CROSS AMERICA INC. S.A.
+PARTNER_ROW	1789	True	30717492680	CUIT	IVA Responsable Inscripto	BIOA02	BIOANALITICA HY 3699 S. A.
+PARTNER_ROW	1790	True	30546666561	CUIT	IVA Sujeto Exento	UNIV03	UNIVERSIDAD DE BUENOS AIRES
+PARTNER_ROW	1791	True	30708592974	CUIT	IVA Responsable Inscripto	CEDEAC	CEDEAC SOCIEDAD ANONIMA
+PARTNER_ROW	1794	True	30710494459	CUIT	IVA Sujeto Exento	FUND21	FUND. DEL INST. DE BIOLOGIA MOLECULAR Y CELULAR DE R
+PARTNER_ROW	1795	True	30711249423	CUIT	IVA Sujeto Exento	FUND05	FUNDACION UNSAM INNOVACION Y TECNOLOGIA
+PARTNER_ROW	1796	True	30711014310	CUIT	IVA Responsable Inscripto	LABO14	LABORATORIO DEL NIÑO Y LA MADRE S.A.
+PARTNER_ROW	1797	True	30717442411	CUIT	IVA Responsable Inscripto	LABO15	AV LAB S. CAP I SECC IV
+PARTNER_ROW	1798	True	30708344458	CUIT	IVA Responsable Inscripto	TANGO	TANGO SUPPLIER S.R.L.
+PARTNER_ROW	1800	True	30714116033	CUIT	IVA Responsable Inscripto	DINAQ	DINAQ S.R.L.
+PARTNER_ROW	1801	True	30716167344	CUIT	IVA Responsable Inscripto	DROG03	DROGUERIA AMERICA SRL
+PARTNER_ROW	1803	True	33677315259	CUIT	IVA Responsable Inscripto	LABO16	LABORATORIO HIDALGO S A
+PARTNER_ROW	1804	True	23223603254	CUIT	Responsable Monotributo	STARK	STARK SONIA VANINA
+PARTNER_ROW	1808	True	30715080156	CUIT	IVA Sujeto Exento	HOSP37	HOSP. DE CUENCA ALTA NESTOR KIRCHNER SERV. DE ATENCION
+PARTNER_ROW	1810	True	30638974386	CUIT	IVA Responsable Inscripto	CIBIC	CIBIC CENTRO DE DIAGNOSTICO MEDICO DE ALTA COMPLEJIDAD S A
+PARTNER_ROW	1811	True	33559768869	CUIT	IVA Responsable Inscripto	FUND22	FUND. FAVALORO PARA LA DOCENCIA E INVEST. MEDICA
+PARTNER_ROW	1812	True	30712196498	CUIT	IVA Responsable Inscripto	GRIYO	GRIYO S.R.L.
+PARTNER_ROW	1814	True	30709837431	CUIT	IVA Sujeto Exento	CEFYBO	CENTRO DE ESTUDIOS FARMACOLOGICOS Y BOTANICOS CEFYBO
+PARTNER_ROW	1815	True	27251302710	CUIT	IVA Responsable Inscripto	DOC00	PISKORZ MARIA MARTA
+PARTNER_ROW	1817	True	30624944182	CUIT	IVA Sujeto Exento	MUNI27	MUNICIPALIDAD DE LA PLATA
+PARTNER_ROW	1819	True	20309792204	CUIT	Responsable Monotributo	DOC01	MONTES IGNACIO
+PARTNER_ROW	1820	True	30710127278	CUIT	IVA Sujeto Exento	ASOC06	ASOCIACION MUTUAL 23 DE DICIEMBRE
+PARTNER_ROW	1821	True	20169397334	CUIT	IVA Responsable Inscripto	LABLAB	OSZLAK PABLO
+PARTNER_ROW	1822	True	30562252157	CUIT	IVA Sujeto Exento	UNIV04	UNIVERSIDAD NACIONAL DE ENTRE RIOS
+PARTNER_ROW	1824	True	30690151045	CUIT	IVA Responsable Inscripto	CEMEPL	CEMEPLA S A
+PARTNER_ROW	1825	True	30519869736	CUIT	IVA Responsable Inscripto	MENDIA	CASAMEN S.A.
+PARTNER_ROW	1826	True	30707842330	CUIT	IVA Responsable Inscripto	MEDI03	MEDICINA INTEGRAL FITZ ROY S.A.
+PARTNER_ROW	1827	True	30697598266	CUIT	IVA Responsable Inscripto	IMAT	IMAT INSTITUTO MEDICO DE ALTA TECNOLOGIA SA
+PARTNER_ROW	1828	True	30700876116	CUIT	IVA Sujeto Exento	MORGUE	CORTE SUPREMA DE JUSTICIA DE LA NACION
+PARTNER_ROW	1829	True	30707579583	CUIT	IVA Responsable Inscripto	WENT	WENT SA
+PARTNER_ROW	1834	True	30621223603	CUIT	IVA Sujeto Exento	HOSP47	HOSPITAL NACIONAL DR. BALDOMERO SOMMER
+PARTNER_ROW	1835	True	30707735259	CUIT	IVA Responsable Inscripto	DOCTUS	DOCTUS DIAGNOSTICO S.R.L.
+PARTNER_ROW	1836	True	30526934853	CUIT	IVA Responsable Inscripto	VANROS	ERNESTO VAN ROSSUM Y CIA SRL
+PARTNER_ROW	1837	True	30699956313	CUIT	IVA Responsable Inscripto	INST09	INST. MEDICO ARG. DE REHABILITACION S R L
+PARTNER_ROW	1838	True	30525356481	CUIT	IVA Responsable Inscripto	QUIM00	QUIMICA EROVNE S.A.
+PARTNER_ROW	1840	True	30717662225	CUIT	IVA Responsable Inscripto	LABO17	MB-LABORATORIO S.A.
+PARTNER_ROW	1841	True	30588092468	CUIT	IVA Responsable Inscripto	ROSS01	ENRIQUE MARTIN ROSSI S A
+PARTNER_ROW	1842	True	30709762741	CUIT	IVA Responsable Inscripto	INST10	PAR INSTALACIONES SRL
+PARTNER_ROW	1843	True	30714793884	CUIT	IVA Responsable Inscripto	SOLU00	CIH SOLUCIONES AMBIENTALES S.R.L.
+PARTNER_ROW	1844	True	30711490538	CUIT	IVA Responsable Inscripto	SERV00	CIENTOVEINTICINCO S.R.L.
+PARTNER_ROW	1845	True	27317173313	CUIT	Responsable Monotributo	BIOQ01	VELEZ MARIA EMILIA
+PARTNER_ROW	1846	True	30715121081	CUIT	IVA Sujeto Exento	UNIV05	UNIV.NAC. DE SAN ANTONIO DE ARECO
+PARTNER_ROW	1847	True	30711825998	CUIT	IVA Responsable Inscripto	HARAS	HARAS RIO DOIS IRMAOS S.R.L.
+PARTNER_ROW	1850	True	30663203408	CUIT	IVA Responsable Inscripto	ASOC07	ASOC. MUTUAL FARBIO DE FARMACEUTICOS Y BIOQUIM.
+PARTNER_ROW	1851	True	27219243982	CUIT	Responsable Monotributo	DIAP01	SCODELLARO CARLA FLORIANA
+PARTNER_ROW	1852	True	27125249863	CUIT	IVA Responsable Inscripto	DQN	VICENTE SILVIA MONICA
+PARTNER_ROW	1853	True	30546007754	CUIT	IVA Responsable Inscripto	CLIN25	CLINICA PRIVADA BANFIELD SOCIEDAD ANONIMA
+PARTNER_ROW	1854	True	30999004144	CUIT	IVA Sujeto Exento	MUNI28	MUNICIPALIDAD DE QUILMES
+PARTNER_ROW	1856	True	30717341283	CUIT	IVA Responsable Inscripto	VELI00	VELIBO SUPPLIES
+PARTNER_ROW	1857	True	30568191400	CUIT	IVA Responsable Inscripto	AADEE	AADEE SA
+PARTNER_ROW	1858	True	30627326463	CUIT	IVA Responsable Inscripto	INST11	INSTITUTO MEDICO MODELO S A
+PARTNER_ROW	1861	True	30712426361	CUIT	IVA Sujeto Exento	IQUIBI	INST. DE QUIM. BIOL. DE LA FACULTAD DE CIENCIAS EX
+PARTNER_ROW	1863	True	30594950913	CUIT	IVA Responsable Inscripto	UNIV06	ASOC. CIVIL DE ESTUDIOS SUPERIORES ACES
+PARTNER_ROW	1864	True	30670279509	CUIT	IVA Responsable Inscripto	CLIN26	CLINICA DEL VALLE SOCIEDAD RESPONSABILIDAD LIMITADA
+PARTNER_ROW	1868	True	30642520926	CUIT	IVA Sujeto Exento	FUND23	FUNDACION HEMATOLOGICA SARMIENTO
+PARTNER_ROW	1869	True	30708948167	CUIT	IVA Responsable Inscripto	PRISAL	PRISAL GROUP S.A.
+PARTNER_ROW	1871	True	30708250062	CUIT	IVA Responsable Inscripto	MONTEB	MONTEBIO S.R.L.
+PARTNER_ROW	1872	True	30657277467	CUIT	IVA Responsable Inscripto	ABBOTT	ABBOTT RAPID DIAGNOSTICS ARGENTINA S.A.
+PARTNER_ROW	1873	True	30717056120	CUIT	IVA Responsable Inscripto	LABO18	DIAGNOS S.R.L.
+PARTNER_ROW	1874	True	30707816836	CUIT	IVA Responsable Inscripto	IMAC	C P N SOCIEDAD ANONIMA
+PARTNER_ROW	1875	True	30715382764	CUIT	IVA Sujeto Exento	ASOC08	ASOC. ARG. DE TECN. Y AUX. EN LABOR.
+PARTNER_ROW	1877	True	30708500034	CUIT	IVA Responsable Inscripto	DROG04	DELMED SRL
+PARTNER_ROW	1879	True	27328819428	CUIT	Responsable Monotributo	GRAFF	GRAFF GUADALUPE MARIA BELEN
+PARTNER_ROW	1880	True	30663521345	CUIT	IVA Sujeto Exento	DUMETR	DUMETRA S A
+PARTNER_ROW	1881	True	20113097028	CUIT	IVA Responsable Inscripto	DROG05	TORTOLO ANIBAL RAMON
+PARTNER_ROW	1882	True	33670347619	CUIT	IVA Sujeto Exento	CENT10	CIEFAP CENTRO DE INVEST. Y EXTENSION FORESTAL ANDINO PATAG.
+PARTNER_ROW	1883	True	27182795998	CUIT	Responsable Monotributo	PART00	GOMEZ KARINA ANDREA
+PARTNER_ROW	1884	True	30615915544	CUIT	IVA Sujeto Exento	HOSP60	HOSP. DE PEDIAT. SAMIC "PROFESOR DR JUAN P GARRAHAN"
+PARTNER_ROW	1885	True	30688384547	CUIT	IVA Sujeto Exento	SENASA	SERVICIO NACIONAL DE SANIDAD Y CALIDAD AGROALIMENTARIA SENAS
+PARTNER_ROW	1886	True	33717860999	CUIT	IVA Responsable Inscripto	BIOTEC	BIOTECHNUM S. R. L.
+PARTNER_ROW	1888	True	30716910799	CUIT	IVA Responsable Inscripto	LABO19	LABORATORIO DRA. NOEMI S. ROMANO
+PARTNER_ROW	1889	True	30698011145	CUIT	IVA Responsable Inscripto	ANDREA	ANDREANI LOGISTICA SA
+PARTNER_ROW	1890	True	30624051919	CUIT	IVA Sujeto Exento	DAPFA	POLICIA FEDERAL ARGENTINA
+PARTNER_ROW	1891	True	30716091895	CUIT	IVA Responsable Inscripto	ROSS02	LABORATORIO BIO ROSSI
+PARTNER_ROW	1892	True	30999221463	CUIT	IVA Sujeto Exento	HOSP62	HOSPITAL ZONAL ALVEAR
+PARTNER_ROW	1894	True	30644456745	CUIT	IVA Sujeto Exento	ASOC09	ASOC. COOP. HOSP. Z. ESP. DR NOEL H SBARRA
+PARTNER_ROW	1895	True	30579538909	CUIT	IVA Responsable Inscripto	GRUP02	INSTITUTO GAMMA SOCIEDAD ANONIMA
+PARTNER_ROW	1896	True	30714908533	CUIT	IVA Responsable Inscripto	SQMT	S.Q.M.T S.R.L.
+PARTNER_ROW	1897	True	30596169771	CUIT	IVA Responsable Inscripto	FARM00	FARMACIA RIO CUARTO SOC COM SIMPLE
+PARTNER_ROW	1899	True	33717487139	CUIT	IVA Responsable Inscripto	AMTEC	AMTEC S. R. L.
+PARTNER_ROW	1903	True	30544640212	CUIT	IVA Responsable Inscripto	ELEA	LABORATORIO ELEA PHOENIX S A
+PARTNER_ROW	1904	True	30682100989	CUIT	IVA Responsable Inscripto	DROSER	DROSER SA
+PARTNER_ROW	1905	True	30667752945	CUIT	IVA Sujeto Exento	MUNI29	MUNICIPALIDAD DE GENERAL LAVALLE
+PARTNER_ROW	1907	True	30516389598	CUIT	IVA Sujeto Exento	LAPDI	LIGA ARGENTINA DE PROTECCION AL DIABETICO
+PARTNER_ROW	1909	True	30665649209	CUIT	IVA Sujeto Exento	MUNI30	MUNICIPALIDAD DE BRANDSEN
+PARTNER_ROW	1910	True	30708874074	CUIT	IVA Responsable Inscripto	SANA22	MICROCLIN SH DE CARLOS VAY Y ROXANA CITTADINI
+PARTNER_ROW	1911	True	23232780274	CUIT	IVA Responsable Inscripto	DOC02	LOPEZ KARINA FERNANDA
+PARTNER_ROW	1912	True	30563032908	CUIT	IVA Responsable Inscripto	INST12	INSTITUTO MODELO DE CARDIOLOGIA PRIVADO SRL
+PARTNER_ROW	1913	True	30999033527	CUIT	IVA Sujeto Exento	MUNI31	MUNICIPALIDAD DE COLON
+PARTNER_ROW	1914	True	27047070274	CUIT	IVA Responsable Inscripto	DOC03	BIANCHI ISABEL INES
+PARTNER_ROW	1915	True	30715510495	CUIT	IVA Responsable Inscripto	PRESTI	PRESTIGE MEDICAL GROUP S.A.
+PARTNER_ROW	1917	True	33709709009	CUIT	IVA Sujeto Exento	INST13	INSTITUTO DE INVESTIGACIONES BIOQUIMICAS DE BUENOS AIRES
+PARTNER_ROW	1918	True	30546670240	CUIT	IVA Sujeto Exento	FACU02	UNIVERSIDAD NACIONAL DE TUCUMAN
+PARTNER_ROW	1919	True	30619329550	CUIT	IVA Responsable Inscripto	AGUE00	MARCOS Y HUGO LIBEDINSKY S A
+PARTNER_ROW	1920	True	30630958942	CUIT	IVA Responsable Inscripto	CENT11	CENTRO DE DIAGNOSTICO PARQUE SRL
+PARTNER_ROW	1921	True	27268975646	CUIT	Responsable Monotributo	LABO20	GIMENEZ JULIETA CECILIA
+PARTNER_ROW	1923	True	30546057328	CUIT	IVA Responsable Inscripto	SANA24	SANATORIO PARQUE S A
+PARTNER_ROW	1924	True	27318371348	CUIT	IVA Responsable Inscripto	LABO21	FERRARI CECILIA LUJAN
+PARTNER_ROW	1926	True	30691561468	CUIT	IVA Sujeto Exento	ASOC10	OBRA SOCIAL SERVICIOS SOCIALES BANCARIOS
+PARTNER_ROW	1927	True	30641783613	CUIT	IVA Responsable Inscripto	CENT12	CENTRO DE ESTUDIOS INFECTOLOGICOS S A C E I
+PARTNER_ROW	1929	True	30545933566	CUIT	IVA Responsable Inscripto	HOSP71	HOSPITAL BRITANICO DE BUENOS AIRES ASOCIACION CIVIL
+PARTNER_ROW	1930	True	30707851380	CUIT	IVA Responsable Inscripto	CLIN27	SAN BERNARDO SALUD SRL
+PARTNER_ROW	1931	True	30536216584	CUIT	IVA Sujeto Exento	UNIV07	FUND. UNIV. CATOLICA ARGENTINA
+PARTNER_ROW	1932	True	20238290989	CUIT	IVA Responsable Inscripto	IPENSA	ODERIZ RICARDO SEBASTIAN
+PARTNER_ROW	1933	True	30641858753	CUIT	IVA Responsable Inscripto	BASITT	BASITT Y SMITH CEBAC
+PARTNER_ROW	1934	True	20225130486	CUIT	IVA Responsable Inscripto	DOC04	BORKOUSKI GUILLERMO LUDOVICO
+PARTNER_ROW	1935	True	27175388929	CUIT	Responsable Monotributo	BIOQ02	ISOLA MARIA ELENA
+PARTNER_ROW	1937	True	30708545089	CUIT	IVA Responsable Inscripto	PHARMA	PHARMATECH S A
+PARTNER_ROW	1938	True	30709264776	CUIT	IVA Responsable Inscripto	LABO22	LAURA CECILIA WROBEL Y CECILIA NOEMI DENAVE SOC DE HECHO
+PARTNER_ROW	1939	True	30715810863	CUIT	IVA Responsable Inscripto	LABO23	LABORATORIO SELVA SRL
+PARTNER_ROW	1940	True	27247985153	CUIT	Responsable Monotributo	LABO24	MICELLI CYNTIA ALEJANDRA
+PARTNER_ROW	1941	True	30705065167	CUIT	IVA Responsable Inscripto	GEMA00	GEMABIOTECH SAU
+PARTNER_ROW	1942	True	30656041990	CUIT	IVA Responsable Inscripto	FUND24	FUNDACION SANIDAD EJERCITO ARGENTINO
+PARTNER_ROW	1943	True	30717874850	CUIT	IVA Responsable Inscripto	VETE01	H.V. COLON S.A.
+PARTNER_ROW	1944	True	20287106964	CUIT	IVA Responsable Inscripto	CANCIA	CANCIAN SERGIO ALEJANDRO
+PARTNER_ROW	1945	True	30695599389	CUIT	IVA Responsable Inscripto	LABO25	LABORATORIOS VALMAX SOCIEDAD ANONIMA
+PARTNER_ROW	1946	True	30710471076	CUIT	IVA Responsable Inscripto	BIOCIE	BIOCIEN SRL
+PARTNER_ROW	1947	True	30690973517	CUIT	IVA Responsable Inscripto	SAGRAD	ATENCION AMBULATORIA SA
+PARTNER_ROW	1948	True	30717288293	CUIT	IVA Sujeto Exento	FUND25	FUNDACION CIGESAR CENTRO INTEGRAL DE GENERO Y SALUD SEXUAL
+PARTNER_ROW	1949	True	30651249364	CUIT	IVA Responsable Inscripto	DROG06	DROGUERIA ARTIGAS S A
+PARTNER_ROW	1950	True	30500974016	CUIT	IVA Responsable Inscripto	CLIN28	ASOC. ARG. DE LOS ADVENTISTAS DEL SEPTIMO DIA
+PARTNER_ROW	1951	True	27302527917	CUIT	Responsable Monotributo	BIOQ03	CHAVES SILVIA MARIEL
+PARTNER_ROW	1952	True	27270710285	CUIT	IVA Responsable Inscripto	ARGUS1	CAMPORA MARCELA VICTORIA
+PARTNER_ROW	1953	True	33683520409	CUIT	IVA Responsable Inscripto	DIAG01	DIAGNOSTICO BELGRANO SRL
+PARTNER_ROW	1954	True	30652099293	CUIT	IVA Responsable Inscripto	LACBA	LACBA S A
+PARTNER_ROW	1955	True	30707642773	CUIT	IVA Responsable Inscripto	HOSP73	HOSPITAL PRIVADO MARIANO MORENO SA
+PARTNER_ROW	1956	True	27124645633	CUIT	IVA Responsable Inscripto	GAZZO	GAZZO ADRIANA ROSA
+PARTNER_ROW	1957	True	30545910604	CUIT	IVA Responsable Inscripto	INST14	INSTITUTO MEDICO PLATENSE S.A.
+PARTNER_ROW	1958	True	30681612803	CUIT	IVA Responsable Inscripto	DAYDES	DAYDES SA
+PARTNER_ROW	1959	True	20103565260	CUIT	IVA Responsable Inscripto	ALIVET	AGUER JORGE MANUEL
+PARTNER_ROW	1960	True	27165447218	CUIT	IVA Responsable Inscripto	ROIG	ROIG MARIA ISABEL
+PARTNER_ROW	1961	True	20204487945	CUIT	IVA Responsable Inscripto	GOYA	GOYA GERARDO ADOLFO
+PARTNER_ROW	1962	True	30546009803	CUIT	IVA Responsable Inscripto	SANA26	SANATORIO DEL NORTE SRL
+PARTNER_ROW	1963	True	30700568993	CUIT	IVA Sujeto Exento	FUND26	FUNDACION IDEAA
+PARTNER_ROW	1964	True	20234995732	CUIT	IVA Responsable Inscripto	LABO26	BARONTINI FRANCO
+PARTNER_ROW	1965	True	30696657676	CUIT	IVA Responsable Inscripto	TRANSP	TRANSPORTES AMBIENTALES SA
+PARTNER_ROW	1966	True	30707256849	CUIT	IVA Responsable Inscripto	BIOFAC	BIOFACTOR S.A.
+PARTNER_ROW	1967	True	30643908995	CUIT	IVA Sujeto Exento	CONI02	FUNDACION CIENCIAS EXACTAS
+PARTNER_ROW	1968	True	30715996916	CUIT	IVA Responsable Inscripto	BIOGEN	BIOGENAR S.A.
+PARTNER_ROW	1969	True	30702208099	CUIT	IVA Sujeto Exento	CLUB00	CLUB ARGENTINO DEL ESTOMAGO Y DUODENO
+PARTNER_ROW	1970	True	27134423515	CUIT	IVA Responsable Inscripto	LABO27	DEFELIPPO MIRIAM GRACIELA
+PARTNER_ROW	1971	True	30717329887	CUIT	IVA Responsable Inscripto	CELLS	CELLS PATAGONIA S. A.
+PARTNER_ROW	1972	True	33571871969	CUIT	IVA Responsable Inscripto	HOSP74	ORGANIZACION ASISTENCIAL SA
+PARTNER_ROW	1973	True	30712004130	CUIT	IVA Responsable Inscripto	CELNOV	CELNOVA ARGENTINA S.A.
+PARTNER_ROW	1974	True	30632946046	CUIT	IVA Responsable Inscripto	CLIN29	CELSO S R L
+PARTNER_ROW	1975	True	30586761656	CUIT	IVA Sujeto Exento	UNIV08	UNIVERSIDAD NACIONAL DE LOMAS DE ZAMORA
+PARTNER_ROW	1976	True	27374264570	CUIT	IVA Responsable Inscripto	CARIGN	CARIGNANO SOLANA
+PARTNER_ROW	1977	True	27310925727	CUIT	IVA Responsable Inscripto	DUTTO	DUTTO NOELIA SOLEDAD
+PARTNER_ROW	1978	True	27257496177	CUIT	IVA Responsable Inscripto	SANCHE	SANCHEZ MARIA DEL ROSARIO
+PARTNER_ROW	1979	True	30676303657	CUIT	IVA Sujeto Exento	FUND27	FUNDACION ARGENINTA
+PARTNER_ROW	1980	True	20295072750	CUIT	IVA Responsable Inscripto	NOVAME	ROSSI SANTIAGO GERARDO
+PARTNER_ROW	1981	True	30559310308	CUIT	IVA Responsable Inscripto	LABO28	LABORATORIO MANTEL S.A.
+PARTNER_ROW	1982	True	27146118920	CUIT	IVA Responsable Inscripto	PEREZ	PEREZ GIMENEZ ADRIANA PATRICIA
+PARTNER_ROW	1983	True	30711033471	CUIT	IVA Responsable Inscripto	PARANA	PARANA LOGISTICA S.A
+PARTNER_ROW	1984	True	27263102768	CUIT	IVA Responsable Inscripto	RAZZET	RAZETTO MARIA GEORGINA
+PARTNER_ROW	1985	True	30693286553	CUIT	IVA Responsable Inscripto	NOVO	NOVO NORDISK PHARMA ARGENTINA S A
+PARTNER_ROW	1986	True	30714073105	CUIT	IVA Responsable Inscripto	MEDIST	MEDISTORE S.R.L.
+PARTNER_ROW	1987	True	27333635831	CUIT	Responsable Monotributo	LABO29	BARBERIS NATALIA
+PARTNER_ROW	1988	True	30683807407	CUIT	IVA Responsable Inscripto	LABO30	RED LAB S A
+PARTNER_ROW	1989	True	30607451369	CUIT	IVA Responsable Inscripto	SIAT	SIAT SOCIEDAD ANONIMA
+PARTNER_ROW	1990	True	30709581488	CUIT	IVA Responsable Inscripto	INST15	INSTITUTO PANAMERICANO DE SALUD S.A.
+PARTNER_ROW	1991	True	30709855561	CUIT	IVA Responsable Inscripto	TRIN00	EL TRINEO SA
+PARTNER_ROW	1992	True	30709438545	CUIT	IVA Responsable Inscripto	ICNA00	ICNA S.A.
+PARTNER_ROW	1994	True	30717264327	CUIT	IVA Responsable Inscripto	FORTAL	FORTALECER SALUD SA
+PARTNER_ROW	1995	True	20046926472	CUIT	IVA Responsable Inscripto	MASCIM	MASCIMO JOSE LUIS
+PARTNER_ROW	1996	True	30708223413	CUIT	IVA Responsable Inscripto	DIST02	DISTRIMED JUJUY S.R.L.
+PARTNER_ROW	1997	True	23126741464	CUIT	IVA Responsable Inscripto	ALDONA	ALDONATI MIRTA ESTER
+PARTNER_ROW	1998	True	27337665026	CUIT	IVA Responsable Inscripto	HELIAN	DOMINGUEZ ROMINA BELEN
+PARTNER_ROW	1999	True	30714238384	CUIT	IVA Responsable Inscripto	FASTIA	FASTIAS S.A.
+PARTNER_ROW	2000	True	30654924577	CUIT	IVA Responsable Inscripto	CLIN30	CRISTO REY S A
+PARTNER_ROW	2001	True	30716453169	CUIT	IVA Responsable Inscripto	PRES02	PRESTACION SALUD SRL
+PARTNER_ROW	2002	True	20249035832	CUIT	IVA Responsable Inscripto	PASCUA	PASCUAL MAXIMILIANO ALBERTO
+PARTNER_ROW	2003	True	27373439520	CUIT	Responsable Monotributo	LABO31	CORBATTA CAMILA
+PARTNER_ROW	2004	True	30716078201	CUIT	IVA Responsable Inscripto	LABO32	AZAR GOMEZ LAB SRL
+PARTNER_ROW	2005	True	30683896310	CUIT	IVA Sujeto Exento	MUNI32	MUNICIPALIDAD DE ITUZAINGO
+PARTNER_ROW	2006	True	30707482857	CUIT	IVA Responsable Inscripto	LABO33	LABORATORIO BIOQUIMICO MAR DEL PLATA S. A.
+PARTNER_ROW	2007	True	30618193469	CUIT	IVA Sujeto Exento	FUND28	FUNDACION DEL CENTRO DE ESTUDIOS INFECTOLOGICOS
+PARTNER_ROW	2008	True	30669232736	CUIT	IVA Responsable Inscripto	FUND29	FUNDACION PARA LA SANIDAD ANIMAL TRES COLONIAS
+PARTNER_ROW	2009	True	30715220470	CUIT	IVA Responsable Inscripto	SIRTA	SIRTA SALUD S.A.
+PARTNER_ROW	2010	True	30710177658	CUIT	IVA Responsable Inscripto	TARGET	TARGET MEDICAL S.A.
+PARTNER_ROW	2011	True	33709517169	CUIT	IVA Responsable Inscripto	DAHI	BENESSERE SA
+PARTNER_ROW	2012	True	30663128716	CUIT	IVA Sujeto Exento	NEFROM	NEFROMAT S A
+PARTNER_ROW	2013	True	30645337979	CUIT	IVA Responsable Inscripto	FLEMIN	ALEXANDER FLEMING S A
+PARTNER_ROW	2014	True	23227771054	CUIT	IVA Responsable Inscripto	HANSEN	HANSEN RODRIGUEZ SILVINA
+PARTNER_ROW	2015	True	30707825347	CUIT	IVA Sujeto Exento	UNIV09	FUNDACION INSTITUTO DE INVESTIGACIONES BIOTECNOLOGICAS
+PARTNER_ROW	2016	True	30679398993	CUIT	IVA Responsable Inscripto	CLIN31	CLINICA PRIVADA RANELAGH SA
+PARTNER_ROW	2017	True	30546665263	CUIT	IVA Sujeto Exento	ACADEM	ACADEMIA NACIONAL DE MEDICINA DE BUENOS AIRES
+PARTNER_ROW	2018	True	30999006058	CUIT	IVA Sujeto Exento	MUNI33	MUNICIPALIDAD DE VICENTE LOPEZ
+PARTNER_ROW	2019	True	23235819759	CUIT	IVA Responsable Inscripto	LABO34	INSAUSTI DIEGO AGUSTIN
+PARTNER_ROW	2020	True	34999032089	CUIT	IVA Sujeto Exento	GCABA	GOBIERNO DE LA CIUDAD DE BUENOS AIRES
+PARTNER_ROW	2021	True	30657863056	CUIT	IVA Responsable Inscripto	TRAN00	TRANSPORTADORA DE GAS DEL NORTE S A
+PARTNER_ROW	2022	True	27172209195	CUIT	IVA Responsable Inscripto	CRUZ01	STRELUK MARTA INES
+PARTNER_ROW	2023	True	30643258737	CUIT	IVA Sujeto Exento	CONS00	CONSEJO PROVINCIAL DE SALUD PUBLICA PCIADE RIO NEGRO
+PARTNER_ROW	2024	True	27216751022	CUIT	IVA Responsable Inscripto	LABO35	REGGIANI VIVIANA ISABEL
+PARTNER_ROW	2025	True	30715851799	CUIT	IVA Responsable Inscripto	FARM01	FARMACIA NESTOR SANTAMARIA S.A.S.
+PARTNER_ROW	2026	True	30546129183	CUIT	IVA Responsable Inscripto	IPENS1	I P E N S A
+PARTNER_ROW	2027	True	30546662671	CUIT	IVA Sujeto Exento	CHURRU	SUPERINTENDENCIA DE BIENESTAR POLICIA FEDERAL ARGENTINA
+PARTNER_ROW	2028	True	30610298601	CUIT	IVA Responsable Inscripto	EMERGE	INTERNATIONAL HEALTH SERVICES ARGENTINA S.A.
+PARTNER_ROW	2029	True	30717671046	CUIT	IVA Responsable Inscripto	TULAB	TULAB S.A.
+PARTNER_ROW	2030	True	30709567345	CUIT	IVA Responsable Inscripto	MGINSU	MG INSUMOS SA
+PARTNER_ROW	2031	True	30617155903	CUIT	IVA Sujeto Exento	FUND30	FUNDACION ARGENTINA DE INFECTOLOGIA PEDIATRICA FAIP
+PARTNER_ROW	2032	True	30645104060	CUIT	IVA Responsable Inscripto	INST16	INSTITUTO BIOLOGICO CONTEMPORANEO SA
+PARTNER_ROW	2033	True	33708356889	CUIT	IVA Sujeto Exento	FUND31	FUNDACION INFANT
+PARTNER_ROW	2034	True	30681617783	CUIT	IVA Sujeto Exento	MUNI34	MUNICIPALIDAD DE SAN MIGUEL
+PARTNER_ROW	2035	True	30708935863	CUIT	IVA Responsable Inscripto	LABO36	CIENTIFICA EXPRESS SRL
+PARTNER_ROW	2038	True	30544611905	CUIT	IVA Sujeto Exento	UNIV10	FUNDACION UNIVERSIDAD DE BELGRANO DR AVELINO PORTO
+PARTNER_ROW	2039	True	27126526372	CUIT	IVA Responsable Inscripto	LABO37	SANTILLAN GRACIELA INES
+PARTNER_ROW	2041	True	30697076103	CUIT	IVA Responsable Inscripto	DIAG02	DIAGNOSTICO BIOQUIMICO DEL OESTE S R L
+PARTNER_ROW	2042	True	30714886459	CUIT	IVA Responsable Inscripto	LABO38	TRILAB S.R.L.
+PARTNER_ROW	2043	True	30707174702	CUIT	IVA Responsable Inscripto	DROG07	C & C MEDICAL S SOCIEDAD ANONIMA
+PARTNER_ROW	2044	True	30654925492	CUIT	IVA Sujeto Exento	MUNI35	MUNICIPALIDAD DE SAN ANDRES DE GILES
+PARTNER_ROW	2046	True	30648839088	CUIT	IVA Sujeto Exento	POLI00	MINISTERIO DE SEGURIDAD -SEGURIDAD PROVINCIAL
+PARTNER_ROW	2047	True	30717229130	CUIT	IVA Responsable Inscripto	TRATIV	TRATIVAS
+PARTNER_ROW	2048	True	30716198061	CUIT	IVA Responsable Inscripto	DIAG03	DIAGNOSTICO CIC S.R.L.
+PARTNER_ROW	2049	True	30711698570	CUIT	IVA Responsable Inscripto	FARM02	HELIOS PHARMA S.A.
+PARTNER_ROW	2050	True	30718305450	CUIT	IVA Responsable Inscripto	LABO39	LABORATORIO DE PAULA MARIELA PALACIO Y MARTINA RABASA S. CAP
+PARTNER_ROW	2051	True	30707056068	CUIT	IVA Responsable Inscripto	CLIN32	CLINICA COLOMBO SA
+PARTNER_ROW	2052	True	30676065829	CUIT	IVA Responsable Inscripto	ASINTE	ASINTEG S R L
+PARTNER_ROW	2053	True	30544424986	CUIT	IVA Sujeto Exento	HOSP80	SERVICIO DE VOLUNTARIAS PARA HOSPITALES
+PARTNER_ROW	2054	True	20248474905	CUIT	Consumidor Final	DOC05	GIMENEZ GUSTAVO ANDRES
+PARTNER_ROW	2055	True	30714982784	CUIT	IVA Sujeto Exento	UNIV11	UNIVERSIDAD NACIONAL DE HURLINGHAM
+PARTNER_ROW	2056	True	30718558286	CUIT	IVA Responsable Inscripto	META00	METALURGICOS DE MATANZA SERVICIO DE SALUD S.R.L.
+PARTNER_ROW	2057	True	30545902962	CUIT	IVA Sujeto Exento	SANCAM	CONGREGACION HIJAS DE SAN CAMILO
+PARTNER_ROW	2058	True	20324726633	CUIT	Responsable Monotributo	CLIN33	VIRGILIO MARIANO LEONEL
+PARTNER_ROW	2059	True	30709533009	CUIT	IVA Responsable Inscripto	CLIN34	N.C.N. NUEVA CLINICA DEL NIÑO DE LA PLATA SA
+PARTNER_ROW	2060	True	27229683840	CUIT	IVA Responsable Inscripto	LABO40	CECCHINI LAURA ESTEFANIA
+PARTNER_ROW	2061	True	30615349603	CUIT	IVA Responsable Inscripto	CLIN35	CLIMO SA
+PARTNER_ROW	2062	True	27361213039	CUIT	Responsable Monotributo	LABO41	IRAOLAGOITIA CECILIA
+PARTNER_ROW	2063	True	33712504779	CUIT	IVA Responsable Inscripto	GLOBAL	GLOBAL MEDICA S. A.
+PARTNER_ROW	2064	True	27238239406	CUIT	Responsable Monotributo	DOC06	SACCHI ILEANA MOIRA
+PARTNER_ROW	2066	True	30689335620	CUIT	IVA Responsable Inscripto	FUND32	CTRO DE OJOS LORIA SRL
+PARTNER_ROW	2067	True	30710528582	CUIT	IVA Responsable Inscripto	SEMED	SEMED SERVICIOS S.A.
+PARTNER_ROW	2068	True	33690225579	CUIT	IVA Responsable Inscripto	SIST02	SISTEMA DIAGNOSTICO SA
+PARTNER_ROW	2070	True	30716955423	CUIT	IVA Sujeto Exento	ASOC11	ASOCIACION MUTUAL VIDA SALUD
+PARTNER_ROW	2071	True	33717397059	CUIT	IVA Responsable Inscripto	SIGOBO	SIGOBO S. A.
+PARTNER_ROW	2072	True	30691155079	CUIT	IVA Sujeto Exento	CNRT	COMISION NACIONAL DE REGULACION DEL TRANSPORTE
+PARTNER_ROW	2073	True	30546062615	CUIT	IVA Responsable Inscripto	CLIN36	CLINICA GUEMES SOCIEDAD ANONIMA
+PARTNER_ROW	2074	True	30716926121	CUIT	IVA Responsable Inscripto	DROG08	DROGUERIA THERMAL SAS
+PARTNER_ROW	2075	True	30546661829	CUIT	IVA Sujeto Exento	INST17	MINISTERIO DE RELACIONES EXTERIORES Y CULTO
+PARTNER_ROW	2076	True	33680059999	CUIT	IVA Responsable Inscripto	NASA	NUCLEOELECTRICA ARGENTINA SA E. E.
+PARTNER_ROW	2078	True	30714268917	CUIT	IVA Responsable Inscripto	CED	KACEKIDAKIS S.A.
+PARTNER_ROW	2079	True	30644450011	CUIT	IVA Responsable Inscripto	CED1	CENTRO DE ESTUDIOS DIGESTIVOS S R L
+PARTNER_ROW	2080	True	30709572411	CUIT	IVA Sujeto Exento	FUND33	FUNDACION IBIS PARA LA INVESTIGACION DE HIV/SIDA
+PARTNER_ROW	2081	True	30711459738	CUIT	IVA Responsable Inscripto	INST18	TYBERG ROBERTO JAIME Y CARNEMOLLA JOZAMI CINTIA VERONICA S.
+PARTNER_ROW	2082	True	30714693065	CUIT	IVA Responsable Inscripto	CARFE	CARFE SALUD SA
+PARTNER_ROW	2083	True	20256204240	CUIT	Responsable Monotributo	MARAVI	MARAVILLA GERMAN EDUARDO
+PARTNER_ROW	2086	True	27256780734	CUIT	IVA Responsable Inscripto	CLIN37	MONTI ANDREA MARTA
+PARTNER_ROW	2087	True	30684518468	CUIT	IVA Responsable Inscripto	GTC	GABINO CELSO CORREA COMPAÑIA DE SERVICIOS SRL
+PARTNER_ROW	2088	True	20222522219	CUIT	Responsable Monotributo	DOC07	PRESA PABLO DANIEL
+PARTNER_ROW	2090	True	30522763922	CUIT	IVA Sujeto Exento	HOSP84	INSTITUTO NACIONAL DE SERVICIOS SOCIALES PARA JUBILADOS Y PE
+PARTNER_ROW	2092	True	30624603903	CUIT	IVA Sujeto Exento	HOSP86	HOSPITAL NACIONAL Y COMUNIDAD DR. RAMON CARRILLO O. P.
+PARTNER_ROW	2093	True	30707778306	CUIT	IVA Sujeto Exento	HOSP87	HOSP. Z. "SANTA ROSA" DE CHAJARI
+PARTNER_ROW	2095	True	30716327074	CUIT	IVA Responsable Inscripto	LABO42	SIMPLE ASOCIACION GONZALEZ MARIA DEL CARMEN Y LUZIO ANABEL K
+PARTNER_ROW	2096	True	30581372759	CUIT	IVA Responsable Inscripto	LABO43	LABORATORIO AZUL DIAGNOSTICO S A
+PARTNER_ROW	2097	True	30711813175	CUIT	IVA Responsable Inscripto	CRUZ02	CRUZ VERDE SALUD S.R.L.
+PARTNER_ROW	2098	True	30644259486	CUIT	IVA Responsable Inscripto	UNIV13	UBATEC S. A.
+PARTNER_ROW	2099	True	30682107223	CUIT	IVA Responsable Inscripto	FARM03	HELIOS SALUD SA
+PARTNER_ROW	2100	True	30715226738	CUIT	IVA Responsable Inscripto	BAHIA	BAHIA SALUD S.R.L.
+PARTNER_ROW	2102	True	30610582423	CUIT	IVA Responsable Inscripto	LABO44	CIENTIFICA PARQUE CENTENARIO SRL
+PARTNER_ROW	2103	True	30642532932	CUIT	IVA Sujeto Exento	SIST03	SISTEMA INTEGRADO DE SALUD PUBLICA
+PARTNER_ROW	2104	True	30545867679	CUIT	IVA Responsable Inscripto	HOSP90	SOC. ITALIANA DE BENEFICENCIA EN BS. AS.
+PARTNER_ROW	2105	True	30545843036	CUIT	IVA Responsable Inscripto	HOSP91	HOSPITAL ALEMAN ASOCIACION CIVIL
+PARTNER_ROW	2106	True	27326488475	CUIT	Responsable Monotributo	LABO45	RUIZ FLORENCIA
+PARTNER_ROW	2107	True	30717967840	CUIT	IVA Responsable Inscripto	VETE02	INTEGRADOS 3P SRL S. R. L.
+PARTNER_ROW	2111	True	30687280438	CUIT	IVA Responsable Inscripto	LOGI02	LOGINTER S.A.
+PARTNER_ROW	2112	True	30709119520	CUIT	IVA Responsable Inscripto	INST19	INSTITUTO CER SA
+PARTNER_ROW	2114	True	20148589179	CUIT	IVA Responsable Inscripto	LABO46	FUEYO HECTOR JORGE
+PARTNER_ROW	2118	True	30526644618	CUIT	IVA Sujeto Exento	CERE00	CAMARA ARBITRAL DE LA BOLSA DE CEREALES
+PARTNER_ROW	2119	True	30710605218	CUIT	IVA Sujeto Exento	FUND34	FUNDACION RESPIRAR
+PARTNER_ROW	2120	True	30663605115	CUIT	IVA Sujeto Exento	ESCU01	INSTITUTO CRISTO REY
+PARTNER_ROW	2122	True	30711426287	CUIT	IVA Sujeto Exento	UNIV14	UNIVERSIDAD NACIONAL DE MORENO
+PARTNER_ROW	2123	True	20938809802	CUIT	IVA Responsable Inscripto	FAST00	BRUZZESE ANTHONY
+PARTNER_ROW	2124	True	30546671549	CUIT	IVA Sujeto Exento	PENI00	DIRECCION NACIONAL DEL SERVICIO PENITENCIARIO FEDERAL
+PARTNER_ROW	2127	True	30711798311	CUIT	IVA Responsable Inscripto	FUND35	FUND. INST. PARA EL DESARROLLO PROD. Y TECN.
+PARTNER_ROW	2128	True	20317473541	CUIT	IVA Responsable Inscripto	ROSE00	ROSENBLAT EZEQUIEL DAVID
+PARTNER_ROW	2130	True	30659708678	CUIT	IVA Responsable Inscripto	FUND36	FUNDACION PREVENTAE PARA EL ESTUDIO E INVESTIGACION DEL CANC
+PARTNER_ROW	2131	True	30537899901	CUIT	IVA Sujeto Exento	UNIV15	ASOCIACION CIVIL UNIVERSIDAD DEL SALVADOR
+PARTNER_ROW	2132	True	30649111002	CUIT	IVA Sujeto Exento	FUND37	FUNDACION HECTOR ALEJANDRO BARCELO PARA EL DESARROLLO DE LA
+PARTNER_ROW	2133	True	30715647822	CUIT	IVA Responsable Inscripto	FINDEL	LABORATORIO DEL FIN DEL MUNDO SAPEM
+PARTNER_ROW	2134	True	30716867125	CUIT	IVA Responsable Inscripto	LIMBIO	LIMAY BIO SA
+PARTNER_ROW	2135	True	30639844591	CUIT	IVA Responsable Inscripto	DISNEY	THE WALT DISNEY COMPANY ARGENTINA S A
+PARTNER_ROW	2136	True	30709393541	CUIT	IVA Responsable Inscripto	GENERI	GENERICOS SAN NICOLAS S.R.L.
+PARTNER_ROW	2138	True	34546687068	CUIT	IVA Sujeto Exento	INTI	INSTITUTO NACIONAL DE TECNOLOGIA INDUSTRIAL CENTROS DE INVES
+PARTNER_ROW	2139	True	30516420991	CUIT	IVA Sujeto Exento	ASOC12	ASOC. COOP. DEL HOSP. GRAL DE A. C. G. DURAND
+PARTNER_ROW	2140	True	20955620772	CUIT	IVA Responsable Inscripto	TABOAD	TABOADA AGUILAR MAYRON ADALID
+PARTNER_ROW	2141	True	30519098683	CUIT	IVA Responsable Inscripto	FARM04	FARMACIA CARUSO SOCIEDAD EN COMANDITA SIMPLE
+PARTNER_ROW	2142	True	30612406614	CUIT	IVA Responsable Inscripto	SIDE02	METALMECANICA SA
+PARTNER_ROW	2143	True	24286014867	CUIT	Responsable Monotributo	OTINMA	OTIN MARINA ELISABET
+PARTNER_ROW	2144	True	27277188711	CUIT	Responsable Monotributo	LABO47	PUSINERI VALERIA EDITH
+PARTNER_ROW	2145	True	27380396837	CUIT	IVA Responsable Inscripto	DRAR00	MORERO LUISINA MARIA
+PARTNER_ROW	2147	True	20178401727	CUIT	IVA Responsable Inscripto	LABO48	BATTAGLIA HECTOR MARCELO
+PARTNER_ROW	2148	True	33717646709	CUIT	IVA Responsable Inscripto	DROG09	DROGUERIA BETA CAMPANA S. R. L.
+PARTNER_ROW	2149	True	27220604824	CUIT	IVA Responsable Inscripto	LABO49	SARRA LILIANA BEATRIZ
+PARTNER_ROW	2150	True	30999034205	CUIT	IVA Sujeto Exento	MUNI36	MUNICIPALIDAD DE VEINTICINCO DE MAYO
+PARTNER_ROW	2151	True	30685199420	CUIT	IVA Responsable Inscripto	CLIN38	TOTAL MEDICAL CARE S A
+PARTNER_ROW	2152	True	30707705570	CUIT	IVA Sujeto Exento	FUND38	FUNDACION PREVENTIO
+PARTNER_ROW	2153	True	27219208656	CUIT	IVA Responsable Inscripto	DRA00	DUARTE SUSANA MONICA
+PARTNER_ROW	2154	True	30999004454	CUIT	IVA Sujeto Exento	MUNI37	MUNICIPALIDAD DE FLORENCIO VARELA
+PARTNER_ROW	2155	True	30682797017	CUIT	IVA Responsable Inscripto	SALU02	SALUD PROTEGIDA S A
+PARTNER_ROW	2156	True	20365286753	CUIT	Responsable Monotributo	IPSUM	GRINBERG TOMAS AGUSTIN
+PARTNER_ROW	2157	True	30626983398	CUIT	IVA Sujeto Exento	INST20	INSTITUTO DE HEMOTERAPIA - MINISTERIO DE LA PCIA. BS. AS.
+PARTNER_ROW	2158	True	30663501212	CUIT	IVA Responsable Inscripto	METROV	METROVIAS SA
+PARTNER_ROW	2159	True	33628302729	CUIT	IVA Sujeto Exento	FUER02	FUERZA AEREA ARGENTINA
+PARTNER_ROW	2160	True	33708770219	CUIT	IVA Responsable Inscripto	INBICU	INSTITUTO BIOQUIMICO SOCIEDAD CIVIL
+PARTNER_ROW	2161	True	30648103537	CUIT	IVA Responsable Inscripto	AMESUD	TEXTIL AMESUD S A
+PARTNER_ROW	2162	True	33711798159	CUIT	IVA Responsable Inscripto	GRUP03	GRUPO DIAGNOSTICO S.R.L.
+PARTNER_ROW	2163	True	30589765938	CUIT	IVA Sujeto Exento	HOS103	HOSP. NAC. EN RED LIC. LAURA BONAPARTE
+PARTNER_ROW	2164	True	30646228685	CUIT	IVA Sujeto Exento	UNIV16	UNIVERSIDAD NACIONAL DE LA MATANZA
+PARTNER_ROW	2165	True	30999050685	CUIT	IVA Sujeto Exento	MUNI38	MUNICIPALIDAD DE RIO CUARTO
+PARTNER_ROW	2166	True	30999273250	CUIT	IVA Sujeto Exento	MUNI39	MUNICIPALIDAD DE MORON
+PARTNER_ROW	2167	True	30667754301	CUIT	IVA Sujeto Exento	MUNI40	MUNICIPALIDAD DE PINAMAR
+PARTNER_ROW	2168	True	30708317892	CUIT	IVA Responsable Inscripto	DECKER	INDUSTRIAL DECKERT SRL
+PARTNER_ROW	2169	True	30712068287	CUIT	IVA Responsable Inscripto	SURBO	SURBO SA
+PARTNER_ROW	2170	True	30708271299	CUIT	IVA Responsable Inscripto	CMINSU	C M INSUMOS Y SISTEMAS S.R.L.
+PARTNER_ROW	2171	True	20366962205	CUIT	Responsable Monotributo	DOC08	MARTINEZ LUCAS JAVIER
+PARTNER_ROW	2172	True	30714551686	CUIT	IVA Responsable Inscripto	TUBLOO	TUBLOOD S.A.
+PARTNER_ROW	2173	True	30718686616	CUIT	IVA Responsable Inscripto	RGA	RGA CONSULAB SRL
+PARTNER_ROW	2174	True	33684854149	CUIT	IVA Sujeto Exento	FUND39	COMISION DE INVESTIGACIONES CIENTIFICAS
+PARTNER_ROW	2175	True	30500987185	CUIT	IVA Responsable Inscripto	GADOR	GADOR S A
+PARTNER_ROW	2176	True	20123553765	CUIT	Responsable Monotributo	BIOQ04	QUINTELA HORACIO MARIO
+PARTNER_ROW	2177	True	30707216669	CUIT	IVA Sujeto Exento	PODE01	PODER JUDICIAL AZUL
+PARTNER_ROW	2178	True	30651777492	CUIT	IVA Sujeto Exento	ASOC13	ASOCIACION COOPERADORA PRESTAMO DE HONOR
+PARTNER_ROW	2179	True	33714950709	CUIT	IVA Responsable Inscripto	OSASUN	OSASUN S.R.L.
+PARTNER_ROW	2180	True	30714084581	CUIT	IVA Sujeto Exento	ISADE	ISADE S.R.L.
+PARTNER_ROW	2181	True	30635976809	CUIT	IVA Sujeto Exento	POSADA	HOSP. NAC. PROF. ALEJANDRO POSADAS
+PARTNER_ROW	2182	True	30529543316	CUIT	IVA Sujeto Exento	SUTERH	SINDICATO UNICO DE TRABAJADORES DE EDIFICIOS DE RENTA Y HORI
+PARTNER_ROW	2183	True	20102587546	CUIT	IVA Responsable Inscripto	DOC09	FISCHMAN JORGE ROBERTO
+PARTNER_ROW	2184	True	33708488939	CUIT	IVA Responsable Inscripto	KILAB	KILAB SRL
+PARTNER_ROW	2186	True	30527990773	CUIT	IVA Responsable Inscripto	JOCKEY	JOCKEY CLUB A C
+PARTNER_ROW	2187	True	30715397907	CUIT	IVA Responsable Inscripto	EOSINO	EOSINOFILOS SRL
+PARTNER_ROW	2188	True	20226443747	CUIT	IVA Responsable Inscripto	FARM05	LONGO DIEGO GUSTAVO
+PARTNER_ROW	2189	True	23232149884	CUIT	IVA Responsable Inscripto	DOC10	FONSECA DANIELA VALERIA
+PARTNER_ROW	2190	True	33714160899	CUIT	IVA Responsable Inscripto	HMBIOM	HM BIOMEDIC S.R.L.
+PARTNER_ROW	2191	True	20353797566	CUIT	IVA Responsable Inscripto	LSVENT	SCHEDAN LAUTARO DARIO
+PARTNER_ROW	2192	True	30546694719	CUIT	IVA Sujeto Exento	PREFEC	PREFECTURA NAVAL ARGENTINA O. P.
+PARTNER_ROW	2193	True	30689991919	CUIT	IVA Responsable Inscripto	BIOARS	BIOARS S.A.
+PARTNER_ROW	2194	True	30711655480	CUIT	IVA Sujeto Exento	UNPAZ	UNIVERSIDAD NACIONAL DE JOSE CLEMENTE PAZ
+PARTNER_ROW	2195	True	33717710679	CUIT	IVA Responsable Inscripto	LABO50	ANLAB LABORATORIO DE BROMATOLOGIA S. A.
+PARTNER_ROW	2196	True	30673954401	CUIT	IVA Sujeto Exento	BELTRA	FUNDACION FRAY LUIS BELTRAN
+PARTNER_ROW	2197	True	33678525419	CUIT	IVA Responsable Inscripto	CENTRO	CENTROMET S A
+PARTNER_ROW	2198	True	30676951446	CUIT	IVA Responsable Inscripto	ASOC14	MUTUAL CLINICA SANTA ROSA
+PARTNER_ROW	2199	True	30710323484	CUIT	IVA Responsable Inscripto	HMA4	HMA4 S.A.
+PARTNER_ROW	2200	True	30712180028	CUIT	IVA Sujeto Exento	INST21	INSTITUTO DE MEDICINA EXPERIMENTAL
+PARTNER_ROW	2201	True	20100874874	CUIT	IVA Responsable Inscripto	DIAG04	PUCCI JORGE EDUARDO ROBERT
+PARTNER_ROW	2202	True	30715164473	CUIT	IVA Responsable Inscripto	SIGNUM	SEPIF SRL
+PARTNER_ROW	2203	True	30564066784	CUIT	IVA Responsable Inscripto	SINTEP	SINTEPLAST SOCIEDAD ANONIMA
+PARTNER_ROW	2204	True	30717401693	CUIT	IVA Responsable Inscripto	LABO51	LABORATORIO DE ANALISIS CLINICOS S. ASOC.
+PARTNER_ROW	2205	True	27227450881	CUIT	Responsable Monotributo	LABO52	NOVELLO MARIA JULIA
+PARTNER_ROW	2206	True	33714673519	CUIT	IVA Sujeto Exento	HOS105	HOSP. MUNIC. GRAL. EUSTOQUIO DIAZ VELEZ
+PARTNER_ROW	2209	True	30715228706	CUIT	IVA Responsable Inscripto	LABO53	LABORATORIOS CAMPERCHIOLI SRL
+PARTNER_ROW	2210	True	27183208956	CUIT	IVA Responsable Inscripto	LABO54	RIVAS MARCELA FABIANA
+PARTNER_ROW	2211	True	20046021879	CUIT	IVA Responsable Inscripto	LABO55	BOMBICINO FERNANDO HECTOR
+PARTNER_ROW	2212	True	30659414615	CUIT	IVA Sujeto Exento	FUND40	FUNDACION IBEROAMERICANA DE ESTUDIOS SUPERIORES
+PARTNER_ROW	2213	True	20161146049	CUIT	IVA Responsable Inscripto	SIFRES	SIFRES DANIEL EDGARDO
+PARTNER_ROW	2214	True	27265533006	CUIT	IVA Responsable Inscripto	FARM06	ALVAREZ BETINA EVELIN
+PARTNER_ROW	2215	True	33714361789	CUIT	IVA Sujeto Exento	AIDS	AIDS HEALTHCARE FOUNDATION FILIAL ARGENTINA
+PARTNER_ROW	2216	True	20366878107	CUIT	Responsable Monotributo	LABO56	SPACCAVENTO MAURICIO YAMIL
+PARTNER_ROW	2217	True	20248239329	CUIT	IVA Responsable Inscripto	N.BIET	BIETTI NICOLAS JESUS
+PARTNER_ROW	2218	True	27266109755	CUIT	IVA Responsable Inscripto	REYESF	REYES FLAVIA MILENA
+PARTNER_ROW	2219	True	30717404625	CUIT	IVA Responsable Inscripto	ENVA00	ENVASADORA OESTE S. A.
+PARTNER_ROW	2220	True	30715272071	CUIT	IVA Responsable Inscripto	OSCO	OSCOSALUD S.A.
+PARTNER_ROW	2222	True	20300246711	CUIT	IVA Responsable Inscripto	BIOQ05	SUAREZ CLAUDIO ARMANDO
+PARTNER_ROW	2223	True	33710607279	CUIT	IVA Responsable Inscripto	OVOBRA	OVOBRAND SA
+PARTNER_ROW	2224	True	30716862840	CUIT	IVA Sujeto Exento	HOS108	HOSPITAL DEL BICENTENARIO ESTEBAN ECHEVERRIA
+PARTNER_ROW	2225	True	30999262542	CUIT	IVA Sujeto Exento	MUNI41	MUNICIPALIDAD DE SAN FERNANDO
+PARTNER_ROW	2226	True	30716665425	CUIT	IVA Responsable Inscripto	VETE03	JOVA S.A.S.
+PARTNER_ROW	2227	True	30684598402	CUIT	IVA Sujeto Exento	MINIAG	MINISTERIO DE DESARROLLO AGRARIO
+PARTNER_ROW	2228	True	30527627075	CUIT	IVA Sujeto Exento	SEAQ	SOCIEDAD EDUCACIONISTA ALEMANA DE QUILMES
+PARTNER_ROW	2229	True	30718729854	CUIT	IVA Responsable Inscripto	DROG10	DROGUERIA BABEL S.A.
+PARTNER_ROW	2230	True	33710420829	CUIT	IVA Responsable Inscripto	DANNA	D ANNA & CO S.R.L
+PARTNER_ROW	2231	True	20224160489	CUIT	Responsable Monotributo	VETE04	MANZUC PABLO JOSE
+PARTNER_ROW	2232	True	30709668117	CUIT	IVA Responsable Inscripto	POLI01	POLICLINICO GUERNICA S.A.
+PARTNER_ROW	2233	True	30716235692	CUIT	IVA Responsable Inscripto	L&SINS	L & S INSUMOS S.A.S.
+PARTNER_ROW	2234	True	30716563975	CUIT	IVA Responsable Inscripto	SANA27	SANTAMARIA S.A.S
+PARTNER_ROW	2235	True	30707312471	CUIT	IVA Responsable Inscripto	CLIN39	TFM-BIOQS S R L
+PARTNER_ROW	2258	True		VAT			Matias Foglia
+PARTNER_ROW	2259	True		VAT			Angel Gonzalez
+PARTNER_ROW	2260	True		VAT			Salvador Skinder
+PARTNER_ROW	2261	True		VAT			Diego Smoschuk
+PARTNER_ROW	2262	True		VAT			Nancy Giosso
+PARTNER_ROW	2263	True		VAT			Laura Mattina
+PARTNER_ROW	2264	True		VAT			Tupac Ortega
+PARTNER_ROW	2265	True		VAT			Guido Sinnopoli
+PARTNER_ROW	2266	True		VAT			Claudio Angulo
+PARTNER_ROW	2267	True		VAT			Ivan Smoschuk
+PARTNER_ROW	2268	True		VAT			Matias F. Blanco
+PARTNER_ROW	2269	True		VAT			Agustin Ligotti
+PARTNER_ROW	2270	True		VAT			Nicolas Marmarides
+PARTNER_ROW	2271	True		VAT			Gustavo Vera
+PARTNER_ROW	2272	True		VAT			Pedro Gomez
+PARTNER_ROW	2273	True		VAT			Lautaro Guzman
+PARTNER_ROW	2274	True		VAT			Lautaro
+PARTNER_ROW	2275	True		VAT			Sebastián Smoschuk
+PARTNER_ROW	2276	True		VAT			Lucas Bravo
+PARTNER_ROW	2277	True		VAT			Víctor
+PARTNER_ROW	2278	True		VAT			Alejandra Sosa
+PARTNER_ROW	2279	True		VAT			Lorena Leinhold
+PARTNER_ROW	2846	True	30707007075	CUIT			LAB SUDAMERICA S.A.
+PARTNER_ROW	2847	True	30707121129	CUIT			FELSAN S.R.L.
+PARTNER_ROW	2848	True	30638340689	CUIT			SEISEME S.A.
+PARTNER_ROW	2849	True	30615474653	CUIT			CROMOION S.R.L.
+PARTNER_ROW	2850	True	30642169226	CUIT			BIOQUIMICA S.R.L.
+PARTNER_ROW	2851	True	30641591641	CUIT			H.C. CONVERSIONES S.A.
+PARTNER_ROW	2852	True	30602846063	CUIT			ARISTOBULO GOMEZ RUPEREZ S.A.
+PARTNER_ROW	2853	True	30534958680	CUIT			LA CASA DE LOS MIL ENVASES S.A.
+PARTNER_ROW	2854	True	30685763385	CUIT			CARDIOTECNICA S R L
+PARTNER_ROW	2855	True	30708232439	CUIT			LUMEN GLASS SRL
+PARTNER_ROW	2856	True	20290606153	CUIT			MAK-LAB -MAZIAD ENRIQUE RAFAEL-
+PARTNER_ROW	2857	True	30558323880	CUIT			BIOPUR S.R.L
+PARTNER_ROW	2858	True	20241115993	CUIT			MOLLO RUBEN EDUARDO JORGE
+PARTNER_ROW	2859	True	30709123579	CUIT			CASA ARGA S.R.L.
+PARTNER_ROW	2860	True	30529760015	CUIT			HUGO TORBIDONI Y CIA S.R.L.
+PARTNER_ROW	2861	True	30546741253	CUIT			OSDE ORGANIZACION DE SERVICIOS DIRECTOS EMPRESARIOS
+PARTNER_ROW	2862	True	30717274705	CUIT			PAPELERA TRIFON S.R.L
+PARTNER_ROW	2863	True	30609769218	CUIT			PROVEEDURIA MEDICA SRL
+PARTNER_ROW	2864	True	30546764040	CUIT			NESTLE ARGENTINA S A
+PARTNER_ROW	2865	True	20176482541	CUIT			RAMUNDO DANIEL
+PARTNER_ROW	2866	True	27172123339	CUIT			VINAGRE MARIA JOSE
+PARTNER_ROW	2867	True	30714678147	CUIT			TRANSPORTE RAUL M. RODRIGUEZ E HIJOS S.R.L.
+PARTNER_ROW	2868	True	30712167269	CUIT			HORMIGONES PLANALTO SRL
+PARTNER_ROW	2869	True	30710751079	CUIT			EDSYMAR SA
+PARTNER_ROW	2870	True	33716885939	CUIT			MI CASA Y YO
+PARTNER_ROW	2871	True	33710576799	CUIT			SAN PEDRO EXPRESS S.R.L.
+PARTNER_ROW	2872	True	30574816870	CUIT			AMERICAN EXPRESS ARGENTINA S A
+PARTNER_ROW	2873	True	30639453738	CUIT			TELECOM ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	2874	True	20343744219	CUIT			DOMINICK MARCELO OMAR
+PARTNER_ROW	2875	True	30556565798	CUIT			VICTOR MASSON TRANSPORTES CRUZ DEL SUR S A
+PARTNER_ROW	2876	True	30640897267	CUIT			TELECENTRO S A
+PARTNER_ROW	2877	True	20252485717	CUIT			FERNANDEZ MARCOS
+PARTNER_ROW	2878	True	30707602062	CUIT			EMIDAM SRL
+PARTNER_ROW	2879	True	30715139495	CUIT			ANGELERI Y ASOCIADOS SA
+PARTNER_ROW	2880	True	33708129289	CUIT			SAVRE SRL
+PARTNER_ROW	2881	True	30579939008	CUIT			TRANSPORTES LA SEVILLANITA SRL
+PARTNER_ROW	2882	True	30716423456	CUIT			MOTOIMPLEMENTOS S.A.S.
+PARTNER_ROW	2883	True	33707675069	CUIT			BUS PACK S.A.
+PARTNER_ROW	2884	True	27111625463	CUIT			GALANTE MABEL ALICIA
+PARTNER_ROW	2885	True	30708926155	CUIT			TRANSPORTES UNION S.A.
+PARTNER_ROW	2886	True	30701950883	CUIT			L EXPRES SA
+PARTNER_ROW	2887	True	30707587845	CUIT			CALERA EL OMBU SA
+PARTNER_ROW	2888	True	20142649145	CUIT			FABBRO PEDRO RICARDO
+PARTNER_ROW	2889	True	30646811062	CUIT			POLINORTE S A
+PARTNER_ROW	2890	True	30711929149	CUIT			MIMAKOM S.R.L
+PARTNER_ROW	2891	True	30714019569	CUIT			G- LOGISTIC S.A.
+PARTNER_ROW	2892	True	30716688077	CUIT			EL BARRERO ECOLOGICO S.A.
+PARTNER_ROW	2893	True	30714508489	CUIT			GRUPO FARMACEUTICO SUR SRL
+PARTNER_ROW	2894	True	30708262710	CUIT			PASOFT  SA
+PARTNER_ROW	2895	True	30688331761	CUIT			GARANTIZAR SOCIEDAD DE GARANTIA RECIPROCA
+PARTNER_ROW	2896	True	30716448815	CUIT			DEKA LUXURY S.A.
+PARTNER_ROW	2897	True	30709916331	CUIT			MATEC MEDICION SRL
+PARTNER_ROW	2898	True	30682866973	CUIT			AL CONTROL SA
+PARTNER_ROW	2899	True	33650334499	CUIT			MIGUEL ROBAYNA S A
+PARTNER_ROW	2900	True	23245893639	CUIT			PRIETO FEDERICO ARIEL
+PARTNER_ROW	2901	True	30708438886	CUIT			CIMAR ELECTRONICA SRL
+PARTNER_ROW	2902	True	33708781849	CUIT			DEGACOR SA
+PARTNER_ROW	2903	True	30523380490	CUIT			ESTACION DE CARGAS SERENA SRL
+PARTNER_ROW	2904	True	30654692889	CUIT			DINAMICA COMERCIAL  SRL
+PARTNER_ROW	2905	True	33709685479	CUIT			TRANSPORTE EL PAMPERO SRL
+PARTNER_ROW	2906	True	30711468567	CUIT			DAGUSMAR S.R.L.
+PARTNER_ROW	2907	True	20078239515	CUIT			SERENA FORTUNATO ANTONIO
+PARTNER_ROW	2908	True	20052606358	CUIT			AGUILAR JOSE MIGUEL
+PARTNER_ROW	2909	True	30643922157	CUIT			VIA BARILOCHE SOCIEDAD ANONIMA
+PARTNER_ROW	2910	True	30714028991	CUIT			CINENS PEL S.A.
+PARTNER_ROW	2911	True	30715177389	CUIT			BELLIZZI HNOS S.R.L
+PARTNER_ROW	2912	True	30500001735	CUIT			BANCO DE GALICIA Y BUENOS AIRES S A U
+PARTNER_ROW	2913	True	30647055105	CUIT			ELECTRICIDAD ALSINA   S A
+PARTNER_ROW	2914	True	30715978470	CUIT			MATERIALES GUTI SAS
+PARTNER_ROW	2915	True	30711474265	CUIT			BCD CONCEPT S.A.
+PARTNER_ROW	2916	True	30641405554	CUIT			AEROLINEAS ARGENTINAS SOCIEDAD ANONIMA
+PARTNER_ROW	2917	True	20222699631	CUIT			HERRERA ALEXIS RAMON
+PARTNER_ROW	2918	True	30708609915	CUIT			GARANTIAS BIND S G R
+PARTNER_ROW	2919	True	20129532646	CUIT			PROL JOSE ANTONIO
+PARTNER_ROW	2920	True	30716619547	CUIT			SOLVANT  CAPITAL
+PARTNER_ROW	2921	True	27169371186	CUIT			GARCIA MARIA CRISTINA
+PARTNER_ROW	2922	True	30696006748	CUIT			PUENTE MONTAJES SRL
+PARTNER_ROW	2923	True	30571421352	CUIT			BANCO CREDICOOP COOPERATIVO LTDO
+PARTNER_ROW	2924	True	27059342954	CUIT			MANZANO TUSNELDA ALICIA
+PARTNER_ROW	2925	True	30709839957	CUIT			VINOS DEL SUR SRL
+PARTNER_ROW	2926	True	30710244401	CUIT			SPLIT DOM S.A.
+PARTNER_ROW	2927	True	30716010402	CUIT			KIGU STORE S.R.L.
+PARTNER_ROW	2928	True	30714946915	CUIT			ONE LAB SOLUTIONS S.A.
+PARTNER_ROW	2929	True	30715188127	CUIT			DISTRIBUIDORA MILER SRL
+PARTNER_ROW	2930	True	30645180115	CUIT			ARRAY  S R L
+PARTNER_ROW	2931	True	30580189411	CUIT			BANCO ITAU ARGENTINA S A
+PARTNER_ROW	2932	True	30711464804	CUIT			BIONEFRO SRL
+PARTNER_ROW	2933	True	33605418339	CUIT			DEMALEC SOCIEDAD ANONIMA
+PARTNER_ROW	2934	True	30711138222	CUIT			UNA CONSTRUCCION S.A.
+PARTNER_ROW	2935	True	30707246878	CUIT			DANIEL A FERNANDEZ Y EDIT GIACAGLIA S H
+PARTNER_ROW	2936	True	30710069448	CUIT			MACALEN SA
+PARTNER_ROW	2937	True	30708784067	CUIT			MIJORMI SOCIEDAD DE RESPONSABILIDAD LIMITADA
+PARTNER_ROW	2938	True	30575928869	CUIT			COMERCIALIZADORA Y CONSTRUCTORA LANUS SOCIEDAD ANONIMA
+PARTNER_ROW	2939	True	30504744538	CUIT			PEUGEOT CITROEN ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	2940	True	30611816614	CUIT			BHAURAC SA
+PARTNER_ROW	2941	True	30707457895	CUIT			EXPRESO TRANSITAR SOCIEDAD ANONIMA
+PARTNER_ROW	2942	True	30715329324	CUIT			BAY TECH SRL
+PARTNER_ROW	2943	True	20048664521	CUIT			CIRILLO CARLOS
+PARTNER_ROW	2944	True	30648586899	CUIT			ALCOFRAC S A
+PARTNER_ROW	2945	True	30712490442	CUIT			MONTES DE OCA 1885 SOCIEDAD DE RESPONSABILIDAD LIMITADA
+PARTNER_ROW	2946	True	30696499108	CUIT			LE MERIDIEN SA
+PARTNER_ROW	2947	True	27340646245	CUIT			LEGUIZAMON MELINA ANABEL
+PARTNER_ROW	2948	True	30709525839	CUIT			SERVICIOS ARM SA
+PARTNER_ROW	2949	True	30714765627	CUIT			NEXINA S.A.
+PARTNER_ROW	2950	True	30661272240	CUIT			LAMARINA SA
+PARTNER_ROW	2951	True	30548083156	CUIT			COTO CENTRO INTEGRAL DE COMERCIALIZACION SOCIEDAD ANONIMA
+PARTNER_ROW	2952	True	20319379933	CUIT			FONTANINI CARLOS PABLO
+PARTNER_ROW	2953	True	20214390648	CUIT			CHANAMPA SERGIO FABIAN
+PARTNER_ROW	2954	True	30618324849	CUIT			INGEST SOCIEDAD ANONIMA
+PARTNER_ROW	2955	True	30555735207	CUIT			LABORATORIO DE APLICACIONES ELECTRONICAS S R L
+PARTNER_ROW	2956	True	30711756406	CUIT			DISTRIBUIDORA ACCOR DE CESAR PABLO ROCCA Y NAHUEL PABLO ROCC
+PARTNER_ROW	2957	True	30526498468	CUIT			GRIENSU S A
+PARTNER_ROW	2958	True	30710838700	CUIT			SOLO PATAGONIA S.A.
+PARTNER_ROW	2959	True	30654751648	CUIT			HIELO Y AVENTURA S A
+PARTNER_ROW	2960	True	30709904872	CUIT			LOGISTICA DE LA COSTA S.A.
+PARTNER_ROW	2961	True	30709010634	CUIT			G&G AUDIOLOGIA ARGENTINA  SRL
+PARTNER_ROW	2962	True	30716879093	CUIT			NG MED S.R.L.
+PARTNER_ROW	2963	True	30590360763	CUIT			CENCOSUD S A
+PARTNER_ROW	2964	True	27300987864	CUIT			PALLEIRO SUSANA GISELE
+PARTNER_ROW	2965	True	30633100140	CUIT			HERPACO S A
+PARTNER_ROW	2966	True	30709479624	CUIT			CORRALON LAPRIDA S R L
+PARTNER_ROW	2967	True	27166009559	CUIT			HATTEMER CRISTINA DEL VALLE
+PARTNER_ROW	2968	True	30715079891	CUIT			CHEMTEST ARGENTINA S.A.
+PARTNER_ROW	2969	True	30586363529	CUIT			SERVICIOS INTEGRALES SERINCO SA
+PARTNER_ROW	2970	True	33712276539	CUIT			CASTAO AUTOVOX SRL
+PARTNER_ROW	2971	True	30709107301	CUIT			QSC SOLUCIONES S.R.L
+PARTNER_ROW	2972	True	30710800606	CUIT			TITO GONZALEZ AUTOMOTORES  S.A.
+PARTNER_ROW	2973	True	30644727463	CUIT			EMFACO S A
+PARTNER_ROW	2974	True	30710827490	CUIT			GENETRICS S.A.
+PARTNER_ROW	2975	True	20313808638	CUIT			RICART FELIX  MANUEL
+PARTNER_ROW	2976	True	30717202879	CUIT			GRUPO O.T SRL
+PARTNER_ROW	2977	True	30709747157	CUIT			BALBIN 3001 SRL
+PARTNER_ROW	2978	True	30711706417	CUIT			BIO-OPTIC S.R.L.
+PARTNER_ROW	2979	True	30709524808	CUIT			FARMETHOS SRL
+PARTNER_ROW	2980	True	30708336064	CUIT			ON BOARD SA
+PARTNER_ROW	2981	True	30707040900	CUIT			TODOVISION S.A
+PARTNER_ROW	2982	True	27258678481	CUIT			GAMING CITY
+PARTNER_ROW	2983	True	30556917694	CUIT			PINTURERIA GIANNONI SA
+PARTNER_ROW	2984	True	23361655494	CUIT			QUIROZ PRISCILA DAIANA
+PARTNER_ROW	2985	True	30717368742	CUIT			AB 25 DE MAYO 1130 S. A.
+PARTNER_ROW	2986	True	30516336885	CUIT			STENFAR S. A. U.
+PARTNER_ROW	2987	True	30541645256	CUIT			GONTOCAL S R L
+PARTNER_ROW	2988	True	30710503598	CUIT			C & D SOLUCIONES TECNICAS S.A.
+PARTNER_ROW	2989	True	20260681886	CUIT			GONZALEZ ANDRES EDGARDO
+PARTNER_ROW	2990	True	30612865333	CUIT			MAYCAR SOCIEDAD ANONIMA
+PARTNER_ROW	2991	True	33644471069	CUIT			LA CARDEUSE  S A
+PARTNER_ROW	2992	True	20160898322	CUIT			ALVAREZ CARLOS ALEJANDRO
+PARTNER_ROW	2993	True	30711167079	CUIT			HIERROS SPOSATO S.R.L.
+PARTNER_ROW	2994	True	20083165872	CUIT			RODRIGUEZ DANIEL ALFREDO
+PARTNER_ROW	2995	True	30693344944	CUIT			IROS TOUR S R L
+PARTNER_ROW	2996	True	30715512501	CUIT			SANITARIOS CAOSUR S.R.L.
+PARTNER_ROW	2997	True	27222151754	CUIT			RODRIGUEZ MARIA LAURA
+PARTNER_ROW	2998	True	30711101329	CUIT			ELECTRICIDAD AVELLANEDA SA
+PARTNER_ROW	2999	True	30695542476	CUIT			PAN AMERICAN ENERGY, S.L.,  SUCURSAL ARGENTINA
+PARTNER_ROW	3000	True	27233140770	CUIT			DUMANSKI CAROLINA MARCELA
+PARTNER_ROW	3001	True	20209939429	CUIT			PRELLER CARLOS GUSTAVO
+PARTNER_ROW	3002	True	30651129083	CUIT			BANCO DE INVERSION Y COMERCIO EXTERIOR SOCIEDAD ANONIMA
+PARTNER_ROW	3003	True	30529946631	CUIT			CURIA SOCIEDAD ANONIMA COMERCIAL E INDUSTRIAL
+PARTNER_ROW	3004	True	30716125668	CUIT			MEDUVAZ S.R.L.
+PARTNER_ROW	3005	True	30711526478	CUIT			AGUAS CRISTALINAS S.R.L.
+PARTNER_ROW	3006	True	30707313923	CUIT			MADEO S.R.L.
+PARTNER_ROW	3007	True	23077558519	CUIT			SIANO ALFREDO FRANCISCO
+PARTNER_ROW	3008	True	27211737234	CUIT			MESQUIDA MARIA GABRIELA
+PARTNER_ROW	3009	True	30714081825	CUIT			NEUMATICOS SAN MARINO  S.A.
+PARTNER_ROW	3010	True	27959289536	CUIT			ZHANG SHOUHUI
+PARTNER_ROW	3011	True	33704639819	CUIT			BOTTAZZINI JORGE BRUNERO ANA BOTTAZZINI MIGUEL S H
+PARTNER_ROW	3012	True	30712523561	CUIT			FRONT ROW PLASTICS S.R.L.
+PARTNER_ROW	3013	True	30711069360	CUIT			BIDCOM SRL
+PARTNER_ROW	3014	True	23283697789	CUIT			RUBERTO CRISTIAN ALBERTO
+PARTNER_ROW	3015	True	30644949288	CUIT			ITAL GAS  S A
+PARTNER_ROW	3016	True	30710580541	CUIT			MAQ. LANUS S.H. DE PUPPA SEBASTIAN Y PUPPA FERNANDO
+PARTNER_ROW	3017	True	33708907869	CUIT			SERCAP INSUMOS SRL
+PARTNER_ROW	3018	True	30500064478	CUIT			ASEGURADORA DE CREDITOS Y GARANTIAS S A
+PARTNER_ROW	3019	True	30717088979	CUIT			CLEVERBUY SA
+PARTNER_ROW	3020	True	20260317335	CUIT			NORTE INSUMOS
+PARTNER_ROW	3021	True	23295429569	CUIT			BLASI PABLO ARIEL
+PARTNER_ROW	3022	True	30544210803	CUIT			FRANCISCO H WALZ SOC COM POR ACCIONES
+PARTNER_ROW	3023	True	30660153744	CUIT			CALIBER S.R.L.
+PARTNER_ROW	3024	True	27143591781	CUIT			CORBELLA MONICA CECILIA
+PARTNER_ROW	3025	True	20371433105	CUIT			SACCAL SERGIO DAVID
+PARTNER_ROW	3026	True	27290046462	CUIT			VILANOVA MARIA LAURA
+PARTNER_ROW	3027	True	30715951815	CUIT			INDEPENDENT AGENTS S.A.
+PARTNER_ROW	3028	True	30714589292	CUIT			VENTILACION PASSERO S.R.L.
+PARTNER_ROW	3029	True	30710693605	CUIT			HERRABOX S.R.L.
+PARTNER_ROW	3030	True	30714739820	CUIT			DISTRIBUIDORA H.B.S.A.
+PARTNER_ROW	3031	True	30661685731	CUIT			TIO MUSA SOCIEDAD ANONIMA
+PARTNER_ROW	3032	True	30661658262	CUIT			MEDI SISTEM S R L
+PARTNER_ROW	3033	True	30707054359	CUIT			OFIDIRECT SRL
+PARTNER_ROW	3034	True	20130787178	CUIT			DIOS MARIO LUIS
+PARTNER_ROW	3035	True	30515909857	CUIT			EMPRESA DE TRANSPORTES RABBIONE S A
+PARTNER_ROW	3036	True	23957768849	CUIT			LEAL FUENTES FRANCISCO JAVIER
+PARTNER_ROW	3037	True	30708304901	CUIT			SOLARBASIC S.R.L.
+PARTNER_ROW	3038	True	30697754063	CUIT			PINTURERIAS SAGITARIO S A
+PARTNER_ROW	3039	True	30716834480	CUIT			CONEXIONES PUBLICO PRIVADAS S.R.L
+PARTNER_ROW	3040	True	33710665619	CUIT			GRUPO ANNEX SOCIEDAD ANONIMA
+PARTNER_ROW	3041	True	30712458468	CUIT			BEEL SUR S.A.
+PARTNER_ROW	3042	True	30585727152	CUIT			CHAPAFERRO S.A.
+PARTNER_ROW	3043	True	33716656719	CUIT			CERAMICOS SURENSES
+PARTNER_ROW	3044	True	33715693009	CUIT			G.B.S. GLOBAL BUSINESS SUPPLY S.R.L.
+PARTNER_ROW	3045	True	30714476382	CUIT			LAMINAT S.A.
+PARTNER_ROW	3046	True	30718290739	CUIT			VAMJIF S.R.L.
+PARTNER_ROW	3047	True	27931483493	CUIT			VARELA OTERO MANUELA
+PARTNER_ROW	3048	True	20160960478	CUIT			NUSS ROBERTO ORESTE
+PARTNER_ROW	3049	True	27325554121	CUIT			ITUARTE ANA DANIELA VANESA
+PARTNER_ROW	3050	True	30632219055	CUIT			FRALI SA
+PARTNER_ROW	3051	True	30712285539	CUIT			ESQUINA 3 S.A.
+PARTNER_ROW	3052	True	20149513087	CUIT			ACERBO CARLOS ALBERTO
+PARTNER_ROW	3053	True	30709439002	CUIT			DE BOEUF S.R.L.
+PARTNER_ROW	3054	True	30500036911	CUIT			COMPAIA DE SEGUROS LA MERCANTIL ANDINA S.A.
+PARTNER_ROW	3055	True	20169668702	CUIT			MAIZ MARCELO ENRIQUE
+PARTNER_ROW	3056	True	30712179461	CUIT			SIAMED S.A.
+PARTNER_ROW	3057	True	30715621866	CUIT			GMRA S. A. U.
+PARTNER_ROW	3058	True	20316749942	CUIT			PASTORIZA ALEJANDRO JAVIER
+PARTNER_ROW	3059	True	20937065109	CUIT			LALLONE POMPEYO
+PARTNER_ROW	3060	True	30710113293	CUIT			ALBENS SA
+PARTNER_ROW	3061	True	33710144279	CUIT			MASSOBACT SA
+PARTNER_ROW	3062	True	30716144743	CUIT			VR FOOD & DRINKS S.A.
+PARTNER_ROW	3063	True	30709686573	CUIT			CEFALU SA
+PARTNER_ROW	3064	True	20127277487	CUIT			PENNACCHIO ANTONIO
+PARTNER_ROW	3065	True	30715046012	CUIT			INTEGRA PYMES S.G.R.
+PARTNER_ROW	3066	True	20304539225	CUIT			ALONSO FACUNDO MANUEL
+PARTNER_ROW	3067	True	30640079378	CUIT			GOMERIAS NEUMEN S A
+PARTNER_ROW	3068	True	27218928426	CUIT			ALTAMIRANO ROSANA MABEL
+PARTNER_ROW	3069	True	30714112836	CUIT			AUTOPISTAS DE BUENOS AIRES (AUBASA) SA S. A.
+PARTNER_ROW	3070	True	30717856801	CUIT			WEST CLEANING S. A.
+PARTNER_ROW	3071	True	30711426503	CUIT			HERRAJES DANSER SRL
+PARTNER_ROW	3072	True	30708868635	CUIT			ARENADORA PASTEUR SRL
+PARTNER_ROW	3073	True	30716313367	CUIT			DISDEC
+PARTNER_ROW	3074	True	20393019752	CUIT			CORIA FEDERICO ANGEL
+PARTNER_ROW	3075	True	30716552841	CUIT			ELECTRO PREMIUM HOME S.R.L.
+PARTNER_ROW	3076	True	30710069553	CUIT			PRODMOBI S.A.
+PARTNER_ROW	3077	True	30687750493	CUIT			COLLINS AUTOMOTORES SA
+PARTNER_ROW	3078	True	27220427957	CUIT			LOPEZ VERONICA ANA
+PARTNER_ROW	3079	True	30711118620	CUIT			ULTRASCHALL S.A.
+PARTNER_ROW	3080	True	30678206039	CUIT			CRUCESITA  S A
+PARTNER_ROW	3081	True	30576393381	CUIT			RODRIGUEZ JOSE LUIS Y RODRIGUEZ RAFAEL S.H.
+PARTNER_ROW	3082	True	20083320983	CUIT			GUTNISKY RAUL JORGE
+PARTNER_ROW	3083	True	20171413347	CUIT			ADROVER WALTER ROBERTO
+PARTNER_ROW	3084	True	30559599820	CUIT			ACUBAT SOCIEDAD ANONIMA
+PARTNER_ROW	3085	True	20077828282	CUIT			DOMINGUEZ RICARDO JESUS
+PARTNER_ROW	3086	True	30715223690	CUIT			UNALUM S.A.
+PARTNER_ROW	3087	True	30655116512	CUIT			EDESUR S A
+PARTNER_ROW	3088	True	30715555561	CUIT			TRANSPORTES  BELGRANO S.R.L.
+PARTNER_ROW	3089	True	30718302729	CUIT			GRUPO LAZARO S.R.L.
+PARTNER_ROW	3090	True	20956542910	CUIT			GARCIA LINAREZ RUBEN FRANCISCO
+PARTNER_ROW	3091	True	20214371236	CUIT			MURILLO JORGE DAMIAN
+PARTNER_ROW	3092	True	30616696684	CUIT			DON FELIX S A
+PARTNER_ROW	3093	True	30710764782	CUIT			DONNAX GROUP S.A.
+PARTNER_ROW	3094	True	30500008454	CUIT			BANCO SANTANDER ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	3095	True	30500036393	CUIT			ZURICH ASEGURADORA ARGENTINA S.A
+PARTNER_ROW	3096	True	30500010912	CUIT			BANCO DE LA NACION ARGENTINA
+PARTNER_ROW	3097	True	27315766643	CUIT			FOGLIA AGUSTINA MARIA
+PARTNER_ROW	3098	True	33707366589	CUIT			FEDERACION PATRONAL SEGUROS S. A. U.
+PARTNER_ROW	3099	True	30711121419	CUIT			DECORATIO S.A.
+PARTNER_ROW	3100	True	20388912465	CUIT			PENA SPAMPINATO NAHUEL
+PARTNER_ROW	3101	True	30707581987	CUIT			TRASLADOS ESPECIALES S.A.
+PARTNER_ROW	3102	True	33712547249	CUIT			MCR-SAN BERNARDO S.R.L.
+PARTNER_ROW	3103	True	30579607552	CUIT			EXO SA
+PARTNER_ROW	3104	True	30714948209	CUIT			BORDER ARGENTINA S.A.
+PARTNER_ROW	3105	True	30718711858	CUIT			BONAZZI LUCAS LUIS Y BONAZZI LEONEL S. CAP I SECC IV
+PARTNER_ROW	3106	True	20207176533	CUIT			ASTUENA LEONARDO GABRIEL GUSTAVO
+PARTNER_ROW	3107	True	30657863676	CUIT			METROGAS S A
+PARTNER_ROW	3108	True	30516964614	CUIT			GRIMBERG DENTAL CENTER S A
+PARTNER_ROW	3109	True	30709565075	CUIT			AGUA Y SANEAMIENTOS ARGENTINOS SOCIEDAD ANONIMA
+PARTNER_ROW	3110	True	30516263721	CUIT			ORGANIZACION SUR S A
+PARTNER_ROW	3111	True	30716670348	CUIT			GAUSBI S.A.S.
+PARTNER_ROW	3112	True	20416458953	CUIT			BRAVO SALAZAR FRANCO AGUSTIN
+PARTNER_ROW	3113	True	30715162497	CUIT			SYS IMPORTACIONES S.R.L.
+PARTNER_ROW	3114	True	20349222923	CUIT			RODRIGUEZ RAUL GUILLERMO
+PARTNER_ROW	3115	True	27474319860	CUIT			SAROKA YAEL
+PARTNER_ROW	3116	True	33716307749	CUIT			VERISURE ARGENTINA MONITOREO DE ALARMAS SA
+PARTNER_ROW	3117	True	23960487214	CUIT			XUE ZHAOHUA
+PARTNER_ROW	3118	True	20307782198	CUIT			VILANOVA JUAN ANTONIO
+PARTNER_ROW	3119	True	27120126585	CUIT			BEKSLER AIDA
+PARTNER_ROW	3120	True	30715898329	CUIT			GREEN DECO SRL
+PARTNER_ROW	3121	True	23434574269	CUIT			GRANIERO LUCIANO JAVIER
+PARTNER_ROW	3122	True	30710361289	CUIT			LUIS A. BERRINI SRL.
+PARTNER_ROW	3123	True	30678138300	CUIT			DORINKA S.R.L.
+PARTNER_ROW	3124	True	20182095711	CUIT			PARDO PABLO ALEJANDRO
+PARTNER_ROW	3125	True	20945709279	CUIT			YOU JINYONG
+PARTNER_ROW	3126	True	30687220079	CUIT			SERES SALUD S A
+PARTNER_ROW	3127	True	30557281289	CUIT			NAONIS SRL
+PARTNER_ROW	3128	True	30537387870	CUIT			BOYACA C.I.S.A
+PARTNER_ROW	3129	True	30714295957	CUIT			IT BROKERS S.A.
+PARTNER_ROW	3130	True	20275733211	CUIT			LOPEZ HECTOR HERNAN
+PARTNER_ROW	3131	True	27165808210	CUIT			BORSANO MARIA MARGARITA
+PARTNER_ROW	3132	True	30708574836	CUIT			CORREO OFICIAL DE LA REPUBLICA ARGENTINA SOCIEDAD ANONIMA
+PARTNER_ROW	3133	True	30715491180	CUIT			ONE CIRCLE S.A.
+PARTNER_ROW	3134	True	30711549206	CUIT			DDV SRL
+PARTNER_ROW	3135	True	30714484385	CUIT			GRAN COLASTINE S.A
+PARTNER_ROW	3136	True	33716670339	CUIT			SILVERSIDE
+PARTNER_ROW	3137	True	20209221099	CUIT			SAROKA LEONARDO MAURO
+PARTNER_ROW	3138	True	20314467648	CUIT			VERZINO DIEGO HERNAN
+PARTNER_ROW	3139	True	30714347183	CUIT			BRUSTARK S.A.
+PARTNER_ROW	3140	True	30715763091	CUIT			ARRACHADO S.R.L.
+PARTNER_ROW	3141	True	30707397809	CUIT			IDT CORPORATION DE ARGENTINA S.A.
+PARTNER_ROW	3142	True	33999242109	CUIT			BANCO DE LA PROVINCIA DE BUENOS AIRES
+PARTNER_ROW	3143	True	20337097759	CUIT			MARMARIDES HERNAN GABRIEL
+PARTNER_ROW	3144	True	30647281601	CUIT			PARYMAR S A
+PARTNER_ROW	3145	True	30710690320	CUIT			THE OUTDOOR COMPANY S.R.L.
+PARTNER_ROW	3146	True	27136557683	CUIT			MELI STELLA MARIS
+PARTNER_ROW	3147	True	30710864442	CUIT			MINUTILLO HNOS S.R.L.
+PARTNER_ROW	3148	True	30637769002	CUIT			ROCCA COMBUSTIBLES  S A
+PARTNER_ROW	3149	True	30716625571	CUIT			ESTILO XXI S.R.L.
+PARTNER_ROW	3150	True	30716230119	CUIT			SELCA DISTRIBUIDORA S.R.L.
+PARTNER_ROW	3151	True	33638497129	CUIT			PREBECON SRL
+PARTNER_ROW	3152	True	30717105660	CUIT			IVAN GARCIA FRADUSCO S.R.L.
+PARTNER_ROW	3153	True	27127099745	CUIT			DE LEO ANA MARIA
+PARTNER_ROW	3154	True	20235706297	CUIT			SALAMONE MARCELO ANGEL
+PARTNER_ROW	3155	True	20286587551	CUIT			RITTINER MAURICIO ABEL
+PARTNER_ROW	3156	True	30708973838	CUIT			VENTA MAT S.A.
+PARTNER_ROW	3157	True	30712232206	CUIT			WELSH LUCIANO A. Y HAUF ENRIQUE H. S.H.
+PARTNER_ROW	3158	True	30655186693	CUIT			BOSAN SA
+PARTNER_ROW	3159	True	30707414088	CUIT			LA NUEVA SAN MARTIN S.R.L.
+PARTNER_ROW	3160	True	20248212587	CUIT			FLOTTA MAXIMILIANO EZEQUIEL
+PARTNER_ROW	3161	True	27310894708	CUIT			LANGNER MARIA SOL
+PARTNER_ROW	3162	True	30711321892	CUIT			QUIMICA A.P.M. S.A.
+PARTNER_ROW	3163	True	27388929516	CUIT			CERETTI MADRID STEPHANIE FRANCESCA
+PARTNER_ROW	3164	True	30717656799	CUIT			JUAN MANUEL BAILEZ,ANDRES ANASAL Y MATIAS ELORZ S.R.L
+PARTNER_ROW	3165	True	27221281557	CUIT			CALDENTEY PATRICIA MARIANA
+PARTNER_ROW	3166	True	30707547355	CUIT			EMBUTIDOS RUSSO S.R.L.
+PARTNER_ROW	3167	True	20312239974	CUIT			BEDINI NOELIA ALEJANDRA
+PARTNER_ROW	3168	True	30716648393	CUIT			SHOP FERRETERO S.R.L.
+PARTNER_ROW	3169	True	33717468339	CUIT			PEREZ MARAVIGLIA & HORTON. SH
+PARTNER_ROW	3170	True	27282651918	CUIT			MAGUNA VANESA ANA
+PARTNER_ROW	3171	True	30578036071	CUIT			MIRGOR SA C I F I A
+PARTNER_ROW	3172	True	23214413299	CUIT			MONSALVO MARCELO JAVIER
+PARTNER_ROW	3173	True	20439812444	CUIT			SMOSCHUK IVAN NICOLAS
+PARTNER_ROW	3174	True	30622883615	CUIT			OSCAR CABALERI E HIJO S R L
+PARTNER_ROW	3175	True	30677237119	CUIT			AUTOPISTAS DEL SOL S A
+PARTNER_ROW	3176	True	30715804812	CUIT			CORREDORES VIALES SOCIEDAD ANONIMA
+PARTNER_ROW	3177	True	30663498513	CUIT			GRUPO CONCESIONARIO DEL OESTE SA
+PARTNER_ROW	3178	True	20242353960	CUIT			PROKOPIC JUAN PABLO
+PARTNER_ROW	3179	True	27161387563	CUIT			GIOSSO NANCY LUJAN
+PARTNER_ROW	3180	True	30714867349	CUIT			VTV SUD S.A.
+PARTNER_ROW	3181	True	27255591318	CUIT			BUFFET ANDREA ROMINA
+PARTNER_ROW	3182	True	27354217525	CUIT			ROSALES YANINA SOLEDAD
+PARTNER_ROW	3183	True	27239677490	CUIT			JEREZ MARCELA
+PARTNER_ROW	3184	True	30694617782	CUIT			SYNCROTECH SRL
+PARTNER_ROW	3185	True	30715629409	CUIT			DISTRIBUIDORA EL GRANATE SRL
+PARTNER_ROW	3186	True	20105768193	CUIT			RODRIGUEZ RAUL ANIBAL
+PARTNER_ROW	3187	True	20236087787	CUIT			RUGGIERO LUIS  JOSE
+PARTNER_ROW	3188	True	30715537512	CUIT			ESTACION DE SERVICIO ALCOVER S.R.L
+PARTNER_ROW	3189	True	30712130217	CUIT			LIGUX S.A.
+PARTNER_ROW	3190	True	30712051988	CUIT			TERMINALES TERRESTRES ARGENTINA SA
+PARTNER_ROW	3191	True	30716397250	CUIT			ACEROS YA
+PARTNER_ROW	3192	True	30715094319	CUIT			LA COBACHA INSUMOS S.R.L.
+PARTNER_ROW	3193	True	27231535778	CUIT			VICENTE LOPEZ SILVINA LAURA
+PARTNER_ROW	3194	True	27300188295	CUIT			LOPEZ ANABELLA PATRICIA
+PARTNER_ROW	3195	True	30718473558	CUIT			BAZOKA S. A. S.
+PARTNER_ROW	3196	True	33718902989	CUIT			PLAYDAY
+PARTNER_ROW	3197	True	30718599845	CUIT			EDNA TECH STORE
+PARTNER_ROW	3198	True	30717712370	CUIT			PASQUINI Y LUCA S. R. L.
+PARTNER_ROW	3199	True	30717578372	CUIT			SEPARATORS S. R. L.
+PARTNER_ROW	3200	True	33689340089	CUIT			MADERERA ROSATI S A
+PARTNER_ROW	3201	True	30716614006	CUIT			MHGG S.R.L.
+PARTNER_ROW	3202	True	30666075796	CUIT			CASA BACHETTI  ZANOTTI SA
+PARTNER_ROW	3203	True	30694569257	CUIT			BLEAR INTERNATIONAL S A
+PARTNER_ROW	3204	True	20318300446	CUIT			FLOR JORGE ARIEL
+PARTNER_ROW	3205	True	30643509187	CUIT			BELLONI LUISA BELLONI RICARDO BELLONI FERNANDO SOC DE HECHO
+PARTNER_ROW	3206	True	33710654439	CUIT			SAN ISIDRO DECO S.A.
+PARTNER_ROW	3207	True	30718791851	CUIT			HERES TOOLS S.R.L.
+PARTNER_ROW	3208	True	30592097482	CUIT			ED GAR SOCIEDAD ANONIMA
+PARTNER_ROW	3209	True	20273234552	CUIT			GOMEZ JUAN RODRIGO
+PARTNER_ROW	3210	True	30710662718	CUIT			KALPAT S.A
+PARTNER_ROW	3211	True	30717306194	CUIT			STI DIGITAL S.R.L.
+PARTNER_ROW	3212	True	30712049916	CUIT			HORMIGONERA BERAZATEGUI S.A.
+PARTNER_ROW	3213	True	30708492945	CUIT			SINIS S. A.
+PARTNER_ROW	3214	True	30574876474	CUIT			AUTOPISTAS URBANAS S. A.
+PARTNER_ROW	3215	True	27314123498	CUIT			OGA AGUSTINA
+PARTNER_ROW	3216	True	20358630392	CUIT			IGNAZZI MAXIMILIANO RODRIGO
+PARTNER_ROW	3217	True	27268245427	CUIT			RUIZ MARINA ESPERANZA
+PARTNER_ROW	3218	True	30708482680	CUIT			MIL RUEDAS SRL
+PARTNER_ROW	3219	True	30592845748	CUIT			CETROGAR SA
+PARTNER_ROW	3220	True	30712245634	CUIT			HOGAR Y TECNOLOGIA S. A.
+PARTNER_ROW	3221	True	27263594733	CUIT			PAPAGNO ROMINA GISELLE
+PARTNER_ROW	3222	True	20351239272	CUIT			CHUDNOVSKY MIGUEL
+PARTNER_ROW	3223	True	20169143960	CUIT			IRIBARREN JORGE HECTOR
+PARTNER_ROW	3224	True	27267531779	CUIT			BALCARCE MELISA VERONICA
+PARTNER_ROW	3225	True	33586127549	CUIT			TRANS BAN  S A
+PARTNER_ROW	3226	True	30718406257	CUIT			CASFIA SOLUCIONES S.A.
+PARTNER_ROW	3227	True	30712276548	CUIT			LA KOBRA S.A.
+PARTNER_ROW	3228	True	20239063323	CUIT			NAKAIMA SERGIO ADRIAN
+PARTNER_ROW	3229	True	30708619678	CUIT			SERVIDUAL LUJAN SA
+PARTNER_ROW	3230	True	30715637088	CUIT			CAMINO A CASA SA
+PARTNER_ROW	3231	True	30540122373	CUIT			SUBA S R L
+PARTNER_ROW	3232	True	30711871485	CUIT			STORAGE COMPAT S.A.
+PARTNER_ROW	3233	True	30715137166	CUIT			POLIPEL EMBALAJES S.H. DE PABLO HECTOR TRIPODI Y DANIEL FRAN
+PARTNER_ROW	3234	True	30658022349	CUIT			DA COSTA E HIJOS S A
+PARTNER_ROW	3235	True	27252482984	CUIT			ANDINA SILVA MARCELA ANDREA
+PARTNER_ROW	3236	True	30712323945	CUIT			CARGAS Y ENCOMIENDAS S.R.L.
+PARTNER_ROW	3237	True	30709609064	CUIT			ITAL PAVON S.A.
+PARTNER_ROW	3238	True	30717929590	CUIT			SUSHI GASTRONOMIA HUDSON SRL
+PARTNER_ROW	3239	True	30708402911	CUIT			GAX S.A.
+PARTNER_ROW	3240	True	20163225213	CUIT			BORTOLOTTO HUGO
+PARTNER_ROW	3241	True	27188701391	CUIT			ALACAHAN NADIN FILORISA
+PARTNER_ROW	3242	True	30717470806	CUIT			MOL-BER S.R.L.
+PARTNER_ROW	3243	True	20251715735	CUIT			KUZMUK IVAN EMILIO
+PARTNER_ROW	3244	True	33663592039	CUIT			SERVICIOS AL SUR  SRL
+PARTNER_ROW	3245	True	30678774495	CUIT			OPERADORA DE ESTACIONES DE SERVICIOS SA
+PARTNER_ROW	3246	True	20230299413	CUIT			DAVID MARIO JOAQUIN
+PARTNER_ROW	3247	True	20245491140	CUIT			GIANELLA CARLOS GUILLERMO
+PARTNER_ROW	3248	True	33711487269	CUIT			DELBIAN SEGURIDAD INDUSTRIAL S.R.L.
+PARTNER_ROW	3249	True	30717310906	CUIT			CRYSTAL-ICE  S. R. L.
+PARTNER_ROW	3250	True	33685951539	CUIT			ESTACION  DE SERVICIO SAN JOSE SRL
+PARTNER_ROW	3251	True	30712450408	CUIT			TECNORTH S.A.
+PARTNER_ROW	3252	True	27402513255	CUIT			LAMELZA MELINA
+PARTNER_ROW	3253	True	20388369109	CUIT			ESPOSITO DAMIAN CLAUDIO
+PARTNER_ROW	3254	True	30711252904	CUIT			DENGOM S.A.
+PARTNER_ROW	3255	True	30709877794	CUIT			GEAVAL SRL
+PARTNER_ROW	3256	True	27252414237	CUIT			OLLESCH LUCILA FERNANDA
+PARTNER_ROW	3257	True	23217886139	CUIT			GRILLO SERGIO GUSTAVO
+PARTNER_ROW	3258	True	20281561120	CUIT			PARADELO JUAN PABLO ARTURO
+PARTNER_ROW	3259	True	20048179666	CUIT			NAROSKY SAMUEL
+PARTNER_ROW	3260	True	30710072570	CUIT			ZENTO S. A.
+PARTNER_ROW	3261	True	30717076954	CUIT			NEUMAFLORES S.R.L
+PARTNER_ROW	3262	True	30656017631	CUIT			ASOCIACION ARGENTINA DE CODIFICACION  DE PRODUCTOS COMERCIAL
+PARTNER_ROW	3263	True	20226446258	CUIT			BERNARDO CARLOS DANIEL
+PARTNER_ROW	3264	True	30712155694	CUIT			RODRIGUEZ HERMANOS TRANSPORTES S.A.
+PARTNER_ROW	3265	True	30716620634	CUIT			FIRST LABEL S.R.L.
+PARTNER_ROW	3266	True	30695436498	CUIT			MULTIREP SA
+PARTNER_ROW	3267	True	30712254838	CUIT			CORRAL A. Y CORRAL J.J. SOC.DE HECHO
+PARTNER_ROW	3268	True	30520309450	CUIT			MELINCUE SOCIEDAD DE RESPONSABILIDAD LIMITADA
+PARTNER_ROW	3269	True	30716932245	CUIT			GRUPO MEXX S.R.L
+PARTNER_ROW	3270	True	30699677643	CUIT			EXPRESO EL VASQUITO S A
+PARTNER_ROW	3271	True	30706536325	CUIT			COMPA#IA ARGENTINA DE NEGOCIOS S A
+PARTNER_ROW	3272	True	30628724497	CUIT			HIDROAL  SA
+PARTNER_ROW	3273	True	30677915834	CUIT			SERVICIO SAN JORGE SA
+PARTNER_ROW	3274	True	30597212603	CUIT			ALMIRO S R L
+PARTNER_ROW	3275	True	30707963804	CUIT			BELCOMSUR SA
+PARTNER_ROW	3276	True	20180490044	CUIT			VINAGRE SEBASTIAN
+PARTNER_ROW	3277	True	20464385461	CUIT			CIUCCI PABLO RAMON
+PARTNER_ROW	3278	True	30685299050	CUIT			ELI SOCIEDAD ANONIMA
+PARTNER_ROW	3279	True	30714685224	CUIT			FUSAP S.R.L.
+PARTNER_ROW	3280	True	30562226121	CUIT			FEDAN SOCIEDAD ANONIMA COMERCIAL E INDUSTRIAL E F
+PARTNER_ROW	3281	True	30709487147	CUIT			GRUPO TAM  SRL
+PARTNER_ROW	3282	True	30718129911	CUIT			IRONTECH NUTRITION SRL
+PARTNER_ROW	3283	True	27247530768	CUIT			MENDIOLA GABRIELA PAULA
+PARTNER_ROW	3284	True	27327840830	CUIT			CHATTAH MARIELA GERALDINE
+PARTNER_ROW	3285	True	20422804480	CUIT			SALAZAR ALAN NICOLAS
+PARTNER_ROW	3286	True	20272157066	CUIT			COPPARI JULIAN
+PARTNER_ROW	3287	True	30708493410	CUIT			VIL ELECTRO S.R.L.
+PARTNER_ROW	3288	True	30709546607	CUIT			TBCIN S.A
+PARTNER_ROW	3289	True	20138279228	CUIT			VAISBERG ALBERTO SALVADOR
+PARTNER_ROW	3290	True	20085762649	CUIT			SOUTO HUGO ERNESTO
+PARTNER_ROW	3291	True	30612260490	CUIT			MONTAJES Y CONSTRUCCIONES S A
+PARTNER_ROW	3292	True	30707130004	CUIT			DAROM CONSTRUCCIONES S.A.
+PARTNER_ROW	3293	True	20358370854	CUIT			BALDAN ANDRES NICOLAS
+PARTNER_ROW	3294	True	30715102486	CUIT			SANICAL S.R.L.
+PARTNER_ROW	3295	True	33711293189	CUIT			BANCHERO SANITARIOS SA
+PARTNER_ROW	3296	True	30715837311	CUIT			LA PLATA TRADE S.A.S.
+PARTNER_ROW	3297	True	30717012751	CUIT			ANDRETTA HNOS SRL.
+PARTNER_ROW	3298	True	20182849376	CUIT			BONOMI HERNAN ALBERTO
+PARTNER_ROW	3299	True	30517149698	CUIT			GULARO S A
+PARTNER_ROW	3300	True	30710183747	CUIT			ESTABLECINIENTO FERROTEC S R L
+PARTNER_ROW	3301	True	30718061977	CUIT			ANIAMITO S.R.L
+PARTNER_ROW	3302	True	30718528786	CUIT			MR LED S.R.L.
+PARTNER_ROW	3303	True	20394691381	CUIT			GUAIQUIL PETERSEN GERONIMO NICOLAS
+PARTNER_ROW	3304	True	30714081833	CUIT			BIODATA S.A.
+PARTNER_ROW	3305	True	20329565360	CUIT			LOPEZ VARGAS JUAN EZEQUIEL
+PARTNER_ROW	3306	True	30695056342	CUIT			AVENIDA MAIPU 4199 S C S
+PARTNER_ROW	3307	True	27315768131	CUIT			RANG DENISE
+PARTNER_ROW	3308	True	23289306439	CUIT			ARGUELLO ROBERTO CARLOS
+PARTNER_ROW	3309	True	30715478362	CUIT			RULEMANES ASP S.A
+PARTNER_ROW	3310	True	30717228606	CUIT			ALI TRADING S.R.L
+PARTNER_ROW	3311	True	30708395443	CUIT			SUPERFOTO S R L
+PARTNER_ROW	3312	True	20202703624	CUIT			MASIA FABIAN GUSTAVO
+PARTNER_ROW	3313	True	30676374651	CUIT			FARMACIAS DEL AGUILA S A
+PARTNER_ROW	3314	True	33719216639	CUIT			SANDEV S.A.
+PARTNER_ROW	3315	True	27230087658	CUIT			DE SANTIAGO LILIANA SANDRA
+PARTNER_ROW	3316	True	30708822945	CUIT			AGUILAR  EQUIPAMIENTOS SRL
+PARTNER_ROW	3317	True	30715920642	CUIT			TIENDANEXT S. R. L.
+PARTNER_ROW	3318	True	30714209163	CUIT			DGM MAQUINARIAS S.R.L.
+PARTNER_ROW	3319	True	20260161173	CUIT			MUSUMECI MAURO RODRIGO
+PARTNER_ROW	3320	True	30682639489	CUIT			TENACTA S. A.
+PARTNER_ROW	3321	True	30707219609	CUIT			PRUNA  INVERSIONES  S.A.
+PARTNER_ROW	3322	True	30537556745	CUIT			LA PANAMERICANA S.C.A.
+PARTNER_ROW	3323	True	33709344809	CUIT			ALBERDI 2299 SRL
+PARTNER_ROW	3324	True	20315310319	CUIT			DI BERNARDO BELOU AGUSTIN MAURO
+PARTNER_ROW	3325	True	20316399909	CUIT			LICROPANI LUCAS IVAN
+PARTNER_ROW	3326	True	20174354260	CUIT			COSTANTINO FABIAN LUIS
+PARTNER_ROW	3327	True	30707876383	CUIT			SUPERMERCADOS ALSINA S.A.
+PARTNER_ROW	3328	True	24267345240	CUIT			DACURSO FERNANDO JAVIER
+PARTNER_ROW	3329	True	30605398819	CUIT			LADRISUR SA
+PARTNER_ROW	3330	True	30717179036	CUIT			DEPOSITO COPETONAS SAS
+PARTNER_ROW	3331	True	30693253353	CUIT			BUENOS AIRES PETROLEO
+PARTNER_ROW	3332	True	30717578844	CUIT			HIDRONOVA S.R.L.
+PARTNER_ROW	3333	True	23398782429	CUIT			CACERES LUCIANO MATIAS
+PARTNER_ROW	3334	True	27126422607	CUIT			FERREYRA SILVIA MABEL
+PARTNER_ROW	3335	True	30539121940	CUIT			MOTO DELTA SOCIEDAD COLECTIVA
+PARTNER_ROW	3336	True	23384978894	CUIT			OLIVERO CLAUDIA MAILEN
+PARTNER_ROW	3337	True	30712510575	CUIT			ANTRAX MOTOS S.R.L.
+PARTNER_ROW	3338	True	30715765930	CUIT			SMARTTECH GROUP S.R.L.
+PARTNER_ROW	3339	True	30621558982	CUIT			NOVA INFORMATICA S A
+PARTNER_ROW	3340	True	23341156564	CUIT			CEBERIO MARIA ROSA
+PARTNER_ROW	3341	True	20341013691	CUIT			RAIMONDI FACUNDO ALBERTO
+PARTNER_ROW	3342	True	27319701813	CUIT			PRODUCTOS LEONE
+PARTNER_ROW	3343	True	27318224914	CUIT			BUSCEMA VERONICA GABRIELA
+PARTNER_ROW	3344	True	20265681051	CUIT			LUPERCIO MARTIN DARIO
+PARTNER_ROW	3345	True	20300091580	CUIT			ANGULO CLAUDIO SEBASTIAN
+PARTNER_ROW	3346	True	27277693815	CUIT			BRUNETTI MARIANA CECILIA
+PARTNER_ROW	3347	True	20228664767	CUIT			DE VASCONCELOS GUILLERMO ANDRES
+PARTNER_ROW	3348	True	27272259319	CUIT			BUZZONE NATALIA ROMINA
+PARTNER_ROW	3349	True	30717018156	CUIT			PERFORMANCE FUELS S.R.L.
+PARTNER_ROW	3350	True	30716742594	CUIT			RIALTO CAFFE SRL
+PARTNER_ROW	3351	True	30715819186	CUIT			LOS MURSIS S.A.S
+PARTNER_ROW	3352	True	27220834781	CUIT			GRIJ ANALIA VERONICA
+PARTNER_ROW	3353	True	30711129010	CUIT			WARNES  TELAS  SA
+PARTNER_ROW	3354	True	30694193958	CUIT			PA MA DEI SOCIEDAD EN COMANDITA SIMPLE
+PARTNER_ROW	3355	True	30714440183	CUIT			INDUSTRIAS FERNANDEZ GARRIDO SA
+PARTNER_ROW	3356	True	30718321987	CUIT			TM REPRESENTACIONES SRL
+PARTNER_ROW	3357	True	30716160889	CUIT			COMERCIALIZADORA DE BEBIDAS S.R.L.
+PARTNER_ROW	3358	True	20209837596	CUIT			VENTOSO PABLO ALBERTO
+PARTNER_ROW	3359	True	30715914154	CUIT			HUEVOS AL PLATO SRL
+PARTNER_ROW	3360	True	30718456270	CUIT			BAIREX JAF MARKET S. A.
+PARTNER_ROW	3361	True	20283646336	CUIT			PEREZ VICTOR DAMIAN
+PARTNER_ROW	3362	True	27345214580	CUIT			LABOURDETTE MARIA AGUSTINA
+PARTNER_ROW	3363	True	30710573308	CUIT			CAMARA  DE GRABADORES DE AUTOPARTES DE VEHICULOS AUTOMOTORES
+PARTNER_ROW	3364	True	30500010084	CUIT			BANCO MACRO SOCIEDAD ANONIMA
+PARTNER_ROW	3365	True	30607464363	CUIT			ASOCIACION ARGENTINA DE MICROBIOLOGIA A.A.M.
+PARTNER_ROW	3366	True	30682890610	CUIT			GONZALEZ FERNANDO JOSE Y ESPERIDIONI    LEONARDO MARTIN SH
+PARTNER_ROW	3367	True	30676553629	CUIT			CAROLAI SA
+PARTNER_ROW	3368	True	30500003193	CUIT			BANCO BBVA ARGENTINA S.A.
+PARTNER_ROW	3369	True	30714928577	CUIT			SIMPLEX VILI S. A.
+PARTNER_ROW	3370	True	27330173268	CUIT			TORRECUADRADA MARIA AGUSTINA
+PARTNER_ROW	3371	True	30718675282	CUIT			CASA SANTACRUZ 931 S.R.L.
+PARTNER_ROW	3372	True	27277025782	CUIT			GOMEZ VIRGILIA JIMENA
+PARTNER_ROW	3373	True	27266131238	CUIT			GONZALEZ YESICA DANIELA
+PARTNER_ROW	3374	True	30716822687	CUIT			NEWSAN MALL S.A.U.
+PARTNER_ROW	3375	True	30716026988	CUIT			METALMARK S.A.
+PARTNER_ROW	3376	True	20143939740	CUIT			BERASALUCE JOSE IGNACIO
+PARTNER_ROW	3377	True	30628455518	CUIT			NOSIS LABORATORIO DE INVESTIGACION Y DESARROLLO S A
+PARTNER_ROW	3378	True	30719185769	CUIT			DH CARGAS SRL
+PARTNER_ROW	3379	True	30717284603	CUIT			MAXDENTAL
+PARTNER_ROW	3380	True	30708166673	CUIT			SUMINISTROS WHITE S.A.
+PARTNER_ROW	3381	True	30664985469	CUIT			LEVEAL S A
+PARTNER_ROW	3382	True	30714149608	CUIT			BERSAMP S.A.
+PARTNER_ROW	3383	True	30712370978	CUIT			THE WHY FACTORY S. A.
+PARTNER_ROW	3384	True	30684693847	CUIT			CALAMANTE HORACIO RAMON Y CALAMANTE NORBERTO GERMAN
+PARTNER_ROW	3385	True	30622926470	CUIT			DI PLEG SRL
+PARTNER_ROW	3386	True	30717811239	CUIT			MARMOLERIA GARCIA S.R.L.
+PARTNER_ROW	3387	True	30704960995	CUIT			BANCO DE SERVICIOS Y TRANSACCIONES S. A. U.
+PARTNER_ROW	3388	True	23281788639	CUIT			FERNANDEZ FABIAN MAXIMILIANO
+PARTNER_ROW	3389	True	30715999753	CUIT			GST CAPITAL S. A.
+PARTNER_ROW	3390	True	30710058969	CUIT			SAN MARTIN EMPRENDIMIENTOS COMERCIALES S.R.L.
+PARTNER_ROW	3391	True	20419529088	CUIT			ALDECOA JOAQUIN
+PARTNER_ROW	3392	True	30707215689	CUIT			NUEVA CHEVALLIER S.A.
+PARTNER_ROW	3393	True	30707770305	CUIT			HOUSE HOTELERIA S. A.
+PARTNER_ROW	3394	True	33717287989	CUIT			BARRAJUARA MDQ S. A.
+PARTNER_ROW	3395	True	30711391246	CUIT			COTUCION S A
+PARTNER_ROW	3396	True	33714563799	CUIT			MAICRAF S. R. L.
+PARTNER_ROW	3397	True	30718008189	CUIT			ORTHOEA SRL
+PARTNER_ROW	3398	True	20190764193	CUIT			MARASCA BORGES RAUL LEONARDO
+PARTNER_ROW	3399	True	20292504455	CUIT			GARCIA FERNANDO DAVID
+PARTNER_ROW	3400	True	20361723490	CUIT			SINOPOLI GUIDO ARIEL
+PARTNER_ROW	3401	True	20128653075	CUIT			LOPEZ JOSE IGNACIO
+PARTNER_ROW	3402	True	23319825959	CUIT			CABRERA GAGICH CARLOS AUGUSTO
+PARTNER_ROW	3403	True	30646717473	CUIT			ESTACION DE SERVICIO GOLDEN CAR S A
+PARTNER_ROW	3404	True	33715317619	CUIT			ADRIAN OSCAR MARQUES DOS SANTOS- DAVID JESUS MARQUES DOS SAN
+PARTNER_ROW	3405	True	30717118029	CUIT			ALIMENTOS DE PRIMERA S.A.
+PARTNER_ROW	3406	True	30687328171	CUIT			ITALIAN S R L
+PARTNER_ROW	3407	True	30707295275	CUIT			ESTACION DE SERVICIO LASCANO 2000  S A
+PARTNER_ROW	3408	True	30717551245	CUIT			LA SALMANTINA S. R. L.
+PARTNER_ROW	3409	True	30710894414	CUIT			HIPOLITO CAFE S.R.L.
+PARTNER_ROW	3410	True	30516773940	CUIT			COLON S R L
+PARTNER_ROW	3411	True	30717232964	CUIT			GROWNIC S.R.L
+PARTNER_ROW	3412	True	30710464304	CUIT	IVA Responsable Inscripto	PARARE	PARARED S.A.
+PARTNER_ROW	3413	True	30708938072	CUIT	IVA Sujeto Exento	ASOC15	ASOCIACION MUTUAL NEUQUINA DE LA UNION TRANVIARIA AUTOMOTOR
+PARTNER_ROW	3414	True	30719147190	CUIT	IVA Responsable Inscripto	LABO57	LAB. DE LOS DRES GUTIERREZ Y CONCORDIA S. CAP I SECC
+PARTNER_ROW	3415	True	30717387801	CUIT	IVA Responsable Inscripto	LABO58	GENIX CLINIC SA
+PARTNER_ROW	3416	True	27200039438	CUIT	IVA Responsable Inscripto	LABO59	VALIANI LILIANA EDITH
+PARTNER_ROW	3417	True	30719514339	CUIT	IVA Responsable Inscripto	LABO60	BIO GAMMA LAB S. R. L.
+PARTNER_ROW	3418	True	33636857039	CUIT	IVA Responsable Inscripto	CLIN40	CLINICA COLON S R L
+PARTNER_ROW	3431	True		VAT			Matías (Gerente General)
+PARTNER_ROW	3432	True		VAT			Diego (Gerente Operativo)
+PARTNER_ROW	3433	True		VAT			Salvador (Gerente Comercial)
+PARTNER_ROW	3434	True		VAT			Iván (Analista Comercial Sr)
+PARTNER_ROW	3435	True		VAT			Matías F. (Analista Comercial Jr)
+PARTNER_ROW	3436	True		VAT			Nancy (Jefa Administrativa)
+PARTNER_ROW	3437	True		VAT			Nicolás
+PARTNER_ROW	3438	True		VAT			Agustín
+PARTNER_ROW	3439	True		VAT			Pedro
+PARTNER_ROW	3440	True		VAT			Alejandra
+PARTNER_ROW	3441	True		VAT			Lorena
+PARTNER_ROW	3442	True		VAT			Gustavo
+PARTNER_ROW	3448	True		VAT			Tupac Ortega (vendedor)
+PARTNER_ROW	3449	True		VAT			Adrian Noguez (vendedor)
+PARTNER_ROW	3450	True		VAT			Laura Mattina (vendedor)
+PARTNER_ROW	3451	True		VAT			Claudio Angulo (vendedor)
+PARTNER_ROW	3452	True		VAT			Guido Sinopoli (vendedor)
+PARTNER_ROW	3456	True		VAT	IVA Responsable Inscripto	LABO61	GRAMON MILLET S.A.
+PARTNER_ROW	3457	True		VAT	IVA Responsable Inscripto	LABO62	ADROGUE IMAGENES S.R.L.
+PARTNER_ROW	3458	True		VAT	IVA Responsable Inscripto	ALFR00	ALFREDO C. GUTIERREZ
+
+--- Saldo contable actual en cuentas receivable / payable (moves posted) --------------------------
+BAL_ACC	id=1115	1.1.3.01.010 Sales receivables	lines=1190	debit=2862169108.80	credit=98315324.64	balance=2763853784.16	residual=2763853784.16
+BAL_ACC	id=1211	2.1.1.01.010 Suppliers	lines=112	debit=5267293.75	credit=536945322.58	balance=-531678028.83	residual=-531678028.83
