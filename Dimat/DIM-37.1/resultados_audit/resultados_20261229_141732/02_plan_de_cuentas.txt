@@ -1,0 +1,491 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - PLAN DE CUENTAS
+====================================================================================================
+
+--- Plan de cuentas: DROGUERIA DIMAT SA (id=1) ----------------------------------------------------
+Total cuentas: 482
+CODE             ID     TYPE                   RECON  ACT    NAME
+1.1.1.01.001     1413   asset_cash             False  True   Cash
+1.1.1.01.002     1414   asset_cash             False  True   Third Party Checks
+1.1.1.01.003     1415   asset_cash             False  True   Rejected Third Party Checks
+1.1.1.01.01      1425   asset_cash             False  True   Caja Administracion
+1.1.1.01.04      1426   asset_cash             False  True   Valores a depositar
+1.1.1.02.001     1412   asset_cash             False  True   Bank
+1.1.1.02.002     1417   asset_current          False  True   Bank Suspense Account
+1.1.1.02.003     1409   asset_current          True   True   Outstanding Receipts
+1.1.1.02.004     1410   asset_current          True   True   Outstanding Payments
+1.1.1.02.005     1423   asset_current          True   True   Outstanding Receipts
+1.1.1.02.006     1424   asset_current          True   True   Outstanding Payments
+1.1.1.02.007     1582   asset_cash             False  True   Banco (copia)
+1.1.1.02.008     1583   asset_cash             False  True   Banco Galicia C.C N°975016330409 (copia)
+1.1.1.02.009     1584   asset_cash             False  True   Banco Galicia C.C N°001071690406 (copia)
+1.1.1.02.01      1427   asset_cash             False  True   Banco Galicia Cta.Cte
+1.1.1.02.010     1111   asset_cash             False  True   Third Party Checks
+1.1.1.02.011     1585   asset_cash             False  True   Banco Macro C.C N°494909588770505 (copia)
+1.1.1.02.012     1586   asset_cash             False  True   Banco Macro C.C N°494909588770505 (copia)
+1.1.1.02.013     1587   asset_cash             False  True   Banco Macro C.C N°394903929687100 (copia)
+1.1.1.02.014     1588   asset_cash             False  True   Banco Macro C.C U$S N°294909588770491 (copia)
+1.1.1.02.015     1589   asset_cash             False  True   Banco Credicoop C.C N°1910540066568 (copia)
+1.1.1.02.016     1590   asset_cash             False  True   Banco BBVA C.C N°1960065573 (copia)
+1.1.1.02.02      1428   asset_cash             False  True   Banco Crediccop
+1.1.1.02.020     1112   asset_current          False  True   Rejected Third Party Checks
+1.1.1.02.03      1429   asset_cash             False  True   Banco de la Nación Argentina
+1.1.1.02.04      1430   asset_cash             False  True   Banco Santander
+1.1.1.02.05      1431   asset_cash             False  True   Banco Ciudad
+1.1.1.02.06      1432   asset_cash             False  True   Banco Macro
+1.1.1.02.07      1433   asset_cash             False  True   Banco de la Provincia de Buenos Aires
+1.1.1.02.08      1434   asset_cash             False  True   Banco BBVA
+1.1.1.02.09      1435   asset_cash             False  True   Billetera Virtual
+1.1.1.03.01      1436   asset_cash             False  True   Dolares
+1.1.2.00.001     1437   asset_cash             False  True   Plazo Fijo
+1.1.2.01.010     1113   asset_current          False  True   Mutual fund
+1.1.2.01.020     1114   asset_current          False  True   Fixed term
+1.1.3.01.00      1438   asset_receivable       True   True   Deudores por Ventas
+1.1.3.01.010     1115   asset_receivable       True   True   Sales receivables
+1.1.3.01.020     1116   asset_receivable       True   True   Sales receivables (PoS)
+1.1.3.02.00      1439   asset_receivable       True   True   Deudores en Gestion Judicial
+1.1.3.03.00      1440   asset_receivable       True   True   Compensación
+1.1.4.01.01      1441   asset_current          False  True   GCIAS- Retenciones a Favor
+1.1.4.01.010     1117   asset_current          False  True   Ret/Perception Municipal Tax
+1.1.4.01.02      1442   asset_current          False  True   GCIAS- Anticipos
+1.1.4.01.020     1118   asset_current          False  True   Balance in favor Municipal Tax
+1.1.4.01.03      1443   asset_current          False  True   Ganancia Minima Presunta - Anticipos
+1.1.4.01.04      1444   asset_current          False  True   IVA - Créditos Fiscales
+1.1.4.01.05      1445   asset_current          False  True   IVA - Retenciones a Favor
+1.1.4.01.06      1446   asset_current          False  True   IVA - Percepciones a Favor
+1.1.4.01.07      1447   asset_current          False  True   IVA - Saldo DDJJ Tecnico
+1.1.4.01.08      1448   asset_current          False  True   IVA - Saldo DDJJ Libre Disponiblidad
+1.1.4.01.09      1449   asset_current          False  True   IIBB - Retenciones a Favor
+1.1.4.01.10      1450   asset_current          False  True   IIBB - Percepciones a Favor
+1.1.4.01.11      1451   asset_current          False  True   IIBB - Saldo a Favor
+1.1.4.01.12      1452   asset_current          False  True   SUSS Retenciones a Favor
+1.1.4.01.13      1453   asset_current          False  True   Anticipo de Impuestos
+1.1.4.01.14      1454   asset_current          False  True   Otros Creditos
+1.1.4.01.15      1455   asset_current          False  True   Impuesto Ley 25413
+1.1.4.01.16      1456   asset_current          False  True   SIRCREB
+1.1.4.01.17      1457   asset_current          False  True   IG Saldo a Favor
+1.1.4.01.19      1458   asset_current          False  True   Percepción Rio Negro
+1.1.4.01.20      1459   asset_current          False  True   Percepción Santa Fe
+1.1.4.01.21      1460   asset_current          False  True   Retencion tasa municipal Est. Echeverria.
+1.1.4.02.01      1461   asset_current          False  True   Adelantos al Personal
+1.1.4.02.010     1119   asset_current          False  True   Balance in favor IIBB CABA
+1.1.4.02.02      1462   asset_current          False  True   Prestamos al Personal
+1.1.4.02.020     1120   asset_current          False  True   IIBB CABA withholding incurred
+1.1.4.02.030     1121   asset_current          False  True   Perception of IIBB CABA incurred
+1.1.4.02.040     1122   asset_current          False  True   Balance in favor IIBB Buenos Aires
+1.1.4.02.050     1123   asset_current          False  True   IIBB Buenos Aires withholding tax incurred
+1.1.4.02.060     1124   asset_current          False  True   Perception IIBB Buenos Aires incurred
+1.1.4.02.070     1125   asset_current          False  True   Balance in favor IIBB Catamarca
+1.1.4.02.080     1126   asset_current          False  True   IIBB withholding Catamarca incurred
+1.1.4.02.090     1127   asset_current          False  True   Perception IIBB Catamarca incurred
+1.1.4.02.100     1128   asset_current          False  True   Balance in favor IIBB Córdoba
+1.1.4.02.110     1129   asset_current          False  True   IIBB Córdoba withholding tax incurred
+1.1.4.02.120     1130   asset_current          False  True   Perception IIBB Córdoba incurred
+1.1.4.02.130     1131   asset_current          False  True   Balance in favor IIBB Corrientes
+1.1.4.02.140     1132   asset_current          False  True   IIBB Corrientes withholding incurred
+1.1.4.02.150     1133   asset_current          False  True   Perception IIBB Corrientes incurred
+1.1.4.02.160     1134   asset_current          False  True   Balance in favor IIBB Entre Ríos
+1.1.4.02.170     1135   asset_current          False  True   IIBB withholding Entre Ríos incurred
+1.1.4.02.180     1136   asset_current          False  True   Perception IIBB Entre Ríos incurred
+1.1.4.02.190     1137   asset_current          False  True   Balance in favor IIBB Jujuy
+1.1.4.02.200     1138   asset_current          False  True   IIBB Jujuy withholding incurred
+1.1.4.02.210     1139   asset_current          False  True   Perception IIBB Jujuy incurred
+1.1.4.02.220     1140   asset_current          False  True   Balance in favor IIBB Mendoza
+1.1.4.02.230     1141   asset_current          False  True   IIBB Mendoza withholding incurred
+1.1.4.02.240     1142   asset_current          False  True   Perception IIBB Mendoza incurred
+1.1.4.02.250     1143   asset_current          False  True   Balance in favor IIBB La Rioja
+1.1.4.02.260     1144   asset_current          False  True   IIBB withholding La Rioja incurred
+1.1.4.02.270     1145   asset_current          False  True   Perception IIBB La Rioja incurred
+1.1.4.02.280     1146   asset_current          False  True   Balance in favor IIBB Salta
+1.1.4.02.290     1147   asset_current          False  True   IIBB withholding IIBB Salta incurred
+1.1.4.02.300     1148   asset_current          False  True   Perception IIBB Salta incurred
+1.1.4.02.310     1149   asset_current          False  True   Balance in favor IIBB San Juan
+1.1.4.02.320     1150   asset_current          False  True   IIBB withholding San Juan incurred
+1.1.4.02.330     1151   asset_current          False  True   Perception IIBB San Juan incurred
+1.1.4.02.340     1152   asset_current          False  True   Balance in favor IIBB San Luis
+1.1.4.02.350     1153   asset_current          False  True   IIBB withholding San Luis incurred
+1.1.4.02.360     1154   asset_current          False  True   Perception IIBB San Luis incurred
+1.1.4.02.370     1155   asset_current          False  True   Balance in favor IIBB Santa Fe
+1.1.4.02.380     1156   asset_current          False  True   Withholding IIBB Santa Fe incurred
+1.1.4.02.390     1157   asset_current          False  True   Perception IIBB Santa Fe incurred
+1.1.4.02.400     1158   asset_current          False  True   Balance in favor IIBB Santiago del Estero
+1.1.4.02.410     1159   asset_current          False  True   IIBB Santiago del Estero withholding incurred
+1.1.4.02.420     1160   asset_current          False  True   Perception IIBB Santiago del Estero incurred
+1.1.4.02.430     1161   asset_current          False  True   Balance in favor IIBB Tucumán
+1.1.4.02.440     1162   asset_current          False  True   IIBB withholding Tucumán incurred
+1.1.4.02.450     1163   asset_current          False  True   Perception IIBB Tucumán incurred
+1.1.4.02.460     1164   asset_current          False  True   Balance in favor IIBB Chaco
+1.1.4.02.470     1165   asset_current          False  True   IIBB Chaco withholding incurred
+1.1.4.02.480     1166   asset_current          False  True   Perception IIBB Chaco incurred
+1.1.4.02.490     1167   asset_current          False  True   Balance in favor IIBB Chubut
+1.1.4.02.500     1168   asset_current          False  True   IIBB Chubut withholding incurred
+1.1.4.02.510     1169   asset_current          False  True   Perception IIBB Chubut incurred
+1.1.4.02.520     1170   asset_current          False  True   Balance in favor IIBB Formosa
+1.1.4.02.530     1171   asset_current          False  True   IIBB Formosa withholding incurred
+1.1.4.02.540     1172   asset_current          False  True   Perception IIBB Formosa incurred
+1.1.4.02.550     1173   asset_current          False  True   Balance in favor IIBB Misiones
+1.1.4.02.560     1174   asset_current          False  True   IIBB Misiones withholding incurred
+1.1.4.02.570     1175   asset_current          False  True   Perception of IIBB Misiones incurred
+1.1.4.02.580     1176   asset_current          False  True   Balance in favor IIBB Neuquén
+1.1.4.02.590     1177   asset_current          False  True   IIBB withholding Neuquén incurred
+1.1.4.02.600     1178   asset_current          False  True   Perception IIBB Neuquén incurred
+1.1.4.02.610     1179   asset_current          False  True   Balance in favor IIBB La Pampa
+1.1.4.02.620     1180   asset_current          False  True   IIBB withholding La Pampa incurred
+1.1.4.02.630     1181   asset_current          False  True   Perception of IIBB La Pampa incurred
+1.1.4.02.640     1182   asset_current          False  True   Balance in favor IIBB Río Negro
+1.1.4.02.650     1183   asset_current          False  True   IIBB withholding Rio Negro incurred
+1.1.4.02.660     1184   asset_current          False  True   Perception of IIBB Río Negro incurred
+1.1.4.02.670     1185   asset_current          False  True   Balance in favor IIBB Santa Cruz
+1.1.4.02.680     1186   asset_current          False  True   IIBB withholding Santa Cruz incurred
+1.1.4.02.690     1187   asset_current          False  True   Perception IIBB Santa Cruz incurred
+1.1.4.02.700     1188   asset_current          False  True   Balance in favor IIBB Tierra del Fuego
+1.1.4.02.710     1189   asset_current          False  True   IIBB withholding Tierra del Fuego incurred
+1.1.4.02.720     1190   asset_current          False  True   Perception IIBB Tierra del Fuego incurred
+1.1.4.02.730     1191   asset_current          False  True   SIRCREB
+1.1.4.03.01      1463   asset_current          False  True   Accionistas
+1.1.4.03.010     1192   asset_current          False  True   Balance in favor SUSS
+1.1.4.03.02      1464   asset_current          False  True   Honorarios Directores
+1.1.4.03.020     1193   asset_current          False  True   SUSS Withholding incurred
+1.1.4.03.04      1465   asset_current          False  True   Cta Cte Directores
+1.1.4.04.010     1401   asset_current          False  True   VAT tax credit
+1.1.4.04.020     1402   asset_current          False  True   Perception VAT incurred
+1.1.4.04.030     1403   asset_current          False  True   VAT withholding incurred
+1.1.4.04.040     1404   asset_receivable       True   True   VAT Technical balance
+1.1.4.04.050     1405   asset_current          False  True   VAT Unrestricted balance
+1.1.4.05.010     1338   asset_current          False  True   Earnings advance
+1.1.4.05.020     1339   asset_current          False  True   Perceptions of Earnings incurred
+1.1.4.05.030     1340   asset_current          False  True   Withholdings of Profits incurred
+1.1.4.05.040     1341   asset_current          False  True   Profit balance
+1.1.4.05.050     1194   asset_current          False  True   Tax on Computable Debits
+1.1.5.01.00      1466   asset_current          False  True   Mercaderías
+1.1.5.01.010     1195   asset_receivable       True   True   Sundry Accounts Receivable
+1.1.6.01.00      1467   asset_current          False  True   Rodados
+1.1.6.01.01      1468   asset_current          False  True   Inversiones
+1.1.6.01.010     1196   asset_current          False  True   Raw Materials
+1.1.6.01.02      1469   asset_current          False  True   Inmuebles
+1.1.6.01.020     1197   asset_current          False  True   Products in process
+1.1.6.01.03      1470   asset_current          False  True   Mejoras Inmueble
+1.1.6.01.030     1198   asset_current          False  True   Finished products
+1.1.6.01.04      1471   asset_current          False  True   Equipos de computacion
+1.1.6.01.040     1199   asset_current          False  True   Resale merchandise
+1.1.6.01.05      1472   asset_current          False  True   Muebles y Utiles
+1.1.6.01.050     1200   asset_current          False  True   Advances to Suppliers
+1.1.6.02.05      1473   asset_current          False  True   AMORTIZACION ACUMULADA MUEBLES Y UTILES
+1.1.6.02.06      1474   asset_current          False  True   Amortización Acumulada equipos de computaciónn
+1.2.0.40.101     1475   asset_current          False  True   Adelanto Inmuebles
+1.2.0.40.11      1476   asset_current          False  True   Obras en curso
+1.2.1.01.010     1201   asset_fixed            False  True   Facilities
+1.2.1.01.020     1202   asset_fixed            False  True   Accumulated depreciation of facilities
+1.2.1.02.010     1203   asset_fixed            False  True   Machinery and equipment
+1.2.1.02.020     1204   asset_fixed            False  True   Accumulated depreciation of machinery and equipment
+1.2.1.03.010     1205   asset_fixed            False  True   Furniture and fixtures
+1.2.1.03.020     1206   asset_fixed            False  True   Accumulated depreciation furniture and fixtures
+1.2.1.04.010     1207   asset_fixed            False  True   Vehicules
+1.2.1.04.020     1208   asset_fixed            False  True   Accumulated depreciation on wheeled vehicles
+1.2.2.01.010     1209   asset_fixed            False  True   Trademark rights
+1.2.2.01.020     1210   asset_fixed            False  True   Accumulated amortization Trademark rights
+2.1.1.01.00      1477   liability_current      False  True   Proveedores
+2.1.1.01.01      1478   liability_current      False  True   Acreedores Varios
+2.1.1.01.010     1211   liability_payable      True   True   Suppliers
+2.1.1.01.02      1479   liability_current      False  True   Obligaciones a Pagar
+2.1.1.01.020     1212   liability_current      True   True   Deferred checks payable
+2.1.1.01.030     1213   liability_current      False  True   Rejected Checks
+2.1.1.01.040     1214   liability_current      False  True   Customer advances
+2.1.1.01.050     1215   liability_payable      True   True   Rent to be paid
+2.1.2.01.01      1480   liability_current      False  True   Banco Galicia Cheque Dif.
+2.1.2.01.010     1216   liability_current      False  True   Interest payable
+2.1.2.01.02      1481   liability_current      False  True   Préstamo Galicia
+2.1.2.01.020     1217   liability_current      False  True   Overdraft Bank xxxxx
+2.1.2.01.03      1482   liability_current      False  True   Prestamo Banco Credicoop
+2.1.2.01.030     1218   liability_current      False  True   Other documented debts
+2.1.2.01.04      1483   liability_current      False  True   PRESTAMO BBVA
+2.1.2.01.040     1219   liability_non_current  False  True   Loan Bank xxxxx
+2.1.2.01.05      1484   liability_current      False  True   LEASING BBVA
+2.1.2.01.050     1220   liability_payable      True   True   Other accounts payable
+2.1.2.02.01      1485   liability_current      False  True   Tarjeta de credito corporativas
+2.1.2.03.01      1486   liability_current      False  True   Préstamo Santander
+2.1.2.03.02      1487   liability_current      False  True   Deudas Bancarias
+2.1.3.01.01      1488   liability_current      False  True   GCIAS - Saldo DDJJ a Pagar
+2.1.3.01.010     1221   liability_payable      True   True   Municipal tax payable
+2.1.3.01.02      1489   liability_current      False  True   GCIAS - SICORE a Depositar
+2.1.3.01.020     1222   liability_payable      True   True   Plan Municipal Tax to be paid
+2.1.3.02.01      1490   liability_current      False  True   GM Presunta - Saldo DDJJ a Pagar
+2.1.3.02.010     1223   liability_payable      True   True   IIBB a pagar
+2.1.3.02.020     1342   liability_payable      True   True   SICORE to be paid
+2.1.3.02.030     1343   liability_current      False  True   IIBB CABA withholding applied
+2.1.3.02.040     1344   liability_current      False  True   Perception of IIBB CABA applied
+2.1.3.02.050     1345   liability_current      False  True   IIBB ARBA withholding applied
+2.1.3.02.060     1346   liability_current      False  True   Perception IIBB ARBA applied
+2.1.3.02.070     1347   liability_current      False  True   IIBB withholding Catamarca applied
+2.1.3.02.080     1348   liability_current      False  True   Perception IIBB Catamarca applied
+2.1.3.02.090     1349   liability_current      False  True   IIBB Córdoba withholding applied
+2.1.3.02.100     1350   liability_current      False  True   Perception IIBB Córdoba applied
+2.1.3.02.110     1351   liability_current      False  True   IIBB Corrientes withholding applied
+2.1.3.02.120     1352   liability_current      False  True   Perception of IIBB Corrientes applied
+2.1.3.02.130     1353   liability_current      False  True   IIBB withholding Entre Río applied
+2.1.3.02.140     1354   liability_current      False  True   Perception of IIBB Entre Río applied
+2.1.3.02.150     1355   liability_current      False  True   IIBB Jujuy withholding applied
+2.1.3.02.160     1356   liability_current      False  True   Perception IIBB Jujuy applied
+2.1.3.02.170     1357   liability_current      False  True   IIBB Mendoza withholding applied
+2.1.3.02.180     1358   liability_current      False  True   Perception IIBB Mendoza applied
+2.1.3.02.190     1359   liability_current      False  True   IIBB withholding La Rioja applied
+2.1.3.02.200     1360   liability_current      False  True   Perception IIBB La Rioja applied
+2.1.3.02.210     1361   liability_current      False  True   IIBB withholding IIBB Salta applied
+2.1.3.02.220     1362   liability_current      False  True   Perception IIBB Salta applied
+2.1.3.02.230     1363   liability_current      False  True   IIBB withholding San Juan applied
+2.1.3.02.240     1364   liability_current      False  True   Perception IIBB San Juan applied
+2.1.3.02.250     1365   liability_current      False  True   IIBB withholding San Luis applied
+2.1.3.02.260     1366   liability_current      False  True   Perception IIBB San Luis applied
+2.1.3.02.270     1367   liability_current      False  True   Withholding IIBB Santa Fe applied
+2.1.3.02.280     1368   liability_current      False  True   Perception IIBB Santa Fe applied
+2.1.3.02.290     1369   liability_current      False  True   IIBB Santiago del Estero withholding applied
+2.1.3.02.300     1370   liability_current      False  True   Perception IIBB Santiago del Estero applied
+2.1.3.02.310     1371   liability_current      False  True   IIBB withholding Tucumán applied
+2.1.3.02.320     1372   liability_current      False  True   Perception IIBB Tucumán applied
+2.1.3.02.330     1373   liability_current      False  True   IIBB Chaco withholding applied
+2.1.3.02.340     1374   liability_current      False  True   Perception IIBB Chaco applied
+2.1.3.02.350     1375   liability_current      False  True   IIBB Chubut withholding applied
+2.1.3.02.360     1376   liability_current      False  True   Perception IIBB Chubut applied
+2.1.3.02.370     1377   liability_current      False  True   IIBB Formosa withholding applied
+2.1.3.02.380     1378   liability_current      False  True   Perception IIBB Formosa applied
+2.1.3.02.390     1379   liability_current      False  True   IIBB Misiones withholding applied
+2.1.3.02.400     1380   liability_current      False  True   Perception IIBB Misiones applied
+2.1.3.02.410     1381   liability_current      False  True   IIBB withholding Neuquén applied
+2.1.3.02.420     1382   liability_current      False  True   Perception IIBB Neuquén applied
+2.1.3.02.430     1383   liability_current      False  True   IIBB withholding La Pampa applied
+2.1.3.02.440     1384   liability_current      False  True   Perception of IIBB La Pampa applied
+2.1.3.02.450     1385   liability_current      False  True   IIBB withholding Rio Negro applied
+2.1.3.02.460     1386   liability_current      False  True   Perception IIBB Río Negro applied
+2.1.3.02.470     1387   liability_current      False  True   IIBB withholding Santa Cruz applied
+2.1.3.02.480     1388   liability_current      False  True   Perception IIBB Santa Cruz applied
+2.1.3.02.490     1389   liability_current      False  True   IIBB withholding Tierra del Fuego applied
+2.1.3.02.500     1390   liability_current      False  True   Perception IIBB Tierra del Fuego applied
+2.1.3.02.510     1391   liability_payable      True   True   Withholding/Perception IIBB to be paid
+2.1.3.02.520     1224   liability_payable      True   True   IIBB plan to be paid
+2.1.3.03.01      1491   liability_current      False  True   IVA - Saldo DDJJ a Pagar
+2.1.3.03.010     1406   liability_current      False  True   VAT tax debit
+2.1.3.03.02      1492   liability_current      False  True   IVA - Retenciones a Depositar
+2.1.3.03.020     1407   liability_payable      True   True   VAT balance payable
+2.1.3.03.03      1493   liability_current      False  True   IVA - Debito Fiscal
+2.1.3.03.030     1392   liability_current      False  True   VAT withholding applied
+2.1.3.03.040     1393   liability_current      False  True   Perception VAT applied
+2.1.3.03.050     1408   liability_current      False  True   VAT plan to be paid
+2.1.3.04.01      1494   liability_current      False  True   IIBB - Saldo DDJJ a PAgar
+2.1.3.04.010     1394   liability_payable      True   True   Income tax payable
+2.1.3.04.02      1495   liability_current      False  True   IIBB - Retenciones a Depositar
+2.1.3.04.020     1395   liability_current      False  True   Withholding applied to earnings
+2.1.3.04.03      1496   liability_current      False  True   IIBB - Percepciones a Depositar
+2.1.3.04.030     1396   liability_current      False  True   Perception applied earnings
+2.1.3.04.04      1497   liability_current      False  True   Planes Facilidades de Pagos AFIP
+2.1.3.04.040     1397   liability_current      True   True   Provision for income tax
+2.1.3.04.050     1398   liability_current      True   True   Income Tax Advances Payable
+2.1.3.04.060     1399   liability_non_current  False  True   Plan Earnings to be paid
+2.1.4.01.00      1498   liability_current      False  True   Sueldos a pagar
+2.1.4.01.010     1225   liability_payable      True   True   Salaries to be paid
+2.1.4.01.020     1226   liability_payable      True   True   Social Laws to be paid
+2.1.4.01.030     1227   liability_payable      True   True   Life Insurance to be Paid
+2.1.4.01.040     1228   liability_payable      True   True   ART to be Paid
+2.1.4.01.050     1229   liability_payable      True   True   Union to be paid
+2.1.4.01.060     1230   liability_payable      True   True   Liens to be deposited
+2.1.4.02.00      1499   liability_current      False  True   SUSS a Pagar
+2.1.4.04.00      1500   liability_current      False  True   Sindicato a pagar
+2.1.4.05.00      1501   liability_current      False  True   ART A PAGAR
+2.1.5.01.00      1502   liability_current      False  True   Honorarios Directores a pagar
+2.1.5.01.010     1231   liability_non_current  False  True   Private account partner x
+2.1.5.04.00      1503   liability_current      False  True   Cta Cte Directores a Pagar
+2.2.1.01.010     1232   liability_non_current  False  True   Long-term debt Suppliers
+2.2.2.01.010     1233   liability_current      False  True   Projected SAC Payable
+2.2.2.01.020     1234   liability_current      False  True   Provision for Layoffs
+2.2.2.01.030     1235   liability_current      False  True   Forecast expenses
+3.1.1.01.010     1236   equity                 False  True   Subscribed capital
+3.1.1.01.020     1237   equity                 False  True   Capital adjustments
+3.1.1.01.030     1238   equity                 False  True   Uncapitalized contributions
+3.2.0.01.00      1504   equity                 False  True   Reseva Legal
+3.2.1.01.010     1239   equity                 False  True   Legal reserve
+3.2.1.01.020     1240   equity                 False  True   Statutory reserve
+3.2.1.01.030     1241   equity                 False  True   Future investment reserves
+3.2.1.01.040     1242   equity                 False  True   Optional reserves
+3.3.0.01.00      1505   equity                 False  True   Capital
+3.3.0.01.01      1506   equity                 False  True   Ajuste de Capital
+3.3.0.02.00      1507   equity                 False  True   Resultados No Asignados
+3.3.0.02.01      1508   equity                 False  True   Res. de Ejercicios Anteriores
+3.3.0.02.02      1509   equity                 False  True   Resultado del Ejercicio
+3.3.0.02.03      1510   equity                 False  True   Resultado Acumulados
+3.3.1.01.010     1243   equity_unaffected      False  True   Income for the year
+3.3.1.01.020     1244   equity                 False  True   Results of prior years
+3.3.1.01.030     1245   equity                 False  True   Adjustment of prior years' results
+4.1.1.01.00      1511   income                 False  True   Ventas de Mercaderías
+4.1.1.01.010     1246   income                 False  True   Sale of merchandise
+4.1.1.01.020     1247   income                 False  True   Sale of services
+4.1.1.02.00      1512   income                 False  True   Venta de Rodados
+4.1.1.03.00      1513   income_other           False  True   Indemnizaciones
+4.1.2.01.00      1514   income_other           False  True   Intereses Ganados Plazo Fijo
+4.1.2.02.00      1515   income_other           False  True   Redondeo
+4.2.1.00.01      1516   income_other           False  True   Compras
+4.2.1.00.02      1517   income_other           False  True   Costo de Mercaderias
+4.2.1.00.03      1518   income_other           False  True   Descuentos Obtenidos
+4.2.1.01.010     1248   income_other           False  True   Interest earned
+4.2.1.01.020     1249   income_other           False  True   Exchange differences
+4.2.1.01.030     1250   income_other           False  True   Rounding adjustment
+4.2.2.00.01      1519   income_other           False  True   Gastos de Combustible
+4.2.2.00.02      1520   income_other           False  True   descuentos otorgados
+4.2.2.00.03      1521   income_other           False  True   Amortizaciones
+4.2.2.00.04      1522   income_other           False  True   Gastos de seguros
+4.2.2.00.05      1523   income_other           False  True   Gastos de despacho de mercaderia
+4.2.2.00.06      1524   income_other           False  True   Gastos de estacionamiento
+4.2.2.00.07      1525   income_other           False  True   Ingresos Brutos
+4.2.2.00.08      1526   income_other           False  True   Fletes
+4.2.2.00.09      1527   income_other           False  True   Peaje
+4.2.2.00.10      1528   income_other           False  True   Gastos mantenimiento rodado
+4.2.2.00.11      1529   income_other           False  True   Gastos rodados
+4.2.2.00.12      1530   income_other           False  True   LEASING
+4.2.2.01.20      1531   income_other           False  True   GS. Capacitación del Personal
+4.2.3.10.00      1532   income_other           False  True   Honorarios
+4.2.3.10.01      1533   income_other           False  True   COLEGIO FARMACEUTICOS
+4.2.3.10.02      1534   income_other           False  True   Honorarios Directores
+4.2.3.10.03      1535   income_other           False  True   Gastos Vs. a Rendir
+4.2.3.11.00      1536   income_other           False  True   Gastos Generales
+4.2.3.12.00      1537   income_other           False  True   Alquileres
+4.2.3.13.00      1538   income_other           False  True   Gastos Bancarios
+4.2.3.14.00      1539   income_other           False  True   Multa
+4.2.3.15.00      1540   income_other           False  True   Moratoria DGI
+4.2.3.16.00      1541   income_other           False  True   Servicios
+4.2.3.17.00      1542   income_other           False  True   Intereses
+4.2.3.18.00      1543   income_other           False  True   Gastos de Libreria
+4.2.3.19.00      1544   income_other           False  True   Gastos mantenimiento oficina
+4.2.3.20.00      1545   income_other           False  True   Sueldos
+4.2.3.21.00      1546   income_other           False  True   Cargas Sociales
+4.2.3.22.00      1547   income_other           False  True   ART
+4.2.3.23.00      1548   income_other           False  True   Gastos de telefonia movil
+4.2.3.24.00      1549   income_other           False  True   Gastos de telefonia e internet
+4.2.3.25.00      1550   income_other           False  True   Impuestos Tasas y Contribuciones
+4.2.3.26.00      1551   income_other           False  True   Sindicato
+4.2.3.26.000     1552   income_other           False  True   Viaticos
+4.2.3.27.00      1553   income_other           False  True   Impuesto Ley
+4.2.3.28.00      1554   income_other           False  True   Servicios Oficina
+4.2.3.29.00      1555   income_other           False  True   Servicio de Vigilancia
+4.2.3.30.00      1556   income_other           False  True   Sellos
+4.2.3.30.03      1557   income_other           False  True   GS.LIMPIEZA DE EDIFICIO
+4.2.3.31.00      1558   income_other           False  True   Comisiones Tarjeta de Credito
+4.2.3.32.00      1559   income_other           False  True   Tarjetas Socios
+4.2.3.33.00      1560   income_other           False  True   Gastos y Servicios Personales Socios
+4.2.3.34.00      1561   income_other           False  True   Retiros extraordinarios Socios
+4.2.3.35.00      1562   income_other           False  True   Consolidacion de Cuentas
+4.2.3.37.00      1563   income_other           False  True   Otros Impuestos
+4.2.3.38.00      1564   income_other           False  True   INTERESES IMPOSITIVOS
+4.2.3.39.00      1565   income_other           False  True   A.B.L.
+4.2.3.40.00      1566   income_other           False  True   COMISIONES
+4.2.3.42.00      1567   income_other           False  True   Seguridad e Higiene
+4.2.3.43.00      1568   income_other           False  True   OSDE
+4.2.3.44.00      1569   income_other           False  True   SERVICIOS PROFESIONALES
+4.2.3.45.00      1570   income_other           False  True   AYSA
+4.2.3.46.00      1571   income_other           False  True   Metrogas
+4.2.3.47.00      1572   income_other           False  True   Autonomos
+4.2.3.48.00      1573   income_other           False  True   BS. PERSONALES, ACCIONES o PARTICIPACIONES
+4.2.3.49.00      1574   income_other           False  True   Impuesto a las Ganancias
+4.2.3.50.0       1575   income_other           False  True   Combustible y lubricante
+4.2.3.51.00      1576   income_other           False  True   Donaciones
+4.2.3.52.00      1577   income_other           False  True   Publicidad y propaganda
+4.2.3.53.00      1578   income_other           False  True   Cargos Billeteras Virtuales
+4.2.3.54.00      1579   income_other           False  True   Gs. Representacion a Rendir
+4.2.4.00.01      1580   income_other           False  True   Diferencia de Cambio
+4.2.4.00.02      1581   income_other           False  True   RECPAM
+4.3.1.01.010     1251   income_other           False  True   Profit/(loss) on sale of property, plant and equipment
+4.3.1.01.020     1252   income_other           False  True   Cost recovery
+4.3.1.01.030     1253   income_other           False  True   Non-reimbursable contributions (subsidies)
+5.1.1.01.010     1254   expense                False  True   Cost of Goods Sold
+5.1.1.01.020     1255   expense                False  True   Discounts Obtained
+5.1.1.01.030     1256   expense                False  True   Purchase of merchandise
+5.1.2.01.010     1257   expense                False  True   Salaries and SAC Production
+5.1.2.01.020     1258   expense                False  True   Social Charges Production
+5.1.2.01.030     1259   expense                False  True   Miscellaneous Production
+5.1.2.01.040     1260   expense                False  True   Rentals Production
+5.1.2.01.050     1261   expense                False  True   Electrical Service Production
+5.1.2.01.060     1262   expense                False  True   Water Service Production
+5.1.2.01.070     1263   expense                False  True   Gas Service Production
+5.1.2.01.080     1264   expense                False  True   Real Estate Tax Production
+5.1.2.01.090     1265   expense                False  True   Maintenance and Repairs Production
+5.1.2.01.100     1266   expense                False  True   Hygiene and Safety
+5.1.2.01.110     1267   expense                False  True   Production Fees
+5.1.2.01.120     1268   expense                False  True   Maintenance and cleaning
+5.1.2.01.130     1269   expense                False  True   Insurance Production
+5.2.1.01.010     1270   expense                False  True   Salaries and SAC Commercial
+5.2.1.01.020     1271   expense                False  True   Commercial Social Charges
+5.2.1.01.030     1272   expense                False  True   Miscellaneous Commercial
+5.2.1.01.040     1273   expense                False  True   Commercial Rentals
+5.2.1.01.050     1274   expense                False  True   Mobility and per diems
+5.2.1.01.060     1275   expense                False  True   Advertising
+5.2.1.01.070     1276   expense                False  True   Commissions Paid
+5.2.1.01.080     1277   expense                False  True   Commercial Electric Service
+5.2.1.01.090     1278   expense                False  True   Commercial Water Service
+5.2.1.01.100     1279   expense                False  True   Commercial Gas Service
+5.2.1.01.110     1280   expense                False  True   Commercial Fees
+5.2.1.01.120     1281   expense                False  True   Patents Commercial
+5.2.1.01.130     1282   expense                False  True   Commercial Insurance
+5.2.1.01.140     1594   expense                False  True   Transporte
+5.3.1.01.010     1283   expense                False  True   Administrative Salaries and SAC
+5.3.1.01.020     1284   expense                False  True   Administrative Social Charges
+5.3.1.01.030     1285   expense                False  True   Miscellaneous Administrative Expenses
+5.3.1.01.040     1286   expense                False  True   Administrative Rents
+5.3.1.01.050     1287   expense                False  True   Electrical Service Administrative
+5.3.1.01.060     1288   expense                False  True   Water Service Administrative
+5.3.1.01.070     1289   expense                False  True   Administrative Gas Service
+5.3.1.01.080     1290   expense                False  True   Internet Service
+5.3.1.01.090     1291   expense                False  True   System and Software
+5.3.1.01.100     1292   expense                False  True   Cadastre and postage
+5.3.1.01.110     1293   expense                False  True   Administration Fees
+5.3.1.01.120     1294   expense                False  True   Bookstore items
+5.3.1.01.130     1295   expense                False  True   Insurance Administration
+5.3.1.01.140     1296   expense                False  True   Seals and Certifications
+5.4.1.01.010     1297   expense                False  True   Municipal Tax
+5.4.1.01.020     1298   expense                False  True   Other taxes
+5.4.1.01.030     1299   expense                False  True   Internal taxes
+5.4.2.01.010     1300   expense                False  True   IIBB CABA
+5.4.2.01.020     1301   expense                False  True   IIBB ARBA
+5.4.2.01.030     1302   expense                False  True   IIBB Catamarca
+5.4.2.01.040     1303   expense                False  True   IIBB Córdoba
+5.4.2.01.050     1304   expense                False  True   IIBB Corrientes
+5.4.2.01.060     1305   expense                False  True   IIBB Entre Ríos
+5.4.2.01.070     1306   expense                False  True   IIBB Jujuy
+5.4.2.01.080     1307   expense                False  True   IIBB Mendoza
+5.4.2.01.090     1308   expense                False  True   IIBB La Rioja
+5.4.2.01.100     1309   expense                False  True   IIBB Salta
+5.4.2.01.110     1310   expense                False  True   IIBB San Juan
+5.4.2.01.120     1311   expense                False  True   IIBB San Luis
+5.4.2.01.130     1312   expense                False  True   IIBB Santa Fe
+5.4.2.01.140     1313   expense                False  True   IIBB Santiago del Estero
+5.4.2.01.150     1314   expense                False  True   IIBB Tucumán
+5.4.2.01.160     1315   expense                False  True   IIBB Chaco
+5.4.2.01.170     1316   expense                False  True   IIBB Chubut
+5.4.2.01.180     1317   expense                False  True   IIBB Formosa
+5.4.2.01.190     1318   expense                False  True   IIBB Misiones
+5.4.2.01.200     1319   expense                False  True   IIBB Neuquén
+5.4.2.01.210     1320   expense                False  True   IIBB La Pampa
+5.4.2.01.220     1321   expense                False  True   IIBB Río Negro
+5.4.2.01.230     1322   expense                False  True   IIBB Santa Cruz
+5.4.2.01.240     1323   expense                False  True   IIBB Tierra del Fuego
+5.4.3.01.010     1324   expense                False  True   Taxes on bank debits and credits
+5.5.1.01.010     1400   expense                False  True   Income Taxes
+5.6.1.01.020     1325   expense                False  True   Interest on loans
+5.6.1.01.030     1326   expense                False  True   Overdraft interest
+5.6.1.01.040     1327   expense                False  True   Interest on sale of securities
+5.6.1.01.050     1328   expense                False  True   Tax interest
+5.6.1.01.060     1329   expense                False  True   Bank charges
+5.6.1.01.070     1330   expense                False  True   R.E.C.P.A.M.
+5.7.1.01.010     1331   expense_depreciation   False  True   Amortization of facilities
+5.7.1.01.020     1332   expense_depreciation   False  True   Depreciation of machinery and equipment
+5.7.1.01.030     1333   expense_depreciation   False  True   Depreciation of furniture and fixtures
+5.7.1.01.040     1334   expense_depreciation   False  True   Amortization of rolling stock
+5.7.1.01.050     1335   expense_depreciation   False  True   Amortization of trademark rights
+6.0.0.00.002     1416   asset_cash             False  True   Multiple payments
+6.0.0.00.010     1336   asset_current          False  True   Auxiliary Counterpart
+6.0.0.00.020     1411   asset_current          True   True   Tax Base Account
+6.0.0.00.030     1592   asset_current          False  True   Puente Apertura Saldos Clientes/Proveedores
+6.0.00.00.01     1422   asset_current          True   True   Liquidity Transfer
+9.9.9.99.999     1337   liability_payable      True   True   Default VAT Payable/Receivable Account
+999000000001     1420   income_other           False  True   Cash Difference Gain
+999000000002     1421   expense                False  True   Cash Difference Loss
+999997           1419   income_other           False  True   Cash Discount Gain
+999998           1418   expense                False  True   Cash Discount Loss

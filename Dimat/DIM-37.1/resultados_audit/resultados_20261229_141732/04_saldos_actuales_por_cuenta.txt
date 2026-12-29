@@ -1,0 +1,79 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+04 - SALDOS ACTUALES POR CUENTA EN ODOO (CUTOFF=2026-12-17)
+====================================================================================================
+
+--- A) POSTED <= 2026-12-17 — DROGUERIA DIMAT SA --------------------------------------------------
+CODE            NAME                                   TYPE                  LINES              DEBIT             CREDIT            BALANCE
+1.1.1.01.002    Third Party Checks                     asset_cash               51     222,890,896.12               0.00     222,890,896.12
+1.1.1.02.007    Banco (copia)                          asset_cash                3               0.00      25,060,962.46     -25,060,962.46
+1.1.1.02.04     Banco Santander                        asset_cash                1               0.00       5,444,648.97      -5,444,648.97
+1.1.3.01.010    Sales receivables                      asset_receivable       1304   2,968,622,957.05     241,911,411.55   2,726,711,545.50
+1.1.4.01.04     IVA - Créditos Fiscales                asset_current             4       1,236,123.02               0.00       1,236,123.02
+1.1.4.01.06     IVA - Percepciones a Favor             asset_current             2          55,315.07               0.00          55,315.07
+1.1.4.01.10     IIBB - Percepciones a Favor            asset_current             1          22,628.22               0.00          22,628.22
+1.1.4.02.030    Perception of IIBB CABA incurred       asset_current             4          42,432.29               0.00          42,432.29
+1.1.4.04.010    VAT tax credit                         asset_current             8       1,727,732.48               0.00       1,727,732.48
+2.1.1.01.010    Suppliers                              liability_payable       124      44,888,307.45     555,813,734.31    -510,925,426.86
+2.1.2.01.02     Préstamo Galicia                       liability_current         3      17,734,455.37               0.00      17,734,455.37
+2.1.2.03.01     Préstamo Santander                     liability_current         1       1,926,909.68               0.00       1,926,909.68
+4.2.3.17.00     Intereses                              income_other              5       9,238,683.66               0.00       9,238,683.66
+4.2.3.30.00     Sellos                                 income_other              2         130,276.38               0.00         130,276.38
+4.2.3.37.00     Otros Impuestos                        income_other              1         115,963.59               0.00         115,963.59
+5.1.1.01.030    Purchase of merchandise                expense                  59       8,011,790.62               0.00       8,011,790.62
+6.0.0.00.030    Puente Apertura Saldos Clientes/Prove  asset_current            55     578,600,312.22   3,027,014,025.93  -2,448,413,713.71
+------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                3,855,244,783.22   3,855,244,783.22              -0.00
+
+--- B) POSTED > 2026-12-17 — DROGUERIA DIMAT SA ---------------------------------------------------
+CODE            NAME                                   TYPE                  LINES              DEBIT             CREDIT            BALANCE
+1.1.1.01.002    Third Party Checks                     asset_cash               33     276,721,299.70               0.00     276,721,299.70
+1.1.1.02.007    Banco (copia)                          asset_cash               91     223,225,180.35     248,086,852.82     -24,861,672.47
+1.1.1.02.01     Banco Galicia Cta.Cte                  asset_cash                4               0.00      13,344,151.20     -13,344,151.20
+1.1.1.02.09     Billetera Virtual                      asset_cash                1               0.00          90,000.01         -90,000.01
+1.1.3.01.010    Sales receivables                      asset_receivable        197     117,676,847.99     421,040,367.01    -303,363,519.02
+1.1.4.01.21     Retencion tasa municipal Est. Echever  asset_current             1           8,891.60               0.00           8,891.60
+1.1.4.02.020    IIBB CABA withholding incurred         asset_current             9         569,509.37               0.00         569,509.37
+1.1.4.02.030    Perception of IIBB CABA incurred       asset_current            24         823,133.60           9,964.75         813,168.85
+1.1.4.02.050    IIBB Buenos Aires withholding tax inc  asset_current            24         362,433.03               0.00         362,433.03
+1.1.4.02.060    Perception IIBB Buenos Aires incurred  asset_current             2          31,024.59               0.00          31,024.59
+1.1.4.02.380    Withholding IIBB Santa Fe incurred     asset_current             1          14,703.71               0.00          14,703.71
+1.1.4.02.390    Perception IIBB Santa Fe incurred      asset_current             3         400,179.13               0.00         400,179.13
+1.1.4.03.020    SUSS Withholding incurred              asset_current            12         707,344.45               0.00         707,344.45
+1.1.4.04.010    VAT tax credit                         asset_current            51      21,361,193.29               0.00      21,361,193.29
+1.1.4.04.020    Perception VAT incurred                asset_current             8       1,666,971.54               0.00       1,666,971.54
+1.1.4.04.030    VAT withholding incurred               asset_current             3         292,201.15               0.00         292,201.15
+1.1.4.05.030    Withholdings of Profits incurred       asset_current            52       7,080,148.80               0.00       7,080,148.80
+2.1.1.01.010    Suppliers                              liability_payable        77     181,215,035.83     148,495,163.25      32,719,872.58
+2.1.2.02.01     Tarjeta de credito corporativas        liability_current         2       9,136,130.04               0.00       9,136,130.04
+2.1.3.01.02     GCIAS - SICORE a Depositar             liability_current         1         708,021.16               0.00         708,021.16
+2.1.3.02.050    IIBB ARBA withholding applied          liability_current        24       1,750,612.68         718,735.27       1,031,877.41
+2.1.3.02.060    Perception IIBB ARBA applied           liability_current        64           9,450.00       1,092,952.72      -1,083,502.72
+2.1.3.03.010    VAT tax debit                          liability_current       112               0.00      20,337,967.79     -20,337,967.79
+2.1.3.04.020    Withholding applied to earnings        liability_current         7               0.00         126,198.33        -126,198.33
+4.1.1.01.010    Sale of merchandise                    income                  399       8,183,508.97      96,524,940.62     -88,341,431.65
+4.1.2.02.00     Redondeo                               income_other              1               9.70               0.00               9.70
+4.2.3.10.02     Honorarios Directores                  income_other              6      10,500,000.00               0.00      10,500,000.00
+4.2.3.11.00     Gastos Generales                       income_other              2       5,024,380.17               0.00       5,024,380.17
+5.1.1.01.030    Purchase of merchandise                expense                  95     118,803,357.90       1,328,634.00     117,474,723.90
+5.2.1.01.140    Transporte                             expense                   4       1,698,000.00               0.00       1,698,000.00
+5.4.1.01.020    Other taxes                            expense                   3         194,177.03               0.00         194,177.03
+6.0.0.00.020    Tax Base Account                       asset_current           168     137,346,558.98     137,346,558.98               0.00
+6.0.00.00.01    Liquidity Transfer                     asset_current             3               0.00      36,967,818.01     -36,967,818.01
+------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                1,125,510,304.76   1,125,510,304.76              -0.00
+
+--- C) DRAFT (todas las fechas) — DROGUERIA DIMAT SA ----------------------------------------------
+CODE            NAME                                   TYPE                  LINES              DEBIT             CREDIT            BALANCE
+1.1.1.02.007    Banco (copia)                          asset_cash                2      20,420,314.36      27,707,591.99      -7,287,277.63
+1.1.3.01.010    Sales receivables                      asset_receivable          1               0.00      20,939,474.89     -20,939,474.89
+1.1.4.02.030    Perception of IIBB CABA incurred       asset_current             1               1.00               0.00               1.00
+1.1.4.03.020    SUSS Withholding incurred              asset_current             1         173,053.51               0.00         173,053.51
+1.1.4.04.020    Perception VAT incurred                asset_current             1               1.00               0.00               1.00
+1.1.4.05.030    Withholdings of Profits incurred       asset_current             1         346,107.02               0.00         346,107.02
+2.1.1.01.010    Suppliers                              liability_payable         2      27,735,327.32               2.00      27,735,325.32
+2.1.3.02.050    IIBB ARBA withholding applied          liability_current         1               0.00          27,735.33         -27,735.33
+6.0.0.00.020    Tax Base Account                       asset_current             4      27,735,327.32      27,735,327.32               0.00
+------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                   76,410,131.53      76,410,131.53               0.00

@@ -1,0 +1,342 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+05 - DETALLE ASIENTOS NO-PAGO Y CONTRAPARTIDAS / SALDOS ABIERTOS
+====================================================================================================
+
+--- Asientos move_type=entry SIN pago (detalle por cuenta): DROGUERIA DIMAT SA --------------------
+Total entries no-pago / no-extracto: 23
+
+--- MOVE id=418 | MISC/26-27/12/0014 | fecha=2026-12-01 | state=posted | diario=MISC | ref= | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:24:17.720183 
+  Total líneas: 6
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00       1,452,000.01      -1,452,000.01
+  1.1.4.01.04     IVA - Créditos Fiscales                asset_current            1     0          55,616.44               0.00               0.00
+  1.1.4.01.06     IVA - Percepciones a Favor             asset_current            1     0           7,945.21               0.00               0.00
+  2.1.2.01.02     Préstamo Galicia                       liability_current        1     0         833,333.33               0.00               0.00
+  4.2.3.17.00     Intereses                              income_other             1     0         529,680.37               0.00               0.00
+  4.2.3.30.00     Sellos                                 income_other             1     0          25,424.66               0.00               0.00
+  Muestra primeras 6 líneas:
+    lid=4759    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=   1,452,000.01 res=  -1,452,000.01 rec=False name=
+    lid=4757    acc=1.1.4.01.04  partner=-                            deb=      55,616.44 cred=           0.00 res=           0.00 rec=False name=
+    lid=4758    acc=1.1.4.01.06  partner=-                            deb=       7,945.21 cred=           0.00 res=           0.00 rec=False name=
+    lid=4754    acc=2.1.2.01.02  partner=-                            deb=     833,333.33 cred=           0.00 res=           0.00 rec=False name=
+    lid=4756    acc=4.2.3.17.00  partner=-                            deb=     529,680.37 cred=           0.00 res=           0.00 rec=False name=
+    lid=4755    acc=4.2.3.30.00  partner=-                            deb=      25,424.66 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=413 | False | fecha=2026-12-09 | state=draft | diario=MISC | ref= | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:10:09.640593 
+  Total líneas: 0
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  Muestra primeras 0 líneas:
+
+--- MOVE id=415 | False | fecha=2026-12-09 | state=draft | diario=MISC | ref=ABONADA CUOTA N | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:12:35.363793 
+  Total líneas: 0
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  Muestra primeras 0 líneas:
+
+--- MOVE id=416 | False | fecha=2026-12-09 | state=draft | diario=MISC | ref=ABONADA CUOTA N | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:13:39.781566 
+  Total líneas: 0
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  Muestra primeras 0 líneas:
+
+--- MOVE id=417 | MISC/26-27/12/0013 | fecha=2026-12-09 | state=posted | diario=MISC | ref=ABONADA CUOTA Nº23 B. GALICIA P.7748 | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:13:39.986250 
+  Total líneas: 5
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00       7,703,616.44      -7,703,616.44
+  1.1.4.01.04     IVA - Créditos Fiscales                asset_current            1     0         331,589.04               0.00               0.00
+  1.1.4.01.06     IVA - Percepciones a Favor             asset_current            1     0          47,369.86               0.00               0.00
+  2.1.2.01.02     Préstamo Galicia                       liability_current        1     0       4,166,666.67               0.00               0.00
+  4.2.3.17.00     Intereses                              income_other             1     0       3,157,990.87               0.00               0.00
+  Muestra primeras 5 líneas:
+    lid=4751    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=   7,703,616.44 res=  -7,703,616.44 rec=False name=
+    lid=4749    acc=1.1.4.01.04  partner=-                            deb=     331,589.04 cred=           0.00 res=           0.00 rec=False name=
+    lid=4750    acc=1.1.4.01.06  partner=-                            deb=      47,369.86 cred=           0.00 res=           0.00 rec=False name=
+    lid=4747    acc=2.1.2.01.02  partner=-                            deb=   4,166,666.67 cred=           0.00 res=           0.00 rec=False name=
+    lid=4748    acc=4.2.3.17.00  partner=-                            deb=   3,157,990.87 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=420 | MISC/26-27/12/0015 | fecha=2026-12-10 | state=posted | diario=MISC | ref=ABONADA CUOTA Nº5  B. GALICIA  P.8541 | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:32:22.402148 
+  Total líneas: 5
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00      15,905,346.01     -15,905,346.01
+  1.1.4.01.04     IVA - Créditos Fiscales                asset_current            1     0         532,122.46               0.00               0.00
+  2.1.2.01.02     Préstamo Galicia                       liability_current        1     0      12,734,455.37               0.00               0.00
+  4.2.3.17.00     Intereses                              income_other             1     0       2,533,916.46               0.00               0.00
+  4.2.3.30.00     Sellos                                 income_other             1     0         104,851.72               0.00               0.00
+  Muestra primeras 5 líneas:
+    lid=4766    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=  15,905,346.01 res= -15,905,346.01 rec=False name=
+    lid=4764    acc=1.1.4.01.04  partner=-                            deb=     532,122.46 cred=           0.00 res=           0.00 rec=False name=
+    lid=4762    acc=2.1.2.01.02  partner=-                            deb=  12,734,455.37 cred=           0.00 res=           0.00 rec=False name=
+    lid=4763    acc=4.2.3.17.00  partner=-                            deb=   2,533,916.46 cred=           0.00 res=           0.00 rec=False name=
+    lid=4765    acc=4.2.3.30.00  partner=-                            deb=     104,851.72 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=3 | MISC/26-27/12/0001 | fecha=2026-12-16 | state=posted | diario=MISC | ref=APERTURA-CLIENTES | create_uid=__system__ | create_date=2026-12-17 21:51:01.879429 
+  Total líneas: 1181
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.3.01.010    Sales receivables                      asset_receivable      1180   235   2,862,169,108.80      79,632,288.85   2,223,532,761.44
+  6.0.0.00.030    Puente Apertura Saldos Clientes/Prove  asset_current            1     0               0.00   2,782,536,819.95               0.00
+  Muestra primeras 15 líneas:
+    lid=1285    acc=1.1.3.01.010 partner=ADVENIR SALUD SAS            deb=           0.00 cred=       3,000.00 res=      -3,000.00 rec=False name=REC A0000100003183 | Emi 2025-09-12
+    lid=1286    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     124,195.11 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033093 | Emi 2026-09-18
+    lid=1287    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     338,130.41 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033094 | Emi 2026-09-18
+    lid=1288    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     267,518.48 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033128 | Emi 2026-09-22
+    lid=1289    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=   1,087,254.16 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033132 | Emi 2026-09-22
+    lid=1290    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=      28,697.54 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033155 | Emi 2026-09-23
+    lid=1291    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=      28,697.54 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033464 | Emi 2026-10-16
+    lid=1292    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     458,055.26 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033548 | Emi 2026-10-23
+    lid=1293    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=   4,232,643.41 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033571 | Emi 2026-10-26
+    lid=1294    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=      77,333.30 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033606 | Emi 2026-10-27
+    lid=1295    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     100,035.00 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200033644 | Emi 2026-10-29
+    lid=1296    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=     915,440.29 cred=           0.00 res=     915,440.29 rec=False name=FAC A0000200033725 | Emi 2026-11-03
+    lid=1297    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=   1,456,889.74 cred=           0.00 res=   1,456,889.74 rec=False name=FAC A0000200033833 | Emi 2026-11-13
+    lid=1298    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=       9,689.81 cred=           0.00 res=       9,689.81 rec=False name=FAC A0000200033842 | Emi 2026-11-13
+    lid=1299    acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S   deb=      18,960.59 cred=           0.00 res=      18,960.59 rec=False name=FAC A0000200033844 | Emi 2026-11-13
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 223
+     lid=1286 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=124,195.11 res=0.00
+     lid=1287 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=338,130.41 res=0.00
+     lid=1288 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=267,518.48 res=0.00
+     lid=1289 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=1,087,254.16 res=0.00
+     lid=1290 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=28,697.54 res=0.00
+     lid=1291 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=28,697.54 res=0.00
+     lid=1292 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=458,055.26 res=0.00
+     lid=1293 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=4,232,643.41 res=0.00
+     lid=1294 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=77,333.30 res=0.00
+     lid=1295 acc=1.1.3.01.010 partner=MARCOS Y HUGO LIBEDINSKY S A bal=100,035.00 res=0.00
+
+--- MOVE id=4 | MISC/26-27/12/0002 | fecha=2026-12-16 | state=posted | diario=MISC | ref=APERTURA-PROVEEDORES | create_uid=__system__ | create_date=2026-12-17 21:51:01.879429 
+  Total líneas: 103
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  2.1.1.01.010    Suppliers                              liability_payable      102    23       5,267,293.75     528,042,331.52    -424,138,028.88
+  6.0.0.00.030    Puente Apertura Saldos Clientes/Prove  asset_current            1     0     522,775,037.77               0.00               0.00
+  Muestra primeras 15 líneas:
+    lid=2466    acc=2.1.1.01.010 partner=ALFREDO C. GUTIERREZ         deb=           0.00 cred=     145,200.00 res=    -145,200.00 rec=False name=FAC A0000200006944 | Emi 2026-08-28
+    lid=2467    acc=2.1.1.01.010 partner=ALFREDO C. GUTIERREZ         deb=           0.00 cred=     181,500.00 res=    -181,500.00 rec=False name=FAC A0000200007038 | Emi 2026-11-06
+    lid=2468    acc=2.1.1.01.010 partner=ALFREDO C. GUTIERREZ         deb=           0.00 cred=     181,500.00 res=    -181,500.00 rec=False name=FAC A0000200007050 | Emi 2026-11-20
+    lid=2469    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=   2,705,858.47 res=  -2,705,858.47 rec=False name=FAC A0000102551402 | Emi 2026-07-24
+    lid=2470    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=     625,586.70 res=    -625,586.70 rec=False name=FAC A0000102551407 | Emi 2026-07-24
+    lid=2471    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=   5,474,964.12 res=  -5,474,964.12 rec=False name=FAC A0000102551414 | Emi 2026-07-24
+    lid=2472    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=   4,794,388.62 res=  -4,794,388.62 rec=False name=FAC A0000102551420 | Emi 2026-07-24
+    lid=2473    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=     260,520.94 res=    -260,520.94 rec=False name=FAC A0000102551423 | Emi 2026-07-24
+    lid=2474    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=   5,482,497.03 res=  -5,482,497.03 rec=False name=FAC A0000102555860 | Emi 2026-08-25
+    lid=2475    acc=2.1.1.01.010 partner=BANCO BBVA ARGENTINA S.A.    deb=           0.00 cred=     413,425.45 res=    -413,425.45 rec=False name=FAC A0000102555861 | Emi 2026-08-25
+    lid=2476    acc=2.1.1.01.010 partner=BIOARTIS S.R.L.              deb=     209,933.05 cred=           0.00 res=     209,933.05 rec=False name=O/P 0000200003025 | Emi 2023-12-15
+    lid=2477    acc=2.1.1.01.010 partner=BIOARTIS S.R.L.              deb=     249,926.03 cred=           0.00 res=     249,926.03 rec=False name=O/P 0000200003037 | Emi 2023-12-20
+    lid=2478    acc=2.1.1.01.010 partner=EURO SWISS S.A.              deb=     438,441.67 cred=           0.00 res=     438,441.67 rec=False name=N/C A0001400003938 (Neto c/ FAC A000140008057
+    lid=2479    acc=2.1.1.01.010 partner=MANZANO TUSNELDA ALICIA      deb=           0.00 cred=     829,958.36 res=    -829,958.36 rec=False name=FAC A0000600007324 | Emi 2026-10-20
+    lid=2480    acc=2.1.1.01.010 partner=FUSAP S.R.L.                 deb=           0.00 cred=   1,187,010.00 res=  -1,187,010.00 rec=False name=FAC A0000700000557 | Emi 2026-12-01
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 19
+     lid=2485 acc=2.1.1.01.010 partner=IRAOLA Y CIA S.A. bal=-1,766,641.99 res=0.00
+     lid=2506 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=-2,861,961.42 res=0.00
+     lid=2507 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=-332,151.05 res=0.00
+     lid=2508 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=-383,088.42 res=0.00
+     lid=2514 acc=2.1.1.01.010 partner=SISTEMAS ANALITICOS S.A. bal=-3,048,790.15 res=0.00
+     lid=2520 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=-1,170,157.99 res=0.00
+     lid=2521 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=-2,876,779.43 res=0.00
+     lid=2522 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=-1,838,376.41 res=0.00
+     lid=2525 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=-1,544,298.59 res=0.00
+     lid=2527 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=-2,000,081.55 res=0.00
+
+--- MOVE id=132 | MISC/26-27/12/0003 | fecha=2026-12-17 | state=posted | diario=MISC | ref=APERTURA-PROVEEDORES-COMP-1712 | create_uid=__system__ | create_date=2026-12-18 18:23:05.386846 
+  Total líneas: 16
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  2.1.1.01.010    Suppliers                              liability_payable       15     5      39,621,013.70      18,034,703.84     -18,034,703.84
+  6.0.0.00.030    Puente Apertura Saldos Clientes/Prove  asset_current            1     0               0.00      21,586,309.86               0.00
+  Muestra primeras 15 líneas:
+    lid=3058    acc=2.1.1.01.010 partner=CALAMANTE HORACIO RAMON Y C  deb=           0.00 cred=   1,457,999.90 res=  -1,457,999.90 rec=False name=FAC A0000900053382 | Emi 2026-12-14
+    lid=3059    acc=2.1.1.01.010 partner=SISTEMAS ANALITICOS S.A.     deb=           0.00 cred=   3,177,676.46 res=  -3,177,676.46 rec=False name=FAC A0000400062598 | Emi 2026-12-15
+    lid=3060    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   1,632,582.89 res=  -1,632,582.89 rec=False name=FAC A0020000115702 | Emi 2026-12-17
+    lid=3061    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=  11,766,444.59 res= -11,766,444.59 rec=False name=FAC A0020000115703 | Emi 2026-12-17
+    lid=3062    acc=2.1.1.01.010 partner=IRAOLA Y CIA S.A.            deb=   1,766,641.99 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0000400060414 |
+    lid=3063    acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L.            deb=   2,861,961.42 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0001200030835 |
+    lid=3064    acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L.            deb=     332,151.05 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0001200030836 |
+    lid=3065    acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L.            deb=     383,088.42 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0001200030837 |
+    lid=3066    acc=2.1.1.01.010 partner=SISTEMAS ANALITICOS S.A.     deb=   3,048,790.15 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0000400062110 |
+    lid=3067    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=   1,170,157.99 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000113242 |
+    lid=3068    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=   1,544,298.59 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000113997 |
+    lid=3069    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=   2,000,081.55 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000114083 |
+    lid=3070    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=  16,560,548.62 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000114084 |
+    lid=3071    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=   6,255,848.79 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000114085 |
+    lid=3072    acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C  deb=   3,697,445.13 cred=           0.00 res=           0.00 rec=True  name=Baja O/P Tango 16-17/12: FAC A0020000114086 |
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 11
+     lid=3062 acc=2.1.1.01.010 partner=IRAOLA Y CIA S.A. bal=1,766,641.99 res=0.00
+     lid=3063 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=2,861,961.42 res=0.00
+     lid=3064 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=332,151.05 res=0.00
+     lid=3065 acc=2.1.1.01.010 partner=MEDICA-TEC S.R.L. bal=383,088.42 res=0.00
+     lid=3066 acc=2.1.1.01.010 partner=SISTEMAS ANALITICOS S.A. bal=3,048,790.15 res=0.00
+     lid=3067 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=1,170,157.99 res=0.00
+     lid=3068 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=1,544,298.59 res=0.00
+     lid=3069 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=2,000,081.55 res=0.00
+     lid=3070 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=16,560,548.62 res=0.00
+     lid=3071 acc=2.1.1.01.010 partner=WIENER LABORATORIOS S.A.I.C. bal=6,255,848.79 res=0.00
+
+--- MOVE id=133 | MISC/26-27/12/0004 | fecha=2026-12-17 | state=posted | diario=MISC | ref=APERTURA-CLIENTES-COMP-1712 | create_uid=__system__ | create_date=2026-12-18 18:23:05.386846 
+  Total líneas: 125
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.3.01.010    Sales receivables                      asset_receivable       124    57     106,453,848.25     162,279,122.70      94,584,694.42
+  6.0.0.00.030    Puente Apertura Saldos Clientes/Prove  asset_current            1     0      55,825,274.45               0.00               0.00
+  Muestra primeras 15 líneas:
+    lid=3074    acc=1.1.3.01.010 partner=ASOC.MUTUAL TRANSPORTE AUTO  deb=     723,724.30 cred=           0.00 res=     723,724.30 rec=False name=FAC B0000200014018 | Emi 2026-12-16
+    lid=3075    acc=1.1.3.01.010 partner=HOSP.NAVAL BS.AS. "DR.PEDRO  deb=   3,029,719.00 cred=           0.00 res=   3,029,719.00 rec=False name=FAC B0000200014019 | Emi 2026-12-17
+    lid=3076    acc=1.1.3.01.010 partner=BIOCIEN SRL                  deb=   1,009,926.25 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200034242 | Emi 2026-12-16
+    lid=3077    acc=1.1.3.01.010 partner=CENTRO DE EDUCACION MEDICA   deb=     800,957.76 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200034236 | Emi 2026-12-16
+    lid=3078    acc=1.1.3.01.010 partner=JESUS SALGUEIRO SAN MARTIN   deb=   1,366,614.82 cred=           0.00 res=   1,366,614.82 rec=False name=FAC A0000200034262 | Emi 2026-12-17
+    lid=3079    acc=1.1.3.01.010 partner=CLINICA BOEDO SOCIEDAD DE R  deb=     550,573.75 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200034264 | Emi 2026-12-17
+    lid=3080    acc=1.1.3.01.010 partner=CLINICA DIM RIVADAVIA S.A.   deb=     354,278.63 cred=           0.00 res=     354,278.63 rec=False name=FAC A0000200034230 | Emi 2026-12-15
+    lid=3081    acc=1.1.3.01.010 partner=CLINICA DIM RIVADAVIA S.A.   deb=     161,283.10 cred=           0.00 res=     161,283.10 rec=False name=FAC A0000200034251 | Emi 2026-12-17
+    lid=3082    acc=1.1.3.01.010 partner=CLIMO SA                     deb=   5,977,308.56 cred=           0.00 res=   5,977,308.56 rec=False name=FAC A0000200034231 | Emi 2026-12-15
+    lid=3083    acc=1.1.3.01.010 partner=CLIMO SA                     deb=   7,167,461.05 cred=           0.00 res=   7,167,461.05 rec=False name=FAC A0000200034232 | Emi 2026-12-15
+    lid=3084    acc=1.1.3.01.010 partner=CLINICA COLON S R L          deb=           0.00 cred=      12,207.47 res=     -12,207.47 rec=False name=NCS A0000200003000 (Neto c/ FAC A000020003419
+    lid=3085    acc=1.1.3.01.010 partner=COM.TAN S. A.                deb=      83,157.60 cred=           0.00 res=           0.00 rec=True  name=FAC A0000200034254 | Emi 2026-12-17
+    lid=3086    acc=1.1.3.01.010 partner=DIAGNOSTICO INTEGRAL BIOQUI  deb=     815,327.64 cred=           0.00 res=     815,327.64 rec=False name=FAC A0000200034235 | Emi 2026-12-16
+    lid=3087    acc=1.1.3.01.010 partner=DIAGNOSTICO INTEGRAL BIOQUI  deb=      41,607.15 cred=           0.00 res=      41,607.15 rec=False name=FAC A0000200034261 | Emi 2026-12-17
+    lid=3088    acc=1.1.3.01.010 partner=PUCCI JORGE EDUARDO ROBERT   deb=     314,409.75 cred=           0.00 res=     314,409.75 rec=False name=FAC A0000200034260 | Emi 2026-12-17
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 77
+     lid=3076 acc=1.1.3.01.010 partner=BIOCIEN SRL bal=1,009,926.25 res=0.00
+     lid=3077 acc=1.1.3.01.010 partner=CENTRO DE EDUCACION MEDICA E INVESTIGACIONES CLINICAS "NORBE bal=800,957.76 res=0.00
+     lid=3079 acc=1.1.3.01.010 partner=CLINICA BOEDO SOCIEDAD DE RESPONSABILIDAD LIMITADA bal=550,573.75 res=0.00
+     lid=3085 acc=1.1.3.01.010 partner=COM.TAN S. A. bal=83,157.60 res=0.00
+     lid=3090 acc=1.1.3.01.010 partner=DOCTUS DIAGNOSTICO S.R.L. bal=7,586,881.44 res=0.00
+     lid=3101 acc=1.1.3.01.010 partner=LABORATORIOS ROMI SA bal=345,692.16 res=0.00
+     lid=3117 acc=1.1.3.01.010 partner=O.S. DEL PERS.DE EDIF.RENTA Y HORIZ. DE CABA Y GBA bal=-20,000.00 res=0.00
+     lid=3124 acc=1.1.3.01.010 partner=SILVER CROSS AMERICA INC. S.A. bal=1,062,341.28 res=0.00
+     lid=3129 acc=1.1.3.01.010 partner=PUCCI JORGE EDUARDO ROBERT bal=-371,712.00 res=0.00
+     lid=3130 acc=1.1.3.01.010 partner=PUCCI JORGE EDUARDO ROBERT bal=-697,711.48 res=0.00
+
+--- MOVE id=411 | MISC/26-27/12/0012 | fecha=2026-12-17 | state=posted | diario=MISC | ref=ABONADA CUOTA Nº 24 B. SANTANDER P.4604 | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-29 12:09:10.731489 
+  Total líneas: 8
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.04     Banco Santander                        asset_cash               1     0               0.00       5,444,648.97      -5,444,648.97
+  1.1.4.01.04     IVA - Créditos Fiscales                asset_current            1     0         316,795.08               0.00               0.00
+  1.1.4.01.10     IIBB - Percepciones a Favor            asset_current            1     0          22,628.22               0.00               0.00
+  1.1.4.04.010    VAT tax credit                         asset_current            1     0          45,256.44               0.00               0.00
+  2.1.2.03.01     Préstamo Santander                     liability_current        1     0       1,926,909.68               0.00               0.00
+  4.2.3.17.00     Intereses                              income_other             2     0       3,017,095.96               0.00               0.00
+  4.2.3.37.00     Otros Impuestos                        income_other             1     0         115,963.59               0.00               0.00
+  Muestra primeras 8 líneas:
+    lid=4723    acc=1.1.1.02.04  partner=-                            deb=           0.00 cred=   5,444,648.97 res=  -5,444,648.97 rec=False name=
+    lid=4719    acc=1.1.4.01.04  partner=-                            deb=     316,795.08 cred=           0.00 res=           0.00 rec=False name=
+    lid=4721    acc=1.1.4.01.10  partner=-                            deb=      22,628.22 cred=           0.00 res=           0.00 rec=False name=
+    lid=4720    acc=1.1.4.04.010 partner=-                            deb=      45,256.44 cred=           0.00 res=           0.00 rec=False name=
+    lid=4716    acc=2.1.2.03.01  partner=-                            deb=   1,926,909.68 cred=           0.00 res=           0.00 rec=False name=
+    lid=4717    acc=4.2.3.17.00  partner=-                            deb=   3,009,348.00 cred=           0.00 res=           0.00 rec=False name=
+    lid=4718    acc=4.2.3.17.00  partner=-                            deb=       7,747.96 cred=           0.00 res=           0.00 rec=False name=
+    lid=4722    acc=4.2.3.37.00  partner=-                            deb=     115,963.59 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=7 | False | fecha=2026-12-18 | state=draft | diario=MISC | ref= | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-18 11:31:09.043214 
+  Total líneas: 0
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  Muestra primeras 0 líneas:
+
+--- MOVE id=160 | MISC/26-27/12/0006 | fecha=2026-12-18 | state=posted | diario=MISC | ref=ABONADO SICORE PAGO A CUENTA 12-2026 | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-21 14:54:26.832081 
+  Total líneas: 2
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.01     Banco Galicia Cta.Cte                  asset_cash               1     0               0.00         708,021.16        -708,021.16
+  2.1.3.01.02     GCIAS - SICORE a Depositar             liability_current        1     0         708,021.16               0.00               0.00
+  Muestra primeras 2 líneas:
+    lid=3342    acc=1.1.1.02.01  partner=-                            deb=           0.00 cred=     708,021.16 res=    -708,021.16 rec=False name=
+    lid=3341    acc=2.1.3.01.02  partner=-                            deb=     708,021.16 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=169 | MISC/26-27/12/0007 | fecha=2026-12-18 | state=posted | diario=MISC | ref=ABONADO AMEX MF | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-21 15:25:39.356952 
+  Total líneas: 2
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.01     Banco Galicia Cta.Cte                  asset_cash               1     0               0.00         289,867.73        -289,867.73
+  2.1.2.02.01     Tarjeta de credito corporativas        liability_current        1     0         289,867.73               0.00               0.00
+  Muestra primeras 2 líneas:
+    lid=3376    acc=1.1.1.02.01  partner=-                            deb=           0.00 cred=     289,867.73 res=    -289,867.73 rec=False name=
+    lid=3375    acc=2.1.2.02.01  partner=-                            deb=     289,867.73 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=170 | MISC/26-27/12/0008 | fecha=2026-12-18 | state=posted | diario=MISC | ref=ABONADO AMEX   DS | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-21 15:26:42.052570 
+  Total líneas: 2
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.01     Banco Galicia Cta.Cte                  asset_cash               1     0               0.00       8,846,262.31      -8,846,262.31
+  2.1.2.02.01     Tarjeta de credito corporativas        liability_current        1     0       8,846,262.31               0.00               0.00
+  Muestra primeras 2 líneas:
+    lid=3378    acc=1.1.1.02.01  partner=-                            deb=           0.00 cred=   8,846,262.31 res=  -8,846,262.31 rec=False name=
+    lid=3377    acc=2.1.2.02.01  partner=-                            deb=   8,846,262.31 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=148 | MISC/26-27/12/0005 | fecha=2026-12-21 | state=posted | diario=MISC | ref=HONORARIOS DIRECTORES MF y DS | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-21 12:33:48.180718 
+  Total líneas: 3
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00       3,500,000.00      -3,500,000.00
+  4.2.3.10.02     Honorarios Directores                  income_other             2     0       3,500,000.00               0.00               0.00
+  Muestra primeras 3 líneas:
+    lid=3263    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=   3,500,000.00 res=  -3,500,000.00 rec=False name=
+    lid=3261    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+    lid=3262    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=171 | False | fecha=2026-12-21 | state=draft | diario=MISC | ref= | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-21 15:27:29.793518 
+  Total líneas: 0
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  Muestra primeras 0 líneas:
+
+--- MOVE id=297 | BNK2/26-27/0002 | fecha=2026-12-23 | state=posted | diario=BNK2 | ref= | create_uid=rrhh@drogueriadimat.com.ar | create_date=2026-12-23 14:28:51.125480 
+  Total líneas: 3
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               3     1      18,949,050.57      18,949,050.57     -18,949,050.57
+  Muestra primeras 3 líneas:
+    lid=4000    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=           0.00 cred=   9,474,525.28 res=  -9,474,525.28 rec=False name=Cheque 00008204 - Cheques Propios
+    lid=4001    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=           0.00 cred=   9,474,525.29 res=  -9,474,525.29 rec=False name=Cheque 00008205 - Cheques Propios
+    lid=4002    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=  18,949,050.57 cred=           0.00 res=           0.00 rec=True  name=Cheques Propios
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 1
+     lid=4002 acc=1.1.1.02.007 partner=TUBLOOD S.A. bal=18,949,050.57 res=0.00
+
+--- MOVE id=307 | MISC/26-27/12/0009 | fecha=2026-12-23 | state=posted | diario=MISC | ref=HONORARIOS DIRECTORES DS y MF | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-23 16:25:57.320631 
+  Total líneas: 3
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.01     Banco Galicia Cta.Cte                  asset_cash               1     0               0.00       3,500,000.00      -3,500,000.00
+  4.2.3.10.02     Honorarios Directores                  income_other             2     0       3,500,000.00               0.00               0.00
+  Muestra primeras 3 líneas:
+    lid=4078    acc=1.1.1.02.01  partner=-                            deb=           0.00 cred=   3,500,000.00 res=  -3,500,000.00 rec=False name=
+    lid=4076    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+    lid=4077    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=368 | BNK2/26-27/0003 | fecha=2026-12-28 | state=posted | diario=BNK2 | ref= | create_uid=rrhh@drogueriadimat.com.ar | create_date=2026-12-28 13:42:23.048792 
+  Total líneas: 3
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               3     1       1,023,157.32       1,023,157.32      -1,023,157.32
+  Muestra primeras 3 líneas:
+    lid=4458    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=           0.00 cred=     511,578.66 res=    -511,578.66 rec=False name=Cheque 00008213 - Cheques Propios
+    lid=4459    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=           0.00 cred=     511,578.66 res=    -511,578.66 rec=False name=Cheque 00008214 - Cheques Propios
+    lid=4460    acc=1.1.1.02.007 partner=TUBLOOD S.A.                 deb=   1,023,157.32 cred=           0.00 res=           0.00 rec=True  name=Cheques Propios
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 1
+     lid=4460 acc=1.1.1.02.007 partner=TUBLOOD S.A. bal=1,023,157.32 res=0.00
+
+--- MOVE id=377 | MISC/26-27/12/0010 | fecha=2026-12-28 | state=posted | diario=MISC | ref=HONORARIOS DIRECTORES | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-28 15:22:51.934674 
+  Total líneas: 3
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00       3,500,000.00      -3,500,000.00
+  4.2.3.10.02     Honorarios Directores                  income_other             2     0       3,500,000.00               0.00               0.00
+  Muestra primeras 3 líneas:
+    lid=4508    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=   3,500,000.00 res=  -3,500,000.00 rec=False name=
+    lid=4506    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+    lid=4507    acc=4.2.3.10.02  partner=-                            deb=   1,750,000.00 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=380 | MISC/26-27/12/0011 | fecha=2026-12-28 | state=posted | diario=MISC | ref=ABONADO  RETENCIONES  1º QUINCENA ARBA | create_uid=nancyg@drogueriadimat.com.ar | create_date=2026-12-28 16:16:56.182915 
+  Total líneas: 2
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               1     0               0.00       1,750,612.68      -1,750,612.68
+  2.1.3.02.050    IIBB ARBA withholding applied          liability_current        1     0       1,750,612.68               0.00               0.00
+  Muestra primeras 2 líneas:
+    lid=4543    acc=1.1.1.02.007 partner=-                            deb=           0.00 cred=   1,750,612.68 res=  -1,750,612.68 rec=False name=
+    lid=4542    acc=2.1.3.02.050 partner=-                            deb=   1,750,612.68 cred=           0.00 res=           0.00 rec=False name=
+
+--- MOVE id=426 | BNK2/26-27/0006 | fecha=2026-12-29 | state=posted | diario=BNK2 | ref= | create_uid=rrhh@drogueriadimat.com.ar | create_date=2026-12-29 13:46:19.179201 
+  Total líneas: 8
+  CODE            ACCOUNT                                TYPE                 LINES PARTN              DEBIT             CREDIT           RESIDUAL
+  1.1.1.02.007    Banco (copia)                          asset_cash               8     1      40,701,541.92      40,701,541.92     -40,701,541.92
+  Muestra primeras 8 líneas:
+    lid=4803    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=  10,148,436.77 res= -10,148,436.77 rec=False name=Cheque 00008221 - Cheques Propios
+    lid=4804    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.19 res=  -5,092,184.19 rec=False name=Cheque 00008222 - Cheques Propios
+    lid=4805    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.19 res=  -5,092,184.19 rec=False name=Cheque 00008223 - Cheques Propios
+    lid=4806    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.19 res=  -5,092,184.19 rec=False name=Cheque 00008224 - Cheques Propios
+    lid=4807    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.19 res=  -5,092,184.19 rec=False name=Cheque 00008225 - Cheques Propios
+    lid=4808    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.19 res=  -5,092,184.19 rec=False name=Cheque 00008226 - Cheques Propios
+    lid=4809    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=           0.00 cred=   5,092,184.20 res=  -5,092,184.20 rec=False name=Cheque 00008227 - Cheques Propios
+    lid=4810    acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C  deb=  40,701,541.92 cred=           0.00 res=           0.00 rec=True  name=Cheques Propios
+  ** Líneas CON conciliaciones (pagos/cruces aplicados): 1
+     lid=4810 acc=1.1.1.02.007 partner=WIENER LABORATORIOS S.A.I.C. bal=40,701,541.92 res=0.00
+
+--- Top 20 cuentas por cobrar/pagar con saldo abierto (posted, todas las fechas): DROGUERIA DIMAT SA 
+  acc=1.1.3.01.010 Sales receivables              move_type=entry          cnt=1011   bal=  2,326,640,194.52 residual=  2,317,947,449.01
+  acc=1.1.3.01.010 Sales receivables              move_type=out_invoice    cnt=97     bal=    105,400,577.47 residual=    105,400,577.47
+  acc=2.1.1.01.010 Suppliers                      move_type=entry          cnt=88     bal=   -442,120,989.59 residual=   -442,172,435.10
+  acc=2.1.1.01.010 Suppliers                      move_type=in_invoice     cnt=6      bal=    -36,033,119.18 residual=    -36,033,119.18

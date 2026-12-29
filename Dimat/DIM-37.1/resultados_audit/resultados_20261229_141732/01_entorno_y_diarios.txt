@@ -1,0 +1,65 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - ENTORNO, COMPAÑÍAS Y DIARIOS (CUTOFF=2026-12-17)
+====================================================================================================
+Odoo release: 18.0+e
+DB: outsource-argentina-dimat-produccion-38233760
+
+--- Compañía: DROGUERIA DIMAT SA (id=1) -----------------------------------------------------------
+  account_opening_date                          2026-01-01
+  account_opening_move_id                       False
+  chart_template                                ar_ri
+  currency_id                                   ARS (id=19)
+  expense_currency_exchange_account_id          4.2.1.01.020 Exchange differences (id=1249)
+  fiscalyear_last_day                           31
+  fiscalyear_last_month                         5
+  fiscalyear_lock_date                          False
+  hard_lock_date                                False
+  income_currency_exchange_account_id           4.2.1.01.020 Exchange differences (id=1249)
+  l10n_ar_afip_responsibility_type_id           IVA Responsable Inscripto (id=1)
+  name                                          DROGUERIA DIMAT SA
+  purchase_lock_date                            False
+  sale_lock_date                                False
+  tax_lock_date                                 False
+  transfer_account_id                           6.0.00.00.01 Liquidity Transfer (id=1422)
+  vat                                           30711432031
+
+--- Diarios (DROGUERIA DIMAT SA) ------------------------------------------------------------------
+ID    CODE     TYPE         ACT    NAME                                DEF_ACC_CODE    DEF_ACC_NAME
+48    BNK1     bank         False  Bank                                1.1.1.02.001    Bank
+68    BNK10    bank         True   Banco Macro C.C U$S N°191054006656  1.1.1.02.016    Banco BBVA C.C N°1960065573 (copia)
+60    BNK2     bank         True   Bank                                1.1.1.02.007    Banco (copia)
+61    BNK3     bank         True   Banco Galicia C.C N°975016330409    1.1.1.02.008    Banco Galicia C.C N°975016330409 (copia)
+62    BNK4     bank         True   Bank                                1.1.1.02.009    Banco Galicia C.C N°001071690406 (copia)
+63    BNK5     bank         True   Bank                                1.1.1.02.011    Banco Macro C.C N°494909588770505 (copia
+64    BNK6     bank         True   Bank                                1.1.1.02.012    Banco Macro C.C N°494909588770505 (copia
+65    BNK7     bank         True   Banco Macro C.C N°294909588770491   1.1.1.02.013    Banco Macro C.C N°394903929687100 (copia
+66    BNK8     bank         True   Banco Macro C.C U$S N°191054006656  1.1.1.02.014    Banco Macro C.C U$S N°294909588770491 (c
+67    BNK9     bank         True   Banco Macro C.C U$S N°191054006656  1.1.1.02.015    Banco Credicoop C.C N°1910540066568 (cop
+75    BNK11    cash         True   Billetera Virtual                   1.1.1.02.09     Billetera Virtual
+49    CSH1     cash         True   Cash                                1.1.1.01.001    Cash
+50    CSH2     cash         True   Third Party Checks                  1.1.1.01.002    Third Party Checks
+51    CSH3     cash         True   Rejected Third Party Checks         1.1.1.01.003    Rejected Third Party Checks
+52    CSH4     cash         True   Multiple payments                   6.0.0.00.002    Multiple payments
+76    CSH5     cash         True   Retencion tasa municipal Est. Eche  1.1.4.01.21     Retencion tasa municipal Est. Echeverria
+77    CSH6     cash         True   Redondeo                            4.1.2.02.00     Redondeo
+78    CSH7     cash         True   Gastos Generales                    4.2.3.11.00     Gastos Generales
+79    CSH8     cash         True   4.2.4.00.01 Diferencia de Cambio    4.2.4.00.01     Diferencia de Cambio
+80    CSH9     cash         True   Descuentos otorgados                4.2.2.00.02     descuentos otorgados
+47    CABA     general      True   Cash Basis Taxes                    -               -
+46    EXCH     general      True   Exchange Difference                 -               -
+56    GAN      general      True   Liquidación de Ganancias            -               -
+58    IB_AP    general      True   Liquidación IIBB Aplicado           -               -
+54    IIBB     general      True   Liquidación de IIBB                 -               -
+55    IVA      general      True   Liquidación de IVA                  -               -
+45    MISC     general      True   Miscellaneous Operations            -               -
+57    SICOR    general      True   Liquidación SICORE Aplicado         -               -
+53    STJ      general      True   Inventory Valuation                 -               -
+44    BILL     purchase     True   Vendor Bills                        5.1.1.01.030    Purchase of merchandise
+74    IVAC     purchase     True   IVA COMPRAS                         5.1.1.01.030    Purchase of merchandise
+69    00003    sale         True   01 -Ventas preimpreso               4.1.1.01.010    Sale of merchandise
+59    00005    sale         True   00005 - Facturación Electrónica Od  4.1.1.01.010    Sale of merchandise
+43    0001     sale         True   Ventas Preimpreso                   4.1.1.01.010    Sale of merchandise
+70    00021    sale         True   01 -Ventas preimpreso               4.1.1.01.010    Sale of merchandise
+72    00022    sale         True   00022 - Facturación Electronica Od  4.1.1.01.010    Sale of merchandise

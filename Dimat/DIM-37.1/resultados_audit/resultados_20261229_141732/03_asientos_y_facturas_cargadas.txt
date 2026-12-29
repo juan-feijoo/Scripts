@@ -1,0 +1,233 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+03 - RESUMEN DE ASIENTOS, FACTURAS Y PAGOS
+====================================================================================================
+
+--- Resumen account.move por tipo/estado/diario: DROGUERIA DIMAT SA (id=1) ------------------------
+MOVE_TYPE      STATE     JCODE    JNAME                            CANT MIN_DATE     MAX_DATE           TOTAL_SIGNED
+entry          draft     BNK2     Banco Galicia C.C N°001071690       2 2026-12-23   2026-12-28        76,410,129.53
+entry          draft     MISC     Operaciones varias                  5 2026-12-09   2026-12-21                 0.00
+entry          posted    BNK11    Billetera Virtual                   1 2026-12-22   2026-12-22            90,000.01
+entry          posted    BNK2     Banco Galicia C.C N°001071690      77 2026-12-18   2026-12-29       543,341,357.27
+entry          posted    CSH2     Cheques de Terceros                83 2026-12-16   2026-12-28       505,140,463.10
+entry          posted    CSH4     Multiple payments                   3 2026-12-18   2026-12-23           235,879.22
+entry          posted    CSH5     Retencion tasa municipal Est.       1 2026-12-23   2026-12-23             8,891.60
+entry          posted    CSH6     Redondeo                            1 2026-12-18   2026-12-18                 9.70
+entry          posted    MISC     Operaciones varias                 15 2026-12-01   2026-12-28     3,644,711,952.03
+in_invoice     cancel    IVAC     IVA COMPRAS                         1 2026-12-18   2026-12-18                 0.00
+in_invoice     draft     IVAC     IVA COMPRAS                         3 2026-12-18   2026-12-21                -2.00
+in_invoice     posted    BILL     Comprobantes proveedores            3 2026-12-22   2026-12-23        -4,822,000.01
+in_invoice     posted    IVAC     IVA COMPRAS                        47 2026-12-15   2026-12-29      -153,409,862.19
+in_refund      posted    IVAC     IVA COMPRAS                         1 2026-12-23   2026-12-23         1,617,611.89
+out_invoice    cancel    00005    00005 - Facturación Electróni       8 2026-12-21   2026-12-23        10,841,899.19
+out_invoice    posted    00005    00005 - Facturación Electróni     112 2026-12-18   2026-12-29       117,676,847.99
+out_refund     posted    00005    00005 - Facturación Electróni       9 2026-12-21   2026-12-29        -9,700,212.97
+
+--- Listado de TODOS los asientos manuales/varios (move_type = entry): DROGUERIA DIMAT SA ---------
+Total entries: 188
+id=418    fecha=2026-12-01 est=posted  diario=MISC   nro=MISC/26-27/12/0014     lines=6    deb=    1,452,000.01 cred=    1,452,000.01 uid=nancyg@drogueriadima ref=
+id=413    fecha=2026-12-09 est=draft   diario=MISC   nro=                       lines=0    deb=            0.00 cred=            0.00 uid=nancyg@drogueriadima ref=
+id=415    fecha=2026-12-09 est=draft   diario=MISC   nro=                       lines=0    deb=            0.00 cred=            0.00 uid=nancyg@drogueriadima ref=ABONADA CUOTA N
+id=416    fecha=2026-12-09 est=draft   diario=MISC   nro=                       lines=0    deb=            0.00 cred=            0.00 uid=nancyg@drogueriadima ref=ABONADA CUOTA N
+id=417    fecha=2026-12-09 est=posted  diario=MISC   nro=MISC/26-27/12/0013     lines=5    deb=    7,703,616.44 cred=    7,703,616.44 uid=nancyg@drogueriadima ref=ABONADA CUOTA Nº23 B. GALICIA P.7748
+id=420    fecha=2026-12-10 est=posted  diario=MISC   nro=MISC/26-27/12/0015     lines=5    deb=   15,905,346.01 cred=   15,905,346.01 uid=nancyg@drogueriadima ref=ABONADA CUOTA Nº5  B. GALICIA  P.8541
+id=3      fecha=2026-12-16 est=posted  diario=MISC   nro=MISC/26-27/12/0001     lines=1181 deb=2,862,169,108.80 cred=2,862,169,108.80 uid=__system__           ref=APERTURA-CLIENTES
+id=4      fecha=2026-12-16 est=posted  diario=MISC   nro=MISC/26-27/12/0002     lines=103  deb=  528,042,331.52 cred=  528,042,331.52 uid=__system__           ref=APERTURA-PROVEEDORES
+id=11     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000004     lines=2    deb=    1,889,960.08 cred=    1,889,960.08 uid=admin                ref=Cheque Tercero NroInt 8466 | ORGANIZACION MEDICA S.A. [PAGO]
+id=12     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000005     lines=2    deb=    6,705,281.00 cred=    6,705,281.00 uid=admin                ref=Cheque Tercero NroInt 8462 | DOCTUS DIAGNOSTICO S.R.L. [PAGO]
+id=13     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000006     lines=2    deb=      992,106.81 cred=      992,106.81 uid=admin                ref=Cheque Tercero NroInt 8472 | ASOC. MUTUAL FARBIO DE FARMACEU [PAGO]
+id=64     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000056     lines=2    deb=    2,120,023.26 cred=    2,120,023.26 uid=__system__           ref=Cheque Tercero NroInt 6408 | DE LA TORRE MARIA KARINA [PAGO]
+id=65     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000057     lines=2    deb=    2,120,023.26 cred=    2,120,023.26 uid=__system__           ref=Cheque Tercero NroInt 6410 | DE LA TORRE MARIA KARINA [PAGO]
+id=66     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000058     lines=2    deb=    2,120,023.26 cred=    2,120,023.26 uid=__system__           ref=Cheque Tercero NroInt 6411 | DE LA TORRE MARIA KARINA [PAGO]
+id=67     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000059     lines=2    deb=    2,120,023.26 cred=    2,120,023.26 uid=__system__           ref=Cheque Tercero NroInt 6412 | DE LA TORRE MARIA KARINA [PAGO]
+id=68     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000060     lines=2    deb=    2,120,023.26 cred=    2,120,023.26 uid=__system__           ref=Cheque Tercero NroInt 6413 | DE LA TORRE MARIA KARINA [PAGO]
+id=69     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000061     lines=2    deb=      695,683.45 cred=      695,683.45 uid=__system__           ref=Cheque Tercero NroInt 8224 | DE LA TORRE MARIA KARINA [PAGO]
+id=70     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000062     lines=2    deb=    1,890,844.54 cred=    1,890,844.54 uid=__system__           ref=Cheque Tercero NroInt 8225 | DE LA TORRE MARIA KARINA [PAGO]
+id=71     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000063     lines=2    deb=    2,564,282.29 cred=    2,564,282.29 uid=__system__           ref=Cheque Tercero NroInt 8260 | DE LA TORRE MARIA KARINA [PAGO]
+id=72     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000064     lines=2    deb=   58,767,738.82 cred=   58,767,738.82 uid=__system__           ref=Cheque Tercero NroInt 8333 | O.S. DEL PERS.DE EDIF.RENTA Y H [PAGO]
+id=73     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000065     lines=2    deb=   49,413,660.01 cred=   49,413,660.01 uid=__system__           ref=Cheque Tercero NroInt 8334 | O.S. DEL PERS.DE EDIF.RENTA Y H [PAGO]
+id=74     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000066     lines=2    deb=    1,207,263.79 cred=    1,207,263.79 uid=__system__           ref=Cheque Tercero NroInt 8335 | O.S. DEL PERS.DE EDIF.RENTA Y H [PAGO]
+id=75     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000067     lines=2    deb=   37,081,281.21 cred=   37,081,281.21 uid=__system__           ref=Cheque Tercero NroInt 8336 | O.S. DEL PERS.DE EDIF.RENTA Y H [PAGO]
+id=76     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000068     lines=2    deb=      626,719.50 cred=      626,719.50 uid=__system__           ref=Cheque Tercero NroInt 8391 | CLINICA BOEDO SOCIEDAD DE RESPO [PAGO]
+id=77     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000069     lines=2    deb=    4,661,039.75 cred=    4,661,039.75 uid=__system__           ref=Cheque Tercero NroInt 8404 | GERENCIAMIENTO HOSPITALARIO S.A [PAGO]
+id=78     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000070     lines=2    deb=      483,000.00 cred=      483,000.00 uid=__system__           ref=Cheque Tercero NroInt 8406 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=79     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000071     lines=2    deb=      483,100.00 cred=      483,100.00 uid=__system__           ref=Cheque Tercero NroInt 8407 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=80     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000072     lines=2    deb=      483,329.31 cred=      483,329.31 uid=__system__           ref=Cheque Tercero NroInt 8408 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=81     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000073     lines=2    deb=    3,744,573.00 cred=    3,744,573.00 uid=__system__           ref=Cheque Tercero NroInt 8410 | DOCTUS DIAGNOSTICO S.R.L. [PAGO]
+id=82     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000074     lines=2    deb=    3,038,189.80 cred=    3,038,189.80 uid=__system__           ref=Cheque Tercero NroInt 8434 | DROGUERIA LUMA S.A. [PAGO]
+id=83     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000075     lines=2    deb=    5,300,000.00 cred=    5,300,000.00 uid=__system__           ref=Cheque Tercero NroInt 8438 | DROGUERIA LUMA S.A. [PAGO]
+id=84     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000076     lines=2    deb=    5,400,000.00 cred=    5,400,000.00 uid=__system__           ref=Cheque Tercero NroInt 8440 | DROGUERIA LUMA S.A. [PAGO]
+id=85     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000077     lines=2    deb=    5,269,584.36 cred=    5,269,584.36 uid=__system__           ref=Cheque Tercero NroInt 8448 | DE LA TORRE MARIA KARINA [PAGO]
+id=86     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000078     lines=2    deb=      631,000.00 cred=      631,000.00 uid=__system__           ref=Cheque Tercero NroInt 8449 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=87     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000079     lines=2    deb=      631,900.00 cred=      631,900.00 uid=__system__           ref=Cheque Tercero NroInt 8450 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=88     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000080     lines=2    deb=      632,855.12 cred=      632,855.12 uid=__system__           ref=Cheque Tercero NroInt 8451 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=89     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000081     lines=2    deb=    1,609,888.75 cred=    1,609,888.75 uid=__system__           ref=Cheque Tercero NroInt 8455 | BIOCIEN SRL [PAGO]
+id=90     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000082     lines=2    deb=      939,562.63 cred=      939,562.63 uid=__system__           ref=Cheque Tercero NroInt 8461 | CLINICA BOEDO SOCIEDAD DE RESPO [PAGO]
+id=91     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000083     lines=2    deb=      513,213.93 cred=      513,213.93 uid=__system__           ref=Cheque Tercero NroInt 8473 | GRUPO DIAGNOSTICO S.R.L. [PAGO]
+id=92     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000084     lines=2    deb=       96,066.38 cred=       96,066.38 uid=__system__           ref=Cheque Tercero NroInt 8474 | GRUPO DIAGNOSTICO S.R.L. [PAGO]
+id=93     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000085     lines=2    deb=      399,000.00 cred=      399,000.00 uid=__system__           ref=Cheque Tercero NroInt 8475 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=94     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000086     lines=2    deb=      399,200.00 cred=      399,200.00 uid=__system__           ref=Cheque Tercero NroInt 8476 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=95     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000087     lines=2    deb=      399,401.03 cred=      399,401.03 uid=__system__           ref=Cheque Tercero NroInt 8477 | LAB-NET BIOQ.ACREDITADA S.R.L. [PAGO]
+id=96     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000088     lines=2    deb=      977,182.21 cred=      977,182.21 uid=__system__           ref=Cheque Tercero NroInt 8478 | CLINICA PRIVADA SAN MARCOS S.A. [PAGO]
+id=97     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000089     lines=2    deb=      769,048.00 cred=      769,048.00 uid=__system__           ref=Cheque Tercero NroInt 8479 | CLINICA PRIVADA SAN MARCOS S.A. [PAGO]
+id=98     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000090     lines=2    deb=      325,234.00 cred=      325,234.00 uid=__system__           ref=Cheque Tercero NroInt 8480 | DOCTUS DIAGNOSTICO S.R.L. [PAGO]
+id=99     fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000091     lines=2    deb=    1,742,466.54 cred=    1,742,466.54 uid=__system__           ref=Cheque Tercero NroInt 8481 | CLINICA BOEDO SOCIEDAD DE RESPO [PAGO]
+id=100    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000092     lines=2    deb=    4,216,898.19 cred=    4,216,898.19 uid=__system__           ref=Cheque Tercero NroInt 8488 | SILVER CROSS AMERICA INC. S.A. [PAGO]
+id=101    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000093     lines=2    deb=    1,338,084.26 cred=    1,338,084.26 uid=__system__           ref=Cheque Tercero NroInt 8489 | CLINICA DEL NIÑO DE QUILMES S.A [PAGO]
+id=102    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000094     lines=2    deb=    1,781,929.46 cred=    1,781,929.46 uid=__system__           ref=Cheque Tercero NroInt 8491 | PRESTACIONES DE EXCELENCIA S.A. [PAGO]
+id=103    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000095     lines=2    deb=      490,344.39 cred=      490,344.39 uid=__system__           ref=Cheque Tercero NroInt 8492 | ASOC.MUTUAL TRANSPORTE AUTOMOTO [PAGO]
+id=104    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000096     lines=2    deb=      490,344.39 cred=      490,344.39 uid=__system__           ref=Cheque Tercero NroInt 8493 | ASOC.MUTUAL TRANSPORTE AUTOMOTO [PAGO]
+id=105    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000097     lines=2    deb=      490,344.39 cred=      490,344.39 uid=__system__           ref=Cheque Tercero NroInt 8494 | ASOC.MUTUAL TRANSPORTE AUTOMOTO [PAGO]
+id=106    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000098     lines=2    deb=      424,513.06 cred=      424,513.06 uid=__system__           ref=Cheque Tercero NroInt 8495 | ASOC.MUTUAL TRANSPORTE AUTOMOTO [PAGO]
+id=107    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000099     lines=2    deb=       34,395.62 cred=       34,395.62 uid=__system__           ref=Cheque Tercero NroInt 8496 | CLINICA BOEDO SOCIEDAD DE RESPO [PAGO]
+id=108    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000100     lines=2    deb=      187,065.45 cred=      187,065.45 uid=__system__           ref=Cheque Tercero NroInt 8505 | MEDISTORE S.R.L. [PAGO]
+id=109    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000101     lines=2    deb=      769,854.82 cred=      769,854.82 uid=__system__           ref=Cheque Tercero NroInt 8507 | INST. MEDICO ARG. DE REHABILITA [PAGO]
+id=110    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000102     lines=2    deb=      379,310.78 cred=      379,310.78 uid=__system__           ref=Cheque Tercero NroInt 8508 | INST. MEDICO ARG. DE REHABILITA [PAGO]
+id=111    fecha=2026-12-16 est=posted  diario=CSH2   nro=RE-X 0001-00000103     lines=2    deb=      924,038.70 cred=      924,038.70 uid=__system__           ref=Cheque Tercero NroInt 8509 | INST. MEDICO ARG. DE REHABILITA [PAGO]
+id=132    fecha=2026-12-17 est=posted  diario=MISC   nro=MISC/26-27/12/0003     lines=16   deb=   39,621,013.70 cred=   39,621,013.70 uid=__system__           ref=APERTURA-PROVEEDORES-COMP-1712
+id=133    fecha=2026-12-17 est=posted  diario=MISC   nro=MISC/26-27/12/0004     lines=125  deb=  162,279,122.70 cred=  162,279,122.70 uid=__system__           ref=APERTURA-CLIENTES-COMP-1712
+id=411    fecha=2026-12-17 est=posted  diario=MISC   nro=MISC/26-27/12/0012     lines=8    deb=    5,444,648.97 cred=    5,444,648.97 uid=nancyg@drogueriadima ref=ABONADA CUOTA Nº 24 B. SANTANDER P.4604
+id=7      fecha=2026-12-18 est=draft   diario=MISC   nro=                       lines=0    deb=            0.00 cred=            0.00 uid=nancyg@drogueriadima ref=
+id=8      fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000001     lines=7    deb=    3,157,284.79 cred=    3,157,284.79 uid=info@drogueriadimat. ref= [PAGO]
+id=10     fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000003     lines=6    deb=    1,646,799.88 cred=    1,646,799.88 uid=info@drogueriadimat. ref= [PAGO]
+id=15     fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000007     lines=5    deb=      251,901.58 cred=      251,901.58 uid=info@drogueriadimat. ref=11 [PAGO]
+id=118    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000104     lines=6    deb=    5,384,424.95 cred=    5,384,424.95 uid=info@drogueriadimat. ref= [PAGO]
+id=120    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000105     lines=5    deb=        5,023.00 cred=        5,023.00 uid=info@drogueriadimat. ref= [PAGO]
+id=124    fecha=2026-12-18 est=posted  diario=CSH4   nro=RE-X 0001-00000106     lines=5    deb=       46,625.61 cred=       46,625.61 uid=info@drogueriadimat. ref= [PAGO]
+id=125    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000106 (2) lines=2    deb=    2,477,991.15 cred=    2,477,991.15 uid=info@drogueriadimat. ref= [PAGO]
+id=126    fecha=2026-12-18 est=posted  diario=CSH6   nro=RE-X 0001-00000106 (1) lines=2    deb=            9.70 cred=            9.70 uid=info@drogueriadimat. ref= [PAGO]
+id=127    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000107     lines=6    deb=    1,534,330.24 cred=    1,534,330.24 uid=info@drogueriadimat. ref= [PAGO]
+id=128    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000108     lines=6    deb=    4,178,644.89 cred=    4,178,644.89 uid=info@drogueriadimat. ref= [PAGO]
+id=129    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000109     lines=6    deb=    2,574,149.31 cred=    2,574,149.31 uid=info@drogueriadimat. ref= [PAGO]
+id=135    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000110     lines=2    deb=    1,835,082.50 cred=    1,835,082.50 uid=info@drogueriadimat. ref= [PAGO]
+id=160    fecha=2026-12-18 est=posted  diario=MISC   nro=MISC/26-27/12/0006     lines=2    deb=      708,021.16 cred=      708,021.16 uid=nancyg@drogueriadima ref=ABONADO SICORE PAGO A CUENTA 12-2026
+id=169    fecha=2026-12-18 est=posted  diario=MISC   nro=MISC/26-27/12/0007     lines=2    deb=      289,867.73 cred=      289,867.73 uid=nancyg@drogueriadima ref=ABONADO AMEX MF
+id=170    fecha=2026-12-18 est=posted  diario=MISC   nro=MISC/26-27/12/0008     lines=2    deb=    8,846,262.31 cred=    8,846,262.31 uid=nancyg@drogueriadima ref=ABONADO AMEX   DS
+id=180    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000111     lines=5    deb=    1,011,622.98 cred=    1,011,622.98 uid=info@drogueriadimat. ref= [PAGO]
+id=181    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000112     lines=2    deb=      345,692.16 cred=      345,692.16 uid=info@drogueriadimat. ref= [PAGO]
+id=198    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000115     lines=6    deb=      452,804.49 cred=      452,804.49 uid=info@drogueriadimat. ref= [PAGO]
+id=208    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000116     lines=5    deb=      459,139.91 cred=      459,139.91 uid=info@drogueriadimat. ref= [PAGO]
+id=211    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000117     lines=2    deb=      319,101.08 cred=      319,101.08 uid=info@drogueriadimat. ref= [PAGO]
+id=213    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000118     lines=5    deb=       83,157.60 cred=       83,157.60 uid=info@drogueriadimat. ref= [PAGO]
+id=221    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000121     lines=6    deb=      503,384.51 cred=      503,384.51 uid=info@drogueriadimat. ref= [PAGO]
+id=223    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000122     lines=7    deb=      362,317.51 cred=      362,317.51 uid=info@drogueriadimat. ref= [PAGO]
+id=229    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000124     lines=5    deb=      209,950.00 cred=      209,950.00 uid=info@drogueriadimat. ref= [PAGO]
+id=231    fecha=2026-12-18 est=posted  diario=CSH2   nro=RE-X 0001-00000125     lines=7    deb=    7,292,272.40 cred=    7,292,272.40 uid=info@drogueriadimat. ref= [PAGO]
+id=236    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000127     lines=6    deb=   20,766,369.77 cred=   20,766,369.77 uid=info@drogueriadimat. ref= [PAGO]
+id=424    fecha=2026-12-18 est=posted  diario=BNK2   nro=RE-X 0001-00000172     lines=7    deb=      132,360.56 cred=      132,360.56 uid=info@drogueriadimat. ref= [PAGO]
+id=148    fecha=2026-12-21 est=posted  diario=MISC   nro=MISC/26-27/12/0005     lines=3    deb=    3,500,000.00 cred=    3,500,000.00 uid=nancyg@drogueriadima ref=HONORARIOS DIRECTORES MF y DS
+id=171    fecha=2026-12-21 est=draft   diario=MISC   nro=                       lines=0    deb=            0.00 cred=            0.00 uid=nancyg@drogueriadima ref=
+id=195    fecha=2026-12-21 est=posted  diario=CSH2   nro=RE-X 0001-00000113     lines=6    deb=    1,062,341.28 cred=    1,062,341.28 uid=info@drogueriadimat. ref= [PAGO]
+id=246    fecha=2026-12-21 est=posted  diario=CSH2   nro=RE-X 0001-00000129     lines=5    deb=    2,435,780.84 cred=    2,435,780.84 uid=info@drogueriadimat. ref= [PAGO]
+id=278    fecha=2026-12-21 est=posted  diario=CSH2   nro=RE-X 0001-00000139     lines=2    deb=      178,041.18 cred=      178,041.18 uid=info@drogueriadimat. ref= [PAGO]
+id=192    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000001     lines=5    deb=    7,003,801.46 cred=    7,003,801.46 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=193    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000002     lines=5    deb=      183,597.96 cred=      183,597.96 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=196    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000114     lines=6    deb=      550,573.75 cred=      550,573.75 uid=info@drogueriadimat. ref= [PAGO]
+id=200    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000003     lines=5    deb=      200,319.05 cred=      200,319.05 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=201    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000004     lines=5    deb=    4,824,969.24 cred=    4,824,969.24 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=205    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000005     lines=5    deb=   12,539,603.32 cred=   12,539,603.32 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=207    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000006     lines=5    deb=      387,153.82 cred=      387,153.82 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=216    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000119     lines=2    deb=      185,698.97 cred=      185,698.97 uid=info@drogueriadimat. ref= [PAGO]
+id=219    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000007     lines=2    deb=      420,475.00 cred=      420,475.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=220    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000120     lines=2    deb=    2,060,841.92 cred=    2,060,841.92 uid=info@drogueriadimat. ref= [PAGO]
+id=224    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000123     lines=6    deb=    7,483,916.72 cred=    7,483,916.72 uid=info@drogueriadimat. ref= [PAGO]
+id=228    fecha=2026-12-22 est=posted  diario=BNK11  nro=OP-X 0001-00000008     lines=2    deb=       90,000.01 cred=       90,000.01 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=233    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000126     lines=5    deb=    1,188,998.50 cred=    1,188,998.50 uid=info@drogueriadimat. ref= [PAGO]
+id=237    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000009     lines=5    deb=    1,385,353.20 cred=    1,385,353.20 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=238    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000010     lines=5    deb=       86,190.00 cred=       86,190.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=239    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000011     lines=5    deb=      537,472.00 cred=      537,472.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=240    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000012     lines=5    deb=      421,602.19 cred=      421,602.19 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=241    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000013     lines=5    deb=      847,696.33 cred=      847,696.33 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=242    fecha=2026-12-22 est=posted  diario=BNK2   nro=OP-X 0001-00000014     lines=5    deb=      233,953.50 cred=      233,953.50 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=245    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000128     lines=5    deb=      381,514.57 cred=      381,514.57 uid=info@drogueriadimat. ref= [PAGO]
+id=247    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000130     lines=2    deb=    1,142,738.85 cred=    1,142,738.85 uid=info@drogueriadimat. ref= [PAGO]
+id=248    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000131     lines=6    deb=      370,007.39 cred=      370,007.39 uid=info@drogueriadimat. ref= [PAGO]
+id=251    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000132     lines=2    deb=      612,042.27 cred=      612,042.27 uid=info@drogueriadimat. ref= [PAGO]
+id=264    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000134     lines=5    deb=      190,780.00 cred=      190,780.00 uid=info@drogueriadimat. ref= [PAGO]
+id=268    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000135     lines=5    deb=  117,934,312.00 cred=  117,934,312.00 uid=info@drogueriadimat. ref= [PAGO]
+id=269    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000136     lines=5    deb=    3,554,784.26 cred=    3,554,784.26 uid=info@drogueriadimat. ref= [PAGO]
+id=271    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000137     lines=5    deb=   95,426,650.58 cred=   95,426,650.58 uid=info@drogueriadimat. ref= [PAGO]
+id=274    fecha=2026-12-22 est=posted  diario=CSH2   nro=RE-X 0001-00000138     lines=2    deb=       81,475.35 cred=       81,475.35 uid=info@drogueriadimat. ref= [PAGO]
+id=281    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000140     lines=6    deb=   32,012,280.00 cred=   32,012,280.00 uid=info@drogueriadimat. ref= [PAGO]
+id=282    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000141     lines=6    deb=    6,258,460.00 cred=    6,258,460.00 uid=info@drogueriadimat. ref= [PAGO]
+id=312    fecha=2026-12-22 est=posted  diario=CSH4   nro=RE-X 0001-00000145     lines=5    deb=      110,226.45 cred=      110,226.45 uid=info@drogueriadimat. ref= [PAGO]
+id=374    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000162     lines=6    deb=    1,790,000.00 cred=    1,790,000.00 uid=info@drogueriadimat. ref= [PAGO]
+id=375    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000163     lines=6    deb=    1,790,000.00 cred=    1,790,000.00 uid=info@drogueriadimat. ref= [PAGO]
+id=376    fecha=2026-12-22 est=posted  diario=BNK2   nro=RE-X 0001-00000164     lines=6    deb=    9,643,100.00 cred=    9,643,100.00 uid=info@drogueriadimat. ref= [PAGO]
+id=262    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000133     lines=6    deb=      908,556.16 cred=      908,556.16 uid=info@drogueriadimat. ref= [PAGO]
+id=280    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000015     lines=5    deb=   43,835,465.29 cred=   43,835,465.29 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=283    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000142     lines=2    deb=      161,064.69 cred=      161,064.69 uid=info@drogueriadimat. ref= [PAGO]
+id=285    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000143     lines=6    deb=    2,145,990.00 cred=    2,145,990.00 uid=info@drogueriadimat. ref= [PAGO]
+id=286    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000017     lines=5    deb=  118,031,990.38 cred=  118,031,990.38 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=288    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000018     lines=5    deb=       75,140.00 cred=       75,140.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=290    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000019     lines=2    deb=    5,989,500.00 cred=    5,989,500.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=292    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000020     lines=5    deb=       55,250.00 cred=       55,250.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=294    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000021     lines=5    deb=    4,458,764.15 cred=    4,458,764.15 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=295    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000022     lines=2    deb=   18,949,050.57 cred=   18,949,050.57 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=296    fecha=2026-12-23 est=posted  diario=BNK2   nro=BNK2/26-27/0001        lines=2    deb=    4,060,588.62 cred=    4,060,588.62 uid=info@drogueriadimat. ref= [PAGO]
+id=297    fecha=2026-12-23 est=posted  diario=BNK2   nro=BNK2/26-27/0002        lines=3    deb=   18,949,050.57 cred=   18,949,050.57 uid=rrhh@drogueriadimat. ref=
+id=299    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000023     lines=5    deb=      220,618.19 cred=      220,618.19 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=306    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000144     lines=6    deb=      994,956.65 cred=      994,956.65 uid=info@drogueriadimat. ref= [PAGO]
+id=307    fecha=2026-12-23 est=posted  diario=MISC   nro=MISC/26-27/12/0009     lines=3    deb=    3,500,000.00 cred=    3,500,000.00 uid=nancyg@drogueriadima ref=HONORARIOS DIRECTORES DS y MF
+id=308    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000024     lines=2    deb=       36,059.56 cred=       36,059.56 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=310    fecha=2026-12-23 est=posted  diario=BNK2   nro=OP-X 0001-00000025     lines=5    deb=    1,605,664.45 cred=    1,605,664.45 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=313    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000145 (1) lines=2    deb=    4,326,681.95 cred=    4,326,681.95 uid=info@drogueriadimat. ref= [PAGO]
+id=314    fecha=2026-12-23 est=posted  diario=CSH5   nro=RE-X 0001-00000145 (2) lines=2    deb=        8,891.60 cred=        8,891.60 uid=info@drogueriadimat. ref= [PAGO]
+id=315    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000146     lines=7    deb=      134,286.74 cred=      134,286.74 uid=info@drogueriadimat. ref= [PAGO]
+id=317    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000147     lines=5    deb=      221,077.35 cred=      221,077.35 uid=info@drogueriadimat. ref= [PAGO]
+id=321    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000148     lines=5    deb=      514,196.84 cred=      514,196.84 uid=info@drogueriadimat. ref= [PAGO]
+id=325    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000149     lines=6    deb=    5,123,898.91 cred=    5,123,898.91 uid=info@drogueriadimat. ref= [PAGO]
+id=329    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000150     lines=6    deb=      138,073.00 cred=      138,073.00 uid=info@drogueriadimat. ref= [PAGO]
+id=347    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000151     lines=2    deb=    3,724,902.75 cred=    3,724,902.75 uid=info@drogueriadimat. ref= [PAGO]
+id=350    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000152     lines=5    deb=      505,224.03 cred=      505,224.03 uid=info@drogueriadimat. ref= [PAGO]
+id=351    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000153     lines=8    deb=    2,940,742.56 cred=    2,940,742.56 uid=info@drogueriadimat. ref= [PAGO]
+id=353    fecha=2026-12-23 est=posted  diario=CSH4   nro=RE-X 0001-00000155     lines=5    deb=       79,027.16 cred=       79,027.16 uid=info@drogueriadimat. ref= [PAGO]
+id=358    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000156     lines=6    deb=      935,411.80 cred=      935,411.80 uid=info@drogueriadimat. ref= [PAGO]
+id=361    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000157     lines=6    deb=   12,453,138.67 cred=   12,453,138.67 uid=info@drogueriadimat. ref= [PAGO]
+id=364    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000158     lines=2    deb=      569,591.33 cred=      569,591.33 uid=info@drogueriadimat. ref= [PAGO]
+id=370    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000159     lines=6    deb=    5,026,590.28 cred=    5,026,590.28 uid=info@drogueriadimat. ref= [PAGO]
+id=372    fecha=2026-12-23 est=posted  diario=CSH2   nro=RE-X 0001-00000160     lines=6    deb=    1,076,114.48 cred=    1,076,114.48 uid=info@drogueriadimat. ref= [PAGO]
+id=383    fecha=2026-12-23 est=draft   diario=BNK2   nro=OP-X 0001-00000016     lines=5    deb=   55,470,654.64 cred=   55,470,654.64 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=419    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000170     lines=2    deb=       70,863.81 cred=       70,863.81 uid=info@drogueriadimat. ref= [PAGO]
+id=421    fecha=2026-12-23 est=posted  diario=BNK2   nro=RE-X 0001-00000171     lines=5    deb=    1,199,378.42 cred=    1,199,378.42 uid=info@drogueriadimat. ref= [PAGO]
+id=373    fecha=2026-12-24 est=posted  diario=BNK2   nro=RE-X 0001-00000161     lines=5    deb=      715,636.45 cred=      715,636.45 uid=info@drogueriadimat. ref= [PAGO]
+id=352    fecha=2026-12-28 est=posted  diario=CSH2   nro=RE-X 0001-00000154 (1) lines=2    deb=    7,586,882.00 cred=    7,586,882.00 uid=info@drogueriadimat. ref= [PAGO]
+id=355    fecha=2026-12-28 est=posted  diario=BNK2   nro=RE-X 0001-00000155 (1) lines=2    deb=    3,289,094.84 cred=    3,289,094.84 uid=info@drogueriadimat. ref= [PAGO]
+id=363    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000026     lines=6    deb=    4,148,085.23 cred=    4,148,085.23 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=365    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000027     lines=6    deb=      799,326.06 cred=      799,326.06 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=367    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000028     lines=5    deb=    1,886,360.72 cred=    1,886,360.72 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=368    fecha=2026-12-28 est=posted  diario=BNK2   nro=BNK2/26-27/0003        lines=3    deb=    1,023,157.32 cred=    1,023,157.32 uid=rrhh@drogueriadimat. ref=
+id=369    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000029     lines=5    deb=    5,106,744.00 cred=    5,106,744.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=371    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000030     lines=5    deb=       94,260.08 cred=       94,260.08 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=377    fecha=2026-12-28 est=posted  diario=MISC   nro=MISC/26-27/12/0010     lines=3    deb=    3,500,000.00 cred=    3,500,000.00 uid=nancyg@drogueriadima ref=HONORARIOS DIRECTORES
+id=380    fecha=2026-12-28 est=posted  diario=MISC   nro=MISC/26-27/12/0011     lines=2    deb=    1,750,612.68 cred=    1,750,612.68 uid=nancyg@drogueriadima ref=ABONADO  RETENCIONES  1º QUINCENA ARBA
+id=381    fecha=2026-12-28 est=draft   diario=BNK2   nro=RE-X 0001-00000165     lines=6    deb=   20,939,474.89 cred=   20,939,474.89 uid=info@drogueriadimat. ref= [PAGO]
+id=384    fecha=2026-12-28 est=posted  diario=BNK2   nro=RE-X 0001-00000166     lines=5    deb=       73,692.45 cred=       73,692.45 uid=info@drogueriadimat. ref= [PAGO]
+id=395    fecha=2026-12-28 est=posted  diario=BNK2   nro=BNK2/26-27/0004        lines=2    deb=   31,403,958.46 cred=   31,403,958.46 uid=info@drogueriadimat. ref= [PAGO]
+id=396    fecha=2026-12-28 est=posted  diario=BNK2   nro=BNK2/26-27/0005        lines=2    deb=    1,503,270.93 cred=    1,503,270.93 uid=info@drogueriadimat. ref= [PAGO]
+id=397    fecha=2026-12-28 est=posted  diario=BNK2   nro=OP-X 0001-00000031     lines=2    deb=    1,936,000.00 cred=    1,936,000.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=404    fecha=2026-12-28 est=posted  diario=CSH2   nro=RE-X 0001-00000167     lines=6    deb=      385,877.58 cred=      385,877.58 uid=info@drogueriadimat. ref= [PAGO]
+id=405    fecha=2026-12-28 est=posted  diario=CSH2   nro=RE-X 0001-00000168     lines=6    deb=       22,958.04 cred=       22,958.04 uid=info@drogueriadimat. ref= [PAGO]
+id=407    fecha=2026-12-28 est=posted  diario=CSH2   nro=RE-X 0001-00000169     lines=6    deb=   14,532,348.05 cred=   14,532,348.05 uid=info@drogueriadimat. ref= [PAGO]
+id=422    fecha=2026-12-29 est=posted  diario=BNK2   nro=OP-X 0001-00000032     lines=5    deb=    1,457,274.00 cred=    1,457,274.00 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=425    fecha=2026-12-29 est=posted  diario=BNK2   nro=OP-X 0001-00000033     lines=5    deb=   76,669,092.98 cred=   76,669,092.98 uid=rrhh@drogueriadimat. ref= [PAGO]
+id=426    fecha=2026-12-29 est=posted  diario=BNK2   nro=BNK2/26-27/0006        lines=8    deb=   40,701,541.92 cred=   40,701,541.92 uid=rrhh@drogueriadimat. ref=
+id=431    fecha=2026-12-29 est=posted  diario=BNK2   nro=OP-X 0001-00000034     lines=6    deb=    2,427,150.18 cred=    2,427,150.18 uid=rrhh@drogueriadimat. ref= [PAGO]
+
+--- Resumen account.payment: DROGUERIA DIMAT SA ---------------------------------------------------
+  type=inbound    partner=customer   state=canceled   journal=BNK2     cnt=1     min=2026-12-22 max=2026-12-22 sum=4,326,681.95
+  type=inbound    partner=customer   state=canceled   journal=CSH4     cnt=1     min=2026-12-18 max=2026-12-18 sum=0.00
+  type=inbound    partner=customer   state=draft      journal=BNK2     cnt=1     min=2026-12-28 max=2026-12-28 sum=20,420,314.36
+  type=inbound    partner=customer   state=paid       journal=BNK2     cnt=42    min=2026-12-18 max=2026-12-28 sum=162,551,430.54
+  type=inbound    partner=customer   state=paid       journal=CSH2     cnt=83    min=2026-12-16 max=2026-12-28 sum=499,552,763.18
+  type=inbound    partner=customer   state=paid       journal=CSH4     cnt=4     min=2026-12-18 max=2026-12-23 sum=0.00
+  type=inbound    partner=customer   state=paid       journal=CSH5     cnt=1     min=2026-12-23 max=2026-12-23 sum=8,891.60
+  type=inbound    partner=customer   state=paid       journal=CSH6     cnt=1     min=2026-12-18 max=2026-12-18 sum=9.70
+  type=outbound   partner=customer   state=draft      journal=CSH2     cnt=3     min=2026-12-23 max=2026-12-28 sum=36,967,818.01
+  type=outbound   partner=supplier   state=canceled   journal=BNK11    cnt=1     min=2026-12-28 max=2026-12-28 sum=0.00
+  type=outbound   partner=supplier   state=draft      journal=BNK11    cnt=26    min=2026-12-18 max=2026-12-29 sum=59,093,738.55
+  type=outbound   partner=supplier   state=draft      journal=BNK2     cnt=12    min=2026-12-21 max=2026-12-29 sum=79,557,069.49
+  type=outbound   partner=supplier   state=draft      journal=BNK3     cnt=146   min=2026-12-16 max=2026-12-16 sum=522,900,897.93
+  type=outbound   partner=supplier   state=paid       journal=BNK11    cnt=1     min=2026-12-22 max=2026-12-22 sum=90,000.01
+  type=outbound   partner=supplier   state=paid       journal=BNK2     cnt=32    min=2026-12-22 max=2026-12-29 sum=178,662,490.33
