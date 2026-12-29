@@ -46,6 +46,11 @@ NEW_USER_PASSWORD = os.environ.get('NEW_USER_PASSWORD', 'Beton99!Cambiar')
 BETON_JOURNALS_TO_REMOVE_CODES = ('CMP', 'CMPV')
 # Si un diario tiene 0 movimientos/pagos, intentar unlink(); si tiene movimientos, archiva (active=False)
 UNLINK_EMPTY_JOURNALS = True
+# Qué hacer si un diario a archivar en BETON SRL tiene asientos en borrador ('draft'):
+#   'skip'   -> NO los toca, lista los borradores y omite archivar ese diario (sin romper el script)
+#   'cancel' -> los pasa a 'cancel' (button_cancel) y archiva el diario (recomendado para no borrar historial)
+#   'delete' -> los elimina (unlink) y archiva el diario (solo para pruebas/borradores descartables)
+DRAFT_MOVES_ACTION = os.environ.get('DRAFT_MOVES_ACTION', 'skip').strip().lower()
 
 
 def log(msg):
@@ -337,7 +342,12 @@ def configure_journals_99(beton, comp_99):
                 })]
             })
 
-    (cash_journals - target_cash).write({'active': False})
+    extra_cash = cash_journals - target_cash
+    if extra_cash:
+        extra_cash.write({'active': False})
+        log('  Diarios cash/cheques/pagos múltiples archivados en 99 (%s): %s' % (
+            len(extra_cash), extra_cash.mapped('name')
+        ))
     log('  Diario efectivo 99: [id=%s] %s (%s) cuenta=%s' % (
         target_cash.id, target_cash.name, target_cash.code,
         target_cash.default_account_id.display_name
@@ -421,10 +431,17 @@ def replicate_pricelists_and_terms(beton, comp_99):
 def configure_warehouse_99(comp_99):
     if 'stock.warehouse' not in env:
         return
-    wh = env['stock.warehouse'].search([('company_id', '=', comp_99.id)], limit=1)
+    wh = env['stock.warehouse'].with_context(active_test=False).search([('company_id', '=', comp_99.id)], limit=1)
     if wh:
-        wh.write({'name': '99', 'code': '99'})
-        log('  Almacén en 99: [id=%s] %s (code=%s)' % (wh.id, wh.name, wh.code))
+        wh.write({'name': '99', 'code': '99', 'active': True})
+        log('  Almacén en 99 actualizado: [id=%s] %s (code=%s)' % (wh.id, wh.name, wh.code))
+    else:
+        wh = env['stock.warehouse'].with_company(comp_99).create({
+            'name': '99',
+            'code': '99',
+            'company_id': comp_99.id,
+        })
+        log('  Almacén en 99 creado: [id=%s] %s (code=%s)' % (wh.id, wh.name, wh.code))
 
 
 def configure_users_99(beton, comp_99):
@@ -497,18 +514,43 @@ def remove_beton_comprobante_journals(beton):
     for j in targets:
         moves_cnt = env['account.move'].with_context(active_test=False).search_count([('journal_id', '=', j.id)])
         pay_cnt = env['account.payment'].with_context(active_test=False).search_count([('journal_id', '=', j.id)]) if 'account.payment' in env else 0
-        draft_cnt = env['account.move'].with_context(active_test=False).search_count([
+        drafts = env['account.move'].with_context(active_test=False).search([
             ('journal_id', '=', j.id), ('state', '=', 'draft')
-        ])
+        ], order='id')
+        draft_cnt = len(drafts)
+
         if moves_cnt == 0 and pay_cnt == 0 and UNLINK_EMPTY_JOURNALS:
             name = j.name
             j.unlink()
             log('  BETON SRL -> Diario ELIMINADO (0 movimientos): %s' % name)
-        else:
-            j.write({'active': False})
-            log('  BETON SRL -> Diario ARCHIVADO (moves=%s, drafts=%s, payments=%s): [id=%s] %s (%s)' % (
-                moves_cnt, draft_cnt, pay_cnt, j.id, j.name, j.code
+            continue
+
+        if draft_cnt:
+            log('  BETON SRL -> Diario [id=%s] %s (%s) tiene %s asiento(s) en BORRADOR (DRAFT_MOVES_ACTION=%s):' % (
+                j.id, j.name, j.code, draft_cnt, DRAFT_MOVES_ACTION
             ))
+            for dm in drafts:
+                log('      - [id=%s] name=%r type=%s date=%s partner=%s total=%s' % (
+                    dm.id, dm.name, dm.move_type, dm.date, dm.partner_id.name, dm.amount_total
+                ))
+            if DRAFT_MOVES_ACTION == 'cancel':
+                drafts.button_cancel()
+                log('      -> Borradores cancelados OK.')
+            elif DRAFT_MOVES_ACTION == 'delete':
+                drafts.unlink()
+                log('      -> Borradores eliminados OK.')
+            else:
+                log('      -> OMITIDO archivo de [id=%s] %s (correr con DRAFT_MOVES_ACTION=cancel o delete, o resolver en UI).' % (j.id, j.name))
+                continue
+
+        if not j.active:
+            log('  BETON SRL -> Diario ya estaba ARCHIVADO: [id=%s] %s (%s)' % (j.id, j.name, j.code))
+            continue
+
+        j.write({'active': False})
+        log('  BETON SRL -> Diario ARCHIVADO (moves=%s, drafts=0, payments=%s): [id=%s] %s (%s)' % (
+            moves_cnt, pay_cnt, j.id, j.name, j.code
+        ))
 
 
 def dry_run_smoke_test(comp_99, sale_j, cash_j, user_99):
@@ -591,6 +633,9 @@ def print_summary(beton, comp_99):
     log('Diarios Comprobantes aún ACTIVOS en %s: %s' % (beton.name, j_beton_cmp.mapped('name')))
     pls = env['product.pricelist'].search([('company_id', '=', comp_99.id)], order='id')
     log('Listas de precios ACTIVAS en 99: %s' % [(p.name, len(p.item_ids)) for p in pls])
+    if 'stock.warehouse' in env:
+        whs = env['stock.warehouse'].search([('company_id', '=', comp_99.id)], order='id')
+        log('Almacenes ACTIVOS en 99: %s' % [(w.id, w.name, w.code) for w in whs])
     u_99_list = env['res.users'].search([('share', '=', False), ('company_ids', 'in', [comp_99.id])])
     log('Usuarios con acceso a 99: %s' % [(u.login, u.company_ids.mapped('name')) for u in u_99_list])
 
@@ -645,5 +690,7 @@ if DRY_RUN:
     env.cr.rollback()
     h('FINALIZADO EN MODO DRY_RUN -> ROLLBACK EJECUTADO (SIN CAMBIOS EN BD)')
 else:
+    env.registry.clear_cache()
     env.cr.commit()
     h('FINALIZADO CON DRY_RUN=False -> CAMBIOS GUARDADOS EN BD (COMMIT)')
+    log('IMPORTANTE (Odoo.sh): reiniciar workers HTTP (ej. `odoosh-restart http`) para evitar KeyError en caché de compañías.')
