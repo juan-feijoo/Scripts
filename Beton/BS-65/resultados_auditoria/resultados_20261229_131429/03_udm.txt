@@ -1,0 +1,119 @@
+2026-12-29 13:14:35,410 147 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 13:14:35,410 147 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+
+====================================================================================================
+03 - UNIDADES DE MEDIDA (SOLO LECTURA)
+====================================================================================================
+Schema uom.uom         : relative_uom_id=True | category_id=False
+Schema product.template: uom_po_id=False | uom_ids=True
+
+--- uom.uom (activas) -----------------------------------------------------------------------------
+Total UdM activas: 35
+  id=   1 | use_uom=2139 | use_po=   0 | Units                        | rel=BASE (x1.0) | factor=1.0
+  id=   2 | use_uom=   0 | use_po=   0 | Pack of 6                    | rel=Units (x6.0) | factor=6.0
+  id=   4 | use_uom=   4 | use_po=   0 | Hours                        | rel=BASE (x1.0) | factor=1.0
+  id=   5 | use_uom=   1 | use_po=   0 | Days                         | rel=Hours (x8.0) | factor=8.0
+  id=   6 | use_uom=   0 | use_po=   0 | Minutes                      | rel=Hours (x0.0166667) | factor=0.0166667
+  id=   7 | use_uom=   0 | use_po=   0 | mm                           | rel=BASE (x1.0) | factor=1.0
+  id=   9 | use_uom=  85 | use_po=   0 | m                            | rel=cm (x100.0) | factor=1000.0
+  id=  10 | use_uom=   1 | use_po=   0 | km                           | rel=m (x1000.0) | factor=1000000.0
+  id=  11 | use_uom=  15 | use_po=   0 | m²                           | rel=BASE (x1.0) | factor=1.0
+  id=  12 | use_uom=   0 | use_po=   0 | ml                           | rel=BASE (x1.0) | factor=1.0
+  id=  13 | use_uom=  82 | use_po=   0 | L                            | rel=ml (x1000.0) | factor=1000.0
+  id=  14 | use_uom=  25 | use_po=   0 | m³                           | rel=L (x1000.0) | factor=1000000.0
+  id=  15 | use_uom=   0 | use_po=   0 | g                            | rel=BASE (x1.0) | factor=1.0
+  id=  16 | use_uom=  40 | use_po=   0 | kg                           | rel=g (x1000.0) | factor=1000.0
+  id=  17 | use_uom=   2 | use_po=   0 | Ton                          | rel=kg (x1000.0) | factor=1000000.0
+  id=  30 | use_uom=   0 | use_po=   0 | KWH                          | rel=BASE (x1.0) | factor=1.0
+  id=  32 | use_uom=  31 | use_po=   0 | Mes                          | rel=BASE (x1.0) | factor=1.0
+  id=  43 | use_uom=   0 | use_po=   0 | Bidón 20 L                   | rel=L (x20.0) | factor=20000.0
+  id=  44 | use_uom=   0 | use_po=   0 | Tambor 200 L                 | rel=L (x200.0) | factor=200000.0
+  id=  45 | use_uom=   0 | use_po=   0 | Tambor 200 kg                | rel=kg (x200.0) | factor=200000.0
+  id=  46 | use_uom=   0 | use_po=   0 | Balde 18 kg                  | rel=kg (x18.0) | factor=18000.0
+  id=  47 | use_uom=   0 | use_po=   0 | Bolsa 600 g                  | rel=kg (x0.6) | factor=600.0
+  id=  48 | use_uom=   0 | use_po=   0 | Bolsa x 100                  | rel=Units (x100.0) | factor=100.0
+  id=  49 | use_uom=   0 | use_po=   0 | Pieza 3,05 m                 | rel=m (x3.05) | factor=3050.0
+  id=  50 | use_uom=   0 | use_po=   0 | Pieza 2,60 m                 | rel=m (x2.6) | factor=2600.0
+  id=  51 | use_uom=   0 | use_po=   0 | Placa 1,22 x 2,44 m          | rel=m² (x2.9768) | factor=2.9768
+  id=  52 | use_uom=   0 | use_po=   0 | Placa 1,20 x 2,40 m          | rel=m² (x2.88) | factor=2.88
+  id=  61 | use_uom=   0 | use_po=   0 | m³ Arena (1.600 kg)          | rel=kg (x1600.0) | factor=1600000.0
+  id=  62 | use_uom=   0 | use_po=   0 | m³ Ripio (1.500 kg)          | rel=kg (x1500.0) | factor=1500000.0
+  id=  63 | use_uom=   0 | use_po=   0 | kg Sikament R (0,8333 L)     | rel=L (x0.8333) | factor=833.3000000000001
+  id=  64 | use_uom=   0 | use_po=   0 | kg Sika 1 (0,9091 L)         | rel=L (x0.9091) | factor=909.1
+  id=  65 | use_uom=   0 | use_po=   0 | kg Sikaporo (0,9901 L)       | rel=L (x0.9901) | factor=990.1
+  id=  66 | use_uom=   0 | use_po=   0 | kg Sikacrete (1,6667 L)      | rel=L (x1.6667) | factor=1666.7
+  id=  67 | use_uom=   0 | use_po=   0 | kg Sika WT-100 (1 L)         | rel=L (x1.0) | factor=1000.0
+  id=  68 | use_uom=   0 | use_po=   0 | m³ Termoplástica (333,33 m² a 3 mm) | rel=m² (x333.33) | factor=333.33
+
+--- uom.uom (archivadas, solo resumen) ------------------------------------------------------------
+Total UdM archivadas: 14

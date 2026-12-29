@@ -1,0 +1,305 @@
+2026-12-29 13:14:33,027 141 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 13:14:33,028 141 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+
+====================================================================================================
+02 - CATEGORÍAS Y ETIQUETAS DE PRODUCTO (SOLO LECTURA)
+====================================================================================================
+
+--- product.category (todas) ----------------------------------------------------------------------
+Total categorías: 129
+  id=  81 | activos=   0 | parent_id=-     | COMBUSTIBLE
+  id=  84 | activos=   1 | parent_id=81    | COMBUSTIBLE / GNC
+  id=  83 | activos=   2 | parent_id=81    | COMBUSTIBLE / Gasoil
+  id=  82 | activos=   2 | parent_id=81    | COMBUSTIBLE / Nafta
+  id=  57 | activos=   6 | parent_id=-     | EQUIPOS Y MÁQUINAS MENORES
+  id=  58 | activos=   2 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Compactación
+  id=  62 | activos=   1 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Comunicaciones
+  id=  60 | activos=   7 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Energía, aire y agua
+  id=  59 | activos=   5 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Hormigonado y corte
+  id=  61 | activos=   0 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Limpieza y desagote
+  id=  63 | activos=   3 | parent_id=57    | EQUIPOS Y MÁQUINAS MENORES / Obrador
+  id=   2 | activos=   6 | parent_id=-     | Expenses
+  id=  27 | activos=   0 | parent_id=-     | FERRETERÍA
+  id=  28 | activos= 180 | parent_id=27    | FERRETERÍA / Ferretería
+  id= 119 | activos=   0 | parent_id=-     | GASTOS GENERALES (consumos, equipamiento y obsequios)
+  id= 120 | activos=   3 | parent_id=119   | GASTOS GENERALES (consumos, equipamiento y obsequios) / Consumos de personal
+  id= 121 | activos=   3 | parent_id=119   | GASTOS GENERALES (consumos, equipamiento y obsequios) / Equipamiento
+  id= 122 | activos=   1 | parent_id=119   | GASTOS GENERALES (consumos, equipamiento y obsequios) / Obsequios
+  id=   1 | activos=   0 | parent_id=-     | Goods
+  id=  44 | activos= 195 | parent_id=-     | HERRAMIENTAS MENORES
+  id=  49 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Discos y hojas de corte
+  id=  48 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Fijación y apriete
+  id=  51 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Herramientas albañilería
+  id=  56 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Laboratorio
+  id=  47 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Manual y corte
+  id=  50 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Mechas
+  id=  55 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Medición y niveles
+  id=  52 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Pintura
+  id=  53 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Soldadura y gases
+  id=  46 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Taller
+  id=  54 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Terminación de hormigón
+  id=  45 | activos=   0 | parent_id=44    | HERRAMIENTAS MENORES / Útiles
+  id=  64 | activos=  10 | parent_id=-     | HIGIENE Y SEGURIDAD
+  id=  67 | activos=  28 | parent_id=64    | HIGIENE Y SEGURIDAD / Abrigo y lluvia
+  id=  69 | activos=  49 | parent_id=64    | HIGIENE Y SEGURIDAD / Calzado
+  id=  66 | activos= 134 | parent_id=64    | HIGIENE Y SEGURIDAD / Camisas y chombas
+  id=  75 | activos=   8 | parent_id=64    | HIGIENE Y SEGURIDAD / Incendio y emergencias
+  id=  76 | activos=  12 | parent_id=64    | HIGIENE Y SEGURIDAD / Insumos de botiquín
+  id=  68 | activos=  22 | parent_id=64    | HIGIENE Y SEGURIDAD / Mamelucos y trajes
+  id=  65 | activos= 150 | parent_id=64    | HIGIENE Y SEGURIDAD / Pantalones
+  id=  70 | activos=  13 | parent_id=64    | HIGIENE Y SEGURIDAD / Protección de manos
+  id=  71 | activos=   0 | parent_id=64    | HIGIENE Y SEGURIDAD / Protección ocular
+  id=  72 | activos=   2 | parent_id=64    | HIGIENE Y SEGURIDAD / Protección respiratoria
+  id=  74 | activos=  30 | parent_id=64    | HIGIENE Y SEGURIDAD / Señalización y protección de obra
+  id=  73 | activos=  12 | parent_id=64    | HIGIENE Y SEGURIDAD / Trabajo en altura y otros EPP
+  id= 123 | activos=   0 | parent_id=-     | IMPUESTOS Y TASAS
+  id= 124 | activos=   1 | parent_id=123   | IMPUESTOS Y TASAS / Municipales
+  id= 126 | activos=   0 | parent_id=123   | IMPUESTOS Y TASAS / Nacionales
+  id= 125 | activos=   1 | parent_id=123   | IMPUESTOS Y TASAS / Provinciales
+  id=  77 | activos=   0 | parent_id=-     | LIBRERÍA
+  id=  78 | activos=  88 | parent_id=77    | LIBRERÍA / Librería
+  id=  79 | activos=   0 | parent_id=-     | LIMPIEZA
+  id=  80 | activos=  68 | parent_id=79    | LIMPIEZA / Limpieza
+  id=  36 | activos=   0 | parent_id=-     | LUBRICANTES Y FLUIDOS
+  id=  37 | activos=   8 | parent_id=36    | LUBRICANTES Y FLUIDOS / Aceites de motor
+  id=  39 | activos=   2 | parent_id=36    | LUBRICANTES Y FLUIDOS / Aceites hidráulicos
+  id=  43 | activos=  10 | parent_id=36    | LUBRICANTES Y FLUIDOS / Aditivos y otros fluidos
+  id=  38 | activos=  10 | parent_id=36    | LUBRICANTES Y FLUIDOS / Fluidos de transmisión
+  id=  42 | activos=   3 | parent_id=36    | LUBRICANTES Y FLUIDOS / Grasas
+  id=  40 | activos=   2 | parent_id=36    | LUBRICANTES Y FLUIDOS / Líquidos de frenos
+  id=  41 | activos=   2 | parent_id=36    | LUBRICANTES Y FLUIDOS / Refrigerantes
+  id=   4 | activos=   0 | parent_id=-     | MATERIA PRIMA (planta de hormigón)
+  id=   8 | activos=   8 | parent_id=4     | MATERIA PRIMA (planta de hormigón) / Aditivos
+  id=   7 | activos=   1 | parent_id=4     | MATERIA PRIMA (planta de hormigón) / Agua
+  id=   5 | activos=   1 | parent_id=4     | MATERIA PRIMA (planta de hormigón) / Cemento
+  id=   6 | activos=   2 | parent_id=4     | MATERIA PRIMA (planta de hormigón) / Áridos
+  id=   9 | activos= 737 | parent_id=-     | MATERIALES
+  id=  10 | activos=   0 | parent_id=9     | MATERIALES / Acero
+  id=  13 | activos=   0 | parent_id=9     | MATERIALES / Aditivos
+  id=  23 | activos=   0 | parent_id=9     | MATERIALES / Agua
+  id=  14 | activos=   0 | parent_id=9     | MATERIALES / Aislaciones y revestimientos
+  id=  17 | activos=   0 | parent_id=9     | MATERIALES / Carpintería
+  id=  24 | activos=   0 | parent_id=9     | MATERIALES / Cloaca
+  id=  16 | activos=   0 | parent_id=9     | MATERIALES / Construcción en seco
+  id=  26 | activos=   0 | parent_id=9     | MATERIALES / Electricidad
+  id=  25 | activos=   0 | parent_id=9     | MATERIALES / Gas
+  id=  18 | activos=   0 | parent_id=9     | MATERIALES / Impermeabilización y aislantes
+  id=  15 | activos=   0 | parent_id=9     | MATERIALES / Maderas y encofrados
+  id=  12 | activos=   0 | parent_id=9     | MATERIALES / Mampostería y premoldeados
+  id=  20 | activos=   0 | parent_id=9     | MATERIALES / Pinturas
+  id=  19 | activos=   0 | parent_id=9     | MATERIALES / Pinturas y acabados
+  id=  21 | activos=   0 | parent_id=9     | MATERIALES / Sanitarios y grifería
+  id=  22 | activos=   0 | parent_id=9     | MATERIALES / Vidriería
+  id=  11 | activos=   0 | parent_id=9     | MATERIALES / Áridos
+  id=  32 | activos=   0 | parent_id=-     | NEUMÁTICOS Y LLANTAS
+  id=  34 | activos=   3 | parent_id=32    | NEUMÁTICOS Y LLANTAS / Cámaras y protectores
+  id=  35 | activos=   1 | parent_id=32    | NEUMÁTICOS Y LLANTAS / Llantas
+  id=  33 | activos=   5 | parent_id=32    | NEUMÁTICOS Y LLANTAS / Neumáticos
+  id= 127 | activos=   0 | parent_id=-     | PERSONAL / BENEFICIOS
+  id= 128 | activos=   1 | parent_id=127   | PERSONAL / BENEFICIOS / Salud y beneficios
+  id= 129 | activos=   0 | parent_id=-     | PRODUCTO TERMINADO (reservado: hormigón y servicios propios)
+  id=  29 | activos= 439 | parent_id=-     | REPUESTOS
+  id=  31 | activos=   0 | parent_id=29    | REPUESTOS / Fijos
+  id=  30 | activos=   0 | parent_id=29    | REPUESTOS / Rodados
+  id= 115 | activos=   0 | parent_id=-     | SEGUROS (cauciones, patrimoniales y personas)
+  id= 116 | activos=   8 | parent_id=115   | SEGUROS (cauciones, patrimoniales y personas) / Cauciones
+  id= 117 | activos=   9 | parent_id=115   | SEGUROS (cauciones, patrimoniales y personas) / Patrimoniales
+  id= 118 | activos=   3 | parent_id=115   | SEGUROS (cauciones, patrimoniales y personas) / Personas
+  id=  85 | activos=   3 | parent_id=-     | SERVICIOS (generales, mantenimiento y subcontratos)
+  id=  86 | activos=   7 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Administrativos y trámites
+  id=  87 | activos=   3 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Alquileres
+  id=  88 | activos=   7 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Alquileres y servicios de obra
+  id=  89 | activos=   2 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Flota
+  id=  90 | activos=   5 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Higiene y seguridad
+  id=  91 | activos=   4 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Honorarios profesionales
+  id=  92 | activos=   5 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Laboratorio y ensayos
+  id=  93 | activos=   5 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Logística y traslados
+  id=  94 | activos=   4 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Mantenimiento edilicio
+  id=  95 | activos=   3 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Medicina laboral
+  id=  96 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Medio ambiente y residuos
+  id= 101 | activos=   0 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Otros
+  id=  97 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Personal
+  id=  98 | activos=   4 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Publicidad y marketing
+  id=  99 | activos=   3 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Servicios públicos
+  id= 100 | activos=  10 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Generales – Sistemas y comunicaciones
+  id= 102 | activos=  10 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Mantenimiento – Flota
+  id= 103 | activos=   3 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Mantenimiento – Planta
+  id= 104 | activos=   0 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Mantenimiento – Planta hormigón
+  id= 108 | activos=   2 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Agua y sanitarios
+  id= 105 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Albañilería
+  id= 111 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Carpintería
+  id= 110 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Construcción en seco
+  id= 107 | activos=   2 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Electricidad
+  id= 109 | activos=   2 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Gas
+  id= 112 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Herrería
+  id= 114 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Impermeabilización
+  id= 106 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Movimiento de suelos
+  id= 113 | activos=   1 | parent_id=85    | SERVICIOS (generales, mantenimiento y subcontratos) / Subcontratos – Pintura
+  id=   3 | activos=   1 | parent_id=-     | Services
+
+--- product.tag (todas) ---------------------------------------------------------------------------
+Total etiquetas: 94
+  id=  95 | activos=  71 | ACERO
+  id=  96 | activos=  16 | ADITIVO
+  id=  97 | activos=   7 | ADMINISTRATIVOS Y TRÁMITES
+  id=  98 | activos=   1 | ADUANA
+  id=  99 | activos=   1 | AGUA
+  id= 100 | activos= 144 | AGUA Y SANITARIOS
+  id= 102 | activos=  11 | ALBAÑILERIA Y REVESTIMIENTOS
+  id= 101 | activos=   1 | ALBAÑILERÍA
+  id= 103 | activos=   3 | ALQUILERES
+  id= 104 | activos=   7 | ALQUILERES Y SERVICIOS DE OBRA
+  id= 105 | activos=  12 | ARIDOS
+  id= 106 | activos=   9 | AVANT
+  id= 107 | activos=   6 | CAMIÓN
+  id= 108 | activos=   1 | CARGAS
+  id= 109 | activos=   2 | CARPINTERÍA
+  id= 110 | activos=  13 | CASE
+  id= 111 | activos=  46 | CATERPILLAR
+  id= 112 | activos=   1 | CEMENTO
+  id= 113 | activos=  33 | CLOACA
+  id= 114 | activos=   3 | CONSTRUCCIÓN EN SECO
+  id= 115 | activos=   5 | CONTRATOS DE OBRA
+  id= 116 | activos=   5 | DEUTZ
+  id= 117 | activos=   2 | DISCOS Y ABRASIVOS
+  id= 118 | activos= 280 | ELECTRICIDAD
+  id= 119 | activos=  50 | ELEMENTOS DE SEGURIDAD
+  id= 120 | activos=   1 | EMPRESA
+  id= 121 | activos= 420 | EPP
+  id= 122 | activos=   1 | EQUIPOS
+  id= 123 | activos=   7 | FIAT
+  id= 124 | activos=   3 | FIJACIONES
+  id= 125 | activos=  16 | FLOTA
+  id= 126 | activos=   9 | FORD
+  id= 127 | activos=   2 | FRENOS
+  id= 128 | activos=  27 | GAS
+  id= 129 | activos=   2 | GASOIL
+  id= 130 | activos=   1 | GNC
+  id= 131 | activos=   3 | GRASAS
+  id= 132 | activos=   1 | HERRERÍA
+  id= 133 | activos=   2 | HIDRAULICO
+  id= 134 | activos=   5 | HIGIENE Y SEGURIDAD
+  id= 135 | activos=   2 | HONDA
+  id= 136 | activos=   4 | HONORARIOS PROFESIONALES
+  id= 137 | activos=   1 | IMPERMEABILIZACIÓN
+  id= 138 | activos=  23 | IMPERMEABILIZANTES Y AISLANTES
+  id= 139 | activos=   3 | INDUMIX
+  id= 140 | activos=   2 | INMUEBLES
+  id= 141 | activos=  11 | IVECO
+  id= 142 | activos=   7 | JARDINERÍA
+  id= 143 | activos=   7 | JOHN DEERE
+  id= 144 | activos=   1 | JUDICIAL
+  id= 145 | activos=   5 | LABORATORIO Y ENSAYOS
+  id= 146 | activos=   1 | LICITACIONES
+  id= 147 | activos=   5 | LOGÍSTICA Y TRASLADOS
+  id= 148 | activos=  41 | MADERAS Y ENCOFRADOS
+  id= 149 | activos=   3 | MANTENIMIENTO DE PLANTA
+  id= 150 | activos=   7 | MANTENIMIENTO EDILICIO
+  id= 152 | activos=   3 | MEDICINA LABORAL
+  id= 153 | activos=   1 | MEDIO AMBIENTE Y RESIDUOS
+  id= 154 | activos=  30 | MERCEDES-BENZ
+  id= 155 | activos=   1 | MOBILIARIO
+  id= 156 | activos=   6 | MORTEROS Y AGLOMERANTES
+  id= 157 | activos=   8 | MOTOR
+  id= 158 | activos=   1 | MOVIMIENTO DE SUELOS
+  id= 159 | activos=   1 | MUNICIPAL
+  id= 151 | activos=   2 | MÁQUINA VIAL
+  id= 160 | activos=   2 | NAFTA
+  id= 161 | activos=   2 | OBRA
+  id= 162 | activos=   2 | OFICINA
+  id= 163 | activos=  10 | OTROS
+  id= 164 | activos=   6 | PERSONAL
+  id= 165 | activos=   2 | PINTURA
+  id= 166 | activos=  58 | PINTURAS
+  id= 167 | activos=   1 | PROVINCIAL
+  id= 168 | activos=   5 | PUBLICIDAD Y MARKETING
+  id= 169 | activos=  10 | PUTZMEISTER
+  id= 170 | activos=   2 | REFRIGERACION
+  id= 171 | activos=   1 | SALUD
+  id= 172 | activos=   4 | SCHWING
+  id= 173 | activos=  18 | SELLADORES Y ADHESIVOS
+  id= 175 | activos=   3 | SERVICIOS PÚBLICOS
+  id= 174 | activos=   2 | SEÑALIZACION VIAL
+  id= 176 | activos=  10 | SISTEMAS Y COMUNICACIONES
+  id= 177 | activos=   1 | SOLDADURA
+  id= 178 | activos=   1 | SUJECIÓN Y AMARRE
+  id= 179 | activos=   3 | TALLER
+  id= 180 | activos=  10 | TRANSMISION
+  id= 181 | activos=   4 | TZR
+  id= 182 | activos=   5 | VALMET
+  id= 183 | activos=   1 | VEHÍCULO LIVIANO
+  id= 184 | activos=   4 | VOLKSWAGEN
+  id= 185 | activos=   8 | VOLVO
+  id= 186 | activos=   7 | WACKER NEUSON
+  id= 187 | activos=   9 | XCMG
+  id= 188 | activos=   3 | YAMAHA

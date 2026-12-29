@@ -1,0 +1,100 @@
+2026-12-29 13:14:40,724 159 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 141, in <module>
+    _ast_Ellipsis = ast.Ellipsis
+ 
+2026-12-29 13:14:40,725 159 WARNING outsource-argentina-beton-produccion-38993232 py.warnings: /home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  File "/home/odoo/src/odoo/odoo-bin", line 6, in <module>
+    odoo.cli.main()
+  File "/home/odoo/src/odoo/odoo/cli/command.py", line 133, in main
+    command().run(args)
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 162, in run
+    self.shell(dbnames[0])
+  File "/home/odoo/src/odoo/odoo/cli/shell.py", line 137, in shell
+    registry = Registry(dbname)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 108, in __new__
+    return cls.new(db_name)
+  File "/home/odoo/src/odoo/odoo/tools/func.py", line 91, in locked
+    return func(inst, *args, **kwargs)
+  File "/home/odoo/src/odoo/odoo/orm/registry.py", line 211, in new
+    load_modules(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/home/odoo/src/odoo/odoo/modules/loading.py", line 180, in load_module_graph
+    load_openerp_module(package.name)
+  File "/home/odoo/src/odoo/odoo/modules/module.py", line 506, in load_openerp_module
+    __import__(qualname)
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/__init__.py", line 8, in <module>
+    from . import report_parser
+  File "/home/odoo/src/user/Outsource-Argentina/aeroo_reports/report_aeroo/report_parser.py", line 16, in <module>
+    import aeroolib as aeroolib
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/__init__.py", line 14, in <module>
+    from aeroolib.reporting import MIMETemplateLoader, ReportRepository, Report
+  File "/home/odoo/.local/lib/python3.12/site-packages/aeroolib/reporting.py", line 40, in <module>
+    from genshi.template import TemplateLoader
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/__init__.py", line 25, in <module>
+    from genshi.core import *
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/core.py", line 23, in <module>
+    from genshi.compat import stringrepr
+  File "/home/odoo/.local/lib/python3.12/site-packages/genshi/compat.py", line 142, in <module>
+    _ast_Str = ast.Str
+ 
+
+====================================================================================================
+05 - ESQUEMA DE CAMPOS RELEVANTES EN product.template (SOLO LECTURA)
+====================================================================================================
+
+--- Campos estándar que coinciden con palabras clave ----------------------------------------------
+  account_tag_ids                     many2many    rel=account.account.tag
+  activity_type_icon                  char        
+  activity_type_id                    many2one     rel=mail.activity.type
+  barcode                             char        
+  categ_id                            many2one     rel=product.category
+  company_id                          many2one     rel=res.company
+  default_code                        char        
+  is_storable                         boolean     
+  product_tag_ids                     many2many    rel=product.tag
+  route_from_categ_ids                many2many    rel=stock.route
+  service_tracking                    selection    sel=[('no', 'Nothing'), ('task_global_project', 'Task'), ('task_in_project', 'Project & Task'), ('project_only', 'Project')]
+  service_type                        selection    sel=[('manual', 'Manually set quantities on order'), ('milestones', 'Project Milestones'), ('timesheet', 'Timesheets on project (one fare per SO/Project)')]
+  tracking                            selection    sel=[('serial', 'By Unique Serial Number'), ('lot', 'By Lots'), ('none', 'By Quantity')]
+  type                                selection    sel=[('consu', 'Goods'), ('service', 'Service'), ('combo', 'Combo')]
+  uom_id                              many2one     rel=uom.uom
+  uom_ids                             many2many    rel=uom.uom
+  uom_name                            char        
+  volume_uom_name                     char        
+  weight_uom_name                     char        
+
+--- Campos custom (x_*) en product.template -------------------------------------------------------
+Total x_*: 0
