@@ -1,0 +1,131 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+01 - ENTORNO Y ESTRUCTURA DE stock.lot (SOLO LECTURA)
+====================================================================================================
+
+--- Versión Odoo y Compañías ----------------------------------------------------------------------
+  odoo.release.version: 18.0+e
+  odoo.release.version_info: (18, 0, 0, 'final', 0, 'e')
+  company id=1 name='DROGUERIA DIMAT SA'
+
+--- Módulos relevantes instalados (stock / expiry / custom) ---------------------------------------
+  account_accountant_ux                    18.0.1.10.0        ADHOC SA
+  account_batch_payment_ux                 18.0.1.1.0         ADHOC SA
+  account_internal_transfer                18.0.1.7.0         ADHOC SA
+  account_payment_pro                      18.0.1.15.0        ADHOC SA
+  account_payment_pro_receiptbook          18.0.1.5.0         ADHOC SA
+  account_payment_ux                       18.0.1.0.0         ADHOC SA
+  account_tax_settlement                   18.0.1.4.0         ADHOC SA
+  account_ux                               18.0.1.29.0        ADHOC SA
+  accountant_internal_transfer             18.0.1.0.0         ADHOC SA
+  base_bg                                  18.0.1.0.2         ADHOC SA
+  crm_sale_ux                              18.0.1.0.0         ADHOC SA
+  dimat_fantasy_section                    18.0.1.2.0         Dimat
+  dimat_invoice_report                     18.0.1.0.0         Outsource Argentina
+  dimat_remito_preimpreso                  18.0.1.11.0        DIMAT
+  l10n_ar                                  18.0.3.7           ADHOC SA
+  l10n_ar_account_reports                  18.0.1.6.0         ADHOC SA
+  l10n_ar_account_tax_settlement           18.0.1.16.0        ADHOC SA
+  l10n_ar_bank                             18.0.1.0.0         ADHOC SA
+  l10n_ar_currency_update                  18.0.1.0.0         ADHOC SA,Odoo Community Association (OCA
+  l10n_ar_edi                              18.0.1.1           ADHOC SA
+  l10n_ar_edi_payment_pro                  18.0.1.0.0         ADHOC SA
+  l10n_ar_edi_ux                           18.0.1.2.0         ADHOC SA
+  l10n_ar_padron_min_rate                  18.0.1.1.1         Outsource Argentina
+  l10n_ar_payment_bundle                   18.0.1.8.0         ADHOC SA
+  l10n_ar_purchase                         18.0.1.3.0         ADHOC SA
+  l10n_ar_purchase_stock                   18.0.1.0.0         ADHOC SA
+  l10n_ar_reports                          18.0.1.0           ADHOC SA
+  l10n_ar_sale                             18.0.1.9.0         ADHOC SA
+  l10n_ar_tax                              18.0.1.41.0        ADHOC SA,Odoo Community Association (OCA
+  l10n_ar_txt_sire                         18.0.1.1.0         ADHOC SA
+  l10n_ar_ux                               18.0.1.14.0        ADHOC SA
+  l10n_ar_withholding                      18.0.1.0           ADHOC SA
+  l10n_latam_check                         18.0.1.0.0         ADHOC SA
+  l10n_latam_check_ux                      18.0.2.13.0        ADHOC SA
+  l10n_latam_invoice_document              18.0.1.1           ADHOC SA
+  partner_qualification                    18.0.1.0.0         Dimat
+  product_brand_sale_purchase              18.0.1.1.0         Outsource
+  product_expiry                           18.0.1.0           Odoo S.A.
+  purchase_requisition_stock               18.0.1.2           Odoo S.A.
+  purchase_stock                           18.0.1.2           Odoo S.A.
+  sale_purchase_stock                      18.0.1.0           Odoo S.A.
+  sale_stock                               18.0.1.0           Odoo S.A.
+  sale_ux                                  18.0.1.24.0        ADHOC SA
+  spreadsheet_dashboard_purchase_stock     18.0.1.0           Odoo S.A.
+  spreadsheet_dashboard_stock              18.0.1.0           Odoo S.A.
+  spreadsheet_dashboard_stock_account      18.0.1.0           Odoo S.A.
+  stock                                    18.0.1.1           Odoo S.A.
+  stock_account                            18.0.1.1           Odoo S.A.
+  stock_accountant                         18.0.1.0           Odoo S.A.
+  stock_barcode                            18.0.1.0           Odoo S.A.
+  stock_barcode_product_expiry             18.0.1.0           Odoo S.A.
+  stock_enterprise                         18.0.1.0           Odoo S.A.
+  stock_return_revision                    18.0.1.0.0         Outsource
+  stock_sms                                18.0.1.0           Odoo S.A.
+  studio_customization                     18.0.1.0           DROGUERIA DIMAT SA
+  txt_reports                              18.0.1.0.3         OutsourceArg
+
+--- Campos en stock.lot relevantes (estándar + custom/studio) -------------------------------------
+  alert_date                          type=datetime     string='Alert Date'
+  company_id                          type=many2one     string='Company'
+  create_date                         type=datetime     string='Created on'
+  create_uid                          type=many2one     string='Created by'
+  expiration_date                     type=datetime     string='Expiration Date'
+  lot_properties                      type=properties   string='Properties'
+  name                                type=char         string='Lot/Serial Number'
+  note                                type=html         string='Description'
+  product_expiry_alert                type=boolean      string='Product Expiry Alert'
+  product_expiry_reminded             type=boolean      string='Expiry has been reminded'
+  product_id                          type=many2one     string='Product'
+  product_qty                         type=float        string='On Hand Quantity'
+  ref                                 type=char         string='Internal Reference'
+  removal_date                        type=datetime     string='Removal Date'
+  use_date                            type=datetime     string='Best before Date'
+  use_expiration_date                 type=boolean      string='Use Expiration Date'
+  write_date                          type=datetime     string='Last Updated on'
+  write_uid                           type=many2one     string='Last Updated by'
+
+--- Constraints SQL de stock_lot (PostgreSQL) -----------------------------------------------------
+  stock_lot_company_id_fkey                     FOREIGN KEY (company_id) REFERENCES res_company(id) ON DELETE SET NULL
+  stock_lot_create_uid_fkey                     FOREIGN KEY (create_uid) REFERENCES res_users(id) ON DELETE SET NULL
+  stock_lot_location_id_fkey                    FOREIGN KEY (location_id) REFERENCES stock_location(id) ON DELETE SET NULL
+  stock_lot_pkey                                PRIMARY KEY (id)
+  stock_lot_product_id_fkey                     FOREIGN KEY (product_id) REFERENCES product_product(id) ON DELETE RESTRICT
+  stock_lot_product_uom_id_fkey                 FOREIGN KEY (product_uom_id) REFERENCES uom_uom(id) ON DELETE SET NULL
+  stock_lot_write_uid_fkey                      FOREIGN KEY (write_uid) REFERENCES res_users(id) ON DELETE SET NULL
+
+--- Índices únicos de stock_lot (PostgreSQL) ------------------------------------------------------
+  stock_lot_pkey                                CREATE UNIQUE INDEX stock_lot_pkey ON public.stock_lot USING btree (id)
+
+--- Ubicaciones internas y almacenes --------------------------------------------------------------
+  WH id=1 code='WH' name='DROGUERIA DIMAT SA' lot_stock=WH/Stock (company=DROGUERIA DIMAT SA)
+  Total ubicaciones internas: 1
+    loc id=8 name='WH/Stock' company=DROGUERIA DIMAT SA
+
+--- Overrides custom en stock.lot (create/write/name_search) --------------------------------------
+
+--- stock.lot.create ------------------------------------------------------------------------------
+  definido en: odoo.addons.stock_account.models.stock_lot  (<decorator-gen-155>)
+  definido en: odoo.addons.stock.models.stock_lot  (<decorator-gen-141>)
+  definido en: odoo.addons.mail.models.mail_thread  (<decorator-gen-53>)
+  definido en: odoo.models  (<decorator-gen-0>)
+
+--- stock.lot.write -------------------------------------------------------------------------------
+  definido en: odoo.addons.stock_account.models.stock_lot  (/home/odoo/src/odoo/addons/stock_account/models/stock_lot.py)
+  definido en: odoo.addons.stock.models.stock_lot  (/home/odoo/src/odoo/addons/stock/models/stock_lot.py)
+  definido en: odoo.addons.mail.models.mail_thread  (/home/odoo/src/odoo/addons/mail/models/mail_thread.py)
+  definido en: odoo.addons.mail.models.mail_activity_mixin  (/home/odoo/src/odoo/addons/mail/models/mail_activity_mixin.py)
+  definido en: odoo.models  (/home/odoo/src/odoo/odoo/models.py)
+
+--- stock.lot._check_unique_lot -------------------------------------------------------------------
+  definido en: odoo.addons.stock.models.stock_lot  (/home/odoo/src/odoo/addons/stock/models/stock_lot.py)
+
+--- stock.lot.name_search -------------------------------------------------------------------------
+  definido en: odoo.models  (/home/odoo/src/odoo/odoo/models.py)
+
+--- Conteo global stock.lot y tracking por producto -----------------------------------------------
+  Total stock.lot: 1153
+  Total filas MAL_ROWS embebidas: 217
+  Total artículos únicos en MAL_ROWS: 188

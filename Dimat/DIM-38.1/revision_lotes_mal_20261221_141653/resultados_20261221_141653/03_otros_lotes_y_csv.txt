@@ -1,0 +1,151 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+03 - VERIFICACIÓN DE ARTÍCULOS CON "Bien" Y "Mal" + EXPORTACIÓN CSV (SOLO LECTURA)
+====================================================================================================
+
+--- Artículos que aparecen en AMBAS categorías del Excel (Bien y Mal): 27 -------------------------
+
+  ART 06-00009 (prod_id=9004) - GRANULOS A GRANEL X KG
+    Quants internos con saldo != 0 (2):
+      lot='.7912'                ref=''                   qty=8.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='110724'               ref='110724'             qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART 1001090 (prod_id=8881) - Free Thyroxine (CLIA) 2x50
+    Quants internos con saldo != 0 (2):
+      lot='2026010112'           ref='2026010112'         qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='20260501111227'       ref='2026050111'         qty=11.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 1001097 (prod_id=9259) - Immunoassay Multi Ctrol (L) 3x2
+    Quants internos con saldo != 0 (2):
+      lot='2026060111'           ref='2026060111'         qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='20260601110727'       ref='2026060111'         qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 1001368 (prod_id=10827) - Toxoplasma gondii IgG (CLIA) 2x50
+    Quants internos con saldo != 0 (2):
+      lot='2026030111'           ref='2026030111'         qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='2026050111200128'     ref='2026050111'         qty=3.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 1009648 (prod_id=8865) - FR látex Turb. AA(1x30mL+1x10mL)
+    Quants internos con saldo != 0 (3):
+      lot='2605687560'           ref='2605687560'         qty=2.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='2606688750'           ref='2606688750'         qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='26606688750'          ref='2606688750'         qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 13X100PP (prod_id=10917) - TUBO 13X100 PP
+    Quants internos con saldo != 0 (2):
+      lot='0826'                 ref='0826'               qty=800.00     res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='09260831'             ref='0926'               qty=1000.00    res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 1999551 (prod_id=9679) - NOION - 5 Lts.
+    Quants internos con saldo != 0 (3):
+      lot='00006885200631'       ref='0000688520'         qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='0000699060'           ref='0000699060'         qty=2.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='0000700060'           ref='0000700060'         qty=15.00      res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART 2000161808 (prod_id=8842) - FORMOL 40% EST. C/MET 1L PURO
+    Quants internos con saldo != 0 (2):
+      lot='5082026'              ref='5062026'            qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='9122026'              ref='9122026'            qty=6.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART 62-00016 (prod_id=10564) - TAPA ALETA AZUL
+    Quants internos con saldo != 0 (2):
+      lot='0126'                 ref='0126'               qty=500.00     res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='01260231'             ref='0126'               qty=1500.00    res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 62-00019 (prod_id=10583) - TAPA OCTOGONAL LAVANDA
+    Quants internos con saldo != 0 (2):
+      lot='0326'                 ref='0326'               qty=1000.00    res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='07260631'             ref='0726'               qty=5000.00    res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART 64-00040 (prod_id=8460) - CUBRE OBJETOS 24X40 X100U
+    Quants internos con saldo != 0 (1):
+      lot='<SIN LOTE>'           ref=''                   qty=4.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART 7D2222 (prod_id=8622) - EDTA CAPILLARY X100 CAPILARES
+    Quants internos con saldo != 0 (2):
+      lot='07825190327'          ref='07825'              qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='28225'                ref='28225'              qty=7.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART 9026 (prod_id=8933) - GENTAMICINA 10 UG X 50 D.
+    Quants internos con saldo != 0 (3):
+      lot='012325095'            ref='012325095'          qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='032726029'            ref=''                   qty=10.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='03276029'             ref='032726029'          qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART B0211105 (prod_id=8365) - COLUMBIA AGAR BASE x 100g
+    Quants internos con saldo != 0 (2):
+      lot='.6697'                ref='380'                qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='379'                  ref='379'                qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART BH05 (prod_id=9607) - MICROTUBO C/EDTA-K3 .0.5ML
+    Quants internos con saldo != 0 (3):
+      lot='0326'                 ref='0326'               qty=800.00     res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='05260328'             ref='0526'               qty=700.00     res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='06260428'             ref='0626'               qty=1600.00    res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART BOLSA DE BIOSEG (prod_id=7841) - BOLSA DE BIOSEGURIDAD 15X25 CM
+    Quants internos con saldo != 0 (1):
+      lot='<SIN LOTE>'           ref=''                   qty=2500.00    res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART CINTA PAPEL 18M (prod_id=8247) - CINTA PAPEL 18MM X 50MTS
+    Quants internos con saldo != 0 (1):
+      lot='<SIN LOTE>'           ref=''                   qty=40.00      res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART EVR1019 (prod_id=10755) - TIPS AMARILLO C/CORONA 5-200
+    Quants internos con saldo != 0 (2):
+      lot='20250330'             ref='20250330'           qty=7.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='202507250730'         ref='20250725'           qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART EVR1036 (prod_id=7956) - CAPILARES C/ HEPARINA X 100
+    Quants internos con saldo != 0 (2):
+      lot='20250330'             ref='20250330'           qty=16.00      res=1.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='202604300431'         ref='20260430'           qty=30.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART GUANTESSUPM (prod_id=9039) - GUANTE LATEX M CJ x 100U
+    Quants internos con saldo != 0 (2):
+      lot='.4593'                ref='4419'               qty=10.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='4419'                 ref='4419'               qty=20.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART JERINGA 5CC SR (prod_id=9322) - JERINGA DESC EST 5CC S/AG
+    Quants internos con saldo != 0 (2):
+      lot='.1989'                ref='J560'               qty=100.00     res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='K500'                 ref='K500'               qty=10000.00   res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+
+  ART LA10418 (prod_id=9092) - HALOGEN LAMP 12V/20W
+    Quants internos con saldo != 0 (2):
+      lot='.2179'                ref='115310'             qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='115310'               ref='115310'             qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART RE-3865 (prod_id=9948) - PIPETA PASTEUR 3ML EST. x 500u.
+    Quants internos con saldo != 0 (3):
+      lot='180104'               ref='180104'             qty=4.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='260610'               ref='260610'             qty=5.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='2606100631'           ref='260610'             qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART RHEST00085 (prod_id=7630) - Anti E monoc. x5ml
+    Quants internos con saldo != 0 (3):
+      lot='24221085'             ref='24221085'           qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='25234085'             ref='25234085'           qty=1.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='261190985'            ref='26119085'           qty=1.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART SANICOL 96% (prod_id=7505) - ALCOHOL ETILICO 96% VOL 1L
+    Quants internos con saldo != 0 (3):
+      lot='2123'                 ref='2123'               qty=6.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='2155'                 ref='2155'               qty=6.00       res=0.00     loc=WH/Stock (NO está en MAL -> NO TOCAR)
+      lot='21671128'             ref='2167'               qty=19.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART ZKPE1000 (prod_id=10771) - TIPS AZUL S/CORONA X 500u.
+    Quants internos con saldo != 0 (3):
+      lot='.7821'                ref='250722'             qty=7.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='250908'               ref='250908'             qty=10.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='2509080935'           ref='250908'             qty=10.00      res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+  ART ZKPT10 (prod_id=10776) - TIPS BLANCOS 10ul X 1000u.
+    Quants internos con saldo != 0 (2):
+      lot='250908'               ref='250908'             qty=2.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+      lot='2509080935'           ref='250908'             qty=7.00       res=0.00     loc=WH/Stock <-- EN LISTA MAL
+
+--- CSV GENERADO ----------------------------------------------------------------------------------
+  Archivo: /home/odoo/tmp/revision_lotes_mal/resultados_20261221_141653/cruce_217_filas_mal.csv
+  Filas escritas (sin header): 217

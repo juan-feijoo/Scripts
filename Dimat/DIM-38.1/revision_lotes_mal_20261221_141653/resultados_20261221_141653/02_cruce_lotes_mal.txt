@@ -1,0 +1,699 @@
+Warn: Can't find .pfb for face 'Courier'
+
+====================================================================================================
+02 - CRUCE DE FILAS "Mal" (Saldos de Partidas.xls) CONTRA ODOO (SOLO LECTURA)
+====================================================================================================
+
+--- RESUMEN POR ESTADO (sobre 217 filas Mal) ------------------------------------------------------
+  OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO             178
+  ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO          27
+  LOTE_NO_ENCONTRADO                               9
+  DESP_VACIO_LOTE_ENCONTRADO                       1
+  DESP_VACIO_LOTE_NO_ENCONTRADO                    1
+  SOLO_EXISTE_LOTE_CON_DESPACHO                    1
+
+--- RESUMEN DE ALERTAS / FLAGS --------------------------------------------------------------------
+  REF_ACTUAL_DISTINTA                            178
+  ART_CON_BIEN_Y_MAL                              29
+  TRACKING=none                                   10
+  COLISION_DESP_CON_BIEN_EXCEL                     9
+  CON_RESERVA                                      7
+  DESPACHO_VACIO_EXCEL                             2
+  DESP_DUPLICADO_EN_MAL_EXCEL                      2
+
+--- CASOS CRÍTICOS: COLISIÓN, DUPLICADO, DESPACHO VACÍO, PRODUCTO/LOTE FALTANTE -------------------
+
+[L469] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='BAJA LENGUA' part='.1401' desp='040821' vto=2088-12-30 saldo=4 desc='BAJALENGUA ADULTO X 100U'
+  PROD: id=7753 code='BAJA LENGUA' name='BAJALENGUA ADULTO X 100U' tracking=none
+
+[L1387] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='LA10418' part='.2179' desp='115310' vto=2049-12-31 saldo=1 desc='HALOGEN LAMP 12V/20W'
+  PROD: id=9092 code='LA10418' name='HALOGEN LAMP 12V/20W' tracking=lot
+  LOTE_PART: lot#1974 name='.2179' ref='115310' exp=2049-12-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+  LOTE_DESP: lot#1975 name='115310' ref='115310' exp=2049-12-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+
+[L1730] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='TERMOMETRO DIGI' part='.2483' desp='20220110' vto=2055-12-30 saldo=5 desc='TERMOMETRO DIGITAL ETEMP'
+  PROD: id=10652 code='TERMOMETRO DIGI' name='TERMOMETRO DIGITAL ETEMP' tracking=none
+
+[L2598] LOTE_NO_ENCONTRADO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL, TRACKING=none
+  XLS : cod='CINTA PAPEL 18M' part='.3263' desp='202203' vto=- saldo=16 desc='CINTA PAPEL 18MM X 50MTS'
+  PROD: id=8247 code='CINTA PAPEL 18M' name='CINTA PAPEL 18MM X 50MTS' tracking=none
+
+[L4099] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='GUANTESSUPM' part='.4593' desp='4419' vto=2028-10-31 saldo=10 desc='GUANTE LATEX M CJ x 100U'
+  PROD: id=9039 code='GUANTESSUPM' name='GUANTE LATEX M CJ x 100U' tracking=lot
+  LOTE_PART: lot#1917 name='.4593' ref='4419' exp=2028-10-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+  LOTE_DESP: lot#1918 name='4419' ref='4419' exp=2028-10-31 qty=20.00 res=0.00 ml=1 [WH/Stock:20.00]
+
+[L6633] LOTE_NO_ENCONTRADO | ART_CON_BIEN_Y_MAL, TRACKING=none
+  XLS : cod='64-00040' part='.6872' desp='23001' vto=- saldo=2 desc='CUBRE OBJETOS 24X40 X100U'
+  PROD: id=8460 code='64-00040' name='CUBRE OBJETOS 24X40 X100U' tracking=none
+
+[L7374] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='EVR6005' part='.7537' desp='20250330' vto=2099-12-31 saldo=1 desc='PROBETA VIDRIO 500ml B/PLAST.'
+  PROD: id=10117 code='EVR6005' name='PROBETA VIDRIO 500ml B/PLAST.' tracking=none
+
+[L7536] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='EVR6063' part='.7682' desp='20250330' vto=2099-12-31 saldo=4 desc='PIPETA SEROLOGICA 10ML'
+  PROD: id=9962 code='EVR6063' name='PIPETA SEROLOGICA 10ML' tracking=none
+
+[L7567] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='CINTA PAPEL 24M' part='.771' desp='202108' vto=2088-12-30 saldo=31 desc='CINTA PAPEL 24MM X 50MTS'
+  PROD: id=8249 code='CINTA PAPEL 24M' name='CINTA PAPEL 24MM X 50MTS' tracking=none
+
+[L7797] DESP_VACIO_LOTE_ENCONTRADO | ART_CON_BIEN_Y_MAL, DESPACHO_VACIO_EXCEL
+  XLS : cod='06-00009' part='.7912' desp='' vto=- saldo=8 desc='GRANULOS A GRANEL X KG'
+  PROD: id=9004 code='06-00009' name='GRANULOS A GRANEL X KG' tracking=lot
+  LOTE_PART: lot#1051 name='.7912' ref=False exp=2026-12-17 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+
+[L7858] DESP_VACIO_LOTE_NO_ENCONTRADO | ART_CON_BIEN_Y_MAL, DESPACHO_VACIO_EXCEL, TRACKING=none
+  XLS : cod='BOLSA DE BIOSEG' part='.7968' desp='' vto=- saldo=1500 desc='BOLSA DE BIOSEGURIDAD 15X25 CM'
+  PROD: id=7841 code='BOLSA DE BIOSEG' name='BOLSA DE BIOSEGURIDAD 15X25 CM' tracking=none
+
+[L9258] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='62-00016' part='01260231' desp='0126' vto=2031-02-28 saldo=1500 desc='TAPA ALETA AZUL'
+  PROD: id=10564 code='62-00016' name='TAPA ALETA AZUL' tracking=lot
+  LOTE_PART: lot#1571 name='01260231' ref='0126' exp=2031-02-28 qty=1500.00 res=0.00 ml=1 [WH/Stock:1500.00]
+  LOTE_DESP: lot#1570 name='0126' ref='0126' exp=2027-06-30 qty=500.00 res=0.00 ml=1 [WH/Stock:500.00]
+
+[L9752] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL
+  XLS : cod='9026' part='03276029' desp='032726029' vto=2029-03-26 saldo=1 desc='GENTAMICINA 10 UG X 50 D.'
+  PROD: id=8933 code='9026' name='GENTAMICINA 10 UG X 50 D.' tracking=lot
+  LOTE_PART: lot#1608 name='03276029' ref='032726029' exp=2029-03-26 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+  LOTE_DESP: lot#2108 name='032726029' ref=False exp=2029-03-26 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L9826] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1135427' part='0401127' desp='040' vto=2027-11-30 saldo=5 desc='CEFTAZIDIMA 10µg + AVIB. 4 µg x 50 D.'
+  PROD: id=8082 code='B1135427' name='CEFTAZIDIMA 10µg + AVIB. 4 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1794 name='0401127' ref='040' exp=2027-11-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+  LOTE_DESP: lot#2161 name='040' ref=False exp=2027-11-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L9988] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO | DESP_DUPLICADO_EN_MAL_EXCEL, REF_ACTUAL_DISTINTA('043')
+  XLS : cod='B1241227' part='0430228' desp='043' vto=2027-10-31 saldo=6 desc='RIFAMPICINA 15 µg x 50 D.'
+  PROD: id=10202 code='B1241227' name='RIFAMPICINA 15 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1821 name='0430228' ref='043' exp=2027-10-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+
+[L9997] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO | DESP_DUPLICADO_EN_MAL_EXCEL, REF_ACTUAL_DISTINTA('043')
+  XLS : cod='B1241227' part='0431027' desp='043' vto=2027-10-31 saldo=5 desc='RIFAMPICINA 15 µg x 50 D.'
+  PROD: id=10202 code='B1241227' name='RIFAMPICINA 15 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1822 name='0431027' ref='043' exp=2027-10-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L10208] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1138327' part='0550128' desp='055' vto=2028-01-31 saldo=7 desc='CEFTAZIDIMA 30µg + AC.CLAV. 10 µg x 50 D.'
+  PROD: id=8085 code='B1138327' name='CEFTAZIDIMA 30µg + AC.CLAV. 10 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1798 name='0550128' ref='055' exp=2028-01-31 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+  LOTE_DESP: lot#2162 name='055' ref=False exp=2028-01-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L10519] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1241727' part='0730328' desp='073' vto=2028-03-31 saldo=4 desc='EDTA SMA X 50 D.'
+  PROD: id=8623 code='B1241727' name='EDTA SMA X 50 D.' tracking=lot
+  LOTE_PART: lot#1824 name='0730328' ref='073' exp=2028-03-31 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+  LOTE_DESP: lot#2191 name='073' ref=False exp=2028-03-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L10690] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1138827' part='0890828' desp='089' vto=2028-08-31 saldo=8 desc='GENTAMICINA 120 µg x 50 D.'
+  PROD: id=8940 code='B1138827' name='GENTAMICINA 120 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1803 name='0890828' ref='089' exp=2028-08-31 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+  LOTE_DESP: lot#2179 name='089' ref=False exp=2028-03-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L11728] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='63-00001' part='12020000' desp='1202' vto=- saldo=50 desc='PORTAOBJETOS FROSTED 7109'
+  PROD: id=10054 code='63-00001' name='PORTAOBJETOS FROSTED 7109' tracking=none
+
+[L12067] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | CON_RESERVA(2.00)
+  XLS : cod='B1081024' part='1331127' desp='133' vto=2027-11-30 saldo=4 desc='IU AMBULATORIA x 25 D.'
+  PROD: id=9290 code='B1081024' name='IU AMBULATORIA x 25 D.' tracking=lot
+  LOTE_PART: lot#1759 name='1331127' ref='133' exp=2027-11-30 qty=4.00 res=2.00 ml=2 [WH/Stock:4.00]
+  LOTE_DESP: lot#2194 name='133' ref=False exp=2027-11-30 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+
+[L12179] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1139427' part='1390228' desp='139' vto=2028-02-29 saldo=5 desc='PIPERACILINA + TAZOB.110µg x 50 D.'
+  PROD: id=9891 code='B1139427' name='PIPERACILINA + TAZOB.110µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1806 name='1390228' ref='139' exp=2028-02-29 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+  LOTE_DESP: lot#2183 name='139' ref=False exp=2028-02-29 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L12205] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1132527' part='1401027' desp='140' vto=2027-10-31 saldo=12 desc='FOSFOMICINA 50 µg x 50 D.'
+  PROD: id=8857 code='B1132527' name='FOSFOMICINA 50 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1781 name='1401027' ref='140' exp=2027-10-31 qty=12.00 res=0.00 ml=1 [WH/Stock:12.00]
+  LOTE_DESP: lot#2177 name='140' ref=False exp=2027-10-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L12269] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1240624' part='1420228' desp='142' vto=2028-02-29 saldo=2 desc='PYR-A-ENTEROCOCOS x 25 D.'
+  PROD: id=10157 code='B1240624' name='PYR-A-ENTEROCOCOS x 25 D.' tracking=lot
+  LOTE_PART: lot#1819 name='1420228' ref='142' exp=2028-02-29 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+  LOTE_DESP: lot#2192 name='142' ref=False exp=2028-02-29 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+[L12838] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1132127' part='1670528' desp='167' vto=2028-05-31 saldo=10 desc='CLINDAMICINA 2 µg x 50 D.'
+  PROD: id=8290 code='B1132127' name='CLINDAMICINA 2 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1777 name='1670528' ref='167' exp=2028-05-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+  LOTE_DESP: lot#2166 name='167' ref=False exp=2028-05-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L12932] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1131827' part='1720228' desp='172' vto=2028-02-29 saldo=12 desc='CEFTRIAXONA 30 µg x 50 D.'
+  PROD: id=8092 code='B1131827' name='CEFTRIAXONA 30 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1772 name='1720228' ref='172' exp=2028-02-29 qty=11.00 res=0.00 ml=4 [WH/Stock:11.00]
+  LOTE_DESP: lot#2164 name='172' ref=False exp=2028-02-29 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L13024] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1134227' part='1790628' desp='179' vto=2028-06-30 saldo=3 desc='RIFAMPICINA 5 µg x 50 D.'
+  PROD: id=10206 code='B1134227' name='RIFAMPICINA 5 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1793 name='1790628' ref='179' exp=2028-06-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+  LOTE_DESP: lot#2169 name='179' ref=False exp=2028-06-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L13499] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1131527' part='2020928' desp='202' vto=2028-09-30 saldo=7 desc='CEFOXITINA 30 µg x 50 D.'
+  PROD: id=8072 code='B1131527' name='CEFOXITINA 30 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1770 name='2020928' ref='202' exp=2028-09-30 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+  LOTE_DESP: lot#2160 name='202' ref=False exp=2028-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L14256] SOLO_EXISTE_LOTE_CON_DESPACHO | -
+  XLS : cod='ANTI-HBCN321' part='2026040111301127' desp='2026040111' vto=2027-11-30 saldo=1 desc='ANTI-HBC NEGAT CTROL CE 3X2ML'
+  PROD: id=7644 code='ANTI-HBCN321' name='ANTI-HBC NEGAT CTROL CE 3X2ML' tracking=lot
+  LOTE_DESP: lot#1722 name='2026040111' ref='2026040111' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+[L14307] LOTE_NO_ENCONTRADO | TRACKING=none
+  XLS : cod='RY-RS01-01' part='202605200531' desp='20260520' vto=2031-05-19 saldo=30 desc='HISOPO DE MAD+ALG NO EST. x100'
+  PROD: id=9180 code='RY-RS01-01' name='HISOPO DE MAD+ALG NO EST. x100' tracking=none
+
+[L14314] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='1001097' part='20260601110727' desp='2026060111' vto=2027-07-29 saldo=2 desc='Immunoassay Multi Ctrol (L) 3x2'
+  PROD: id=9259 code='1001097' name='Immunoassay Multi Ctrol (L) 3x2' tracking=lot
+  LOTE_PART: lot#1086 name='20260601110727' ref='2026060111' exp=2027-07-29 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+  LOTE_DESP: lot#1085 name='2026060111' ref='2026060111' exp=2028-01-29 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+[L14559] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1131027' part='2100328' desp='210' vto=2028-03-31 saldo=10 desc='AMPICILINA +SULBAC. 10/10UG X 50 D.'
+  PROD: id=7584 code='B1131027' name='AMPICILINA +SULBAC. 10/10UG X 50 D.' tracking=lot
+  LOTE_PART: lot#1764 name='2100328' ref='210' exp=2028-03-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+  LOTE_DESP: lot#2167 name='210' ref=False exp=2028-03-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+
+[L15107] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1131427' part='2150928' desp='215' vto=2028-09-30 saldo=10 desc='CEFOTAXIMA 30 µg x 50 D.'
+  PROD: id=8064 code='B1131427' name='CEFOTAXIMA 30 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1768 name='2150928' ref='215' exp=2028-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+  LOTE_DESP: lot#2159 name='215' ref=False exp=2028-09-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L15955] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B1130927' part='2250628' desp='225' vto=2028-06-30 saldo=21 desc='AMICACINA 30 µg x 50 D.'
+  PROD: id=7548 code='B1130927' name='AMICACINA 30 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1762 name='2250628' ref='225' exp=2028-06-30 qty=21.00 res=0.00 ml=1 [WH/Stock:21.00]
+  LOTE_DESP: lot#2154 name='225' ref=False exp=2028-06-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L18694] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='ZKPE1000' part='2509080935' desp='250908' vto=2035-09-30 saldo=10 desc='TIPS AZUL S/CORONA X 500u.'
+  PROD: id=10771 code='ZKPE1000' name='TIPS AZUL S/CORONA X 500u.' tracking=lot
+  LOTE_PART: lot#2081 name='2509080935' ref='250908' exp=2035-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+  LOTE_DESP: lot#2080 name='250908' ref='250908' exp=2027-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+
+[L18695] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='ZKPT10' part='2509080935' desp='250908' vto=2035-09-30 saldo=7 desc='TIPS BLANCOS 10ul X 1000u.'
+  PROD: id=10776 code='ZKPT10' name='TIPS BLANCOS 10ul X 1000u.' tracking=lot
+  LOTE_PART: lot#2083 name='2509080935' ref='250908' exp=2035-09-30 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+  LOTE_DESP: lot#2082 name='250908' ref='250908' exp=2027-09-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+
+[L19523] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='RE-3865' part='2606100631' desp='260610' vto=2031-06-30 saldo=1 desc='PIPETA PASTEUR 3ML EST. x 500u.'
+  PROD: id=9948 code='RE-3865' name='PIPETA PASTEUR 3ML EST. x 500u.' tracking=lot
+  LOTE_PART: lot#2003 name='2606100631' ref='260610' exp=2031-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+  LOTE_DESP: lot#2002 name='260610' ref='260610' exp=2036-06-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+
+[L19883] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | ART_CON_BIEN_Y_MAL, COLISION_DESP_CON_BIEN_EXCEL
+  XLS : cod='1009648' part='26606688750' desp='2606688750' vto=2027-11-30 saldo=1 desc='FR látex Turb. AA(1x30mL+1x10mL)'
+  PROD: id=8865 code='1009648' name='FR látex Turb. AA(1x30mL+1x10mL)' tracking=lot
+  LOTE_PART: lot#1192 name='26606688750' ref='2606688750' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+  LOTE_DESP: lot#1191 name='2606688750' ref='2606688750' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+[L19899] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | CON_RESERVA(2.00)
+  XLS : cod='B1132027' part='2691028' desp='269' vto=2028-10-31 saldo=5 desc='CIPROFLOXACINA 5 µg x 50 D.'
+  PROD: id=8252 code='B1132027' name='CIPROFLOXACINA 5 µg x 50 D.' tracking=lot
+  LOTE_PART: lot#1775 name='2691028' ref='269' exp=2028-10-31 qty=5.00 res=2.00 ml=2 [WH/Stock:5.00]
+  LOTE_DESP: lot#2165 name='269' ref=False exp=2028-10-31 qty=15.00 res=0.00 ml=1 [WH/Stock:15.00]
+
+[L21717] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B0214405' part='5180631' desp='518' vto=2031-06-30 saldo=2 desc='TIOGLICOLATO S/INDIC. X 100g'
+  PROD: id=10735 code='B0214405' name='TIOGLICOLATO S/INDIC. X 100g' tracking=lot
+  LOTE_PART: lot#1741 name='5180631' ref='518' exp=2031-06-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+  LOTE_DESP: lot#2152 name='518' ref=False exp=2031-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+[L22428] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | -
+  XLS : cod='B0213705' part='7000531' desp='700' vto=2031-05-30 saldo=1 desc='MUELLER-HINTON AGAR x 100g'
+  PROD: id=9644 code='B0213705' name='MUELLER-HINTON AGAR x 100g' tracking=lot
+  LOTE_PART: lot#1739 name='7000531' ref='700' exp=2031-05-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+  LOTE_DESP: lot#2150 name='700' ref=False exp=2031-05-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+
+--- DETALLE COMPLETO DE LAS 217 FILAS "Mal" -------------------------------------------------------
+[L17] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=45-00064         | part=.0326              -> desp=0326            | xls_saldo=2000     | flags=REF_ACTUAL_DISTINTA('0326')
+        PART: lot#1555 name='.0326' ref='0326' exp=2030-12-31 qty=2000.00 res=0.00 ml=1 [WH/Stock:2000.00]
+[L19] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=TAB              | part=.0426              -> desp=0426            | xls_saldo=10000    | flags=REF_ACTUAL_DISTINTA('0426')
+        PART: lot#2036 name='.0426' ref='0426' exp=2031-03-30 qty=10000.00 res=0.00 ml=1 [WH/Stock:10000.00]
+[L153] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=47-00099         | part=.1117              -> desp=LTR2024P        | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('LTR2024P')
+        PART: lot#1558 name='.1117' ref='LTR2024P' exp=2026-12-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L469] LOTE_NO_ENCONTRADO                     | cod=BAJA LENGUA      | part=.1401              -> desp=040821          | xls_saldo=4        | flags=TRACKING=none
+[L1174] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=JERINGA 5CC SR   | part=.1989              -> desp=J560            | xls_saldo=100      | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('J560')
+        PART: lot#1949 name='.1989' ref='J560' exp=2027-03-31 qty=100.00 res=0.00 ml=1 [WH/Stock:100.00]
+[L1387] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=LA10418          | part=.2179              -> desp=115310          | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#1974 name='.2179' ref='115310' exp=2049-12-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+        DESP: lot#1975 name='115310' ref='115310' exp=2049-12-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L1439] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=TAB              | part=.22222             -> desp=0126            | xls_saldo=1000     | flags=REF_ACTUAL_DISTINTA('0126')
+        PART: lot#2037 name='.22222' ref='0126' exp=2031-02-28 qty=1000.00 res=0.00 ml=1 [WH/Stock:1000.00]
+[L1730] LOTE_NO_ENCONTRADO                     | cod=TERMOMETRO DIGI  | part=.2483              -> desp=20220110        | xls_saldo=5        | flags=TRACKING=none
+[L1766] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=CUBRE 24X50      | part=.2515              -> desp=012022          | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('012022')
+        PART: lot#1862 name='.2515' ref='012022' exp=2055-12-30 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L1919] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0221206         | part=.2652              -> desp=023             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('023')
+        PART: lot#1745 name='.2652' ref='023' exp=2027-04-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L2598] LOTE_NO_ENCONTRADO                     | cod=CINTA PAPEL 18M  | part=.3263              -> desp=202203          | xls_saldo=16       | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL,TRACKING=none
+[L2599] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=AGUJA 40/8       | part=.3264              -> desp=220801          | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('220801')
+        PART: lot#1713 name='.3264' ref='220801' exp=2027-08-01 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L3079] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0216805         | part=.3696              -> desp=052             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('052')
+        PART: lot#1742 name='.3696' ref='052' exp=2027-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L4099] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=GUANTESSUPM      | part=.4593              -> desp=4419            | xls_saldo=10       | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#1917 name='.4593' ref='4419' exp=2028-10-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+        DESP: lot#1918 name='4419' ref='4419' exp=2028-10-31 qty=20.00 res=0.00 ml=1 [WH/Stock:20.00]
+[L4100] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=GUANTESSUPS      | part=.4594              -> desp=6311            | xls_saldo=30       | flags=REF_ACTUAL_DISTINTA('6311')
+        PART: lot#1919 name='.4594' ref='6311' exp=2027-11-30 qty=30.00 res=0.00 ml=1 [WH/Stock:30.00]
+[L6438] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0211105         | part=.6697              -> desp=380             | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('380')
+        PART: lot#1731 name='.6697' ref='380' exp=2029-10-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L6517] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0211406         | part=.6768              -> desp=366             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('366')
+        PART: lot#1734 name='.6768' ref='366' exp=2030-01-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L6551] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=62-00001         | part=.6799              -> desp=0325            | xls_saldo=350      | flags=REF_ACTUAL_DISTINTA('0325')
+        PART: lot#1566 name='.6799' ref='0325' exp=2030-02-28 qty=350.00 res=0.00 ml=1 [WH/Stock:350.00]
+[L6633] LOTE_NO_ENCONTRADO                     | cod=64-00040         | part=.6872              -> desp=23001           | xls_saldo=2        | flags=ART_CON_BIEN_Y_MAL,TRACKING=none
+[L6673] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ZKPD65B          | part=.6908              -> desp=250113          | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('250113')
+        PART: lot#2078 name='.6908' ref='250113' exp=2028-01-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L6844] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1446281         | part=.7060              -> desp=530             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('530')
+        PART: lot#1828 name='.7060' ref='530' exp=2028-04-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L7008] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=62-00014         | part=.7208              -> desp=0125            | xls_saldo=300      | flags=REF_ACTUAL_DISTINTA('0125')
+        PART: lot#1568 name='.7208' ref='0125' exp=2029-12-31 qty=300.00 res=0.00 ml=1 [WH/Stock:300.00]
+[L7353] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0211405         | part=.7518              -> desp=368             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('368')
+        PART: lot#1733 name='.7518' ref='368' exp=2030-09-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L7374] LOTE_NO_ENCONTRADO                     | cod=EVR6005          | part=.7537              -> desp=20250330        | xls_saldo=1        | flags=TRACKING=none
+[L7391] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0211406         | part=.7552              -> desp=368             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('368')
+        PART: lot#1735 name='.7552' ref='368' exp=2030-09-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L7404] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=IN 0100          | part=.7564              -> desp=157             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('157')
+        PART: lot#1937 name='.7564' ref='157' exp=2027-07-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L7491] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR1122          | part=.7641              -> desp=20250330        | xls_saldo=25       | flags=REF_ACTUAL_DISTINTA('20250330')
+        PART: lot#1883 name='.7641' ref='20250330' exp=2099-12-31 qty=25.00 res=0.00 ml=1 [WH/Stock:25.00]
+[L7493] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=AGUJA 16/5.      | part=.7643              -> desp=240815          | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('240815')
+        PART: lot#1711 name='.7643' ref='240815' exp=2029-07-01 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L7536] LOTE_NO_ENCONTRADO                     | cod=EVR6063          | part=.7682              -> desp=20250330        | xls_saldo=4        | flags=TRACKING=none
+[L7537] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR6024          | part=.7683              -> desp=20250330        | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('20250330')
+        PART: lot#1891 name='.7683' ref='20250330' exp=2099-12-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L7567] LOTE_NO_ENCONTRADO                     | cod=CINTA PAPEL 24M  | part=.771               -> desp=202108          | xls_saldo=31       | flags=TRACKING=none
+[L7659] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0217306         | part=.7793              -> desp=063             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('063')
+        PART: lot#1743 name='.7793' ref='063' exp=2030-02-28 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L7667] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=AGUJA 25/9       | part=.780               -> desp=220102          | xls_saldo=8        | flags=REF_ACTUAL_DISTINTA('220102')
+        PART: lot#1712 name='.780' ref='220102' exp=2027-01-30 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+[L7691] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ZKPE1000         | part=.7821              -> desp=250722          | xls_saldo=7        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('250722')
+        PART: lot#2079 name='.7821' ref='250722' exp=2035-07-31 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+[L7693] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=KS090SST         | part=.7823              -> desp=250401          | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('250401')
+        PART: lot#1973 name='.7823' ref='250401' exp=2027-04-30 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L7737] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=C3810            | part=.7862              -> desp=0525            | xls_saldo=2000     | flags=REF_ACTUAL_DISTINTA('0525')
+        PART: lot#1854 name='.7862' ref='0525' exp=2027-03-31 qty=2000.00 res=0.00 ml=1 [WH/Stock:2000.00]
+[L7797] DESP_VACIO_LOTE_ENCONTRADO             | cod=06-00009         | part=.7912              -> desp=                | xls_saldo=8        | flags=ART_CON_BIEN_Y_MAL,DESPACHO_VACIO_EXCEL
+        PART: lot#1051 name='.7912' ref=False exp=2026-12-17 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+[L7812] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=23518            | part=.7926              -> desp=85              | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('85')
+        PART: lot#1535 name='.7926' ref='85' exp=2027-05-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L7858] DESP_VACIO_LOTE_NO_ENCONTRADO          | cod=BOLSA DE BIOSEG  | part=.7968              -> desp=                | xls_saldo=1500     | flags=ART_CON_BIEN_Y_MAL,DESPACHO_VACIO_EXCEL,TRACKING=none
+[L8492] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1999551          | part=00006885200631     -> desp=0000688520      | xls_saldo=2        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('0000688520')
+        PART: lot#1430 name='00006885200631' ref='0000688520' exp=2031-06-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L9038] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0227205         | part=0010627            -> desp=001             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('001')
+        PART: lot#1747 name='0010627' ref='001' exp=2027-06-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L9076] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1135527         | part=0040827            -> desp=004             | xls_saldo=11       | flags=REF_ACTUAL_DISTINTA('004')
+        PART: lot#1795 name='0040827' ref='004' exp=2027-08-31 qty=11.00 res=0.00 ml=1 [WH/Stock:11.00]
+[L9257] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=62-00001         | part=01260231           -> desp=0126            | xls_saldo=4000     | flags=REF_ACTUAL_DISTINTA('0126')
+        PART: lot#1567 name='01260231' ref='0126' exp=2031-02-28 qty=4000.00 res=0.00 ml=1 [WH/Stock:4000.00]
+[L9258] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=62-00016         | part=01260231           -> desp=0126            | xls_saldo=1500     | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#1571 name='01260231' ref='0126' exp=2031-02-28 qty=1500.00 res=0.00 ml=1 [WH/Stock:1500.00]
+        DESP: lot#1570 name='0126' ref='0126' exp=2027-06-30 qty=500.00 res=0.00 ml=1 [WH/Stock:500.00]
+[L9262] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=45-00064         | part=01261230           -> desp=0126            | xls_saldo=3000     | flags=REF_ACTUAL_DISTINTA('0126')
+        PART: lot#1556 name='01261230' ref='0126' exp=2030-12-31 qty=3000.00 res=0.00 ml=1 [WH/Stock:3000.00]
+[L9264] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=62-00014         | part=01261230           -> desp=0126            | xls_saldo=1400     | flags=REF_ACTUAL_DISTINTA('0126')
+        PART: lot#1569 name='01261230' ref='0126' exp=2030-12-31 qty=1400.00 res=0.00 ml=1 [WH/Stock:1400.00]
+[L9481] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HL25             | part=02260927           -> desp=0226            | xls_saldo=1600     | flags=REF_ACTUAL_DISTINTA('0226')
+        PART: lot#1927 name='02260927' ref='0226' exp=2027-09-30 qty=1600.00 res=0.00 ml=1 [WH/Stock:1600.00]
+[L9734] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BSG09            | part=03260329           -> desp=0326            | xls_saldo=800      | flags=REF_ACTUAL_DISTINTA('0326')
+        PART: lot#1851 name='03260329' ref='0326' exp=2029-03-31 qty=800.00 res=0.00 ml=1 [WH/Stock:800.00]
+[L9735] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=POLIU            | part=03260429           -> desp=0326            | xls_saldo=50       | flags=REF_ACTUAL_DISTINTA('0326')
+        PART: lot#1997 name='03260429' ref='0326' exp=2029-04-30 qty=50.00 res=0.00 ml=1 [WH/Stock:50.00]
+[L9752] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=9026             | part=03276029           -> desp=032726029       | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL
+        PART: lot#1608 name='03276029' ref='032726029' exp=2029-03-26 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+        DESP: lot#2108 name='032726029' ref=False exp=2029-03-26 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L9807] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0223105         | part=0381028            -> desp=038             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('038')
+        PART: lot#1746 name='0381028' ref='038' exp=2028-10-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L9826] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1135427         | part=0401127            -> desp=040             | xls_saldo=5        | flags=-
+        PART: lot#1794 name='0401127' ref='040' exp=2027-11-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+        DESP: lot#2161 name='040' ref=False exp=2027-11-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L9828] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1182827         | part=0401227            -> desp=040             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('040')
+        PART: lot#1813 name='0401227' ref='040' exp=2027-12-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L9969] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=H2PP             | part=04261027           -> desp=0426            | xls_saldo=1700     | flags=REF_ACTUAL_DISTINTA('0426')
+        PART: lot#1920 name='04261027' ref='0426' exp=2027-10-31 qty=1700.00 res=0.00 ml=1 [WH/Stock:1700.00]
+[L9976] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=9061             | part=042726163          -> desp=04276163        | xls_saldo=12       | flags=REF_ACTUAL_DISTINTA('04276163')
+        PART: lot#1619 name='042726163' ref='04276163' exp=2029-04-26 qty=12.00 res=0.00 ml=1 [WH/Stock:12.00]
+[L9988] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1241227         | part=0430228            -> desp=043             | xls_saldo=6        | flags=DESP_DUPLICADO_EN_MAL_EXCEL,REF_ACTUAL_DISTINTA('043')
+        PART: lot#1821 name='0430228' ref='043' exp=2027-10-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L9997] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1241227         | part=0431027            -> desp=043             | xls_saldo=5        | flags=DESP_DUPLICADO_EN_MAL_EXCEL,REF_ACTUAL_DISTINTA('043')
+        PART: lot#1822 name='0431027' ref='043' exp=2027-10-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L10049] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1138427         | part=0500128            -> desp=050             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('050')
+        PART: lot#1799 name='0500128' ref='050' exp=2028-01-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L10138] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240927         | part=0520628            -> desp=052             | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('052')
+        PART: lot#1820 name='0520628' ref='052' exp=2028-06-30 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L10139] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0414061         | part=0520928            -> desp=052             | xls_saldo=85       | flags=REF_ACTUAL_DISTINTA('052')
+        PART: lot#1754 name='0520928' ref='052' exp=2028-09-30 qty=85.00 res=0.00 ml=1 [WH/Stock:85.00]
+[L10142] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1081124         | part=0521227            -> desp=052             | xls_saldo=5        | flags=REF_ACTUAL_DISTINTA('052'),CON_RESERVA(1.00)
+        PART: lot#1760 name='0521227' ref='052' exp=2027-12-31 qty=5.00 res=1.00 ml=2 [WH/Stock:5.00]
+[L10173] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BHL1L            | part=05260128           -> desp=0526            | xls_saldo=300      | flags=REF_ACTUAL_DISTINTA('0526')
+        PART: lot#1844 name='05260128' ref='0526' exp=2028-01-31 qty=300.00 res=0.00 ml=1 [WH/Stock:300.00]
+[L10175] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BH05             | part=05260328           -> desp=0526            | xls_saldo=700      | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('0526')
+        PART: lot#1840 name='05260328' ref='0526' exp=2028-03-31 qty=700.00 res=0.00 ml=1 [WH/Stock:700.00]
+[L10180] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BC381            | part=05261127           -> desp=0526            | xls_saldo=1450     | flags=REF_ACTUAL_DISTINTA('0526'),CON_RESERVA(100.00)
+        PART: lot#1834 name='05261127' ref='0526' exp=2027-11-30 qty=1450.00 res=100.00 ml=2 [WH/Stock:1450.00]
+[L10196] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1081324         | part=0530527            -> desp=053             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('053')
+        PART: lot#1761 name='0530527' ref='053' exp=2027-05-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L10208] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1138327         | part=0550128            -> desp=055             | xls_saldo=7        | flags=-
+        PART: lot#1798 name='0550128' ref='055' exp=2028-01-31 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+        DESP: lot#2162 name='055' ref=False exp=2028-01-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L10218] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1138727         | part=0590527            -> desp=059             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('059')
+        PART: lot#1801 name='0590527' ref='059' exp=2027-05-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L10223] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1138727         | part=0600528            -> desp=060             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('060')
+        PART: lot#1802 name='0600528' ref='060' exp=2028-05-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L10303] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1181627         | part=0620528            -> desp=062             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('062')
+        PART: lot#1812 name='0620528' ref='062' exp=2028-05-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L10325] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BH1              | part=06260328           -> desp=0626            | xls_saldo=2650     | flags=REF_ACTUAL_DISTINTA('0626'),CON_RESERVA(300.00)
+        PART: lot#1842 name='06260328' ref='0626' exp=2028-03-31 qty=2650.00 res=300.00 ml=2 [WH/Stock:2650.00]
+[L10326] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BHL1L            | part=06260328           -> desp=0626            | xls_saldo=2500     | flags=REF_ACTUAL_DISTINTA('0626')
+        PART: lot#1845 name='06260328' ref='0626' exp=2028-03-31 qty=2500.00 res=0.00 ml=1 [WH/Stock:2500.00]
+[L10327] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BH05             | part=06260428           -> desp=0626            | xls_saldo=1600     | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('0626')
+        PART: lot#1841 name='06260428' ref='0626' exp=2028-04-30 qty=1600.00 res=0.00 ml=1 [WH/Stock:1600.00]
+[L10349] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0217306         | part=0641130            -> desp=064             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('064')
+        PART: lot#1744 name='0641130' ref='064' exp=2030-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L10503] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BH1              | part=07260328           -> desp=0726            | xls_saldo=800      | flags=REF_ACTUAL_DISTINTA('0726')
+        PART: lot#1843 name='07260328' ref='0726' exp=2028-03-31 qty=800.00 res=0.00 ml=1 [WH/Stock:800.00]
+[L10505] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=62-00019         | part=07260631           -> desp=0726            | xls_saldo=5000     | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('0726')
+        PART: lot#1573 name='07260631' ref='0726' exp=2031-06-30 qty=5000.00 res=0.00 ml=1 [WH/Stock:5000.00]
+[L10519] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1241727         | part=0730328            -> desp=073             | xls_saldo=4        | flags=-
+        PART: lot#1824 name='0730328' ref='073' exp=2028-03-31 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+        DESP: lot#2191 name='073' ref=False exp=2028-03-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L10520] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1241627         | part=0731127            -> desp=073             | xls_saldo=19       | flags=REF_ACTUAL_DISTINTA('073')
+        PART: lot#1823 name='0731127' ref='073' exp=2027-11-30 qty=19.00 res=0.00 ml=1 [WH/Stock:19.00]
+[L10544] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=7D2222           | part=07825190327        -> desp=07825           | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('07825')
+        PART: lot#1583 name='07825190327' ref='07825' exp=2027-03-19 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L10551] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1138527         | part=0800628            -> desp=080             | xls_saldo=8        | flags=REF_ACTUAL_DISTINTA('080')
+        PART: lot#1800 name='0800628' ref='080' exp=2028-06-30 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+[L10651] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BC381            | part=08260228           -> desp=0826            | xls_saldo=1350     | flags=REF_ACTUAL_DISTINTA('0826')
+        PART: lot#1835 name='08260228' ref='0826' exp=2028-02-28 qty=1350.00 res=0.00 ml=1 [WH/Stock:1350.00]
+[L10690] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1138827         | part=0890828            -> desp=089             | xls_saldo=8        | flags=-
+        PART: lot#1803 name='0890828' ref='089' exp=2028-08-31 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+        DESP: lot#2179 name='089' ref=False exp=2028-03-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L10789] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=BC381            | part=09260428           -> desp=0926            | xls_saldo=1000     | flags=REF_ACTUAL_DISTINTA('0926')
+        PART: lot#1836 name='09260428' ref='0926' exp=2028-04-30 qty=1000.00 res=0.00 ml=1 [WH/Stock:1000.00]
+[L10791] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=13X100PP         | part=09260831           -> desp=0926            | xls_saldo=1000     | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('0926')
+        PART: lot#1281 name='09260831' ref='0926' exp=2031-08-31 qty=1000.00 res=0.00 ml=1 [WH/Stock:1000.00]
+[L10814] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1138927         | part=0950528            -> desp=095             | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('095')
+        PART: lot#1804 name='0950528' ref='095' exp=2028-05-31 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L10822] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=b1137227         | part=0970927            -> desp=097             | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('097')
+        PART: lot#2085 name='0970927' ref='097' exp=2027-09-30 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L10838] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1137127         | part=1000727            -> desp=100             | xls_saldo=11       | flags=REF_ACTUAL_DISTINTA('100'),CON_RESERVA(3.00)
+        PART: lot#1796 name='1000727' ref='100' exp=2027-07-31 qty=11.00 res=3.00 ml=2 [WH/Stock:11.00]
+[L11084] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=H3PP             | part=10260328           -> desp=1026            | xls_saldo=3000     | flags=REF_ACTUAL_DISTINTA('1026')
+        PART: lot#1921 name='10260328' ref='1026' exp=2028-03-31 qty=3000.00 res=0.00 ml=1 [WH/Stock:3000.00]
+[L11085] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=TAR              | part=10260931           -> desp=1026            | xls_saldo=3000     | flags=REF_ACTUAL_DISTINTA('1026')
+        PART: lot#2038 name='10260931' ref='1026' exp=2031-09-30 qty=3000.00 res=0.00 ml=1 [WH/Stock:3000.00]
+[L11496] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1139927         | part=1131127            -> desp=113             | xls_saldo=14       | flags=REF_ACTUAL_DISTINTA('113')
+        PART: lot#1807 name='1131127' ref='113' exp=2027-11-30 qty=14.00 res=0.00 ml=1 [WH/Stock:14.00]
+[L11510] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1139927         | part=1141127            -> desp=114             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('114')
+        PART: lot#1808 name='1141127' ref='114' exp=2027-11-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L11612] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1137627         | part=1161027            -> desp=116             | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('116')
+        PART: lot#1797 name='1161027' ref='116' exp=2027-10-31 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L11728] LOTE_NO_ENCONTRADO                     | cod=63-00001         | part=12020000           -> desp=1202            | xls_saldo=50       | flags=TRACKING=none
+[L11748] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1180827         | part=1210128            -> desp=121             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('121')
+        PART: lot#1810 name='1210128' ref='121' exp=2028-01-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L11810] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1180827         | part=1220528            -> desp=122             | xls_saldo=25       | flags=REF_ACTUAL_DISTINTA('122')
+        PART: lot#1811 name='1220528' ref='122' exp=2028-05-31 qty=25.00 res=0.00 ml=1 [WH/Stock:25.00]
+[L12067] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1081024         | part=1331127            -> desp=133             | xls_saldo=4        | flags=CON_RESERVA(2.00)
+        PART: lot#1759 name='1331127' ref='133' exp=2027-11-30 qty=4.00 res=2.00 ml=2 [WH/Stock:4.00]
+        DESP: lot#2194 name='133' ref=False exp=2027-11-30 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+[L12084] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1180727         | part=1341027            -> desp=134             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('134')
+        PART: lot#1809 name='1341027' ref='134' exp=2027-10-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L12152] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1139427         | part=1380228            -> desp=138             | xls_saldo=7        | flags=REF_ACTUAL_DISTINTA('138')
+        PART: lot#1805 name='1380228' ref='138' exp=2028-02-29 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+[L12179] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1139427         | part=1390228            -> desp=139             | xls_saldo=5        | flags=-
+        PART: lot#1806 name='1390228' ref='139' exp=2028-02-29 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+        DESP: lot#2183 name='139' ref=False exp=2028-02-29 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L12205] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1132527         | part=1401027            -> desp=140             | xls_saldo=12       | flags=-
+        PART: lot#1781 name='1401027' ref='140' exp=2027-10-31 qty=12.00 res=0.00 ml=1 [WH/Stock:12.00]
+        DESP: lot#2177 name='140' ref=False exp=2027-10-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L12244] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240624         | part=1410727            -> desp=141             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('141')
+        PART: lot#1818 name='1410727' ref='141' exp=2027-07-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L12269] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1240624         | part=1420228            -> desp=142             | xls_saldo=2        | flags=-
+        PART: lot#1819 name='1420228' ref='142' exp=2028-02-29 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+        DESP: lot#2192 name='142' ref=False exp=2028-02-29 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L12364] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0214005         | part=1470331            -> desp=147             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('147')
+        PART: lot#1740 name='1470331' ref='147' exp=2031-03-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L12551] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133327         | part=1540827            -> desp=154             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('154')
+        PART: lot#1787 name='1540827' ref='154' exp=2027-08-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L12572] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1134027         | part=1550528            -> desp=155             | xls_saldo=7        | flags=REF_ACTUAL_DISTINTA('155')
+        PART: lot#1792 name='1550528' ref='155' exp=2028-05-31 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+[L12641] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=IN 0100          | part=1590927            -> desp=159             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('159')
+        PART: lot#1938 name='1590927' ref='159' exp=2027-09-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L12795] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131927         | part=1650127            -> desp=165             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('165')
+        PART: lot#1773 name='1650127' ref='165' exp=2027-01-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L12814] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1132127         | part=1660528            -> desp=166             | xls_saldo=6        | flags=REF_ACTUAL_DISTINTA('166')
+        PART: lot#1776 name='1660528' ref='166' exp=2028-05-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L12815] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131927         | part=1660827            -> desp=166             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('166')
+        PART: lot#1774 name='1660827' ref='166' exp=2027-08-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L12838] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1132127         | part=1670528            -> desp=167             | xls_saldo=10       | flags=-
+        PART: lot#1777 name='1670528' ref='167' exp=2028-05-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+        DESP: lot#2166 name='167' ref=False exp=2028-05-31 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L12911] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=RECOLECT. 250    | part=170925             -> desp=370825          | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('370825')
+        PART: lot#2008 name='170925' ref='370825' exp=2028-08-01 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L12932] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1131827         | part=1720228            -> desp=172             | xls_saldo=12       | flags=-
+        PART: lot#1772 name='1720228' ref='172' exp=2028-02-29 qty=11.00 res=0.00 ml=4 [WH/Stock:11.00]
+        DESP: lot#2164 name='172' ref=False exp=2028-02-29 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L12956] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1132227         | part=1730527            -> desp=173             | xls_saldo=8        | flags=REF_ACTUAL_DISTINTA('173')
+        PART: lot#1778 name='1730527' ref='173' exp=2027-05-31 qty=8.00 res=0.00 ml=1 [WH/Stock:8.00]
+[L13024] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1134227         | part=1790628            -> desp=179             | xls_saldo=3        | flags=-
+        PART: lot#1793 name='1790628' ref='179' exp=2028-06-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+        DESP: lot#2169 name='179' ref=False exp=2028-06-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L13041] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240127         | part=1801027            -> desp=180             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('180')
+        PART: lot#1814 name='1801027' ref='180' exp=2027-10-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L13153] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1132327         | part=1880628            -> desp=188             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('188')
+        PART: lot#1779 name='1880628' ref='188' exp=2028-06-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L13155] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133827         | part=1881027            -> desp=188             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('188')
+        PART: lot#1790 name='1881027' ref='188' exp=2027-10-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L13167] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1132427         | part=1890128            -> desp=189             | xls_saldo=6        | flags=REF_ACTUAL_DISTINTA('189')
+        PART: lot#1780 name='1890128' ref='189' exp=2028-01-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L13168] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133827         | part=1890728            -> desp=189             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('189')
+        PART: lot#1791 name='1890728' ref='189' exp=2028-07-31 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L13445] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131527         | part=2010428            -> desp=201             | xls_saldo=7        | flags=REF_ACTUAL_DISTINTA('201')
+        PART: lot#1769 name='2010428' ref='201' exp=2028-04-30 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+[L13499] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1131527         | part=2020928            -> desp=202             | xls_saldo=7        | flags=-
+        PART: lot#1770 name='2020928' ref='202' exp=2028-09-30 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+        DESP: lot#2160 name='202' ref=False exp=2028-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L13931] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001162          | part=2025.050111        -> desp=2025050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025050111')
+        PART: lot#1104 name='2025.050111' ref='2025050111' exp=2026-12-22 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14039] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR1019          | part=202507250730       -> desp=20250725        | xls_saldo=2        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('20250725')
+        PART: lot#1874 name='202507250730' ref='20250725' exp=2030-07-24 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L14085] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001189          | part=2025100111090627   -> desp=2025100111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025100111')
+        PART: lot#1109 name='2025100111090627' ref='2025100111' exp=2027-06-09 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14089] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001089          | part=2025100111130627   -> desp=2025100111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025100111')
+        PART: lot#1080 name='2025100111130627' ref='2025100111' exp=2027-06-13 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14090] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001035          | part=2025100111240527   -> desp=2025100111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025100111')
+        PART: lot#1069 name='2025100111240527' ref='2025100111' exp=2027-05-24 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14104] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001144          | part=202511011.1        -> desp=2025110111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025110111')
+        PART: lot#1098 name='202511011.1' ref='2025110111' exp=2027-06-18 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14112] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001140          | part=2025110111091226   -> desp=2025110111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025110111')
+        PART: lot#1095 name='2025110111091226' ref='2025110111' exp=2026-12-09 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14116] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ANTI-HBC221      | part=2025110111140727   -> desp=2025110111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025110111')
+        PART: lot#1721 name='2025110111140727' ref='2025110111' exp=2027-07-14 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14135] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001042          | part=2025120111010827   -> desp=2025120111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025120111')
+        PART: lot#1072 name='2025120111010827' ref='2025120111' exp=2027-08-01 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14136] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001175          | part=20251201110127     -> desp=2025120111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025120111')
+        PART: lot#1106 name='20251201110127' ref='2025120111' exp=2027-01-26 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14137] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001179          | part=20251201110127     -> desp=2025120111      | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('2025120111')
+        PART: lot#1107 name='20251201110127' ref='2025120111' exp=2027-01-26 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L14143] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001079          | part=20251201110927     -> desp=2025120111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025120111')
+        PART: lot#1075 name='20251201110927' ref='2025120111' exp=2027-09-10 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14144] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001048          | part=2025120111180927   -> desp=2025120111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2025120111')
+        PART: lot#1073 name='2025120111180927' ref='2025120111' exp=2027-09-18 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14167] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001453          | part=2026010111050827   -> desp=2026010111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026010111')
+        PART: lot#1118 name='2026010111050827' ref='2026010111' exp=2027-08-05 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14168] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001455          | part=2026010111050827   -> desp=2026010111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026010111')
+        PART: lot#1119 name='2026010111050827' ref='2026010111' exp=2027-08-05 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14170] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001374          | part=20260101110927     -> desp=2026010111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026010111')
+        PART: lot#1113 name='20260101110927' ref='2026010111' exp=2027-09-14 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14174] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001376          | part=2026010111140927   -> desp=2026010111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026010111')
+        PART: lot#1116 name='2026010111140927' ref='2026010111' exp=2027-09-14 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14200] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001141          | part=20260201110427     -> desp=2026020111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026020111')
+        PART: lot#1096 name='20260201110427' ref='2026020111' exp=2027-04-10 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14204] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001127          | part=2026020111170327   -> desp=2026020111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026020111')
+        PART: lot#1088 name='2026020111170327' ref='2026020111' exp=2027-03-17 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14214] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001142          | part=20260301110927     -> desp=2026030111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026030111')
+        PART: lot#1097 name='20260301110927' ref='2026030111' exp=2027-09-20 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14215] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001012          | part=2026030111101127   -> desp=2026030111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026030111')
+        PART: lot#1063 name='2026030111101127' ref='2026030111' exp=2027-11-10 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14217] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001040          | part=2026030111141127   -> desp=2026030111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026030111')
+        PART: lot#1071 name='2026030111141127' ref='2026030111' exp=2027-11-14 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14241] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HIV121           | part=20260401110128     -> desp=2026040111      | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1925 name='20260401110128' ref='2026040111' exp=2028-01-02 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L14243] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ANTI-HBC121      | part=2026040111031227   -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1720 name='2026040111031227' ref='2026040111' exp=2027-12-03 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14246] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001375          | part=20260401111127     -> desp=2026040111      | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1115 name='20260401111127' ref='2026040111' exp=2027-11-24 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L14247] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001376          | part=20260401111127     -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1117 name='20260401111127' ref='2026040111' exp=2027-11-24 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14248] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HBSAGN321        | part=20260401111127     -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1923 name='20260401111127' ref='2026040111' exp=2027-11-24 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14249] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HBSAGP321        | part=20260401111127     -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1924 name='20260401111127' ref='2026040111' exp=2027-11-24 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14251] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001160          | part=2026040111151127   -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1102 name='2026040111151127' ref='2026040111' exp=2027-11-15 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14252] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HIV221           | part=2026040111151127   -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1926 name='2026040111151127' ref='2026040111' exp=2027-11-15 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14253] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=HBSAG221         | part=2026040111171127   -> desp=2026040111      | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1922 name='2026040111171127' ref='2026040111' exp=2027-11-17 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L14254] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001161          | part=2026040111201127   -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1103 name='2026040111201127' ref='2026040111' exp=2027-11-20 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14255] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ANTI-HBS221      | part=2026040111211127   -> desp=2026040111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1724 name='2026040111211127' ref='2026040111' exp=2027-11-21 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14256] SOLO_EXISTE_LOTE_CON_DESPACHO          | cod=ANTI-HBCN321     | part=2026040111301127   -> desp=2026040111      | xls_saldo=1        | flags=-
+        DESP: lot#1722 name='2026040111' ref='2026040111' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14257] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=ANTI-HBS121      | part=2026040111301127   -> desp=2026040111      | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('2026040111')
+        PART: lot#1723 name='2026040111301127' ref='2026040111' exp=2027-11-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L14269] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR1036          | part=202604300431       -> desp=20260430        | xls_saldo=30       | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('20260430')
+        PART: lot#1882 name='202604300431' ref='20260430' exp=2031-04-29 qty=30.00 res=0.00 ml=1 [WH/Stock:30.00]
+[L14270] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR2007          | part=202604300431       -> desp=20260430        | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('20260430')
+        PART: lot#1886 name='202604300431' ref='20260430' exp=2031-04-29 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L14273] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=EVR4003          | part=202604300431       -> desp=20260430        | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('20260430')
+        PART: lot#1888 name='202604300431' ref='20260430' exp=2031-04-29 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14278] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001158          | part=20260501110128     -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1101 name='20260501110128' ref='2026050111' exp=2028-01-25 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14281] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001025          | part=20260501110627     -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1065 name='20260501110627' ref='2026050111' exp=2027-06-20 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14282] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001157          | part=20260501110727     -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1100 name='20260501110727' ref='2026050111' exp=2027-07-16 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14283] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001173          | part=20260501110927     -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1105 name='20260501110927' ref='2026050111' exp=2027-09-01 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14285] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001090          | part=20260501111227     -> desp=2026050111      | xls_saldo=11       | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1083 name='20260501111227' ref='2026050111' exp=2027-12-26 qty=11.00 res=0.00 ml=1 [WH/Stock:11.00]
+[L14286] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001374          | part=20260501111227     -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1114 name='20260501111227' ref='2026050111' exp=2027-12-26 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14287] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001130          | part=2026050111130627   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1089 name='2026050111130627' ref='2026050111' exp=2027-06-13 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14288] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001134          | part=2026050111130627   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1090 name='2026050111130627' ref='2026050111' exp=2027-06-13 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14289] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001026          | part=2026050111160627   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1066 name='2026050111160627' ref='2026050111' exp=2027-06-16 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14290] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001028          | part=2026050111160627   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1067 name='2026050111160627' ref='2026050111' exp=2027-06-16 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14291] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001084          | part=2026050111190627   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1078 name='2026050111190627' ref='2026050111' exp=2027-06-19 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14292] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001081          | part=2026050111191227   -> desp=2026050111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1076 name='2026050111191227' ref='2026050111' exp=2027-12-19 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14293] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001368          | part=2026050111200128   -> desp=2026050111      | xls_saldo=3        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('2026050111')
+        PART: lot#1112 name='2026050111200128' ref='2026050111' exp=2028-01-20 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L14307] LOTE_NO_ENCONTRADO                     | cod=RY-RS01-01       | part=202605200531       -> desp=20260520        | xls_saldo=30       | flags=TRACKING=none
+[L14313] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1001089          | part=20260601110128     -> desp=2026060111      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026060111')
+        PART: lot#1081 name='20260601110128' ref='2026060111' exp=2028-01-12 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14314] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=1001097          | part=20260601110727     -> desp=2026060111      | xls_saldo=2        | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#1086 name='20260601110727' ref='2026060111' exp=2027-07-29 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+        DESP: lot#1085 name='2026060111' ref='2026060111' exp=2028-01-29 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14323] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=9280025          | part=20260731010627     -> desp=2026073101      | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('2026073101')
+        PART: lot#1674 name='20260731010627' ref='2026073101' exp=2027-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L14472] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133627         | part=2080427            -> desp=208             | xls_saldo=15       | flags=REF_ACTUAL_DISTINTA('208')
+        PART: lot#1789 name='2080427' ref='208' exp=2027-04-30 qty=15.00 res=0.00 ml=1 [WH/Stock:15.00]
+[L14477] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131027         | part=2081227            -> desp=208             | xls_saldo=6        | flags=REF_ACTUAL_DISTINTA('208')
+        PART: lot#1763 name='2081227' ref='208' exp=2027-12-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L14559] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1131027         | part=2100328            -> desp=210             | xls_saldo=10       | flags=-
+        PART: lot#1764 name='2100328' ref='210' exp=2028-03-31 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+        DESP: lot#2167 name='210' ref=False exp=2028-03-31 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L15047] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131427         | part=2130628            -> desp=213             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('213')
+        PART: lot#1767 name='2130628' ref='213' exp=2028-06-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L15107] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1131427         | part=2150928            -> desp=215             | xls_saldo=10       | flags=-
+        PART: lot#1768 name='2150928' ref='215' exp=2028-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+        DESP: lot#2159 name='215' ref=False exp=2028-09-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L15108] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0210105         | part=2150930            -> desp=215             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('215')
+        PART: lot#1730 name='2150930' ref='215' exp=2030-09-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L15128] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=SANICOL 96%      | part=21671128           -> desp=2167            | xls_saldo=19       | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('2167')
+        PART: lot#2027 name='21671128' ref='2167' exp=2028-11-12 qty=19.00 res=0.00 ml=1 [WH/Stock:19.00]
+[L15943] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0411184         | part=2240831            -> desp=224             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('224')
+        PART: lot#1751 name='2240831' ref='224' exp=2031-08-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L15955] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1130927         | part=2250628            -> desp=225             | xls_saldo=21       | flags=-
+        PART: lot#1762 name='2250628' ref='225' exp=2028-06-30 qty=21.00 res=0.00 ml=1 [WH/Stock:21.00]
+        DESP: lot#2154 name='225' ref=False exp=2028-06-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L15956] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131627         | part=2250728            -> desp=225             | xls_saldo=13       | flags=REF_ACTUAL_DISTINTA('225')
+        PART: lot#1771 name='2250728' ref='225' exp=2028-07-31 qty=13.00 res=0.00 ml=1 [WH/Stock:13.00]
+[L16917] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1446182         | part=2330429            -> desp=233             | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('233')
+        PART: lot#1827 name='2330429' ref='233' exp=2029-04-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L17998] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0212206         | part=2470630            -> desp=247             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('247')
+        PART: lot#1736 name='2470630' ref='247' exp=2030-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L18523] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=KS-JL10          | part=2507220730         -> desp=250722          | xls_saldo=40       | flags=REF_ACTUAL_DISTINTA('250722')
+        PART: lot#1957 name='2507220730' ref='250722' exp=2030-07-31 qty=40.00 res=0.00 ml=1 [WH/Stock:40.00]
+[L18693] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=KS-G03           | part=2509080935         -> desp=250908          | xls_saldo=13       | flags=REF_ACTUAL_DISTINTA('250908')
+        PART: lot#1956 name='2509080935' ref='250908' exp=2035-09-30 qty=13.00 res=0.00 ml=1 [WH/Stock:13.00]
+[L18694] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=ZKPE1000         | part=2509080935         -> desp=250908          | xls_saldo=10       | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#2081 name='2509080935' ref='250908' exp=2035-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+        DESP: lot#2080 name='250908' ref='250908' exp=2027-09-30 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L18695] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=ZKPT10           | part=2509080935         -> desp=250908          | xls_saldo=7        | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#2083 name='2509080935' ref='250908' exp=2035-09-30 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+        DESP: lot#2082 name='250908' ref='250908' exp=2027-09-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L19523] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=RE-3865          | part=2606100631         -> desp=260610          | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#2003 name='2606100631' ref='260610' exp=2031-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+        DESP: lot#2002 name='260610' ref='260610' exp=2036-06-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L19777] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1103153          | part=2609702950         -> desp=2909702950      | xls_saldo=3        | flags=REF_ACTUAL_DISTINTA('2909702950')
+        PART: lot#1228 name='2609702950' ref='2909702950' exp=2028-03-30 qty=3.00 res=0.00 ml=1 [WH/Stock:3.00]
+[L19834] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=1521303          | part=2611709090         -> desp=26111709090     | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('26111709090')
+        PART: lot#1338 name='2611709090' ref='26111709090' exp=2028-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L19836] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=RHEST00085       | part=261190985          -> desp=26119085        | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('26119085')
+        PART: lot#2019 name='261190985' ref='26119085' exp=2028-11-20 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L19883] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=1009648          | part=26606688750        -> desp=2606688750      | xls_saldo=1        | flags=ART_CON_BIEN_Y_MAL,COLISION_DESP_CON_BIEN_EXCEL
+        PART: lot#1192 name='26606688750' ref='2606688750' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+        DESP: lot#1191 name='2606688750' ref='2606688750' exp=2027-11-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L19899] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B1132027         | part=2691028            -> desp=269             | xls_saldo=5        | flags=CON_RESERVA(2.00)
+        PART: lot#1775 name='2691028' ref='269' exp=2028-10-31 qty=5.00 res=2.00 ml=2 [WH/Stock:5.00]
+        DESP: lot#2165 name='269' ref=False exp=2028-10-31 qty=15.00 res=0.00 ml=1 [WH/Stock:15.00]
+[L19929] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133227         | part=2720728            -> desp=272             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('272'),CON_RESERVA(2.00)
+        PART: lot#1785 name='2720728' ref='272' exp=2028-07-31 qty=10.00 res=2.00 ml=2 [WH/Stock:10.00]
+[L19944] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1133227         | part=2731128            -> desp=273             | xls_saldo=5        | flags=REF_ACTUAL_DISTINTA('273')
+        PART: lot#1786 name='2731128' ref='273' exp=2028-11-30 qty=5.00 res=0.00 ml=1 [WH/Stock:5.00]
+[L19962] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131227         | part=2770128            -> desp=277             | xls_saldo=9        | flags=REF_ACTUAL_DISTINTA('277')
+        PART: lot#1766 name='2770128' ref='277' exp=2028-01-31 qty=9.00 res=0.00 ml=1 [WH/Stock:9.00]
+[L19973] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=PIPETA PAST.MAK  | part=28022026           -> desp=28022025        | xls_saldo=2296     | flags=REF_ACTUAL_DISTINTA('28022025')
+        PART: lot#1995 name='28022026' ref='28022025' exp=2029-02-28 qty=2296.00 res=0.00 ml=1 [WH/Stock:2296.00]
+[L20021] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240227         | part=2870628            -> desp=287             | xls_saldo=12       | flags=REF_ACTUAL_DISTINTA('287')
+        PART: lot#1815 name='2870628' ref='287' exp=2028-06-30 qty=12.00 res=0.00 ml=1 [WH/Stock:12.00]
+[L20076] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1131127         | part=2970128            -> desp=297             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('297')
+        PART: lot#1765 name='2970128' ref='297' exp=2028-01-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L20238] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1132627         | part=3050828            -> desp=305             | xls_saldo=7        | flags=REF_ACTUAL_DISTINTA('305')
+        PART: lot#1782 name='3050828' ref='305' exp=2028-08-31 qty=7.00 res=0.00 ml=1 [WH/Stock:7.00]
+[L20710] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=RECOLECT. 500    | part=370825             -> desp=170925          | xls_saldo=4        | flags=REF_ACTUAL_DISTINTA('170925')
+        PART: lot#2009 name='370825' ref='170925' exp=2028-08-01 qty=4.00 res=0.00 ml=1 [WH/Stock:4.00]
+[L21189] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0410284         | part=4380628            -> desp=438             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('438')
+        PART: lot#1749 name='4380628' ref='438' exp=2028-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L21281] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240427         | part=4510228            -> desp=451             | xls_saldo=10       | flags=REF_ACTUAL_DISTINTA('451')
+        PART: lot#1817 name='4510228' ref='451' exp=2028-02-29 qty=10.00 res=0.00 ml=1 [WH/Stock:10.00]
+[L21320] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1446082         | part=4560629            -> desp=456             | xls_saldo=6        | flags=REF_ACTUAL_DISTINTA('456')
+        PART: lot#1826 name='4560629' ref='456' exp=2029-06-30 qty=6.00 res=0.00 ml=1 [WH/Stock:6.00]
+[L21462] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0411984         | part=4790731            -> desp=479             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('479')
+        PART: lot#1752 name='4790731' ref='479' exp=2031-07-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L21487] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1240324         | part=4821027            -> desp=482             | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('482')
+        PART: lot#1816 name='4821027' ref='482' exp=2027-10-31 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L21666] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=2000161808       | part=5082026            -> desp=5062026         | xls_saldo=2        | flags=ART_CON_BIEN_Y_MAL,REF_ACTUAL_DISTINTA('5062026')
+        PART: lot#1480 name='5082026' ref='5062026' exp=2031-04-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+[L21717] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B0214405         | part=5180631            -> desp=518             | xls_saldo=2        | flags=-
+        PART: lot#1741 name='5180631' ref='518' exp=2031-06-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]
+        DESP: lot#2152 name='518' ref=False exp=2031-06-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L21838] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B0415084         | part=5540431            -> desp=554             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('554')
+        PART: lot#1755 name='5540431' ref='554' exp=2031-04-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L21936] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=B1446562         | part=5730531            -> desp=573             | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('573')
+        PART: lot#1830 name='5730531' ref='573' exp=2031-05-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L22428] ENCONTRADO_PARTIDA_Y_COLISION_DESPACHO | cod=B0213705         | part=7000531            -> desp=700             | xls_saldo=1        | flags=-
+        PART: lot#1739 name='7000531' ref='700' exp=2031-05-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+        DESP: lot#2150 name='700' ref=False exp=2031-05-31 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L22661] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=2000982308       | part=78320260828        -> desp=7832026         | xls_saldo=1        | flags=REF_ACTUAL_DISTINTA('7832026')
+        PART: lot#1516 name='78320260828' ref='7832026' exp=2028-08-30 qty=1.00 res=0.00 ml=1 [WH/Stock:1.00]
+[L24459] OK_PARA_CAMBIAR_PARTIDA_A_DESPACHO     | cod=PACKBOWIEKIMS    | part=O339/O477          -> desp=O399/O477       | xls_saldo=2        | flags=REF_ACTUAL_DISTINTA('O399/O477')
+        PART: lot#1988 name='O339/O477' ref='O399/O477' exp=2028-11-30 qty=2.00 res=0.00 ml=1 [WH/Stock:2.00]

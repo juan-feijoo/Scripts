@@ -1,0 +1,15 @@
+Fecha: Mon Dec 21 02:16:53 PM UTC 2026
+Host: capp12
+DB: outsource-argentina-dimat-produccion-38233760
+
+### odoo-bin --version
+Odoo Server 18.0
+
+### src/user
+total 16
+drwxr-xr-x  3 odoo odoo   81 Dec 18 18:12 .
+drwxr-xr-x  6 odoo odoo   62 Sep 17 19:50 ..
+-rw-r--r--  1 odoo odoo  134 Dec 18 18:12 .git
+-rw-r--r--  1 odoo odoo 3014 Dec 18 18:12 .gitmodules
+drwxr-xr-x 17 odoo odoo 4096 Dec 18 18:12 Outsource-Argentina
+-rw-r--r--  1 odoo odoo    7 Dec 18 18:12 README.md
